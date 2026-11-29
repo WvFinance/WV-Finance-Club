@@ -297,7 +297,7 @@ table.pos th{padding:10px 12px}
 .nitem{padding:14px 16px;gap:6px 10px}
 .brief .lede,#s-brief .lede{max-width:none}
 #tv-feed{height:400px}
-.feedcol{display:grid;gap:16px;min-width:0;align-content:start}
+.feedcol,.fincol{display:grid;gap:16px;min-width:0;align-content:start}
 .latest3 .h3{margin:0 0 12px}
 .latestlist{list-style:none;margin:0;padding:0;display:grid}
 .latestlist li{display:grid;gap:4px;padding:12px 0;border-top:1px solid var(--line)}
@@ -1178,11 +1178,6 @@ body>main{flex:1 0 auto}
 /* Home: "Part of a club or class?" fits on one line on laptops. */
 @media (min-width:821px){.joinclass{grid-template-columns:minmax(0,1fr) minmax(0,440px);align-items:center}.joinclass>p:empty{display:none}}
 .joinclass #join-msg{grid-column:1/-1}.joinclass #join-msg:empty{display:none}
-/* Search on laptops: stock name/price and Buy/Sell share one row. */
-@media (min-width:901px){#search:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:32px}
-  #search>*{grid-column:1/-1;min-width:0}
-  #search>#tv-info{grid-column:1}#search>#s-trade{grid-column:2;align-self:center;justify-self:end;width:max-content;max-width:100%;margin-top:0}
-  #s-trade{flex-direction:column;align-items:flex-start;justify-content:center}}
 /* Search on laptops (Charlie, 2026-11-29): right column is tighter and its
    bottom lines up with the chart box. Text sizes unchanged. */
 @media (min-width:901px){
@@ -1201,3 +1196,12 @@ body>main{flex:1 0 auto}
 details.fold.watchfold>summary{cursor:default}
 details.fold.watchfold>summary::after{display:none}
 details.fold.watchfold>summary:hover{color:inherit}
+/* Paper Trading box sits at the top of the right column on Search (where My watchlist was);
+   My watchlist sits under Key financials (Charlie, 2026-11-29). */
+@media (min-width:901px){.side #s-trade{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px}}
+/* Phones: Paper Trading box stays right under the stock name and price. */
+@media (max-width:900px){
+  #search .stock,#search .side{display:contents}
+  #search .stock>*,#search .side>*{order:2}
+  #search .side>#s-trade{order:0}
+}

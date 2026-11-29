@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="Simple Street">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="assets/fonts.css?v=2026111201">
-<link rel="stylesheet" href="assets/style.css?v=2026112903">
+<link rel="stylesheet" href="assets/style.css?v=2026112904">
 <link rel="stylesheet" href="assets/glow.css?v=2026112701">
 <script>
 // The site opens for everyone, no login needed. Supabase keeps a login in this browser; without one the visitor is a guest.
@@ -468,17 +468,12 @@ setTimeout(done,5400);})();
 <!-- SEARCH -->
 <section role="tabpanel" id="search" aria-label="Stock search" hidden>
   <div class="panel symbolinfo" id="tv-info"></div>
-  <div class="panel tradebar" id="s-trade" hidden>
-    <div class="tb-text"><div class="eyebrow" id="s-trade-title">Paper Trading</div><div class="meta" id="s-trade-own"></div></div>
-    <div class="tb-btns"><button class="btn primary" type="button" id="s-buy">Buy</button><button class="btn sell" type="button" id="s-sell">Sell</button></div>
-  </div>
   <div class="stock">
     <div class="panel chartpanel"><div class="tvbox chart" id="tv-chart"></div></div>
     <div class="side">
-      <div class="panel">
-        <div class="sechead" style="margin-bottom:8px"><div class="eyebrow">My watchlist</div><button class="btn small" id="wl-toggle" type="button">Add to watchlist</button></div>
-        <div class="wl" id="wl"></div>
-        <p class="meta" style="margin:8px 0 0"><span class="guestonly">Saved on this computer. Make a free account to keep it on any device.</span></p>
+      <div class="panel tradebar" id="s-trade" hidden>
+        <div class="tb-text"><div class="eyebrow" id="s-trade-title">Paper Trading</div><div class="meta" id="s-trade-own"></div></div>
+        <div class="tb-btns"><button class="btn primary" type="button" id="s-buy">Buy</button><button class="btn sell" type="button" id="s-sell">Sell</button></div>
       </div>
       <div class="panel rate" id="s-rate" hidden></div>
       <div class="panel like" id="s-like" hidden></div>
@@ -487,10 +482,17 @@ setTimeout(done,5400);})();
   <div class="panel brief" id="s-brief" hidden></div>
   <div class="panel nums" id="s-nums" hidden></div>
   <div class="two">
+  <div class="fincol">
   <details class="drop" id="drop-fin">
     <summary><span>Key financials</span><span class="sym" data-sym></span></summary>
     <div class="tvbox fin" id="tv-fin"></div>
   </details>
+  <div class="panel" id="s-wl">
+    <div class="sechead" style="margin-bottom:8px"><div class="eyebrow">My watchlist</div><button class="btn small" id="wl-toggle" type="button">Add to watchlist</button></div>
+    <div class="wl" id="wl"></div>
+    <p class="meta" style="margin:8px 0 0"><span class="guestonly">Saved on this computer. Make a free account to keep it on any device.</span></p>
+  </div>
+  </div>
   <div class="feedcol">
   <div class="panel latest3" id="latest3" hidden></div>
   <details class="drop" id="drop-feed">
