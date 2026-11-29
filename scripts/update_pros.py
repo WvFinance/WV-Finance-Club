@@ -141,6 +141,8 @@ def nice_person(name):
 
 def nice_title(t):
     t = re.sub(r"\s+", " ", t.strip())
+    if re.fullmatch(r"(see|refer to) (the )?remarks?\.?|see below|n/?a", t, re.I):
+        return ""  # the real title is in a footnote; "Insider" or "Board member" is used instead
     short = {"CEO": "CEO", "CFO": "CFO", "COO": "COO", "CTO": "CTO", "EVP": "Executive VP", "SVP": "Senior VP", "VP": "VP"}
     if t.upper() in short:
         return short[t.upper()]
@@ -211,6 +213,12 @@ def insiders(tickers, by_ticker):
             except Exception as e:  # noqa: BLE001
                 print(f"  {tk} {f['accessionNumber']}: unreadable ({e})")
                 continue
+            # A company can file a Form 4 as the OWNER of some other company's stock (Bank of America
+            # reporting a fund it holds 10% of). That filing sits in its own list too, so keep only
+            # filings where the company traded is this one.
+            sym = p["symbol"].replace("-", ".")
+            if sym and sym != tk.replace("-", "."):
+                continue
             for side, o in p["sides"].items():
                 if not p["name"]:
                     continue
@@ -269,6 +277,27 @@ def name_key(n):
     words = [ABBR.get(w, w) for w in words]
     kept = [w for w in words if w not in DROP]
     return " ".join(kept or words)
+
+
+def find_ticker(names, raw):
+    """(ticker, title) for a 13F company name, or ("", raw). 13F names are often cut short
+    ("TAIWAN SEMICONDUCTOR MANUFAC"), so a name with no exact match can match the one company
+    whose name starts with it."""
+    key = name_key(raw)
+    if key in names:
+        return names[key]
+    words = key.split()
+    # Try the name as a start, then without its last word, which may be cut off
+    # ("INTERCONTINENTAL EXCHANGE IN"). Never shorter, so "STATE STR" can't turn into State Street.
+    for start in (" ".join(words), " ".join(words[:-1]) + " "):
+        if len(start.split()) < 2:
+            break
+        hits = {v for k, v in names.items() if k.startswith(start) or k == start.strip()}
+        if len(hits) == 1:
+            return hits.pop()
+        if hits:
+            break
+    return "", raw
 
 
 def ticker_index(by_ticker_list):
@@ -415,7 +444,13 @@ def fund_moves(names):
         for kind, lst in moves.items():
             merged = {}
             for value, h, ch in lst:
-                tk, title = names.get(name_key(h["name"]), ("", h["name"]))
+                # A fund's own products (Pershing Square holding a Pershing Square fund) aren't news.
+                if must in h["name"].upper():
+                    continue
+                tk, title = find_ticker(names, h["name"])
+                # No ticker means we can't show a price or link it, and the raw name looks broken. Skip it.
+                if not tk:
+                    continue
                 key = tk or name_key(h["name"])
                 if key in merged:
                     m = merged[key]
