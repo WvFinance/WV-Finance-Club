@@ -640,14 +640,13 @@ function renderLatest3(n){
 function keyNums(n){const k=(n.keyNumbers||[]).filter(x=>x&&x.label&&x.value).slice(0,4);return k.length?el("div",{class:"keynums"},k.map(x=>el("div",{class:"keynum"},el("div",{class:"l",text:x.label}),el("div",{class:"v",text:x.value}),x.note?el("div",{class:"n",text:x.note}):null))):null;}
 function whyBlock(n){return n.whyMoved?el("div",{class:"blk"},el("h4",{text:"Why it moved and what it means for the money"}),el("p",{text:n.whyMoved})):null;}
 
-// Less scrolling (2026-11-27): the brief shows its key numbers and the start of "Why it moved";
-// "Read more" opens the rest. Bulls, bears and what to watch are drop-downs (titles green/red, text inside white).
+// The brief shows "Why it moved", the summary and "What they do" in full.
+// Bulls and bears are drop-downs; What to watch next is always open (titles green/red, text inside white).
 function briefParts(n){
   const body=[whyBlock(n),n.summary?el("p",{class:"lede",text:n.summary}):null,aboutLine(n)].filter(Boolean);
   const box=body.length?el("div",{class:"bmore"},...body):null;
-  const long=body.length>1||(body[0]&&body[0].textContent.length>320);
-  const btn=long?el("button",{type:"button",class:"btn small bmorebtn",text:"Read more",onclick:e=>{const o=box.classList.toggle("open");e.currentTarget.textContent=o?"Show less":"Read more";}}):null;
-  if(box&&!long)box.classList.add("open");
+  // Always shown in full, no "Read more" (Charlie, 2026-11-29).
+  if(box)box.classList.add("open");const btn=null;
   const fold=(cls,title,items)=>items.length?el("details",{class:"drop fold "+cls},el("summary",{},el("span",{text:title})),el("ul",{},items)):null;
   const w=(n.watch||[]).filter(x=>x&&x.what).slice(0,3);
   const folds=[fold("bull","What the bulls say",(n.bull||[]).map(x=>el("li",{text:x}))),
