@@ -616,8 +616,9 @@ html[data-school="me"] .joinclass{background:linear-gradient(90deg,#16264a,var(-
 .tradebar{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:14px 18px}
 .tradebar .meta{margin:2px 0 0}
 .tradebar .tb-btns{display:flex;gap:10px}
-.tradebar .tb-btns .btn{min-width:96px}
-@media (max-width:600px){.tradebar .tb-btns{width:100%}.tradebar .tb-btns .btn{flex:1}}
+.tradebar .tb-btns{gap:8px}
+.tradebar .tb-btns .btn{min-width:64px;padding:5px 14px;font-size:14px;justify-content:center;border-radius:7px}
+#s-trade{padding:10px 14px;gap:8px 16px}
 tr.flash td{background:var(--down-soft);transition:background .4s}
 .tradebar .btn:disabled{opacity:.45;cursor:not-allowed}
 /* Our own moving ticker (top of the site and the log in screen) */
