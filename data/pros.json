@@ -147,30 +147,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018246/xslF345X06/ownership.xml"
   },
   {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 12,
-   "value": 122,
-   "traded": "2026-11-23",
-   "reported": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000609/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 12,
-   "value": 121,
-   "traded": "2026-11-23",
-   "reported": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000609/xslF345X06/primary_doc.xml"
-  },
-  {
    "name": "David Zapolsky",
    "role": "Senior Vice President",
    "company": "Amazon.com",
@@ -196,7 +172,7 @@
   },
   {
    "name": "Jeffrey Buckley",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -208,7 +184,7 @@
   },
   {
    "name": "Alexander C. Karp",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -220,7 +196,7 @@
   },
   {
    "name": "Shyam Sankar",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -232,7 +208,7 @@
   },
   {
    "name": "Ryan D. Taylor",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -244,7 +220,7 @@
   },
   {
    "name": "David A. Glazer",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -328,7 +304,7 @@
   },
   {
    "name": "Alexander C. Karp",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -472,7 +448,7 @@
   },
   {
    "name": "Shyam Sankar",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -613,126 +589,6 @@
    "traded": "2026-11-18",
    "reported": "2026-11-20",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000056/xslF345X06/wk-form4_1795209411.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 797,
-   "value": 4611,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000601/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 797,
-   "value": 4555,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000601/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 703,
-   "value": 3828,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000600/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 703,
-   "value": 3797,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000600/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 288,
-   "value": 2631,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000602/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 288,
-   "value": 2624,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000602/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 194,
-   "value": 1954,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000604/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 194,
-   "value": 1946,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000604/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 47,
-   "value": 400,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000603/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 47,
-   "value": 399,
-   "traded": "2026-11-18",
-   "reported": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000603/xslF345X06/primary_doc.xml"
   },
   {
    "name": "Suzan Kereere",
@@ -1048,7 +904,7 @@
   },
   {
    "name": "Tony West",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Uber Technologies",
    "ticker": "UBER",
    "side": "sell",
@@ -1120,7 +976,7 @@
   },
   {
    "name": "Shyam Sankar",
-   "role": "See Remarks",
+   "role": "Insider",
    "company": "Palantir Technologies",
    "ticker": "PLTR",
    "side": "sell",
@@ -1839,18 +1695,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526442116/xslF345X06/ownership.xml"
   },
   {
-   "name": "Robinhood Markets, Inc.",
-   "role": "Big shareholder (10% or more)",
-   "company": "Robinhood Markets",
-   "ticker": "HOOD",
-   "side": "sell",
-   "shares": 124319,
-   "value": 3079382,
-   "traded": "2026-10-28",
-   "reported": "2026-10-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000095010326016560/xslF345X06/ownership.xml"
-  },
-  {
    "name": "Frank Keller",
    "role": "Pres., Checkout Sol. & PayPal",
    "company": "PayPal Holdings",
@@ -1885,42 +1729,6 @@
    "traded": "2026-10-27",
    "reported": "2026-10-29",
    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126041201/xslF345X06/form4.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 3070,
-   "value": 76192,
-   "traded": "2026-10-27",
-   "reported": "2026-10-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000543/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 3070,
-   "value": 70549,
-   "traded": "2026-10-27",
-   "reported": "2026-10-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000543/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Robinhood Markets, Inc.",
-   "role": "Big shareholder (10% or more)",
-   "company": "Robinhood Markets",
-   "ticker": "HOOD",
-   "side": "sell",
-   "shares": 189,
-   "value": 4725,
-   "traded": "2026-10-27",
-   "reported": "2026-10-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000173/xslF345X06/wk-form4_1793305809.xml"
   },
   {
    "name": "Nathan Blecharczyk",
@@ -1983,18 +1791,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119311926000003/xslF345X06/wk-form4_1793132405.xml"
   },
   {
-   "name": "Robinhood Markets, Inc.",
-   "role": "Big shareholder (10% or more)",
-   "company": "Robinhood Markets",
-   "ticker": "HOOD",
-   "side": "sell",
-   "shares": 4359,
-   "value": 109140,
-   "traded": "2026-10-26",
-   "reported": "2026-10-27",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000166/xslF345X06/wk-form4_1793133970.xml"
-  },
-  {
    "name": "Ericka T Leslie",
    "role": "Chief Administrative Officer",
    "company": "Goldman Sachs Group Inc (The)",
@@ -2031,42 +1827,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/77476/000163025326000007/xslF345X06/wk-form4_1792785637.xml"
   },
   {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 12170,
-   "value": 77085,
-   "traded": "2026-10-21",
-   "reported": "2026-10-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000508/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 4846,
-   "value": 30384,
-   "traded": "2026-10-21",
-   "reported": "2026-10-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000508/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Robinhood Markets, Inc.",
-   "role": "Big shareholder (10% or more)",
-   "company": "Robinhood Markets",
-   "ticker": "HOOD",
-   "side": "sell",
-   "shares": 85,
-   "value": 2126,
-   "traded": "2026-10-21",
-   "reported": "2026-10-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000157/xslF345X06/wk-form4_1792788591.xml"
-  },
-  {
    "name": "Jennifer Newstead",
    "role": "SVP, GC and Government Affairs",
    "company": "Apple",
@@ -2101,150 +1861,6 @@
    "traded": "2026-10-20",
    "reported": "2026-10-22",
    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000149/xslF345X06/form4.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 200,
-   "value": 1061,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000495/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 200,
-   "value": 1059,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000495/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 183,
-   "value": 1045,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000496/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 183,
-   "value": 1039,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000496/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 100,
-   "value": 1024,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000499/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 100,
-   "value": 1021,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000499/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 111,
-   "value": 974,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000498/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 111,
-   "value": 973,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000498/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 105,
-   "value": 860,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000500/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "sell",
-   "shares": 92,
-   "value": 852,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000497/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 92,
-   "value": 845,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000497/xslF345X06/primary_doc.xml"
-  },
-  {
-   "name": "Bank Of America Corp /de/",
-   "role": "Big shareholder (10% or more)",
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "side": "buy",
-   "shares": 105,
-   "value": 843,
-   "traded": "2026-10-20",
-   "reported": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000500/xslF345X06/primary_doc.xml"
   },
   {
    "name": "Pate R. Hewitt",
@@ -2343,18 +1959,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026066355/xslF345X06/wk-form4_1792447087.xml"
   },
   {
-   "name": "Robinhood Markets, Inc.",
-   "role": "Big shareholder (10% or more)",
-   "company": "Robinhood Markets",
-   "ticker": "HOOD",
-   "side": "sell",
-   "shares": 11578,
-   "value": 293980,
-   "traded": "2026-10-16",
-   "reported": "2026-10-19",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000155/xslF345X06/wk-form4_1792441840.xml"
-  },
-  {
    "name": "Norrod Forrest Eugene",
    "role": "EVP & Gm Dsg",
    "company": "Advanced Micro Devices",
@@ -2407,42 +2011,6 @@
   {
    "fund": "Pershing Square",
    "person": "Bill Ackman's fund",
-   "company": "Pershing Square",
-   "ticker": "PS",
-   "move": "new",
-   "value": 10309165762,
-   "pct": null,
-   "asof": "2026-09-30",
-   "reported": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/"
-  },
-  {
-   "fund": "Bridgewater Associates",
-   "person": "the fund Ray Dalio started",
-   "company": "State STR Spdr S&P 500 ETF T",
-   "ticker": "",
-   "move": "less",
-   "value": 1461954846,
-   "pct": -0.36,
-   "asof": "2026-09-30",
-   "reported": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/"
-  },
-  {
-   "fund": "Bridgewater Associates",
-   "person": "the fund Ray Dalio started",
-   "company": "Ishares TR",
-   "ticker": "",
-   "move": "less",
-   "value": 1144358343,
-   "pct": -0.498,
-   "asof": "2026-09-30",
-   "reported": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/"
-  },
-  {
-   "fund": "Pershing Square",
-   "person": "Bill Ackman's fund",
    "company": "Microsoft",
    "ticker": "MSFT",
    "move": "less",
@@ -2467,8 +2035,8 @@
   {
    "fund": "Pershing Square",
    "person": "Bill Ackman's fund",
-   "company": "Intercontinental Exchange IN",
-   "ticker": "",
+   "company": "Intercontinental Exchange",
+   "ticker": "ICE",
    "move": "new",
    "value": 1008855725,
    "pct": null,
@@ -2515,8 +2083,8 @@
   {
    "fund": "Appaloosa",
    "person": "David Tepper's fund",
-   "company": "Space Exploration Techn",
-   "ticker": "",
+   "company": "Space Exploration Technologies",
+   "ticker": "SPCX",
    "move": "more",
    "value": 524300737,
    "pct": 16.259,
@@ -2575,23 +2143,11 @@
   {
    "fund": "Duquesne Family Office",
    "person": "Stanley Druckenmiller's fund",
-   "company": "Taiwan Semiconductor Manufac",
-   "ticker": "",
+   "company": "Taiwan Semiconductor Manufacturing",
+   "ticker": "TSM",
    "move": "less",
    "value": 254081672,
    "pct": -0.945,
-   "asof": "2026-09-30",
-   "reported": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/"
-  },
-  {
-   "fund": "Duquesne Family Office",
-   "person": "Stanley Druckenmiller's fund",
-   "company": "Seagate Technology Hldngs Pl",
-   "ticker": "",
-   "move": "more",
-   "value": 202721373,
-   "pct": 1.802,
    "asof": "2026-09-30",
    "reported": "2026-11-16",
    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/"
@@ -2623,8 +2179,8 @@
   {
    "fund": "Bridgewater Associates",
    "person": "the fund Ray Dalio started",
-   "company": "Union PAC",
-   "ticker": "",
+   "company": "Union Pacific",
+   "ticker": "UNP",
    "move": "sold",
    "value": 139880352,
    "pct": -1.0,
@@ -2861,18 +2417,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/"
   },
   {
-   "fund": "Appaloosa",
-   "person": "David Tepper's fund",
-   "company": "Modine MFG",
-   "ticker": "",
-   "move": "new",
-   "value": 52969925,
-   "pct": null,
-   "asof": "2026-09-30",
-   "reported": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/"
-  },
-  {
    "fund": "Bridgewater Associates",
    "person": "the fund Ray Dalio started",
    "company": "Nutanix",
@@ -2915,18 +2459,6 @@
    "ticker": "NEM",
    "move": "new",
    "value": 43875000,
-   "pct": null,
-   "asof": "2026-09-30",
-   "reported": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/"
-  },
-  {
-   "fund": "Duquesne Family Office",
-   "person": "Stanley Druckenmiller's fund",
-   "company": "Barrick Mng",
-   "ticker": "",
-   "move": "new",
-   "value": 42891000,
    "pct": null,
    "asof": "2026-09-30",
    "reported": "2026-11-16",
@@ -3035,18 +2567,6 @@
    "ticker": "SECZ",
    "move": "new",
    "value": 37696592,
-   "pct": null,
-   "asof": "2026-09-30",
-   "reported": "2026-11-13",
-   "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/"
-  },
-  {
-   "fund": "ARK Invest",
-   "person": "Cathie Wood's fund",
-   "company": "ARK Active Autocallable Income",
-   "ticker": "",
-   "move": "new",
-   "value": 29782301,
    "pct": null,
    "asof": "2026-09-30",
    "reported": "2026-11-13",

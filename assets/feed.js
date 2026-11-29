@@ -66,6 +66,10 @@ function ago(t){const s=(Date.now()-new Date(t))/1000;
 const day=d=>d?new Date(d+"T12:00:00"):null;
 const short=d=>d?day(d).toLocaleDateString("en-US",{month:"short",day:"numeric"}):"";
 const initials=n=>String(n||"?").split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase()||"?";
+// People get their initials. Funds and companies get a small building, since "BH" or "PS" reads like a typo.
+const ORG=/\b(llc|l\.?p\.?|inc|corp|trust|fund|partners|capital|holdings|ltd|group|foundation|management|associates|bank|hathaway)\b/i;
+const BUILDING='<svg viewBox="0 0 24 24" width="50%" height="50%" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 10l8-6 8 6M6 10v11M10 10v11M14 10v11M18 10v11"/></svg>';
+function avatar(cls,name){const d=el("div",{class:cls});if(/\bfund\b/.test(cls)||ORG.test(String(name||"")))d.innerHTML=BUILDING;else d.textContent=initials(name);return d;}
 // "CA11" -> "California, district 11"; "AL" -> "Alabama"
 const STATES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming",DC:"D.C.",PR:"Puerto Rico"};
 function where(t){const m=/^([A-Z]{2})(\d*)$/.exec(t.state||"");const st=m?(STATES[m[1]]||m[1]):"";
@@ -173,7 +177,7 @@ function personView(){
   const stocks=[...new Set(rows.map(t=>t.ticker).filter(Boolean))];
   return[
     el("section",{class:"fdprofile"},
-      el("div",{class:"fdav big "+(kind==="congress"?"gov":kind==="insider"?"ins":"fund"),text:initials(name)}),
+      avatar("fdav big "+(kind==="congress"?"gov":kind==="insider"?"ins":"fund"),name),
       el("div",{class:"fdpmain"},
         el("h3",{class:"h3"},name," ",head),
         sub?el("div",{class:"fdwho",text:sub}):"",
@@ -191,7 +195,7 @@ function personView(){
 /* ---------- Cards ---------- */
 function friendCard(t){
   return el("article",{class:"fdcard"},
-    el("div",{class:"fdav",text:initials(t.name)}),
+    avatar("fdav",t.name),
     el("div",{class:"fdbody"},
       el("div",{class:"fdtop"},el("div",{},el("div",{class:"fdname",text:t.me?"You":t.name}),el("div",{class:"fdwho",text:t.me?"Your trade":"Friend"})),
         el("div",{class:"fdwhen",text:ago(t.at)})),
@@ -206,7 +210,7 @@ function congressCard(t){
   const gap=t.traded&&t.reported?Math.round((day(t.reported)-day(t.traded))/86400000):null;
   const on=F.follows.has(t.member);
   return el("article",{class:"fdcard"},
-    el("div",{class:"fdav gov",text:initials(t.member)}),
+    avatar("fdav gov",t.member),
     el("div",{class:"fdbody"},
       el("div",{class:"fdtop"},el("div",{},el("div",{class:"fdname"},personBtn(t.member,"congress",t.member)," ",el("span",{class:"fdgov",text:"Congress"})),el("div",{class:"fdwho",text:where(t)})),
         el("div",{class:"fdwhen",text:t.reported?"Reported "+short(t.reported):""})),
@@ -217,7 +221,7 @@ function congressCard(t){
       sinceTag(t.ticker,t.reported),
       el("div",{class:"fdbtns"},
         el("button",{type:"button",class:"btn small",text:"See "+t.ticker,onclick:()=>openStock(t.ticker)}),
-        el("button",{type:"button",class:"btn small",text:"Buy Now",title:`Buy ${t.ticker} in Paper Trading`,onclick:()=>practice(t.ticker)}),
+        el("button",{type:"button",class:"btn small",text:"Practice buy",title:`Buy ${t.ticker} in Paper Trading`,onclick:()=>practice(t.ticker)}),
         el("button",{type:"button",class:"btn small"+(on?" fdon":""),text:on?"Following":"Follow",onclick:e=>follow(t.member,e.currentTarget)}))));
 }
 
@@ -229,12 +233,12 @@ function about(v){v=+v;if(!(v>0))return"";
   return`about $${Math.round(v)}`;}
 const stockBtns=(tk,extra)=>el("div",{class:"fdbtns"},
   tk?el("button",{type:"button",class:"btn small",text:"See "+tk,onclick:()=>openStock(tk)}):"",
-  tk?el("button",{type:"button",class:"btn small",text:"Buy Now",title:`Buy ${tk} in Paper Trading`,onclick:()=>practice(tk)}):"",extra||"");
+  tk?el("button",{type:"button",class:"btn small",text:"Practice buy",title:`Buy ${tk} in Paper Trading`,onclick:()=>practice(tk)}):"",extra||"");
 function insiderCard(t){
   const gap=t.traded&&t.reported?Math.round((day(t.reported)-day(t.traded))/86400000):null;
   const n=+t.shares;
   return el("article",{class:"fdcard"},
-    el("div",{class:"fdav ins",text:initials(t.name)}),
+    avatar("fdav ins",t.name),
     el("div",{class:"fdbody"},
       el("div",{class:"fdtop"},el("div",{},el("div",{class:"fdname"},personBtn(t.name,"insider",t.name)," ",el("span",{class:"fdgov ins",text:"Insider"})),el("div",{class:"fdwho",text:`${t.role} at ${t.company}`})),
         el("div",{class:"fdwhen",text:t.reported?"Reported "+short(t.reported):""})),
@@ -252,7 +256,7 @@ function fundGroup(moves,max){
   const t=moves[0],on=F.follows.has(t.fund),who=String(t.person||"");
   const rows=max?moves.slice(0,max):moves,more=moves.length-rows.length;
   return el("article",{class:"fdcard fdgroup"},
-    el("div",{class:"fdav fund",text:initials(t.fund)}),
+    avatar("fdav fund",t.fund),
     el("div",{class:"fdbody"},
       el("div",{class:"fdtop"},el("div",{},el("div",{class:"fdname"},personBtn(t.fund,"fund",t.fund)),el("div",{class:"fdwho",text:who.charAt(0).toUpperCase()+who.slice(1)})),
         el("button",{type:"button",class:"btn small"+(on?" fdon":""),text:on?"Following":"Follow",onclick:e=>follow(t.fund,e.currentTarget)})),
@@ -353,10 +357,10 @@ function renderSide(){
   const funds=[...new Map(((F.pros||{}).funds||[]).map(t=>[t.fund,t])).values()].slice(0,4);
   $("#fd-follow").replaceChildren(el("h3",{class:"h3",text:"Who to follow"}),
     who.length||funds.length?el("ul",{class:"fdwholist"},funds.map(t=>{const on=F.follows.has(t.fund);return el("li",{},
-      el("div",{class:"fdav fund sm",text:initials(t.fund)}),
+      avatar("fdav fund sm",t.fund),
       el("div",{class:"fdwl"},el("div",{class:"fdname"},personBtn(t.fund,"fund",t.fund)),el("div",{class:"fdwho",text:"Big investor"})),
       el("button",{type:"button",class:"btn small"+(on?" fdon":""),text:on?"Following":"Follow",onclick:e=>follow(t.fund,e.currentTarget)}));}),who.map(({t,n})=>{const on=F.follows.has(t.member);return el("li",{},
-      el("div",{class:"fdav gov sm",text:initials(t.member)}),
+      avatar("fdav gov sm",t.member),
       el("div",{class:"fdwl"},el("div",{class:"fdname"},personBtn(t.member,"congress",t.member)),el("div",{class:"fdwho",text:`${t.chamber==="senate"?"Senate":"House"}${t.state?" · "+t.state.slice(0,2):""} · ${plural(n,"trade")}`})),
       el("button",{type:"button",class:"btn small"+(on?" fdon":""),text:on?"Following":"Follow",onclick:e=>follow(t.member,e.currentTarget)}));})):
       el("p",{class:"meta",text:F.congress==null?"Loading…":"Nobody to show right now."}));

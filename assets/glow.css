@@ -132,3 +132,8 @@ html[data-school="me"] .tabmenu button:hover,html[data-school="me"] .tabmenu but
 /* Laptop: "Your stocks" in two columns so the row isn't one long empty line (2026-11-27). */
 @media (min-width:821px){html[data-school="me"] #mine-stockscard .stkcard{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}
   html[data-school="me"] #mine-stockscard .stkcard li:nth-child(2){border-top:1px solid var(--line)}}
+/* Phone: all four tabs fit on one line, so "Paper Trading" isn't cut off at the left edge. */
+@media (max-width:600px){
+  html[data-school="me"] .tabs .wrap{gap:2px;padding-inline:6px}
+  html[data-school="me"] .tab{padding:8px 9px}
+}

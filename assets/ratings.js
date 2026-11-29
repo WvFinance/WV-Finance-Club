@@ -45,7 +45,7 @@ function render(){
       el("p",{class:"meta",text:"Where experts think the price will be in a year, on average."+(r.targetLow&&r.targetHigh?` Lowest guess ${money(r.targetLow)}, highest ${money(r.targetHigh)}.`:"")}));
   }
   box.replaceChildren(head(),
-    el("div",{class:"rt-top"},el("span",{class:"rt-word "+cls,text:word}),el("span",{class:"meta",text:`${r.analysts} analyst${r.analysts===1?"":"s"}`})),
+    el("div",{class:"rt-top"},el("span",{class:"rt-avg"},el("span",{class:"rt-lab",text:"Average rating "}),el("span",{class:"rt-word "+cls,text:word})),el("span",{class:"meta",text:`${r.analysts} analyst${r.analysts===1?"":"s"}`})),
     el("div",{class:"rt-rows"},rows),goal);
 }
 

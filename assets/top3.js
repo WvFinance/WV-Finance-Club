@@ -57,7 +57,7 @@ function card(i,p,stat,why,extra){
     why?el("p",{class:"t3why",text:why}):"",
     extra||"",
     el("div",{class:"t3btns"},
-      el("button",{type:"button",class:"btn small primary",text:"Buy Now",title:`Buy ${p.ticker} in Paper Trading`,onclick:()=>window.WVFC_PAPER&&window.WVFC_PAPER.trade(p.ticker,"buy")}),
+      el("button",{type:"button",class:"btn small primary",text:"Practice buy",title:`Buy ${p.ticker} in Paper Trading`,onclick:()=>window.WVFC_PAPER&&window.WVFC_PAPER.trade(p.ticker,"buy")}),
       el("button",{type:"button",class:"t3more",text:"See the stock →",onclick:look})));
 }
 function box(kind,title,sub,list){

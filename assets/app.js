@@ -462,7 +462,9 @@ function renderWatch(){
 $("#wl-toggle").addEventListener("click",()=>{const i=S.watch.findIndex(w=>bare(w)===bare(S.tk));if(i>=0){S.watch.splice(i,1);toast(`Removed ${bare(S.tk)}`);}else{S.watch.unshift(S.tk);toast(`Saved ${bare(S.tk)} to your watchlist`);}saveWatch();renderWatch();});
 
 /* ---------- News ---------- */
-const SENT={bullish:["Bullish","M5 1 L9 9 L1 9 Z"],neutral:["Neutral","M1 4 H9 V6 H1 Z"],bearish:["Bearish","M1 1 H9 L5 9 Z"]};
+// Every news brief says plainly that AI wrote it and that it isn't advice.
+function aiNote(){return el("p",{class:"meta ainote",text:"Written by AI from news articles. It can make mistakes, and it isn't financial advice."});}
+const SENT={bullish:["Good news","M5 1 L9 9 L1 9 Z"],neutral:["Mixed news","M1 4 H9 V6 H1 Z"],bearish:["Bad news","M1 1 H9 L5 9 Z"]};
 function sentiPill(s){const k=SENT[s]?s:"neutral";const p=el("span",{class:"senti "+k});const ic=sv("svg",{viewBox:"0 0 10 10","aria-hidden":"true"});ic.append(sv("path",{d:SENT[k][1],fill:"currentColor"}));p.append(ic,SENT[k][0]);return p;}
 const inPortfolio=tk=>S.picks.some(p=>p.ticker===tk);
 // News tab: the market, crypto, then the stocks in the member's own Paper Trading account (My Portfolio).
@@ -514,6 +516,7 @@ function newsBoard(cls){
     n.watch&&n.watch.length?null:(n.nextEvent?el("div",{class:"notice"},el("b",{text:"Coming up: "}),n.nextEvent):null),
     el("details",{class:"drop srcdrop"},el("summary",{},el("span",{text:`Sources (${(n.sources||[]).length})`})),el("ul",{class:"sources"},(n.sources||[]).map(s=>el("li",{},el("a",{href:s.url,target:"_blank",rel:"noopener noreferrer",text:s.title}),el("span",{class:"o",text:[s.outlet,s.date].filter(Boolean).join(" · ")}))))),
     el("div",{class:"meta",text:briefWhen(n)}),
+    aiNote(),
     el("div",{},el("button",{class:"btn small",text:`Open ${n.market?n.name:n.ticker} chart →`,onclick:()=>{openStock(n.symbol||n.ticker);showTab("search",true);}}))].filter(Boolean));
 }
 function renderNews(){
@@ -637,7 +640,7 @@ function renderLatest3(n){
 }
 // The fuller brief format (2026-11-16): a row of key numbers, "Why it moved and what it means for the money",
 // and "What to watch next" (dates plus the number to watch). Older briefs without these fields show as before.
-function keyNums(n){const k=(n.keyNumbers||[]).filter(x=>x&&x.label&&x.value).slice(0,4);return k.length?el("div",{class:"keynums"},k.map(x=>el("div",{class:"keynum"},el("div",{class:"l",text:x.label}),el("div",{class:"v",text:x.value}),x.note?el("div",{class:"n",text:x.note}):null))):null;}
+function keyNums(n){const k=(n.keyNumbers||[]).filter(x=>x&&x.label&&x.value).slice(0,4);return k.length?el("div",{class:"keynums"},k.map(x=>el("div",{class:"keynum"},el("div",{class:"l",text:x.label}),el("div",{class:"v"+(/^[-+−$€£]?[\d.,]+[%xBMKT]?$/.test(String(x.value).trim())?" num":""),text:x.value}),x.note?el("div",{class:"n",text:x.note}):null))):null;}
 function whyBlock(n){return n.whyMoved?el("div",{class:"blk"},el("h4",{text:"Why it moved and what it means for the money"}),el("p",{text:n.whyMoved})):null;}
 
 // The brief shows "Why it moved", the summary and "What they do" in full.
@@ -670,6 +673,7 @@ function renderSearchBrief(){
     keyNums(n),
     ...briefParts(n),
     el("div",{class:"meta",text:`From ${(n.sources||[]).length} ${(n.sources||[]).length===1?"article":"articles"} · ${briefWhen(n).replace(/^./,c=>c.toLowerCase())}`}),
+    aiNote(),
     inNews?el("div",{},el("button",{class:"btn small",text:"Sources and full brief →",onclick:()=>{S.newsTk=n.ticker;renderNews();showTab("news",true);}})):el("details",{class:"drop srcdrop"},el("summary",{},el("span",{text:`Sources (${(n.sources||[]).length})`})),el("ul",{class:"sources"},(n.sources||[]).map(s=>el("li",{},el("a",{href:s.url,target:"_blank",rel:"noopener noreferrer",text:s.title}),el("span",{class:"o",text:[s.outlet,s.date].filter(Boolean).join(" · ")})))))].filter(Boolean));
 }
 
