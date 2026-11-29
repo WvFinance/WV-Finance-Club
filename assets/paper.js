@@ -53,7 +53,7 @@ async function load(){
   renderAll();
   if(pendingFill){const[s,sd]=pendingFill;pendingFill=null;if(!$("#trade").hidden)fill(s,"",sd);}
   // Fresh prices for what they own, then the leaderboard.
-  await Promise.all(G.pos.map(p=>quote(p.symbol).catch(()=>null)));
+  try{const qs=window.WVFC_QUOTES?await window.WVFC_QUOTES(db,G.pos.map(p=>p.symbol)):[];qs.forEach(q=>{if(q&&q.symbol)G.prices[q.symbol]=q;});}catch(e){}
   const b=await db.rpc("paper_board");G.board=b.data||[];
   renderAll();
   loadExtras();
