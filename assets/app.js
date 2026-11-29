@@ -137,15 +137,30 @@ function renderTape(){
   if(key!==tapeKey||!$("#tape .mtape")){tapeKey=key;buildTape($("#tape"),stocks);}
   liveTape(stocks);
 }
-// Live stock prices (at most a minute old) for the ticker, every 2 minutes while the page is open.
+// Is the US stock market open right now? Weekdays 8:30am to 3pm Chicago time (the database also skips holidays).
+function marketOpenNow(){
+  const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const m=+p.hour*60+ +p.minute;return!["Sat","Sun"].includes(p.weekday)&&m>=510&&m<=900;
+}
+// Prices for a list of stocks in one call (paper_quotes). Before supabase/price-limits.sql is run, one call per stock.
+async function quotesFor(db,list){
+  if(!list.length)return[];
+  const{data,error}=await db.rpc("paper_quotes",{syms:list});
+  if(!error)return data||[];
+  if(!/paper_quotes|PGRST202|function/i.test(`${error.code} ${error.message}`))return[];
+  return(await Promise.all(list.map(sym=>db.rpc("paper_quote",{sym}).then(r=>r.error?null:r.data,()=>null)))).filter(Boolean);
+}
+window.WVFC_QUOTES=quotesFor;
+// Live stock prices for the ticker once when the page opens, then every 2 minutes while the market is open.
+// At night and on weekends prices don't move, so it doesn't keep asking.
 let tapeTimer=null;
 async function liveTape(stocks){
   const ss=window.WVFC_SESSION;if(!ss||!ss.db)return;
-  await Promise.all(stocks.map(async t=>{try{const{data,error}=await ss.db.rpc("paper_quote",{sym:t});if(!error&&data&&data.price>0)tapeLive[t]=data;}catch(e){}}));
+  try{(await quotesFor(ss.db,stocks)).forEach(q=>{if(q&&q.price>0)tapeLive[q.symbol]=q;});}catch(e){}
   document.querySelectorAll("#tape .mt-item").forEach(fillTapeItem);
-  clearTimeout(tapeTimer);tapeTimer=setTimeout(()=>{if(!document.hidden)liveTape(tapeStocks());else tapeTimer=null;},120000);
+  clearTimeout(tapeTimer);tapeTimer=setTimeout(()=>{if(!document.hidden&&marketOpenNow())liveTape(tapeStocks());else tapeTimer=null;},120000);
 }
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!tapeTimer&&S.loaded)liveTape(tapeStocks());});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!tapeTimer&&S.loaded&&marketOpenNow())liveTape(tapeStocks());});
 
 /* ---------- Portfolio ---------- */
 // Live Finnhub quote when a key is set, otherwise the latest daily close from data/prices.json.
