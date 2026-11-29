@@ -652,7 +652,7 @@ function briefParts(n){
   const w=(n.watch||[]).filter(x=>x&&x.what).slice(0,3);
   const folds=[fold("bull","What the bulls say",(n.bull||[]).map(x=>el("li",{text:x}))),
     fold("bear","What the bears say",(n.bear||[]).map(x=>el("li",{text:x}))),
-    w.length?el("details",{class:"drop fold watchfold"},el("summary",{},el("span",{text:"What to watch next"})),el("ul",{class:"watch"},w.map(x=>el("li",{},el("b",{text:x.date||""}),el("span",{text:x.what}))))):null].filter(Boolean);
+    w.length?el("details",{class:"drop fold watchfold",open:true},el("summary",{onclick:e=>e.preventDefault()},el("span",{text:"What to watch next"})),el("ul",{class:"watch"},w.map(x=>el("li",{},el("b",{text:x.date||""}),el("span",{text:x.what}))))):null].filter(Boolean);
   return [box,btn,folds.length?el("div",{class:"folds"},...folds):null];
 }
 // "What they do": 1-2 plain sentences on the company, shown above the news (older briefs don't have it yet).
