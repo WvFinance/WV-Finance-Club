@@ -236,18 +236,18 @@ async function shareInvite(link){
 }
 function renderTiles(box){
   if(box&&box.id==="mine-tiles"&&glowHome()){
-    const me=G.board.find(r=>r.me),y=yesterdayValue(),now=acctValue(),d=y==null?null:now-y;
+    const sb=sideBoard(),me=sb.find(r=>r.me),y=yesterdayValue(),now=acctValue(),d=y==null?null:now-y;
     const tile=(label,val,note,k)=>el("div",{class:"tile"},el("div",{class:"eyebrow",text:label}),el("div",{class:"v "+(k||""),text:val}),el("div",{class:"n",text:note}));
     const fr=G.friends&&G.friends.length>1?G.friends:null,fm=fr&&fr.find(r=>r.me);
     box.replaceChildren(tile("Cash to spend",money(+G.acct.cash),"Pretend money"),
       tile("Today",d==null?"–":signed$(d),d==null?"Shows after your first full day":fmtPct(d/y)+" today",d==null?"":cls(d)),
-      fm?tile("Your rank","#"+fm.rank,`out of ${fr.length} friends`):tile("Your rank",me?"#"+me.rank:"–",me?`out of ${G.board.length}${G.board.length>=100?"+":""} players`:"Make a trade to get ranked"));
+      fm?tile("Your rank","#"+fm.rank,`out of ${fr.length} friends`):tile("Your rank",me?"#"+me.rank:"–",me?`out of ${sb.length}${G.board.length>=100?"+":""} players`:"Make a trade to get ranked"));
     return;}
   const stocks=G.pos.reduce((s,p)=>s+priceOf(p)*p.shares,0),value=+G.acct.cash+stocks,gain=value-START;
   const me=G.board.find(r=>r.me);
   const tile=(label,val,note,k)=>el("div",{class:"tile"},el("div",{class:"eyebrow",text:label}),el("div",{class:"v "+(k||""),text:val}),el("div",{class:"n",text:note}));
   (box||$("#pt-tiles")).replaceChildren(tile("Account value",fmt$(value),G.pos.some(p=>p.shares<0)?"Cash plus stocks, minus shorts":"Cash plus stocks"),tile("Total gain",signed$(gain),fmtPct(gain/START)+" since you started",cls(gain)),
-    tile("Cash to spend",money(+G.acct.cash),"Pretend money"),window.WVFC_INDIVIDUAL?tile("Your rank",me?"#"+me.rank:"–",me?`out of ${G.board.length}${G.board.length>=100?"+":""} players`:G.board.length?"Make a trade to get ranked":"Loading…"):
+    tile("Cash to spend",money(+G.acct.cash),"Pretend money"),window.WVFC_INDIVIDUAL?((sb,mi)=>tile("Your rank",mi?"#"+mi.rank:"–",mi?`out of ${sb.length}${G.board.length>=100?"+":""} players`:G.board.length?"Make a trade to get ranked":"Loading…"))(sideBoard(),sideBoard().find(r=>r.me)):
       tile("Your class rank",me?"#"+(classBoard().find(r=>r.me)||me).rank:"–",me?`out of ${classBoard().length} players at your school`:"Loading…"));
 }
 function orderText(o){
@@ -311,9 +311,13 @@ function renderTrades(box,mine){
     el("div",{class:"tablewrap"},el("table",{class:"pos hist"},head,body)),
     G.trades.length>25?el("button",{type:"button",class:"btn small",style:"margin-top:12px",text:histAll?"Show fewer":`Show all ${G.trades.length}`,onclick:()=>{histAll=!histAll;renderTrades();renderMineView();}}):"");
 }
+// Personal ("Just me") accounts only see personal accounts; class accounts only see class accounts.
+// The database does this too (supabase/separate-sides.sql); this keeps the page right before that runs.
+const rerank=rows=>rows.map(r=>({...r,rank:1+rows.filter(o=>+o.value>+r.value).length}));
+function sideBoard(){return window.WVFC_INDIVIDUAL?rerank(G.board.filter(r=>!r.school)):G.board;}
 // Class Leaderboard: only players from your school, ranked among themselves.
 function classBoard(){
-  const me=G.board.find(r=>r.me);if(!me||window.WVFC_INDIVIDUAL)return G.board;
+  const me=G.board.find(r=>r.me);if(!me||window.WVFC_INDIVIDUAL)return sideBoard();
   const mine=G.board.filter(r=>r.school===me.school);
   return mine.map(r=>({...r,rank:1+mine.filter(o=>+o.value>+r.value).length}));
 }
@@ -336,7 +340,7 @@ async function renderDistrictPeople(){
   if(b.error&&!G.board.length){box.replaceChildren(el("p",{class:"meta",text:"The leaderboard couldn't be loaded. Try again in a minute."}));return;}
   if(b.data)G.board=b.data;
   // Class accounts only: personal ("Just me") accounts have no school and stay off the district board.
-  const rows=window.WVFC_INDIVIDUAL?G.board:G.board.filter(r=>r.school).map((r,_,all)=>({...r,rank:1+all.filter(o=>+o.value>+r.value).length}));
+  const rows=window.WVFC_INDIVIDUAL?sideBoard():rerank(G.board.filter(r=>r.school));
   box.replaceChildren(rows.length?boardList(rows.slice(0,50),true):el("p",{class:"meta",text:"No one is playing Paper Trading yet."}),
     el("p",{class:"meta",style:"margin-top:12px",text:"Everyone starts with $50,000 of pretend money. Showing the top 50."}));
 }
