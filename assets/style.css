@@ -1183,3 +1183,21 @@ body>main{flex:1 0 auto}
   #search>*{grid-column:1/-1;min-width:0}
   #search>#tv-info{grid-column:1}#search>#s-trade{grid-column:2;align-self:center;justify-self:end;width:max-content;max-width:100%;margin-top:0}
   #s-trade{flex-direction:column;align-items:flex-start;justify-content:center}}
+/* Search on laptops (Charlie, 2026-11-29): right column is tighter and its
+   bottom lines up with the chart box. Text sizes unchanged. */
+@media (min-width:901px){
+  #search .stock{align-items:stretch}
+  #search .chartpanel{display:flex;flex-direction:column}
+  #search .tvbox.chart{flex:1 1 auto;height:auto;min-height:520px}
+  #search .side{display:flex;flex-direction:column;gap:12px}
+  #search .side>.panel{padding:14px 18px}
+  #search .side>.panel:not([hidden]):not(:has(~ .panel:not([hidden]))){flex:1 1 auto}
+  #search .rt-top{margin-bottom:6px}
+  #search .rt-rows{gap:4px}
+  #search .rt-goal{margin-top:8px;padding-top:8px}
+  #search .lkbtn{padding:6px 0}
+}
+/* "What to watch next" is always open, not a dropdown (Charlie, 2026-11-29). */
+details.fold.watchfold>summary{cursor:default}
+details.fold.watchfold>summary::after{display:none}
+details.fold.watchfold>summary:hover{color:inherit}
