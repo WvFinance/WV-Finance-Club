@@ -1,6 +1,7 @@
 // Writes one news brief for free: gathers the news itself (src/news.js), then Google Gemini's
 // free tier writes the brief from those articles. Gemini's own Google Search is NOT used,
 // because it isn't free. Every source listed is a real article the server gathered.
+import { finnhubQuote, fixPriceNumber } from "./fact-check.js";
 import { gatherNews } from "./news.js";
 import { wordingProblems, explainJargon, givesAdvice } from "./wording.js";
 import { fundInfo, fundNote } from "./funds.js";
@@ -174,7 +175,7 @@ async function simplify(apiKey, model, prompt, articles, brief) {
 // beforeAI runs just before Gemini is first used, so the daily limits only count real briefs
 // (typos and stocks with no news don't use up the day's briefs; index.js gives a fund's count back if it has no news).
 // listing: the ticker's row on the site's stock list (funds.js); a fund gets a brief built from its holdings' news.
-export async function writeBrief(apiKey, symbol, model, { beforeAI, listing, kv } = {}) {
+export async function writeBrief(apiKey, symbol, model, { beforeAI, listing, kv, finnhubKey } = {}) {
   const ticker = symbol.split(":").pop();
   let counted = false;
   const startAI = async () => { if (!counted && beforeAI) { counted = true; await beforeAI(); } };
@@ -195,6 +196,11 @@ export async function writeBrief(apiKey, symbol, model, { beforeAI, listing, kv 
       const brief = explainJargon(await simplify(apiKey, model, prompt, articles, checkBrief(await askGemini(apiKey, model, ask), articles, { needTwoOutlets: attempt === 0 })));
       // Education only: a brief that still gives buy/sell advice after the rewrite is never shown.
       if (givesAdvice(brief)) throw new Error("brief gives buy/sell advice");
+      // The stock price shown must be the real one (Finnhub), never a number the AI misread.
+      if (!fund) {
+        const fixed = fixPriceNumber(brief, await finnhubQuote(ticker, finnhubKey).catch(() => null));
+        if (fixed.length) console.warn(symbol, "price fixed:", fixed.join(", "));
+      }
       delete brief.sourceNumbers;
       if (fund) { brief.fund = true; brief.name = brief.name || fund.name; }
       return brief;

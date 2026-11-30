@@ -2,6 +2,7 @@
 // Google News, Bing News and Yahoo Finance, plus official numbers from the SEC (sec.js).
 // Used by the brief server before Gemini writes the brief.
 
+import { isWeakSource } from "./fact-check.js";
 import { secLookup, secFacts } from "./sec.js";
 
 const UA = "Mozilla/5.0 (compatible; WVFC-brief-server/1.0; +https://wvfinance.github.io)";
@@ -189,7 +190,8 @@ export async function gatherNews(ticker, fund = null) {
   const official = fund ? Promise.resolve(null) : secFacts(company).catch(e => { console.warn("SEC failed:", String(e.message || e)); return null; });
   const feeds = await Promise.allSettled(fund ? fundFeeds(fund) : Object.values(FEEDS).map(f => f(ticker, company?.short)));
   for (const f of feeds) if (f.status === "rejected") console.warn("news feed failed:", String(f.reason));
-  const articles = cleanArticles(feeds.filter(f => f.status === "fulfilled").map(f => f.value), new Date(), fund ? MAX_ARTICLES + 3 : MAX_ARTICLES);
+  // Price "predictions" and copy-paste sites are left out before the AI ever sees them (fact-check.js).
+  const articles = cleanArticles(feeds.filter(f => f.status === "fulfilled").map(f => f.value.filter(a => !isWeakSource(a))), new Date(), fund ? MAX_ARTICLES + 3 : MAX_ARTICLES);
 
   // Google News links only redirect in a browser, so read full text from direct links (Yahoo, Bing).
   const direct = articles.filter(a => !/news\.google\.com/.test(a.url)).slice(0, FULL_TEXT);

@@ -17,6 +17,7 @@ import { join } from "node:path";
 import { SYSTEM, parseBrief } from "../src/brief-format.js";
 import { briefJobs, mergeBrief } from "../src/jobs.js";
 import { allPicks } from "./picks.mjs";
+import { numberProblems, seriesFor, splitSources } from "../src/fact-check.js";
 
 const NEWS = new URL("../../data/news.json", import.meta.url);
 const news = JSON.parse(readFileSync(NEWS, "utf8"));
@@ -66,6 +67,23 @@ if (mode === "rules") {
 } else if (mode === "save") {
   if (!dir) throw new Error("Use: save <folder with TICKER.json files>");
   let saved = 0, bad = 0;
+  // Real closing prices to check each brief's numbers against: data/prices.json, or Yahoo's daily
+  // chart for a stock that isn't in it (Paper Trading stocks). If neither can be read, prices aren't checked.
+  const prices = JSON.parse(readFileSync(new URL("../../data/prices.json", import.meta.url), "utf8"));
+  async function closesFor(ticker) {
+    const s = seriesFor(ticker, prices);
+    if (s) return s;
+    try {
+      const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker.replace(".", "-"))}?range=3mo&interval=1d`, { headers: { "User-Agent": "Mozilla/5.0" } });
+      const r = (await res.json()).chart.result[0];
+      const tz = r.meta.exchangeTimezoneName || "America/New_York";
+      const day = t => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(new Date(t * 1000));
+      return { dates: r.timestamp.map(day), closes: r.indicators.quote[0].close.map(c => c == null ? null : Math.round(c * 100) / 100) };
+    } catch (e) {
+      console.log(`${ticker}: no closing prices to check against (${e.message}), numbers not checked.`);
+      return null;
+    }
+  }
   // No folder (every brief skipped as no new news) is fine: the briefs still get marked as checked below.
   const files = existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith(".json")) : [];
   for (const f of files) {
@@ -83,6 +101,14 @@ if (mode === "rules") {
       if (!Array.isArray(b.watch) || b.watch.some(w => !w || !w.what)) throw new Error('watch must be a list of {date, what} (empty [] if no dates are known)');
       if (typeof b.nextEvent !== "string") throw new Error("nextEvent must be a string (empty if none)");
       if (b.headline.length > 100) throw new Error("headline is too long");
+      // Fact check (2026-11-29): no price-prediction or copy-paste sites as sources, and every price,
+      // index level and one-day % move must match the real close.
+      const { kept, dropped } = splitSources(b.sources);
+      if (dropped.length) console.log(`${ticker}: left out weak sources: ${dropped.map(s => s.outlet || s.url).join(", ")}`);
+      if (kept.length < 3) throw new Error(`only ${kept.length} good sources after leaving out prediction and copy-paste sites (${dropped.map(s => s.outlet).join(", ")}). Use Reuters, AP, CNBC, Bloomberg, WSJ, Barron's, Yahoo Finance, MarketWatch, Investopedia, The Motley Fool or the company's own press release`);
+      b.sources = kept;
+      const wrong = numberProblems(b, await closesFor(ticker), { crypto: !!job.base?.crypto || ["BTC", "ETH"].includes(ticker) });
+      if (wrong.length) throw new Error(`numbers don't match real closing prices: ${wrong.join(" ")}`);
       mergeBrief(news, job, b);
       saved++;
       console.log(`${ticker}: saved, ${b.sentiment}, ${b.sources.length} sources: ${b.headline}`);
