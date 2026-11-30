@@ -324,14 +324,19 @@ function sideBoard(){return window.WVFC_INDIVIDUAL?rerank(G.board.filter(r=>!r.s
 // Class Leaderboard: only players from your school, ranked among themselves.
 // Teachers and admins have no game of their own, so they get the school the page is showing.
 function mySchool(){const me=G.board.find(r=>r.me);return me&&me.school||(window.WVFC_APP&&window.WVFC_APP.schoolName&&window.WVFC_APP.schoolName())||"";}
+// Accounts left off the Class Leaderboard (Charlie, 2026-11-30: his own "CharlieR" account). Names are matched without caring about capitals.
+const HIDE_FROM_CLASS_BOARD=["charlier"];
 function classBoard(){
   const sc=mySchool();if(!sc||window.WVFC_INDIVIDUAL)return sideBoard();
-  const mine=G.board.filter(r=>r.school===sc);
+  const mine=G.board.filter(r=>r.school===sc&&!HIDE_FROM_CLASS_BOARD.includes(String(r.name||"").trim().toLowerCase()));
   return mine.map(r=>({...r,rank:1+mine.filter(o=>+o.value>+r.value).length}));
 }
+// Names shown differently on the leaderboards (Charlie, 2026-11-30). supabase/rename-charlie.sql fixes the saved name too.
+const SHOW_AS={charlesric6901:"Charlie Rice"};
+const boardName=n=>SHOW_AS[String(n||"").trim().toLowerCase()]||n;
 function boardList(rows,showSchool){
   return el("ol",{class:"ptboard"},rows.map(r=>el("li",{class:r.me?"me":""},
-    el("span",{class:"r",text:"#"+r.rank}),el("span",{class:"n",text:r.name+(r.me?" (you)":"")},showSchool&&r.school?el("small",{class:"sc",text:r.school}):null),
+    el("span",{class:"r",text:"#"+r.rank}),el("span",{class:"n",text:boardName(r.name)+(r.me?" (you)":"")},showSchool&&r.school?el("small",{class:"sc",text:r.school}):null),
     el("span",{class:"g "+cls(+r.gain_pct),text:fmtPct(+r.gain_pct)}),el("span",{class:"v",text:fmt$(r.value)}))));
 }
 function renderBoard(){
