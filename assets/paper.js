@@ -17,7 +17,7 @@ let db=null,user=null,loaded=false,busy=false;
 const G={acct:null,pos:[],prices:{},trades:[],board:[],orders:[]};
 // The News tab needs the game too: it shows news for the stocks you own.
 const onGame=()=>!$("#trade").hidden||!$("#search").hidden||!!$("#mine")&&!$("#mine").hidden||!!$("#news")&&!$("#news").hidden;
-function signedIn(d){if(db)return;db=d.db;user=d.user;renderTradeBar();if(onGame())load();if($("#dv-dpeople")&&!$("#dv-dpeople").hidden&&!$("#district").hidden)renderDistrictPeople();loadChallenge();}
+function signedIn(d){if(db)return;db=d.db;user=d.user;renderTradeBar();if(onGame())load();if($("#dv-dpeople")&&!$("#dv-dpeople").hidden&&!$("#district").hidden)renderDistrictPeople();if($("#dv-dclass")&&!$("#dv-dclass").hidden&&!$("#district").hidden)renderClassPeople();loadChallenge();}
 document.addEventListener("wvfc:login",e=>signedIn(e.detail));
 if(window.WVFC_SESSION)signedIn(window.WVFC_SESSION);
 document.addEventListener("wvfc:tab",e=>{if((e.detail==="trade"||e.detail==="search"||e.detail==="mine"||e.detail==="news")&&db&&!loaded)load();});
@@ -322,9 +322,11 @@ function renderTrades(box,mine){
 const rerank=rows=>rows.map(r=>({...r,rank:1+rows.filter(o=>+o.value>+r.value).length}));
 function sideBoard(){return window.WVFC_INDIVIDUAL?rerank(G.board.filter(r=>!r.school)):G.board;}
 // Class Leaderboard: only players from your school, ranked among themselves.
+// Teachers and admins have no game of their own, so they get the school the page is showing.
+function mySchool(){const me=G.board.find(r=>r.me);return me&&me.school||(window.WVFC_APP&&window.WVFC_APP.schoolName&&window.WVFC_APP.schoolName())||"";}
 function classBoard(){
-  const me=G.board.find(r=>r.me);if(!me||window.WVFC_INDIVIDUAL)return sideBoard();
-  const mine=G.board.filter(r=>r.school===me.school);
+  const sc=mySchool();if(!sc||window.WVFC_INDIVIDUAL)return sideBoard();
+  const mine=G.board.filter(r=>r.school===sc);
   return mine.map(r=>({...r,rank:1+mine.filter(o=>+o.value>+r.value).length}));
 }
 function boardList(rows,showSchool){
@@ -351,6 +353,21 @@ async function renderDistrictPeople(){
     el("p",{class:"meta",style:"margin-top:12px",text:"Everyone starts with $50,000 of pretend money. Showing the top 50."}));
 }
 document.addEventListener("wvfc:dpeople",()=>renderDistrictPeople());
+// Class Leaderboard (Leaderboard tab): only the students in your class (your school), names only.
+async function renderClassPeople(){
+  const box=$("#dclass-body");if(!box)return;
+  if(!db){box.replaceChildren(el("p",{class:"meta",text:"Log in to see the leaderboard."}));return;}
+  if(!G.board.length)box.replaceChildren(el("p",{class:"meta",text:"Loading…"}));
+  const b=await db.rpc("paper_board");
+  if(b.error&&!G.board.length){box.replaceChildren(el("p",{class:"meta",text:"The leaderboard couldn't be loaded. Try again in a minute."}));return;}
+  if(b.data)G.board=b.data;
+  const sc=mySchool();
+  $("#dclass-title").textContent=sc?`Class Leaderboard · ${sc}`:"Class Leaderboard";
+  const rows=sc?classBoard():[];
+  box.replaceChildren(rows.length?boardList(rows.slice(0,50),false):el("p",{class:"meta",text:"No one in your class is playing Paper Trading yet. Make a trade to get on the board."}),
+    el("p",{class:"meta",style:"margin-top:12px",text:"Everyone starts with $50,000 of pretend money. Showing the top 50."}));
+}
+document.addEventListener("wvfc:dclass",()=>renderClassPeople());
 
 /* ---------- Weekly Challenge: school vs school, Monday to Friday (supabase/weekly-challenge.sql) ---------- */
 let wk=null,wkErr=false;
@@ -364,6 +381,7 @@ const pctOf=v=>v==null?"–":fmtPct(+v);
 // The winner of last week, and who leads this week, as one short line at the top of the Class Portfolio.
 function renderBanner(){
   const b=$("#wk-banner");if(!b)return;
+  if(window.WVFC_CLASS_BOARD_ONLY&&!window.WVFC_INDIVIDUAL){b.hidden=true;return;} // Weekly Challenge is off for now (app.js CLASS_BOARD_ONLY)
   const now=(wk||[]).filter(r=>r.players>0),last=(wk||[]).filter(r=>r.last_players>0).sort((a,c)=>+c.last_gain-+a.last_gain);
   if(!now.length&&!last.length){b.hidden=true;return;}
   b.replaceChildren(el("span",{class:"trophy","aria-hidden":"true",text:"🏆"}),
