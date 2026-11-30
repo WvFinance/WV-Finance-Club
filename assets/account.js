@@ -18,6 +18,15 @@ if(!window.supabase||!CFG.supabaseUrl||!CFG.supabaseKey){guest();window.WVFC_SIG
 const dbMain=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseKey);
 const dbSecond=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseKey,{auth:{storageKey:"ss-second-auth"}});
 let db=dbMain;
+// Names only, never emails: if a public list (leaderboards, Feed, friends, invites) ever sends back a name that
+// looks like an email, show just the part before the @. The database cleans names too (supabase/no-emails.sql).
+const noEmail=n=>{const t=String(n==null?"":n).replace(/([^\s@<>()+]*)(\+[^\s@<>()]*)?@[^\s@<>()]*/g,"$1").replace(/@/g,"").replace(/\s+/g," ").replace(/^[\s,;:()]+|[\s,;:()]+$/g,"").slice(0,30);return t||"Investor";};
+window.WVFC_NO_EMAIL=noEmail;
+const PUBLIC_NAMES=new Set(["paper_board","friends_board","feed_friends","accept_invite","challenge_board"]);
+const scrub=d=>typeof d==="string"?(d.includes("@")?noEmail(d):d):Array.isArray(d)?d.map(scrub):
+  d&&typeof d==="object"?Object.fromEntries(Object.entries(d).map(([k,v])=>[k,typeof v==="string"&&v.includes("@")?noEmail(v):scrub(v)])):d;
+for(const c of [dbMain,dbSecond]){const rpc=c.rpc.bind(c);
+  c.rpc=(fn,...a)=>{const q=rpc(fn,...a);return PUBLIC_NAMES.has(fn)?q.then(r=>r&&r.data!=null?{...r,data:scrub(r.data)}:r):q;};}
 const getActive=()=>{try{return localStorage.getItem("ss.active");}catch(e){return null;}};
 const setActive=a=>{try{if(a)localStorage.setItem("ss.active",a);else localStorage.removeItem("ss.active");localStorage.removeItem("wvfc.theme");}catch(e){}};
 // An invite link (?invite=code) is kept until the visitor logs in or signs up, then makes them friends.
@@ -159,7 +168,7 @@ async function loadSchool(){
   try{const{data,error}=await db.from("profiles").select("school_id,role").maybeSingle();if(!error&&data){school=data.school_id||"me";if(data.role)role=data.role;}}catch(e){}
   window.WVFC_ROLE=role;window.WVFC_INDIVIDUAL=school==="me"&&role!=="admin";
   logVisit();
-  window.WVFC_NAME=String(user.user_metadata&&user.user_metadata.name||"").trim();
+  window.WVFC_NAME=(n=>n.includes("@")?noEmail(n):n)(String(user.user_metadata&&user.user_metadata.name||"").trim());
   if(school==="me"&&role==="admin")school="wvhs";
   if(role==="admin")school=await adminSchoolPick(school);
   if(role==="teacher"){$("#tab-mine").hidden=true;$("#tab-trade").textContent="Class Trading";}
