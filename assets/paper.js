@@ -45,7 +45,7 @@ async function load(){
   $("#pt-loading").hidden=true;
   if(error){$("#pt-loading").hidden=false;$("#pt-loading").textContent="The game couldn't be loaded. Try again in a minute.";
     mineShow("error");if($("#mine"))$("#mine-loading").textContent="Your stocks couldn't be loaded. Try again in a minute.";loaded=false;return;}
-  if(!acct){window.WVFC_APP&&window.WVFC_APP.setMine&&window.WVFC_APP.setMine([]);$("#pt-game").hidden=true;$("#pt-join").hidden=false;mineShow("join");if(!$("#pt-name").value)$("#pt-name").value=(String(user.user_metadata&&user.user_metadata.name||"").trim()||(user.email||"").split("@")[0]).slice(0,30);return;}
+  if(!acct){window.WVFC_APP&&window.WVFC_APP.setMine&&window.WVFC_APP.setMine([]);$("#pt-game").hidden=true;$("#pt-join").hidden=false;mineShow("join");if(!$("#pt-name").value)$("#pt-name").value=(String(user.user_metadata&&user.user_metadata.name||"").trim().split("@")[0].trim()||(user.email||"").split("@")[0].split("+")[0]).slice(0,30);return;}
   G.acct=acct;$("#pt-join").hidden=true;$("#pt-game").hidden=false;mineShow("game");
   const[pos,tr,od]=await Promise.all([db.from("paper_positions").select("*"),db.from("paper_trades").select("*").order("at",{ascending:false}).limit(1000),
     db.from("paper_orders").select("*").order("created_at",{ascending:false}).limit(40)]);
@@ -62,6 +62,7 @@ async function quote(sym){const{data,error}=await db.rpc("paper_quote",{sym});if
 
 /* ---------- Join ---------- */
 $("#pt-join").addEventListener("submit",async e=>{e.preventDefault();const m=$("#pt-join-msg");m.textContent="";
+  if($("#pt-name").value.includes("@")){m.textContent="Use a name, not your email. Everyone can see this name.";return;}
   const{error}=await db.rpc("paper_join",{display_name:$("#pt-name").value});
   if(error){m.textContent=errText(error);return;}
   toast("You're in! You have $50,000 to trade.");load();});
