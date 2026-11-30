@@ -792,6 +792,11 @@ html.nointro #intro{display:none}
 .fdsechead .h3{margin:0}
 .fdsecsub{margin:0 0 2px}
 .fdsec .fdcard{margin-bottom:0}
+details.drop.fdmore{background:none;border:0}
+details.drop.fdmore>summary{font-family:inherit;font-weight:700;font-size:15px;font-stretch:normal;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--gold)}
+details.drop.fdmore>summary::after{width:7px;height:7px}
+.fdmorebox{display:grid;gap:12px;padding-top:12px}
+@media (max-width:600px){details.drop.fdmore>summary{padding:8px 12px;font-size:14px}.fdmorebox{gap:8px;padding-top:8px}}
 .fdwhen2{margin:0;font-size:13px;color:var(--muted)}
 .fdmoves{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .fdmoves li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:baseline}
