@@ -44,7 +44,7 @@ try{S.watch=JSON.parse(store.get("wvfc.watch")||"[]").filter(x=>typeof x==="stri
 const DISC=["industries","movers","top3","newstocks","searched","filters"];
 const TABS=["portfolio","mine","feed",...DISC,"trade","search","news","district","staff","users"].filter(t=>document.getElementById(t));const rendered={};
 const PVIEWS=["overview","positions","sectors","history","classnews","ideas"];let S_view="overview";
-const DVIEWS=["dschools","dpeople","dweek"];let D_view="dschools";
+const DVIEWS=["dclass","dschools","dpeople","dweek"];let D_view="dclass";
 // Personal Home (My Portfolio) drop-down: "mine" is the overview, the rest are views of your own Paper Trading stocks (paper.js draws them).
 const MVIEWS=["mine","mystocks","mysectors","myhistory","mytrades"];let M_view="mine";
 // Guests (no login) can use News, Feed, Top 3 Today, Industries and stock search. Other parts need an account, so they open the sign in box.
@@ -57,7 +57,7 @@ function showTab(name,push){
   if(name==="surprise"){if(window.WVFC_SURPRISE)window.WVFC_SURPRISE();return;}
   // "Just me" accounts: Home is My Portfolio, Leaderboard is the everyone list. No class or school pages.
   if(S.individual){if(name==="portfolio"||PVIEWS.includes(name)||name==="home")name="mine";if(name==="district"||DVIEWS.includes(name))name="dpeople";}
-  if(DVIEWS.includes(name)){D_view=name;name="district";}else if(name==="district")D_view="dschools";
+  if(DVIEWS.includes(name)){D_view=name;name="district";}else if(name==="district")D_view="dclass";
   if(PVIEWS.includes(name)){S_view=name;name="portfolio";}else if(name==="portfolio")S_view="overview";
   if(MVIEWS.includes(name)){M_view=name;name="mine";}
   // Search has no tab button: the search bar at the top opens it.
@@ -73,10 +73,11 @@ function showTab(name,push){
     document.querySelectorAll("#mine-menu [data-view]").forEach(b=>b.classList.toggle("on",b.dataset.view===M_view));}
   if(name==="district"){for(const v of DVIEWS)$("#dv-"+v).hidden=v!==D_view;
     document.querySelectorAll("#dist-menu [data-view]").forEach(b=>b.classList.toggle("on",b.dataset.view===D_view));}
-  if(push){try{history.replaceState(null,"","#"+(name==="portfolio"&&S_view!=="overview"?S_view:name==="district"&&D_view!=="dschools"?D_view:name==="mine"?M_view:name))}catch(e){}}
+  if(push){try{history.replaceState(null,"","#"+(name==="portfolio"&&S_view!=="overview"?S_view:name==="district"&&D_view!=="dclass"?D_view:name==="mine"?M_view:name))}catch(e){}}
   if(name==="search"&&rendered.search!==S.tk+tvTheme())renderSearch();
   if(name==="news")renderNewsFeed();
   if(name==="district"&&D_view==="dschools")renderSchools();
+  if(name==="district"&&D_view==="dclass")document.dispatchEvent(new CustomEvent("wvfc:dclass"));
   if(name==="district"&&D_view==="dpeople")document.dispatchEvent(new CustomEvent("wvfc:dpeople"));
   if(name==="district"&&D_view==="dweek")document.dispatchEvent(new CustomEvent("wvfc:dweek"));
   document.dispatchEvent(new CustomEvent("wvfc:tab",{detail:name}));
@@ -84,7 +85,7 @@ function showTab(name,push){
   window.scrollTo({top:0});
 }
 document.querySelectorAll(".tab:not(.hasmenu)").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.tab,true)));
-// Tabs with a drop-down menu: Class Portfolio, Discover and District.
+// Tabs with a drop-down menu: Class Portfolio, Discover and Leaderboard (id "district").
 const menus=[["#tab-portfolio","#pf-menu"],["#tab-discover","#disc-menu"],["#tab-district","#dist-menu"]].map(([t,m])=>({tab:$(t),menu:$(m)})).filter(x=>x.tab&&x.menu);
 function setMenu(open,which){for(const m of menus){const on=open&&m===which;m.menu.hidden=!on;m.tab.setAttribute("aria-expanded",String(on));
   if(on){const r=m.tab.getBoundingClientRect(),n=m.tab.closest("nav").getBoundingClientRect();m.menu.style.left=Math.max(8,Math.min(r.left-n.left,n.width-m.menu.offsetWidth-8))+"px";}}}
@@ -467,7 +468,7 @@ function saveWatch(){store.set("wvfc.watch",JSON.stringify(S.watch));if(window.W
 // Lets the account page (beta.html) load a saved watchlist and open stocks.
 // account.js tells us the member's school once they're logged in; boot() waits for it.
 let schoolSet;const schoolReady=new Promise(r=>{schoolSet=r;});
-window.WVFC_APP={setSchool(id){schoolSet(id);},setMine(list){const m=[...new Set(list.map(bare))];if(S.mine&&m.join()===S.mine.join())return;S.mine=m;rendered.news=null;document.dispatchEvent(new CustomEvent("wvfc:mine"));if(S.loaded)renderTape();renderNews();renderHomeNews();loadMineBriefs();loadEarnings();if(!$("#news").hidden)renderNewsFeed();},setWatch(list){S.watch=list;store.set("wvfc.watch",JSON.stringify(list));renderWatch();},mine:()=>S.mine||[],watch:()=>(S.watch||[]).map(bare),openStock(sym){openStock(sym);showTab("search",true);},tk:()=>bare(S.tk),prices:()=>S.prices,refreshPicks:()=>refreshPicks(),sectorPie:(...a)=>sectorPie(...a),sectorsFor:t=>sectorsFor(t),stockName:t=>stockName(t),picks:()=>S.picks,classRows:()=>classRows(),calc:p=>calc(p)};
+window.WVFC_APP={schoolName(){return S.school&&!S.individual?S.school.name:"";},setSchool(id){schoolSet(id);},setMine(list){const m=[...new Set(list.map(bare))];if(S.mine&&m.join()===S.mine.join())return;S.mine=m;rendered.news=null;document.dispatchEvent(new CustomEvent("wvfc:mine"));if(S.loaded)renderTape();renderNews();renderHomeNews();loadMineBriefs();loadEarnings();if(!$("#news").hidden)renderNewsFeed();},setWatch(list){S.watch=list;store.set("wvfc.watch",JSON.stringify(list));renderWatch();},mine:()=>S.mine||[],watch:()=>(S.watch||[]).map(bare),openStock(sym){openStock(sym);showTab("search",true);},tk:()=>bare(S.tk),prices:()=>S.prices,refreshPicks:()=>refreshPicks(),sectorPie:(...a)=>sectorPie(...a),sectorsFor:t=>sectorsFor(t),stockName:t=>stockName(t),picks:()=>S.picks,classRows:()=>classRows(),calc:p=>calc(p)};
 function renderWatch(){
   const box=$("#wl");box.replaceChildren();const on=S.watch.some(w=>bare(w)===bare(S.tk));
   $("#wl-toggle").textContent=on?"On watchlist ✓":"Add to watchlist";
