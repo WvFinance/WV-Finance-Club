@@ -45,6 +45,9 @@ const DISC=["industries","movers","top3","newstocks","searched","filters"];
 const TABS=["portfolio","mine","feed",...DISC,"trade","search","news","district","staff","users"].filter(t=>document.getElementById(t));const rendered={};
 const PVIEWS=["overview","positions","sectors","history","classnews","ideas"];let S_view="overview";
 const DVIEWS=["dclass","dschools","dpeople","dweek"];let D_view="dclass";
+// For now the class side only shows the Class Leaderboard (Charlie, 2026-11-30: the other schools don't know about the site yet).
+// To bring back District Leaderboard, District Individual and Weekly Challenge, set this to false.
+const CLASS_BOARD_ONLY=true;window.WVFC_CLASS_BOARD_ONLY=CLASS_BOARD_ONLY;
 // Personal Home (My Portfolio) drop-down: "mine" is the overview, the rest are views of your own Paper Trading stocks (paper.js draws them).
 const MVIEWS=["mine","mystocks","mysectors","myhistory","mytrades"];let M_view="mine";
 // Guests (no login) can use News, Feed, Top 3 Today, Industries and stock search. Other parts need an account, so they open the sign in box.
@@ -57,6 +60,7 @@ function showTab(name,push){
   if(name==="surprise"){if(window.WVFC_SURPRISE)window.WVFC_SURPRISE();return;}
   // "Just me" accounts: Home is My Portfolio, Leaderboard is the everyone list. No class or school pages.
   if(S.individual){if(name==="portfolio"||PVIEWS.includes(name)||name==="home")name="mine";if(name==="district"||DVIEWS.includes(name))name="dpeople";}
+  if(CLASS_BOARD_ONLY&&!S.individual&&(name==="dschools"||name==="dpeople"||name==="dweek"))name="dclass";
   if(DVIEWS.includes(name)){D_view=name;name="district";}else if(name==="district")D_view="dclass";
   if(PVIEWS.includes(name)){S_view=name;name="portfolio";}else if(name==="portfolio")S_view="overview";
   if(MVIEWS.includes(name)){M_view=name;name="mine";}
@@ -763,6 +767,16 @@ function setupGuest(){
   for(const t of["portfolio","mine","district","staff","users"])$("#tab-"+t).hidden=true;
 }
 
+/* ---------- Class side, for now: the Leaderboard tab opens the Class Leaderboard, no drop-down ---------- */
+function setupClassBoardOnly(){
+  const old=$("#tab-district"),lb=old.cloneNode(false);
+  lb.classList.remove("hasmenu");lb.removeAttribute("aria-haspopup");lb.removeAttribute("aria-expanded");lb.textContent="Leaderboard";
+  lb.addEventListener("click",()=>showTab("dclass",true));old.replaceWith(lb);
+  const i=menus.findIndex(m=>m.tab===old);if(i>=0)menus.splice(i,1);
+  const w=$("#wk-banner");if(w)w.hidden=true;
+  if(!$("#district").hidden)showTab("dclass");
+}
+
 /* ---------- "Just me" accounts (supabase/individual.sql) ---------- */
 // Tabs become Home · Paper Trading · News · Leaderboard.
 function setupIndividual(){
@@ -818,7 +832,7 @@ async function boot(){
   S.picks=S.individual?[]:await schoolPicks(S.school);
   if(nw.status==="fulfilled"){S.briefs=nw.value.briefs||[];S.marketRecap=nw.value.market||null;if(nw.value.updated)$("#news-asof").textContent="News briefs updated "+fmtDate(nw.value.updated);}
   S.loaded=true;renderTape();renderPortfolio();renderNews();
-  if(S.guest)setupGuest();else if(S.individual)setupIndividual();
+  if(S.guest)setupGuest();else if(S.individual)setupIndividual();else if(CLASS_BOARD_ONLY)setupClassBoardOnly();
   loadMineBriefs();
   const fromWidget=new URLSearchParams(location.search).get("tvwidgetsymbol");
   if(fromWidget){try{history.replaceState(null,"",location.pathname+"#search")}catch(e){}openStock(fromWidget.toUpperCase());}

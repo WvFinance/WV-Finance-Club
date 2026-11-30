@@ -381,6 +381,7 @@ const pctOf=v=>v==null?"–":fmtPct(+v);
 // The winner of last week, and who leads this week, as one short line at the top of the Class Portfolio.
 function renderBanner(){
   const b=$("#wk-banner");if(!b)return;
+  if(window.WVFC_CLASS_BOARD_ONLY&&!window.WVFC_INDIVIDUAL){b.hidden=true;return;} // Weekly Challenge is off for now (app.js CLASS_BOARD_ONLY)
   const now=(wk||[]).filter(r=>r.players>0),last=(wk||[]).filter(r=>r.last_players>0).sort((a,c)=>+c.last_gain-+a.last_gain);
   if(!now.length&&!last.length){b.hidden=true;return;}
   b.replaceChildren(el("span",{class:"trophy","aria-hidden":"true",text:"🏆"}),
