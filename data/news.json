@@ -3,167 +3,163 @@
  "briefs": [
   {
    "bear": [
-    "Traders see a Fed rate hike as nearly certain at the December meeting, and higher rates make borrowing and stocks more costly.",
-    "October prices rose 0.4% in one month, faster than forecast, so inflation is not cooling yet.",
-    "The Motley Fool noted one big week does not mean the correction is over, and the index is still headed for its worst November since 2008."
+    "November's 3.1% drop was the worst November since 2008, showing how shaky confidence in AI spending has been.",
+    "Markets expect a Fed rate hike on Dec 9, and higher rates make borrowing costlier for companies and shoppers.",
+    "A 10-year rate of 4.94% means safe government bonds pay a lot, which can pull money away from stocks."
    ],
    "bull": [
-    "The 5.6% weekly gain was the S&P 500's biggest since April 2025, showing buyers came back fast after the November drop.",
-    "Economic growth was revised up to 4.3% a year for the summer, a sign companies can keep selling more.",
-    "The VIX fear gauge fell from 35.89 on Nov 20 to 23.81 on Nov 27, meaning traders expect calmer swings ahead."
+    "The index is up 6.3% from its November 20 low of 6,910.39, so buyers have stepped in fast after the drop.",
+    "Alphabet's 7.35% jump shows investors still reward companies with clear AI plans, and it is one of the index's biggest members.",
+    "All 11 parts of the S&P 500 rose on Friday, Nov 27, so the rebound has spread beyond tech."
    ],
-   "headline": "S&P 500 jumps 1.6% to cap its best week since April 2025",
+   "headline": "S&P 500 rises 0.65% on an AI rebound but ends its worst November since 2008",
    "market": true,
    "name": "S&P 500",
-   "nextEvent": "Dec 9: Fed interest rate decision",
+   "nextEvent": "Dec 4: November jobs report",
    "order": 1,
-   "sentiment": "bullish",
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/",
+     "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
      "outlet": "The Motley Fool",
-     "date": "Nov 27, 2026"
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "How major US stock indexes fared Friday 11/27/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
-     "outlet": "Yahoo Finance (AP)",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+     "outlet": "StockTitan",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Dow Jumps 591 Points as Black Friday Shopping Season Lifts Stocks; Nasdaq Surges 6.7% for the Week",
-     "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d",
-     "outlet": "BigGo Finance",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Weekly Market Summary: Stocks Stage a Sharp Rebound in a Thanksgiving Holiday-Shortened Week Ending November 27, 2026",
-     "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/",
-     "outlet": "Vista Partners",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market News for Nov 30, 2026",
+     "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026",
+     "outlet": "Zacks",
+     "date": "Nov 30, 2026"
     }
    ],
-   "summary": "Even after this week, the S&P 500 is on track for its worst November since 2008 and fell into a correction (a drop of 10% or more from its high) this month. October consumer prices rose 0.4% in one month, more than expected. Summer economic growth was revised up to 4.3% a year from 3.4%. The fear gauge VIX fell 11.16% on Friday to 23.81, down from 35.89 a week earlier.",
+   "summary": "Industrial companies led Monday's gains, while consumer staples, the makers of everyday goods like food and soap, lagged. Communication companies like Alphabet also rose, while Nike fell 2.81% on reports of weak store traffic. The 10-year Treasury rate rose to 4.94%, close to its highest levels of the year. On Friday, November 27, all 11 parts of the S&P 500 rose and the index gained 5.6% for the week.",
    "ticker": "SP500",
-   "updatedAt": "2026-11-27T23:05:52.432Z",
+   "updatedAt": "2026-11-30T23:07:33.673Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-11-30T23:07:33.673Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Nvidia and Amazon. It is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,297.49",
-     "note": "Nov 27 close"
+     "value": "7,344.73",
+     "note": "Nov 30 close"
     },
     {
-     "label": "Friday",
-     "value": "+1.60%",
-     "note": "+114.71 points"
+     "label": "Monday",
+     "value": "+0.65%",
+     "note": "+47.24 points"
     },
     {
-     "label": "This week",
-     "value": "+5.6%",
-     "note": "best since April 2025"
+     "label": "November",
+     "value": "-3.1%",
+     "note": "from 7,580.07 on Oct 30"
     },
     {
-     "label": "2026 so far",
-     "value": "+6.6%",
-     "note": "as of Nov 27"
+     "label": "Since Nov 20 low",
+     "value": "+6.3%",
+     "note": "from 6,910.39"
     }
    ],
-   "whyMoved": "The S&P 500 rose 114.71 points, or 1.60%, to 7,297.49 on Friday, November 27, in a short session that ended at 1 p.m. ET, and gained 5.6% for the week from 6,910.39 on November 20. The week turned on Monday, November 23, when Nvidia brought back Jensen Huang as CEO and AI stocks soared, after his November 12 exit had dragged them down. On Friday, chip makers led again, with Micron up 7.6% and AMD up 4.6%, while Amazon gained 3.96% on early holiday shopping data. Because a handful of giant tech companies make up a big share of the S&P 500, their swings decide most of the index's moves.",
+   "whyMoved": "The S&P 500 rose 47.24 points, or 0.65%, to 7,344.73 on Monday, November 30, as buyers came back to AI and tech stocks. Alphabet jumped 7.35% on plans to improve Google search with AI, and Palo Alto Networks rose 10.14% as cybersecurity stocks rallied. Even so, the index ended November down 3.1% from 7,580.07 on October 30, its worst November since 2008, after falling to 6,910.39 on November 20. Because a few giant tech companies make up a big share of the index, their swings on AI news decide most of its moves.",
    "watch": [
     {
      "date": "Dec 1",
-     "what": "The job openings report comes out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+     "what": "The job openings report and a factory survey come out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+    },
+    {
+     "date": "Dec 4",
+     "what": "The November jobs report comes out at 8:30 a.m. ET; a much stronger number than expected could make a Fed hike more likely."
     },
     {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders see a hike as almost certain, so holding rates steady would be a big surprise and a larger hike would be a shock."
+     "what": "The Fed announces its interest rate decision; markets expect a quarter-point hike, so holding rates steady would be a big surprise and a larger hike would be a shock."
     }
    ]
   },
   {
    "bear": [
-    "The Nasdaq is still up only 3.8% for 2026, far behind the Russell 2000's 10.8%.",
-    "Nvidia sits 8.8% below its Nov 23 close, so the biggest AI company has not fully recovered.",
-    "A Fed rate hike is expected in December, and higher rates hurt fast-growing tech companies most because their profits are far in the future."
+    "The Nasdaq lost 3.8% in November, its worst November since 2008.",
+    "Worries about how much AI companies spend and borrow to build data centers have not gone away.",
+    "A Fed hike is expected Dec 9, and higher rates hurt fast-growing tech companies most because their profits are far in the future."
    ],
    "bull": [
-    "The 6.7% weekly gain was the Nasdaq's best since April 2026, a sign buyers think the AI sell-off went too far.",
-    "Chip stocks like Micron (+7.6%) and AMD (+4.6%) led Friday, and chip makers supply the whole AI build-out.",
-    "Anthropic closed at $91.88 on Nov 27, back above its $83 starting price, showing demand for new AI companies."
+    "The 8.2% rise since November 20 shows buyers think the AI sell-off went too far.",
+    "Memory chip makers jumped about 10%, and they supply the data centers that power AI.",
+    "Alphabet's 7.35% gain on AI search plans shows big tech can still turn AI into new products."
    ],
-   "headline": "Nasdaq leaps 2.3% as chip stocks rebound, up 6.7% for the week",
+   "headline": "Nasdaq jumps 1.45% as AI stocks bounce, but November ends down 3.8%",
    "market": true,
    "name": "Nasdaq",
-   "nextEvent": "Dec 9: Fed interest rate decision",
+   "nextEvent": "Dec 4: November jobs report",
    "order": 2,
-   "sentiment": "bullish",
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "Dow Jumps 591 Points as Black Friday Shopping Season Lifts Stocks; Nasdaq Surges 6.7% for the Week",
-     "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d",
-     "outlet": "BigGo Finance",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+     "outlet": "The Motley Fool",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "How major US stock indexes fared Friday 11/27/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
-     "outlet": "Yahoo Finance (AP)",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+     "outlet": "StockTitan",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026",
-     "outlet": "Stock Titan",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Weekly Market Summary: Stocks Stage a Sharp Rebound in a Thanksgiving Holiday-Shortened Week Ending November 27, 2026",
-     "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/",
-     "outlet": "Vista Partners",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market News for Nov 30, 2026",
+     "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026",
+     "outlet": "Zacks",
+     "date": "Nov 30, 2026"
     }
    ],
-   "summary": "At one point this month the Nasdaq 100, its 100 biggest companies, fell nearly 20% from its October high. Nvidia rose just 0.80% Friday to $150.49 and is 8.8% below its Monday close of $165.05. Anthropic, which started trading on November 19 at $83, jumped about 11% to $91.88. Tesla rose 5.22% to $400.00 and Palantir 5.24% to $172.17.",
+   "summary": "Tesla rose 3.4% after a report in The Wall Street Journal that it is in merger talks with SpaceX, though neither company had announced a deal. On Friday, November 27, the Nasdaq jumped 543.70 points to 24,129.50 and gained 6.7% for the week. Nvidia rose 1.4% ahead of CEO Jensen Huang's meetings with Congress this week. The QQQ fund that tracks the Nasdaq 100 sits about 13.4% below its October 6 record.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-11-27T23:05:52.431Z",
+   "updatedAt": "2026-11-30T23:07:33.673Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-11-30T23:07:33.673Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange, many of them tech companies like Nvidia, Apple, Microsoft and Amazon. It shows how tech stocks are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "24,129.50",
-     "note": "Nov 27 close"
+     "value": "24,479.21",
+     "note": "Nov 30 close"
     },
     {
-     "label": "Friday",
-     "value": "+2.31%",
-     "note": "+543.70 points"
+     "label": "Monday",
+     "value": "+1.45%",
+     "note": "+349.71 points"
     },
     {
-     "label": "This week",
-     "value": "+6.7%",
-     "note": "best since April 2026"
+     "label": "November",
+     "value": "-3.8%",
+     "note": "from 25,437.00 on Oct 30"
     },
     {
-     "label": "2026 so far",
-     "value": "+3.8%",
-     "note": "as of Nov 27"
+     "label": "Since Nov 20 low",
+     "value": "+8.2%",
+     "note": "from 22,617.73"
     }
    ],
-   "whyMoved": "The Nasdaq rose 543.70 points, or 2.31%, to 24,129.50 on Friday, November 27, and climbed 6.7% for the week from 22,617.73, the best gain of the four big indexes. Chip makers that had been beaten down led Friday's bounce: SanDisk jumped about 16%, Micron 7.6% to $646.95, AMD 4.6% to $424.54 and Broadcom 3.8%. The big turn came Monday, November 23, when Nvidia reinstated Jensen Huang as CEO and the Nasdaq soared about 6.5%, its best day since April 2025. The Nasdaq is packed with AI companies whose profits depend on selling chips and cloud computing, so news about AI spending moves it more than any other index.",
+   "whyMoved": "The Nasdaq rose 349.71 points, or 1.45%, to 24,479.21 on Monday, November 30, the best gain of the four big indexes, as AI stocks rallied again. Alphabet climbed 7.35%, Cloudflare 11.8%, and memory makers Seagate and Western Digital about 10% each after chip stocks jumped in South Korea overnight. Still, the Nasdaq finished November down 3.8% from 25,437.00, its worst November since 2008, though it is up 8.2% from its November 20 low. Most of its biggest companies earn their profits from AI chips, cloud computing and online ads, so any news about AI spending moves it more than other indexes.",
    "watch": [
     {
-     "date": "Dec 1",
-     "what": "The job openings report comes out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+     "date": "Dec 3",
+     "what": "Nvidia CEO Jensen Huang speaks publicly to the Senate Banking Committee; his answers on chip sales to other countries could move AI stocks."
+    },
+    {
+     "date": "Dec 4",
+     "what": "The November jobs report comes out at 8:30 a.m. ET; a much stronger number than expected could make a Fed hike more likely."
     },
     {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders see a hike as almost certain, so holding rates steady would be a big surprise and a larger hike would be a shock."
+     "what": "The Fed announces its interest rate decision; markets expect a quarter-point hike, so holding rates steady would be a big surprise and a larger hike would be a shock."
     }
    ]
   },
@@ -597,75 +593,79 @@
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
    "sentiment": "bearish",
-   "headline": "Bitcoin slips back near $59,800 as stocks rally, funds keep selling",
-   "summary": "A crypto Fear & Greed score of 12 out of 100 shows traders are very nervous. A bill called the American Reserve Modernization Act, sent forward on November 24 by a 28 to 21 committee vote, would stop the US from selling its bitcoin for 20 years. A new Swiss bitcoin fund, BBIT, started trading. Traders watch $58,500 as a level where buyers have stepped in before.",
+   "headline": "Bitcoin ends November near $59,400, its worst month since June 2022",
+   "summary": "Bitcoin is down 31.9% in 2026 and hit a low just under $56,000 on November 21. Options traders bought about twice as many bets on falling prices as on rising ones, and the busiest bet pays off if bitcoin is below $58,000 on December 4. A crypto Fear and Greed score sat at 9 out of 100, which means extreme fear. Bitcoin's total value is about $1.33 trillion.",
    "bull": [
-    "A bill advanced on Nov 24 by a 28 to 21 vote would bar US government bitcoin sales for 20 years, which would keep those coins off the market.",
-    "Bitcoin briefly reclaimed $61,000 early on Nov 27, so buyers still appear near $60,000.",
-    "A new Swiss bitcoin fund, BBIT, began trading, giving more investors an easy way to buy."
+    "A momentum score called RSI hit 27.9, below the 30 level where analysts say sell-offs have gone too far, too fast.",
+    "Bitcoin is up from its November 21 low just under $56,000, so buyers have stepped in below $60,000.",
+    "A Fear and Greed score of 9 out of 100 shows extreme fear, and some traders see that much fear as a sign selling is nearly done."
    ],
    "bear": [
-    "US bitcoin funds lost a record $5.39 billion in November with seven straight days of outflows, so big investors keep selling.",
-    "Bitcoin fell about 1.4% on Nov 27 while the S&P 500 rose 1.6%, showing it is missing the stock rally.",
-    "A Fed rate hike is expected in December, and bitcoin pays no interest, so higher savings rates pull buyers away."
+    "Record November fund outflows of $5.78 billion mean big investors are still pulling money out.",
+    "Eight straight weekly losses is the second-longest losing streak on record.",
+    "Bitcoin fell on Monday even as the Nasdaq jumped 1.45%, so it is missing the stock rebound."
    ],
-   "nextEvent": "Dec 9: Fed interest rate decision",
+   "nextEvent": "Dec 4: November jobs report",
    "sources": [
     {
-     "title": "Bitcoin reclaims $61,000 as Chainlink leads the week: crypto prices today, November 27, 2026",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-27-2026",
+     "title": "Bitcoin on course to close worst month since June 2022",
+     "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+     "outlet": "CoinDesk",
+     "date": "Nov 30, 2026"
+    },
+    {
+     "title": "Bitcoin Closes Out Worst Month Since 2022",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-closes-worst-month-since-145300033.html",
+     "outlet": "Yahoo Finance",
+     "date": "Nov 30, 2026"
+    },
+    {
+     "title": "Bitcoin at $59,556, Ether at $1,656: crypto prices today, November 30, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-30-2026",
      "outlet": "The Company Chronicle",
-     "date": "Nov 27, 2026"
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Crypto Daily Market Report – November 27, 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-27-2026",
-     "outlet": "KuCoin",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Weekly Market Summary: Stocks Stage a Sharp Rebound in a Thanksgiving Holiday-Shortened Week Ending November 27, 2026",
-     "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/",
-     "outlet": "Vista Partners",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "U.S. Stock Market Today, November 27, 2026: Tech Rebounds in Shortened Black Friday Session",
-     "url": "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/",
-     "outlet": "Eurasia Business News",
-     "date": "Nov 27, 2026"
+     "title": "Current price of Bitcoin for November 30, 2026",
+     "url": "https://fortune.com/article/price-of-bitcoin-11-30-2026/",
+     "outlet": "Fortune",
+     "date": "Nov 30, 2026"
     }
    ],
-   "updatedAt": "2026-11-27T23:05:52.430Z",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "updatedAt": "2026-11-30T23:07:33.670Z",
+   "checkedAt": "2026-11-30T23:07:33.670Z",
    "about": "Bitcoin is the first and biggest cryptocurrency, a digital money that is not run by any bank or government. There will only ever be 21 million bitcoins, and its price depends on how many people want to buy and hold it.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $59,800",
-     "note": "Nov 27 afternoon"
+     "value": "about $59,400",
+     "note": "Nov 30"
     },
     {
-     "label": "Friday",
-     "value": "about -1.4%",
-     "note": "while stocks rose"
+     "label": "November",
+     "value": "about -23%",
+     "note": "worst since June 2022"
     },
     {
      "label": "Fund outflows",
-     "value": "$5.39 billion",
+     "value": "$5.78 billion",
      "note": "November, a record"
     },
     {
-     "label": "Fear & Greed",
-     "value": "12 of 100",
-     "note": "extreme fear"
+     "label": "Losing weeks",
+     "value": "8 in a row",
+     "note": "2nd-longest streak ever"
     }
    ],
-   "whyMoved": "Bitcoin rose to about $61,508 early Friday, November 27, with a 24-hour range of $59,842 to $62,123, but slipped back to about $59,818 by the afternoon, down about 1.4%, even as stocks jumped. US bitcoin funds have had seven straight days of money leaving, and November's outflows hit a record $5.39 billion. When those big funds sell, they must sell actual bitcoin, which pushes the price down. About $7.6 billion of bitcoin and ether options (bets on future prices) expired Friday, which can cause extra swings.",
+   "whyMoved": "Bitcoin traded around $59,400 on Monday, November 30, down about 0.8% on the day, and fell about 23% in November from about $77,200, its worst month since June 2022. It has dropped for eight straight weeks, its second-longest losing streak on record, and has been stuck between $57,500 and $62,000 since November 24. US bitcoin funds lost a record $5.78 billion in November, including $389 million on November 27, and when those funds shrink they must sell real bitcoin, which pushes the price down. Investors also moved away from risky bets as they expect the Fed to raise rates on December 9.",
    "watch": [
     {
+     "date": "Dec 4",
+     "what": "The November jobs report comes out at 8:30 a.m. ET; economists expect about 85,000 new jobs, and a stronger number could make a Fed hike more likely, which is bad for bitcoin."
+    },
+    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders see a hike as almost certain, so holding rates steady would be a big surprise and a larger hike would be a shock."
+     "what": "The Fed announces its interest rate decision; markets expect a quarter-point hike, so holding rates steady would be a big surprise and a larger hike would be a shock."
     }
    ]
   },
@@ -677,75 +677,73 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "bearish",
-   "headline": "Ether fades from $1,730 to about $1,670, down 2% this week",
-   "summary": "About $7.6 billion of bitcoin and ether options expired on November 27, which can make prices jumpy. The crypto Fear & Greed score sits at 12 out of 100, showing deep fear. Brazil's B3 exchange pushed its stablecoin launch to 2027. Chainlink, a coin used by many Ethereum apps, is up 5.4% this week.",
+   "headline": "Ether holds near $1,660 after losing about a quarter of its value in November",
+   "summary": "All ether coins together are worth about $233 billion. Ether funds' total assets fell to $13.22 billion from $17.60 billion during October. US bitcoin funds lost a record $5.78 billion in November, a sign of fear across crypto. Other coins were mixed on Monday, with Solana down 0.5% and Dogecoin up 1.5%.",
    "bull": [
-    "Ether climbed to $1,730.42 early on Nov 27, showing buyers step in after drops.",
-    "Chainlink, which many Ethereum apps rely on, rose 5.4% this week, a sign of interest in apps built on the network.",
-    "Ether rose 2.42% early Friday by one count, so the bounce on light holiday trading was real, if short."
+    "Ether held steady near $1,660 on Monday while bitcoin slipped, a sign selling may be slowing.",
+    "Ether is up from about $1,619 on November 20, so buyers stepped in near $1,600.",
+    "Ether funds took in $3.05 billion from July through September, showing big investors can return when fear fades."
    ],
    "bear": [
-    "The supply of stablecoins is shrinking, and fewer stablecoins on Ethereum means less use and fewer fees.",
-    "Brazil's B3 delayed its stablecoin launch to 2027, pushing back a possible new source of activity.",
-    "US bitcoin funds lost a record $5.39 billion in November, and that fear usually drags ether down too."
+    "Ether lost about 26% in November after a 16.1% drop in October, two very bad months in a row.",
+    "Ether funds lost a record $1.61 billion in October, so big investors have been leaving.",
+    "A Fed rate hike is expected Dec 9, and ether pays no fixed interest, so higher savings rates pull buyers away."
    ],
-   "nextEvent": "Dec 9: Fed interest rate decision",
+   "nextEvent": "Dec 4: November jobs report",
    "sources": [
     {
-     "title": "Ether Trades at $1,730.42 in Friday Morning Market Snapshot",
-     "url": "https://www.tokenpost.com/news/investing/63420",
-     "outlet": "TokenPost",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Bitcoin reclaims $61,000 as Chainlink leads the week: crypto prices today, November 27, 2026",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-27-2026",
+     "title": "Bitcoin at $59,556, Ether at $1,656: crypto prices today, November 30, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-30-2026",
      "outlet": "The Company Chronicle",
-     "date": "Nov 27, 2026"
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Crypto Daily Market Report – November 27, 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-27-2026",
-     "outlet": "KuCoin",
-     "date": "Nov 27, 2026"
+     "title": "Current price of Bitcoin for November 30, 2026",
+     "url": "https://fortune.com/article/price-of-bitcoin-11-30-2026/",
+     "outlet": "Fortune",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "U.S. Stock Market Today, November 27, 2026: Tech Rebounds in Shortened Black Friday Session",
-     "url": "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/",
-     "outlet": "Eurasia Business News",
-     "date": "Nov 27, 2026"
+     "title": "Ethereum ETFs Log Their Worst Month for Flows Since 2024 Launch",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-3-2221611-20261102",
+     "outlet": "Mitrade (BeInCrypto)",
+     "date": "Nov 2, 2026"
     }
    ],
-   "updatedAt": "2026-11-27T23:05:52.431Z",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "updatedAt": "2026-11-30T23:07:33.672Z",
+   "checkedAt": "2026-11-30T23:07:33.672Z",
    "about": "Ethereum is a blockchain network that runs apps, digital tokens and stablecoins; ether is its coin, used to pay fees on the network. It is the second-biggest cryptocurrency after bitcoin.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,667",
-     "note": "Nov 27 afternoon"
+     "value": "about $1,660",
+     "note": "Nov 30"
     },
     {
-     "label": "Morning high",
-     "value": "$1,730.42",
-     "note": "4:33 a.m. ET, Nov 27"
+     "label": "November",
+     "value": "about -26%",
+     "note": "from about $2,241"
     },
     {
      "label": "Past 7 days",
-     "value": "-2.0%",
-     "note": "as of Nov 27 morning"
+     "value": "-3.8%",
+     "note": "as of Nov 30 morning"
     },
     {
-     "label": "Fear & Greed",
-     "value": "12 of 100",
-     "note": "extreme fear"
+     "label": "Total value",
+     "value": "about $233 billion",
+     "note": "all ether coins"
     }
    ],
-   "whyMoved": "Ether traded at $1,730.42 early Friday, November 27, and about $1,720 at 8 a.m. ET, up 1.1% in 24 hours, but fell back to about $1,667 later in the day, down about 2.2%. It started the day near $1,689.91 at midnight UTC. Ether is down about 2.0% over the past week, worse than bitcoin's 0.7% drop over the same span. Ether's value depends on people using the Ethereum network for apps and stablecoins, and the supply of stablecoins is shrinking, which means less activity and fewer fees.",
+   "whyMoved": "Ether traded near $1,660 on Monday, November 30, almost unchanged on the day, after starting November at about $2,241, a drop of about 26% for the month. It is down 3.8% over the past week, worse than bitcoin's 2.6% drop. The slide follows October, when ether fell 16.1% and US ether funds lost a record $1.61 billion as investors pulled money out. Ether's value depends on people using the Ethereum network and on big funds holding it, so steady fund selling and fear across crypto pull the price down.",
    "watch": [
     {
+     "date": "Dec 4",
+     "what": "The November jobs report comes out at 8:30 a.m. ET; a much stronger number than expected could make a Fed hike more likely."
+    },
+    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders see a hike as almost certain, so holding rates steady would be a big surprise and a larger hike would be a shock."
+     "what": "The Fed announces its interest rate decision; markets expect a quarter-point hike, so holding rates steady would be a big surprise and a larger hike would be a shock."
     }
    ]
   },
@@ -826,80 +824,78 @@
    "market": true,
    "order": 3,
    "symbol": "AMEX:DIA",
-   "sentiment": "bullish",
-   "headline": "Dow gains 592 points as Amazon and Caterpillar lead, up 5.5% this week",
-   "summary": "On Wednesday, November 25, the Dow came back from a drop of more than 1,100 points to finish higher after a hot inflation report. Investors are watching holiday store sales to see how much shoppers are spending. Gap lowered its outlook because of warm weather, while Best Buy sounded more upbeat. Summer economic growth was revised up to 4.3% a year.",
+   "sentiment": "neutral",
+   "headline": "Dow edges up 48 points as Nike slips, ending November down 1.8%",
+   "summary": "Industrial companies, like makers of machines and airplanes, led the market on Monday. The Dow gained 5.5% in the Thanksgiving week that ended November 27. The 10-year Treasury rate rose to 4.94%. The Fed meets December 8 and 9, and markets expect a quarter-point rate hike.",
    "bull": [
-    "Amazon's 3.96% jump on early Black Friday data shows shoppers are spending, which helps the Dow's store and consumer companies.",
-    "Caterpillar rose 3.3% on Nov 27, and its high share price gives it extra pull on the Dow.",
-    "The Dow's 5.5% weekly gain lifted it to 50,774.94, up 5.6% for 2026."
+    "The Dow lost only 1.8% in November, less than the Nasdaq's 3.8%, because its mix of banks, factories and stores held up better.",
+    "Industrial stocks led Monday's market, and the Dow is full of them, like Caterpillar and Boeing.",
+    "The Dow is up 5.6% from its November 20 low of 48,147.33."
    ],
    "bear": [
-    "A Fed rate hike looks nearly certain in December, raising loan costs for big companies and their customers.",
-    "Gap cut its outlook over warm weather, a warning that holiday sales may be uneven across stores.",
-    "October prices rose 0.4% in one month, more than forecast, which squeezes what shoppers can buy."
+    "Nike fell 2.81% on reports of weak store traffic, a warning sign for holiday shopping.",
+    "The 10-year Treasury rate rose to 4.94%, which makes loans pricier for the Dow's big borrowers and their customers.",
+    "A Fed rate hike is expected Dec 9, raising loan costs for big companies and their customers."
    ],
-   "nextEvent": "Dec 9: Fed interest rate decision",
+   "nextEvent": "Dec 4: November jobs report",
    "sources": [
     {
-     "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/",
+     "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
      "outlet": "The Motley Fool",
-     "date": "Nov 27, 2026"
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "How major US stock indexes fared Friday 11/27/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
-     "outlet": "Yahoo Finance (AP)",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+     "outlet": "StockTitan",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Dow Jumps 591 Points as Black Friday Shopping Season Lifts Stocks; Nasdaq Surges 6.7% for the Week",
-     "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d",
-     "outlet": "BigGo Finance",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Weekly Market Summary: Stocks Stage a Sharp Rebound in a Thanksgiving Holiday-Shortened Week Ending November 27, 2026",
-     "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/",
-     "outlet": "Vista Partners",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market News for Nov 30, 2026",
+     "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026",
+     "outlet": "Zacks",
+     "date": "Nov 30, 2026"
     }
    ],
-   "checkedAt": "2026-11-30T11:40:30.238Z",
-   "updatedAt": "2026-11-27T23:05:52.431Z",
+   "checkedAt": "2026-11-30T23:07:33.672Z",
+   "updatedAt": "2026-11-30T23:07:33.672Z",
    "about": "The Dow Jones Industrial Average tracks 30 large, well-known US companies, such as Apple, Amazon, Nvidia, JPMorgan and Caterpillar. It is the oldest major US stock index.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "50,774.94",
-     "note": "Nov 27 close"
+     "value": "50,823.73",
+     "note": "Nov 30 close"
     },
     {
-     "label": "Friday",
-     "value": "+1.18%",
-     "note": "+591.99 points"
+     "label": "Monday",
+     "value": "+0.10%",
+     "note": "+48.79 points"
     },
     {
-     "label": "This week",
-     "value": "+5.5%",
-     "note": "+2,627.61 points"
+     "label": "November",
+     "value": "-1.8%",
+     "note": "best of the 4 indexes"
     },
     {
-     "label": "2026 so far",
+     "label": "Since Nov 20 low",
      "value": "+5.6%",
-     "note": "as of Nov 27"
+     "note": "from 48,147.33"
     }
    ],
-   "whyMoved": "The Dow rose 591.99 points, or 1.18%, to 50,774.94 on Friday, November 27, and gained 2,627.61 points, or 5.5%, for the week. Amazon, one of its 30 members, rose 3.96% to $254.12 on early Black Friday shopping data, and Caterpillar, which sells construction machines, gained 3.3%. Apple added 0.83% to $358.54 and Nvidia 0.80% to $150.49. The Dow is weighted by share price, not company size, so high-priced stocks like Caterpillar can move it more than bigger but cheaper ones.",
+   "whyMoved": "The Dow rose just 48.79 points, or 0.10%, to 50,823.73 on Monday, November 30, after jumping 591.99 points on Friday. Nike, one of its 30 members, fell 2.81% after reports of weak store traffic, while Nvidia gained 1.4%. For November the Dow fell 1.8% from 51,770.31, a smaller loss than the S&P 500 or Nasdaq because it holds fewer AI-heavy tech stocks. The Dow is weighted by share price, not company size, so one high-priced stock can move it more than a bigger but cheaper one.",
    "watch": [
     {
      "date": "Dec 1",
-     "what": "The job openings report comes out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+     "what": "The job openings report and a factory survey come out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+    },
+    {
+     "date": "Dec 4",
+     "what": "The November jobs report comes out at 8:30 a.m. ET; a much stronger number than expected could make a Fed hike more likely."
     },
     {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders see a hike as almost certain, so holding rates steady would be a big surprise and a larger hike would be a shock."
+     "what": "The Fed announces its interest rate decision; markets expect a quarter-point hike, so holding rates steady would be a big surprise and a larger hike would be a shock."
     }
    ]
   },
@@ -909,80 +905,84 @@
    "market": true,
    "order": 4,
    "symbol": "AMEX:IWM",
-   "sentiment": "bullish",
-   "headline": "Russell 2000 rises 1.7% to 2,750, ending a 6.5% weekly gain",
-   "summary": "The Russell 2000 is up 10.8% in 2026, ahead of the S&P 500's 6.6%, Dow's 5.6% and Nasdaq's 3.8%. The IWM fund that tracks it rose 1.83% on Friday, beating SPY's 1.62%. Friday's session ended at 1 p.m. ET with lighter trading than usual. The VIX fear gauge fell 11.16% to 23.81.",
+   "sentiment": "neutral",
+   "headline": "Russell 2000 barely moves as small caps sit out the tech rally",
+   "summary": "Charles Schwab's Liz Ann Sonders said profitable Russell 2000 companies are up more than 20% this year, versus about 2% to 3% for money-losing ones. Morgan Stanley's Mike Wilson said on Nov 18 he prefers other stocks over the \"lower-quality\" Russell 2000. Lindblad Expeditions jumped 24.84% on Monday after agreeing to be bought for $41 a share in cash. Home builder Cavco Industries grew sales 18% to $656.38 million last quarter.",
    "bull": [
-    "Its 10.8% gain for 2026 leads all four major indexes, so smaller US companies have held up best this year.",
-    "The economy grew 4.3% a year in the summer after the update, which helps small firms that sell mostly at home.",
-    "The 6.5% weekly gain shows buying spread beyond big tech, with all 11 S&P sectors higher on Friday."
+    "Profitable small companies are up more than 20% this year, per Schwab, so well-run firms are doing well.",
+    "The index is up 6.6% from its November 20 low of 2,581.79, so buyers came back after the drop.",
+    "Lindblad's 24.84% jump on a $41 cash buyout shows bigger buyers see value in small companies."
    ],
    "bear": [
-    "Traders expect a Fed rate hike in December, and many small companies have loans whose costs rise quickly with rates.",
-    "October prices rose 0.4% in one month, faster than forecast, which could keep rates high for longer.",
-    "Friday's half-day had light trading, so the 1.71% gain may not show how strongly investors really feel."
+    "Bank of America estimates each quarter-point Fed hike cuts Russell 2000 profits about 2%, and a hike is expected Dec 9.",
+    "The index sits about 10% below its August 12 record of 3,045.48.",
+    "Morgan Stanley's Mike Wilson calls the Russell 2000 \"lower-quality\" and prefers other stocks."
    ],
-   "nextEvent": "Dec 9: Fed interest rate decision",
+   "nextEvent": "Dec 4: November jobs report",
    "sources": [
     {
-     "title": "Russell 2000 Closes 1.71% Higher as AI Fears Ease",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-1-71-prozent-higher-as-ai-fears-ease/70563104",
-     "outlet": "ad-hoc-news",
-     "date": "Nov 27, 2026"
+     "title": "The Russell 2000 Is Splitting in Two, and Wall Street's Top Strategists Are Picking Sides",
+     "url": "https://247wallst.com/investing/2026/11/30/the-russell-2000-is-splitting-in-two-and-wall-streets-top-strategists-are-picking-sides/",
+     "outlet": "24/7 Wall St.",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "How major US stock indexes fared Friday 11/27/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
-     "outlet": "Yahoo Finance (AP)",
-     "date": "Nov 27, 2026"
+     "title": "Russell 2000 sits 15% below its August record, but small caps have lost less than big tech since October",
+     "url": "https://ceoeconomy.com/article/russell-2000-small-caps-15-percent-below-record-nov-2026",
+     "outlet": "CEO Economy",
+     "date": "Nov 21, 2026"
     },
     {
-     "title": "Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026",
-     "outlet": "Stock Titan",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+     "outlet": "StockTitan",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Weekly Market Summary: Stocks Stage a Sharp Rebound in a Thanksgiving Holiday-Shortened Week Ending November 27, 2026",
-     "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/",
-     "outlet": "Vista Partners",
-     "date": "Nov 27, 2026"
+     "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+     "outlet": "The Motley Fool",
+     "date": "Nov 30, 2026"
     }
    ],
-   "checkedAt": "2026-11-30T11:40:30.238Z",
-   "updatedAt": "2026-11-27T23:05:52.431Z",
+   "checkedAt": "2026-11-30T23:07:33.673Z",
+   "updatedAt": "2026-11-30T23:07:33.673Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, stores and factories. Most of them sell mainly inside the US, so it shows how smaller businesses and the US economy are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,750.30",
-     "note": "Nov 27 close"
+     "value": "2,751.26",
+     "note": "Nov 30 close"
     },
     {
-     "label": "Friday",
-     "value": "+1.71%",
-     "note": "+46.24 points"
+     "label": "Monday",
+     "value": "+0.03%",
+     "note": "+0.96 points"
     },
     {
-     "label": "This week",
-     "value": "+6.5%",
-     "note": "from 2,581.79"
+     "label": "November",
+     "value": "-2.2%",
+     "note": "from 2,811.84 on Oct 30"
     },
     {
-     "label": "2026 so far",
-     "value": "+10.8%",
-     "note": "best of the 4 indexes"
+     "label": "Record close",
+     "value": "3,045.48",
+     "note": "Aug 12, about 10% above"
     }
    ],
-   "whyMoved": "The Russell 2000 rose 46.24 points, or 1.71%, to 2,750.30 on Friday, November 27, after trading between 2,721.39 and 2,751.42. For the week it climbed 168.51 points, or 6.5%, from 2,581.79 on November 20, almost matching the Nasdaq's 6.7%. Friday's gain came as fears about AI stocks eased and all 11 parts of the S&P 500 traded higher, so the buying spread to smaller companies too. Small companies mostly sell inside the US, so a strong economy, like summer growth revised up to 4.3%, helps their profits directly.",
+   "whyMoved": "The Russell 2000 rose just 0.96 points, or 0.03%, to 2,751.26 on Monday, November 30, as Monday's buying went mostly to big tech companies. It ended November down 2.2% from 2,811.84, after falling to 2,581.79 on November 20 and then climbing 6.6% since. Small companies borrow more, often at rates that change, so rate hikes hit their profits hard: Bank of America estimates each quarter-point Fed hike cuts Russell 2000 operating profits by about 2%. That is why the 10-year Treasury rate of 4.94% and an expected December hike weigh on this index.",
    "watch": [
     {
      "date": "Dec 1",
-     "what": "The job openings report comes out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+     "what": "The job openings report and a factory survey come out at 10 a.m. ET; fewer openings would point to a cooling job market, which could ease pressure for more rate hikes."
+    },
+    {
+     "date": "Dec 4",
+     "what": "The November jobs report comes out at 8:30 a.m. ET; a much stronger number than expected could make a Fed hike more likely."
     },
     {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders see a hike as almost certain, so holding rates steady would be a big surprise and a larger hike would be a shock."
+     "what": "The Fed announces its interest rate decision; markets expect a quarter-point hike, so holding rates steady would be a big surprise and a larger hike would be a shock."
     }
    ]
   },
@@ -1144,34 +1144,28 @@
   }
  ],
  "market": {
-  "date": "2026-11-27",
-  "why": "On Friday, November 27, stocks rose in a short Black Friday session that ended at 1 p.m., capping the S&P 500's best week since April 2025, up 5.6%. Beaten-down AI and chip stocks led the bounce, with Micron up 7.6% and AMD up 4.6%, which lifted the tech-heavy Nasdaq the most. Amazon rose about 4% on early holiday shopping news, helping the Dow gain 592 points, and the smaller companies in the Russell 2000 rose 1.7%, finishing up 6.5% for the week.",
+  "date": "2026-11-30",
+  "why": "On Monday, November 30, stocks rose on the last day of November as investors bought AI and tech stocks again, which lifted the tech-heavy Nasdaq the most. Alphabet jumped 7.35% on plans to improve Google search with AI, and Palo Alto Networks rose 10.14% as cybersecurity stocks rallied. The Dow and the smaller companies in the Russell 2000 barely moved, and even with the bounce, the S&P 500 and Nasdaq had their worst November since 2008.",
   "sources": [
    {
-    "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/",
+    "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
     "outlet": "The Motley Fool",
-    "date": "Nov 27, 2026"
+    "date": "Nov 30, 2026"
    },
    {
-    "title": "How major US stock indexes fared Friday 11/27/2026",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
-    "outlet": "Yahoo Finance (AP)",
-    "date": "Nov 27, 2026"
+    "title": "Stocks Rally Into Month End – November 30, 2026: Nasdaq Jumps 1.45% as AI Trade Rebounds, Summit Therapeutics Soars and Cybersecurity Climbs On Way To Jobs Data",
+    "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+    "outlet": "Vista Partners",
+    "date": "Nov 30, 2026"
    },
    {
-    "title": "Dow Jumps 591 Points as Black Friday Shopping Season Lifts Stocks; Nasdaq Surges 6.7% for the Week",
-    "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d",
-    "outlet": "BigGo Finance",
-    "date": "Nov 27, 2026"
-   },
-   {
-    "title": "Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026",
-    "outlet": "Stock Titan",
-    "date": "Nov 27, 2026"
+    "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+    "outlet": "StockTitan",
+    "date": "Nov 30, 2026"
    }
   ],
-  "updatedAt": "2026-11-27T23:04:51.433Z"
+  "updatedAt": "2026-11-30T23:05:37.439Z"
  }
 }
