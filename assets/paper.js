@@ -36,6 +36,9 @@ function renderMarket(){const open=marketOpen();const m=$("#pt-market");
   m.className="meta "+(open?"open":"closed");}
 
 /* ---------- Loading ---------- */
+let autoJoined=false;
+// The name shown on the leaderboard: their sign-up name, never an email.
+function defaultName(){return(String(user.user_metadata&&user.user_metadata.name||"").trim().split("@")[0].trim()||(user.email||"").split("@")[0].split("+")[0]||"Investor").slice(0,30);}
 async function load(){
   loaded=true;
   // A teacher's Paper Trading tab is their school's Class Portfolio instead of the game (staff.js).
@@ -45,7 +48,9 @@ async function load(){
   $("#pt-loading").hidden=true;
   if(error){$("#pt-loading").hidden=false;$("#pt-loading").textContent="The game couldn't be loaded. Try again in a minute.";
     mineShow("error");if($("#mine"))$("#mine-loading").textContent="Your stocks couldn't be loaded. Try again in a minute.";loaded=false;return;}
-  if(!acct){window.WVFC_APP&&window.WVFC_APP.setMine&&window.WVFC_APP.setMine([]);$("#pt-game").hidden=true;$("#pt-join").hidden=false;mineShow("join");if(!$("#pt-name").value)$("#pt-name").value=(String(user.user_metadata&&user.user_metadata.name||"").trim().split("@")[0].trim()||(user.email||"").split("@")[0].split("+")[0]).slice(0,30);return;}
+  // No game account yet: make one right away with their sign-up name, so they never have to set it up.
+  if(!acct&&!autoJoined){autoJoined=true;const{error:je}=await db.rpc("paper_join",{display_name:defaultName()});if(!je){loaded=false;return load();}}
+  if(!acct){window.WVFC_APP&&window.WVFC_APP.setMine&&window.WVFC_APP.setMine([]);$("#pt-game").hidden=true;$("#pt-join").hidden=false;mineShow("join");if(!$("#pt-name").value)$("#pt-name").value=defaultName();return;}
   G.acct=acct;$("#pt-join").hidden=true;$("#pt-game").hidden=false;mineShow("game");
   const[pos,tr,od]=await Promise.all([db.from("paper_positions").select("*"),db.from("paper_trades").select("*").order("at",{ascending:false}).limit(1000),
     db.from("paper_orders").select("*").order("created_at",{ascending:false}).limit(40)]);
