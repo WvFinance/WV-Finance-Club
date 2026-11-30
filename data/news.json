@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-11-27T23:05:52.432Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-11-27T23:05:52.432Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Nvidia and Amazon. It is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -131,7 +131,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-11-27T23:05:52.431Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-11-27T23:05:52.431Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange, many of them tech companies like Nvidia, Apple, Microsoft and Amazon. It shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -212,7 +212,7 @@
    "updatedAt": "2026-11-28T02:54:15.950Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-11-28T02:54:15.950Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "Apple makes the iPhone, Mac computers, iPads, Apple Watch and AirPods. It also earns money from services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -246,19 +246,37 @@
   },
   {
    "bear": [
+    "Adobe expects Cyber Monday growth of only 6.2%, slower than Black Friday, so shoppers may have pulled spending earlier instead of spending more overall.",
     "Spending of about $220 billion in 2026, and more planned for 2027, turned free cash flow from a $14.8 billion inflow a year earlier into a $42.4 billion outflow.",
-    "Investor worries about cloud demand sent the stock down 3.1% on November 25 alone, showing how much the price depends on AWS.",
-    "The online store and other non-cloud businesses earn thin margins: 7.7% in North America and just 3.7% overseas."
+    "The online store earns thin margins, 7.7% in North America and just 3.7% overseas, so even record holiday sales add less profit than the cloud does."
    ],
    "bull": [
+    "Black Friday's 11.1% jump beat Adobe's 9.2% forecast, a sign shoppers are spending more online than expected during Amazon's most important season.",
     "AWS sales grew 39.3% to $46 billion, speeding up for six quarters in a row, and CEO Andy Jassy said AWS can grow more than 40% in both 2027 and 2028.",
-    "Adobe expects a record $275.1 billion in US online holiday spending over November and December, and Amazon is the biggest online store.",
     "The average analyst price target tracked by Benzinga is $329.79, well above today's price, because analysts expect the data center spending to pay off."
    ],
-   "headline": "Amazon jumps 4% to $254.12 on Black Friday after a five-day, 8.7% slide",
+   "headline": "Black Friday online sales hit a record $13.1B as Amazon heads into Cyber Monday",
    "nextEvent": "Nov 30: Cyber Monday",
    "sentiment": "neutral",
    "sources": [
+    {
+     "title": "Cyber Monday 2026: Adobe Forecasts Record $15.1B in Sales",
+     "url": "https://pomegra.io/news/cyber-monday-2026-adobe-forecasts-record-151b-in-sales",
+     "outlet": "Pomegra",
+     "date": "Nov 30, 2026"
+    },
+    {
+     "title": "Adobe: Black Friday Online Sales Hit a Record $13.1 Billion, Up 11.1%, as AI-Referred Retail Traffic Doubles",
+     "url": "https://thebostonreport.com/2026/11/29/adobe-black-friday-online-sales-record-13-1-billion-2026",
+     "outlet": "The Boston Report",
+     "date": "Nov 29, 2026"
+    },
+    {
+     "title": "Black Friday 2026 Sales: Record Forecasts and What Cyber Monday Means for Amazon, Walmart and Retail Stocks",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/black-friday-2026-sales-cyber-monday-retail-stocks",
+     "outlet": "Admirals",
+     "date": "Nov 27, 2026"
+    },
     {
      "title": "Stock Market Midday, Nov. 27: Tech Stocks Recover and Amazon Posts Black Friday Gains",
      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-midday-nov-27-tech-stocks-recover-and-amazon-posts-black-friday-gains/",
@@ -272,24 +290,18 @@
      "date": "Nov 27, 2026"
     },
     {
-     "title": "Amazon technical outlook amid Black Friday shopping",
-     "url": "https://www.investing.com/news/stock-market-news/amazon-technical-outlook-amid-black-friday-shopping-93CH-5053640",
-     "outlet": "Investing.com",
-     "date": "Nov 27, 2026"
-    },
-    {
      "title": "Amazon Stock Ahead of Black Friday: What Investors Should Know",
      "url": "https://www.xtb.com/en/education/amazon-stock-analysis",
      "outlet": "XTB",
      "date": "Nov 18, 2026"
     }
    ],
-   "summary": "Amazon's September-quarter sales grew 12% to $201.9 billion, and its operating margin hit a record 13.9%. Profit per share of $1.89 missed the $1.96 Wall Street expected. For the holiday quarter, Amazon guided sales of $240 billion to $247 billion, up 12% to 16%. AWS has a backlog (signed future work) of $578 billion.",
+   "summary": "Thanksgiving Day online spending also set a record at $7.1 billion, up 10.4%, and 63.2% of it came from phones. Adobe expects a record $15.1 billion on Cyber Monday, up 6.2%, and $275.1 billion for all of November and December, up 6.7%. Shoppers arriving from AI chatbots doubled on Black Friday, and those visits were more likely to end in a purchase. In its last report, Amazon's September-quarter sales grew 12% to $201.9 billion, and it expects $240 billion to $247 billion in holiday-quarter sales.",
    "ticker": "AMZN",
-   "updatedAt": "2026-11-28T02:54:15.954Z",
+   "updatedAt": "2026-11-30T11:40:30.233Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-11-28T02:54:15.954Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "Amazon runs the world's biggest online store and the Prime membership. It also owns AWS, which rents computer power and storage over the internet to other companies.",
    "keyNumbers": [
     {
@@ -313,11 +325,11 @@
      "note": "mostly AI data centers"
     }
    ],
-   "whyMoved": "Amazon fell for five days in a row, down 8.7%, and closed at $244.43 on November 25 after dropping as low as $235.96 that day, then bounced 3.96% to $254.12 on Black Friday, November 27. The bounce came as early holiday data looked strong: Adobe says Americans spent $12.9 billion online on Black Friday, up 9.2%. But the money story is really about AWS, Amazon's cloud business: it is less than a quarter of sales but makes about 63% of operating profit (profit from the main business). Amazon is spending about $220 billion this year, mostly on AI data centers for AWS, and that is why its free cash flow over the last 12 months was negative $42.4 billion.",
+   "whyMoved": "Amazon fell for five days in a row, down 8.7%, and closed at $244.43 on November 25, then bounced 3.96% to $254.12 on Black Friday, November 27. Over the weekend Adobe reported that Americans spent a record $13.1 billion online on Black Friday, up 11.1% and above its own $12.9 billion guess, and Amazon is the biggest online store. But the money story is really about AWS, Amazon's cloud business: it is less than a quarter of sales but makes about 63% of operating profit (profit from the main business). Amazon is spending about $220 billion this year, mostly on AI data centers for AWS, which is why its free cash flow over the last 12 months was negative $42.4 billion.",
    "watch": [
     {
      "date": "Nov 30",
-     "what": "Cyber Monday, one of Amazon's biggest shopping days; online spending growth near Black Friday's 9.2% would be a good sign for holiday sales."
+     "what": "Cyber Monday; Adobe's count beating its $15.1 billion forecast would be a good sign for Amazon's holiday sales, while a miss would hint shoppers spent early."
     },
     {
      "date": "Early 2027",
@@ -370,7 +382,7 @@
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-11-28T02:54:15.954Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank accounts and credit cards, makes loans, and helps big companies and rich clients invest and raise money.",
    "keyNumbers": [
     {
@@ -401,20 +413,32 @@
    "ticker": "XOM",
    "symbol": "NYSE:XOM",
    "sentiment": "neutral",
-   "headline": "Oil heads for its first weekly gain in five, but Exxon is down from $170",
-   "summary": "Exxon raised its quarterly dividend 4% to $1.07, its 44th straight year of increases, and CEO Darren Woods said 'we're not going ever to cut our dividend.' The company made $19.1 billion of free cash flow last quarter and plans $20 billion of buybacks in 2027. A Houthi strike also halted some work at Saudi Arabia's Jazan refinery on November 26. US crude stockpiles rose 1.1 million barrels to 418.9 million in the week to November 20.",
+   "headline": "OPEC+ keeps oil output flat into 2027 but can't agree on new country limits",
+   "summary": "OPEC+ set no 2027 limits for each country, which FinanceFeeds called a break from past practice, because Iraq wants its limit raised from 4.431 million barrels a day. An outside review by Dallas-based DeGolyer and MacNaughton said Iraq can pump about 4.92 million barrels a day, and an Iraqi official told the Washington Post Iraq 'may choose to leave the group' without a bigger limit. Members will keep talking about the review until the end of March 2027. Exxon also raised its quarterly dividend 4% to $1.07, its 44th straight year of increases, and plans $20 billion of buybacks in 2027.",
    "bull": [
-    "Attacks on Saudi refineries and tankers near the Strait of Hormuz pushed Brent from under $90 on Monday to about $97, and ANZ said it could top $100.",
+    "OPEC+ chose not to add more oil for the first months of 2027, which helps keep prices from falling further and protects Exxon's oil profit.",
     "Exxon's net debt fell nearly $11 billion to $22.1 billion, giving it room to keep paying owners even if oil drops.",
-    "Free cash flow covered the dividend about 4.4 times last quarter, so the payout looks very safe."
+    "Free cash flow (cash left after running and growing the business) covered the dividend about 4.4 times last quarter, so the payout looks very safe."
    ],
    "bear": [
+    "Infighting inside OPEC+, after the UAE already left the group earlier in 2026, raises the risk that members pump more than their limits, which would push prices down.",
     "The International Energy Agency said oil stockpiles grew by 1.7 million barrels a day in October as Gulf exports recovered faster than demand.",
-    "Exxon fell 14.4% in the month to November 23, more than the 11.6% drop at Chevron, showing how hard oil's slide hit the stock.",
-    "OCBC expects lower oil prices in 2027 as Gulf exports recover, which would shrink Exxon's profit."
+    "Exxon fell 14.4% in the month to November 23, more than the 11.6% drop at Chevron, showing how hard oil's slide hits the stock."
    ],
-   "nextEvent": "Nov 29: OPEC+ meeting on 2027 oil output",
+   "nextEvent": "Dec 10: Exxon pays its $1.07 dividend",
    "sources": [
+    {
+     "title": "Brent Crude Price $96.20: OPEC+ Pushes 2027 Quotas to June",
+     "url": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/",
+     "outlet": "FinanceFeeds",
+     "date": "Nov 30, 2026"
+    },
+    {
+     "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
+     "url": "https://www.spokesman.com/stories/2026/nov/29/opec-fails-to-agree-on-2027-output-targets-amid-in/",
+     "outlet": "The Spokesman-Review (Washington Post)",
+     "date": "Nov 29, 2026"
+    },
     {
      "title": "Oil on track to snap 3-week losing streak over West Asia supply fears",
      "url": "https://www.business-standard.com/markets/commodities/oil-on-track-to-snap-3-week-losing-streak-over-west-asia-supply-fears-126112700293_1.html",
@@ -422,22 +446,10 @@
      "date": "Nov 27, 2026"
     },
     {
-     "title": "Market Quick Take - Brent tops USD 97 and Asian stocks extend rebound - 27 November 2026",
-     "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
-     "outlet": "Saxo Bank",
-     "date": "Nov 27, 2026"
-    },
-    {
      "title": "Oil rebounds to $95 per barrel after Saudi refinery attack",
      "url": "https://www.thenationalnews.com/business/energy/2026/11/26/oil-rebounds-to-95-per-barrel-after-saudi-refinery-attack/",
      "outlet": "The National",
      "date": "Nov 26, 2026"
-    },
-    {
-     "title": "Exxon Mobil Stocks Edge Lower as Brent Jumps 3.5% on Refinery Attack",
-     "url": "https://www.tradingview.com/news/gurufocus:31a927c40094b:0-exxon-mobil-stocks-edge-lower-as-brent-jumps-3-5-on-refinery-attack/",
-     "outlet": "TradingView (GuruFocus)",
-     "date": "Nov 25, 2026"
     },
     {
      "title": "Your Exxon Dividend Needs Only About $59 Oil",
@@ -452,9 +464,9 @@
      "date": "Nov 23, 2026"
     }
    ],
-   "updatedAt": "2026-11-28T02:54:15.955Z",
+   "updatedAt": "2026-11-30T11:40:30.237Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-11-28T02:54:15.955Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, turns them into gasoline and other fuels, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -464,8 +476,8 @@
     },
     {
      "label": "Brent oil",
-     "value": "~$97",
-     "note": "a barrel, Nov 27"
+     "value": "$96.20",
+     "note": "a barrel, Nov 30 morning"
     },
     {
      "label": "Quarterly dividend",
@@ -478,15 +490,15 @@
      "note": "WTI needed, Trefis"
     }
    ],
-   "whyMoved": "Exxon slid from $170.59 on November 13 to $156.90 on November 23 as oil prices dropped on fears of too much supply, then edged up to $160.18 by November 27. Oil turned sharply higher this week: Brent jumped 3.5% to $94.61 on November 25 after Yemen's Houthi rebels said they attacked Saudi Arabia's Ras Tanura refinery, and it reached about $97 on November 27, heading for its first weekly gain in five weeks. Exxon closed flat on November 25 even as oil jumped, which GuruFocus said suggests traders see the jump as a short-term worry, not lasting. Exxon's profit rises and falls with oil prices; Trefis figures it needs only about $59 oil to pay its dividend, so at today's prices it has plenty of cash left over for buybacks.",
+   "whyMoved": "Exxon slid from $170.59 on November 13 to $156.90 on November 23 as oil prices dropped on fears of too much supply, then edged up to $160.18 by November 27 after Yemen's Houthi rebels attacked Saudi refineries and Brent oil climbed back toward $97. On Sunday, November 29, OPEC+ (the big group of oil-pumping countries led by Saudi Arabia and Russia) kept its output unchanged and pushed any 2027 decision to a June 6 meeting. January Brent ticked up 76 cents to $96.20 early Monday, but Brent is still on track to lose about 20% in November, its first monthly drop since June. Exxon's profit rises and falls with oil prices, and Trefis figures it needs only about $59 oil to pay its dividend, so at today's prices it still has plenty of cash left for buybacks.",
    "watch": [
-    {
-     "date": "Nov 29",
-     "what": "OPEC+ meets on 2027 oil output; keeping output steady as expected is calm news, while a surprise increase would push oil and Exxon lower."
-    },
     {
      "date": "Dec 10",
      "what": "Exxon pays its raised $1.07 per share dividend, its 44th straight year of increases."
+    },
+    {
+     "date": "Mar 31, 2027",
+     "what": "Deadline for OPEC+ to finish talks on its capacity review; a deal that calms Iraq would be steadier for oil prices, while Iraq leaving the group could mean more oil and lower prices."
     }
    ]
   },
@@ -541,7 +553,7 @@
    ],
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-11-28T02:54:15.954Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "Johnson & Johnson is a giant health care company. It makes prescription medicines for cancer, immune diseases and brain disorders, plus medical devices used in surgery, heart care and eye care.",
    "keyNumbers": [
     {
@@ -625,7 +637,7 @@
     }
    ],
    "updatedAt": "2026-11-27T23:05:52.430Z",
-   "checkedAt": "2026-11-27T23:05:52.430Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "Bitcoin is the first and biggest cryptocurrency, a digital money that is not run by any bank or government. There will only ever be 21 million bitcoins, and its price depends on how many people want to buy and hold it.",
    "keyNumbers": [
     {
@@ -705,7 +717,7 @@
     }
    ],
    "updatedAt": "2026-11-27T23:05:52.431Z",
-   "checkedAt": "2026-11-27T23:05:52.431Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "about": "Ethereum is a blockchain network that runs apps, digital tokens and stablecoins; ether is its coin, used to pay fees on the network. It is the second-biggest cryptocurrency after bitcoin.",
    "keyNumbers": [
     {
@@ -775,7 +787,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-11-28T02:54:15.954Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "about": "MGM Resorts runs big casino hotels like the Bellagio and MGM Grand in Las Vegas, plus casinos in Macau through MGM China. It also co-owns BetMGM, an online sports betting and casino app.",
    "keyNumbers": [
@@ -854,7 +866,7 @@
      "date": "Nov 27, 2026"
     }
    ],
-   "checkedAt": "2026-11-27T23:05:52.431Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "updatedAt": "2026-11-27T23:05:52.431Z",
    "about": "The Dow Jones Industrial Average tracks 30 large, well-known US companies, such as Apple, Amazon, Nvidia, JPMorgan and Caterpillar. It is the oldest major US stock index.",
    "keyNumbers": [
@@ -937,7 +949,7 @@
      "date": "Nov 27, 2026"
     }
    ],
-   "checkedAt": "2026-11-27T23:05:52.431Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "updatedAt": "2026-11-27T23:05:52.431Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, stores and factories. Most of them sell mainly inside the US, so it shows how smaller businesses and the US economy are doing.",
    "keyNumbers": [
@@ -1019,7 +1031,7 @@
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-11-28T02:54:15.955Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "updatedAt": "2026-11-28T02:54:15.955Z",
    "keyNumbers": [
     {
@@ -1127,7 +1139,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-11-28T02:54:15.954Z",
+   "checkedAt": "2026-11-30T11:40:30.238Z",
    "updatedAt": "2026-11-28T02:54:15.954Z"
   }
  ],
