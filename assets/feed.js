@@ -324,11 +324,18 @@ function section(key,title,sub,max,onlyFollowed){
   if((onlyFollowed||query)&&!n)return null;
   const more=max&&n>cards.length;
   return el("section",{class:"fdsec"},
-    el("div",{class:"fdsechead"},el("h3",{class:"h3",text:title}),
-      more?el("button",{type:"button",class:"linkbtn",text:"See all",onclick:()=>{filter=key;render();window.scrollTo({top:0});}}):""),
+    el("div",{class:"fdsechead"},el("h3",{class:"h3",text:title})),
     cards.length?cards:emptyFor(key),
-    more?el("button",{type:"button",class:"linkbtn fdseeall",text:`See all ${n} →`,onclick:()=>{filter=key;render();window.scrollTo({top:0});}}):"",
+    more?moreDrop(key,n,max,onlyFollowed):"",
     key==="insiders"&&!max&&!query?moreSells():"");
+}
+// First few cards show; the rest wait in a drop-down and are only built when it's opened.
+function moreDrop(key,n,max,onlyFollowed){
+  const left=Math.min(n-max,60),box=el("div",{class:"fdmorebox"});
+  const d=el("details",{class:"drop fdmore"},el("summary",{},el("span",{text:`Show ${left} more`})),box);
+  d.addEventListener("toggle",()=>{if(d.open&&!box.childNodes.length){const{cards}=groupCards(key,max+60,onlyFollowed);box.replaceChildren(...cards.slice(max));}
+    d.querySelector("summary span").textContent=d.open?"Show less":`Show ${left} more`;});
+  return d;
 }
 function moreSells(){
   const n=((F.pros||{}).insiders||[]).filter(t=>!loud(t)).length;if(!n)return"";
@@ -339,7 +346,7 @@ function renderList(){
   if(F.friends==null&&F.congress==null&&F.pros==null){box.replaceChildren(el("p",{class:"meta",text:"Loading the feed…"}));return;}
   let out;
   // "All" shows one card per section (less scrolling); "See all" opens the rest.
-  if(filter==="all")out=GROUPS.map(([k,t,s])=>section(k,t,s,1)).filter(Boolean);
+  if(filter==="all")out=GROUPS.map(([k,t,s])=>section(k,t,s,3)).filter(Boolean);
   else if(filter==="following"){
     out=GROUPS.filter(g=>g[0]==="congress"||g[0]==="funds").map(([k,t,s])=>section(k,t,s,0,true)).filter(Boolean);
     if(!out.length)out=[emptyMsg(F.follows.size?"The people you follow haven't reported any trades lately.":"Tap Follow on a member of Congress or a big investor and their trades will show up here.")];
