@@ -103,7 +103,7 @@ export default {
     const listing = await findListing(ticker).catch(() => null);
 
     try {
-      const b = await writeBrief(env.GEMINI_API_KEY, symbol, env.GEMINI_MODEL || "gemini-3.5-flash-lite", { beforeAI, listing, kv: env.BRIEFS });
+      const b = await writeBrief(env.GEMINI_API_KEY, symbol, env.GEMINI_MODEL || "gemini-3.5-flash-lite", { beforeAI, listing, kv: env.BRIEFS, finnhubKey: env.FINNHUB_KEY });
       const brief = { ticker, symbol, ...b, updatedAt: new Date().toISOString(), auto: true, writer: "Gemini" };
       await env.BRIEFS.put(BRIEF_KEY + ticker, JSON.stringify(brief), { expirationTtl: DAY });
       return json(brief, 200, headers);

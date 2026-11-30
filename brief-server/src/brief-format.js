@@ -8,6 +8,12 @@ The "about" field is the one exception: it may use well-known facts about what t
 Only state facts that appear in articles you actually read, and list those articles as sources.
 This is for education, so describe what the news says; never tell anyone to buy or sell.
 
+ACCURACY (very important): every price, index level and one-day % move must be the exact official close for that day.
+They are checked against real closing prices, and a brief with a wrong number is rejected.
+Use real news sites (Reuters, AP, CNBC, Bloomberg, WSJ, Barron's, Yahoo Finance, MarketWatch, Investopedia, The Motley Fool, the company's own press release).
+Never use "price prediction" or "forecast" articles, or copy-paste sites like Blockchain.News, CoinCodex, Traders Union, BigGo or AD HOC NEWS; they are not counted as sources.
+If two articles disagree about a number or a fact, use the one from the bigger news site, or leave the number out.
+
 If you find fewer articles than that, still write the best brief you can from what you found. Never mention your tools, limits or process in the brief.
 
 DETAIL (very important): readers should learn something real, the way a company boss reads a briefing.
