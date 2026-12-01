@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "briefs": [
   {
    "bear": [
@@ -42,7 +42,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-11-30T23:07:33.673Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-11-30T23:07:33.673Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Nvidia and Amazon. It is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -123,7 +123,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-11-30T23:07:33.673Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-11-30T23:07:33.673Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange, many of them tech companies like Nvidia, Apple, Microsoft and Amazon. It shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -208,7 +208,7 @@
    "updatedAt": "2026-11-28T02:54:15.950Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "Apple makes the iPhone, Mac computers, iPads, Apple Watch and AirPods. It also earns money from services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -242,23 +242,35 @@
   },
   {
    "bear": [
-    "Adobe expects Cyber Monday growth of only 6.2%, slower than Black Friday, so shoppers may have pulled spending earlier instead of spending more overall.",
-    "Spending of about $220 billion in 2026, and more planned for 2027, turned free cash flow from a $14.8 billion inflow a year earlier into a $42.4 billion outflow.",
-    "The online store earns thin margins, 7.7% in North America and just 3.7% overseas, so even record holiday sales add less profit than the cloud does."
+    "US prices rose 3.8% over the past year in October, and gas and grocery costs are squeezing lower- and middle-income shoppers, which could slow spending after the holidays.",
+    "Spending of about $220 billion in 2026 turned free cash flow (cash left after big investments) from a $14.8 billion inflow a year earlier into a $42.4 billion outflow.",
+    "The online store earns thin margins, 7.7% in North America and just 3.7% overseas, so even record holiday sales add far less profit than the cloud does."
    ],
    "bull": [
-    "Black Friday's 11.1% jump beat Adobe's 9.2% forecast, a sign shoppers are spending more online than expected during Amazon's most important season.",
-    "AWS sales grew 39.3% to $46 billion, speeding up for six quarters in a row, and CEO Andy Jassy said AWS can grow more than 40% in both 2027 and 2028.",
-    "The average analyst price target tracked by Benzinga is $329.79, well above today's price, because analysts expect the data center spending to pay off."
+    "Adobe now expects Cyber Monday growth of 7% to 10%, faster than its first 6.2% guess, so shoppers did not just spend early on Black Friday.",
+    "AWS sales grew 39.3% to $46 billion, and CEO Andy Jassy said AWS can grow more than 40% in both 2027 and 2028, which matters because AWS earns most of Amazon's profit.",
+    "Walmart shares fell about 3% on Cyber Monday while Amazon rose, a sign investors see Amazon winning more of the online holiday rush."
    ],
-   "headline": "Black Friday online sales hit a record $13.1B as Amazon heads into Cyber Monday",
-   "nextEvent": "Nov 30: Cyber Monday",
+   "headline": "Amazon rises 1.82% to $258.74 as Cyber Monday heads for a $15B+ record",
+   "nextEvent": "Amazon's holiday-quarter results, expected in early 2027",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "Cyber Monday 2026: Adobe Forecasts Record $15.1B in Sales",
-     "url": "https://pomegra.io/news/cyber-monday-2026-adobe-forecasts-record-151b-in-sales",
-     "outlet": "Pomegra",
+     "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets",
+     "url": "https://www.newstribune.com/news/2026/dec/01/cyber-monday-sales-to-top-15-billion-in-us/",
+     "outlet": "Reuters via News Tribune",
+     "date": "Dec 1, 2026"
+    },
+    {
+     "title": "Closing Look — Monday, November 30, 2026",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
+     "outlet": "CappNotes",
+     "date": "Dec 1, 2026"
+    },
+    {
+     "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets",
+     "url": "https://www.spokesman.com/stories/2026/nov/30/cyber-monday-sales-to-top-15-billion-in-us-despite/",
+     "outlet": "Reuters via The Spokesman-Review",
      "date": "Nov 30, 2026"
     },
     {
@@ -268,42 +280,29 @@
      "date": "Nov 29, 2026"
     },
     {
-     "title": "Black Friday 2026 Sales: Record Forecasts and What Cyber Monday Means for Amazon, Walmart and Retail Stocks",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/black-friday-2026-sales-cyber-monday-retail-stocks",
-     "outlet": "Admirals",
-     "date": "Nov 27, 2026"
-    },
-    {
      "title": "Stock Market Midday, Nov. 27: Tech Stocks Recover and Amazon Posts Black Friday Gains",
      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-midday-nov-27-tech-stocks-recover-and-amazon-posts-black-friday-gains/",
      "outlet": "The Motley Fool",
      "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Is Amazon Stock Still a Black Friday Winner?",
-     "url": "https://www.spreadex.com/financials/news-analysis/financial-trading-blog/27-11-2026",
-     "outlet": "Spreadex",
-     "date": "Nov 27, 2026"
-    },
-    {
-     "title": "Amazon Stock Ahead of Black Friday: What Investors Should Know",
-     "url": "https://www.xtb.com/en/education/amazon-stock-analysis",
-     "outlet": "XTB",
-     "date": "Nov 18, 2026"
     }
    ],
-   "summary": "Thanksgiving Day online spending also set a record at $7.1 billion, up 10.4%, and 63.2% of it came from phones. Adobe expects a record $15.1 billion on Cyber Monday, up 6.2%, and $275.1 billion for all of November and December, up 6.7%. Shoppers arriving from AI chatbots doubled on Black Friday, and those visits were more likely to end in a purchase. In its last report, Amazon's September-quarter sales grew 12% to $201.9 billion, and it expects $240 billion to $247 billion in holiday-quarter sales.",
+   "summary": "Adobe said Black Friday online spending hit a record $13.1 billion, up 11.1%, beating its own $12.9 billion guess. Mastercard SpendingPulse said total Black Friday retail sales rose 5.8%, and in-store sales rose 3.8%, the best since 2022. Buy now, pay later (splitting a purchase into small payments) was expected to top $1 billion on Cyber Monday for the first time, and shoppers arriving from AI chatbots jumped 88%. In its last report, Amazon's September-quarter sales grew 12% to $201.9 billion, and it expects $240 billion to $247 billion in holiday-quarter sales.",
    "ticker": "AMZN",
-   "updatedAt": "2026-11-30T11:40:30.233Z",
+   "updatedAt": "2026-12-01T11:40:56.420Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "Amazon runs the world's biggest online store and the Prime membership. It also owns AWS, which rents computer power and storage over the internet to other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$254.12",
-     "note": "+3.96% on Nov 27"
+     "value": "$258.74",
+     "note": "+1.82% on Nov 30"
+    },
+    {
+     "label": "Cyber Monday",
+     "value": "$15.2B-$15.7B",
+     "note": "Adobe estimate, record"
     },
     {
      "label": "AWS cloud growth",
@@ -311,21 +310,16 @@
      "note": "fastest in ~5 years"
     },
     {
-     "label": "AWS share of profit",
-     "value": "~63%",
-     "note": "of operating income"
-    },
-    {
      "label": "2026 spending",
      "value": "~$220B",
      "note": "mostly AI data centers"
     }
    ],
-   "whyMoved": "Amazon fell for five days in a row, down 8.7%, and closed at $244.43 on November 25, then bounced 3.96% to $254.12 on Black Friday, November 27. Over the weekend Adobe reported that Americans spent a record $13.1 billion online on Black Friday, up 11.1% and above its own $12.9 billion guess, and Amazon is the biggest online store. But the money story is really about AWS, Amazon's cloud business: it is less than a quarter of sales but makes about 63% of operating profit (profit from the main business). Amazon is spending about $220 billion this year, mostly on AI data centers for AWS, which is why its free cash flow over the last 12 months was negative $42.4 billion.",
+   "whyMoved": "Amazon rose 1.82% to $258.74 on Monday, November 30, its second gain in a row after bouncing 3.96% to $254.12 on Black Friday from a $244.43 low on November 25. Adobe raised its Cyber Monday estimate to $15.2 billion to $15.7 billion in US online spending, above its earlier $15.1 billion forecast, and by 5 p.m. ET shoppers had already spent $8.7 billion, up 8.7% from last year. Amazon is the biggest online store, so a record shopping weekend points to strong holiday sales. But most of Amazon's profit comes from AWS, its cloud business, which makes about 63% of operating profit (profit from the main business), so the online store's sales matter less to profit than the headlines suggest.",
    "watch": [
     {
-     "date": "Nov 30",
-     "what": "Cyber Monday; Adobe's count beating its $15.1 billion forecast would be a good sign for Amazon's holiday sales, while a miss would hint shoppers spent early."
+     "date": "Early Dec",
+     "what": "Adobe's final Cyber Monday total; a number at the top of its $15.2 billion to $15.7 billion range would confirm a strong season."
     },
     {
      "date": "Early 2027",
@@ -378,7 +372,7 @@
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank accounts and credit cards, makes loans, and helps big companies and rich clients invest and raise money.",
    "keyNumbers": [
     {
@@ -462,7 +456,7 @@
    ],
    "updatedAt": "2026-11-30T11:40:30.237Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, turns them into gasoline and other fuels, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -549,7 +543,7 @@
    ],
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "Johnson & Johnson is a giant health care company. It makes prescription medicines for cancer, immune diseases and brain disorders, plus medical devices used in surgery, heart care and eye care.",
    "keyNumbers": [
     {
@@ -633,7 +627,7 @@
     }
    ],
    "updatedAt": "2026-11-30T23:07:33.670Z",
-   "checkedAt": "2026-11-30T23:07:33.670Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "Bitcoin is the first and biggest cryptocurrency, a digital money that is not run by any bank or government. There will only ever be 21 million bitcoins, and its price depends on how many people want to buy and hold it.",
    "keyNumbers": [
     {
@@ -711,7 +705,7 @@
     }
    ],
    "updatedAt": "2026-11-30T23:07:33.672Z",
-   "checkedAt": "2026-11-30T23:07:33.672Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "about": "Ethereum is a blockchain network that runs apps, digital tokens and stablecoins; ether is its coin, used to pay fees on the network. It is the second-biggest cryptocurrency after bitcoin.",
    "keyNumbers": [
     {
@@ -785,7 +779,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "about": "MGM Resorts runs big casino hotels like the Bellagio and MGM Grand in Las Vegas, plus casinos in Macau through MGM China. It also co-owns BetMGM, an online sports betting and casino app.",
    "keyNumbers": [
@@ -858,7 +852,7 @@
      "date": "Nov 30, 2026"
     }
    ],
-   "checkedAt": "2026-11-30T23:07:33.672Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "updatedAt": "2026-11-30T23:07:33.672Z",
    "about": "The Dow Jones Industrial Average tracks 30 large, well-known US companies, such as Apple, Amazon, Nvidia, JPMorgan and Caterpillar. It is the oldest major US stock index.",
    "keyNumbers": [
@@ -945,7 +939,7 @@
      "date": "Nov 30, 2026"
     }
    ],
-   "checkedAt": "2026-11-30T23:07:33.673Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "updatedAt": "2026-11-30T23:07:33.673Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, stores and factories. Most of them sell mainly inside the US, so it shows how smaller businesses and the US economy are doing.",
    "keyNumbers": [
@@ -989,60 +983,66 @@
   {
    "ticker": "MU",
    "symbol": "MU",
-   "sentiment": "bearish",
-   "headline": "Micron rebounds 7.6% to $646.95 but is still down about 31% in a month",
+   "sentiment": "neutral",
+   "headline": "Micron jumps 6.7% to $690.46 as Korea's chip rally lifts memory stocks",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "The stock is now 46.69% below its June 25 peak of $1,213.56. CEO Sanjay Mehrotra said on November 18 that 75% of Micron's 2027 supply is already sold and that memory will be even tighter in 2027 and 2028. Micron has 26 long-term customer deals backed by $32 billion of upfront cash and promises. It ended its last year with $73.5 billion in cash versus $5.2 billion of debt.",
+   "summary": "Even after the bounce, Micron fell about 22% in November and sits roughly 43% below its June 25 peak of $1,213.56. Micron has a $35.2 billion buyback plan (buying back its own shares) that can begin December 9 once some CHIPS Act limits end. CEO Sanjay Mehrotra says more than 75% of Micron's 2027 output is already promised to customers. KB Securities expects high-bandwidth AI memory (HBM) to use 32% of the DRAM factory space at Samsung, SK Hynix and Micron in 2027, up from 22% this year.",
    "bull": [
-    "For the quarter ending in November, Micron guided sales of $61.5 billion and profit of $38.15 per share, which it expects to be the low point for margins this year.",
-    "Of 30 analysts tracked by TheStreet, 28 rate the stock a Buy, with an average target of $1,573, because they expect 2027 sales to roughly double to $275.3 billion.",
-    "TrendForce still expects DRAM, Micron's biggest product, to stay in short supply through 2027, which helps keep prices high."
+    "Demand is locked in: more than 75% of 2027 output is already committed, and customers are signing supply deals for 2028 and 2029, which makes future sales easier to predict.",
+    "More HBM means less ordinary memory: if HBM takes 32% of DRAM factory space in 2027, regular chips stay scarce, which helps keep their prices high.",
+    "TipRanks' average analyst target is $1,573.52, more than double the current price, because analysts expect profits to keep growing in 2027."
    ],
    "bear": [
-    "TrendForce lowered its 2027 forecasts after Chinese cloud companies cut memory orders, the kind of news that signals the price boom could end.",
-    "BNP Paribas warned memory demand could peak sooner than expected and lead to too much supply, which would push memory prices down.",
-    "US export rules bar Micron from selling its high-bandwidth AI memory to Chinese customers, shutting it out of a big market."
+    "BNP Paribas Exane cut Micron to Neutral and lowered its target to $775, warning that memory supply could catch up with demand by mid-2027.",
+    "TrendForce warned NAND storage chip prices could fall in early 2027, and NAND is about a quarter of Micron's sales.",
+    "Some AI server makers are reportedly putting less HBM in each machine, which could slow growth in Micron's most profitable product."
    ],
    "nextEvent": "Dec 17: Micron quarterly earnings report",
    "sources": [
     {
-     "title": "Micron shares end at $646.95 as rebound trims steep monthly loss",
-     "url": "https://journalarta.com/en/2026/11/28/micron-shares-end-at-646-95-as-rebound-trims-steep-monthly-loss/",
-     "outlet": "JournalArta",
-     "date": "Nov 28, 2026"
+     "title": "Why Micron Stock Is Gaining Today",
+     "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/",
+     "outlet": "The Motley Fool",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Down 50%, is Micron stock a bargain buy or a value trap?",
-     "url": "https://www.thestreet.com/investing/stocks/micron-stock-down-50-bargain-or-value-trap",
-     "outlet": "TheStreet",
-     "date": "Nov 27, 2026"
+     "title": "SK Hynix Jumps 9%, Micron Surges 8% as Memory Rally Extends Ahead of Jensen Huang's Congress Hearings; SanDisk Climbs 5%",
+     "url": "https://247wallst.com/investing/2026/11/30/sk-hynix-jumps-9-micron-surges-8-as-memory-rally-extends-ahead-of-jensen-huangs-congress-hearings-sandisk-climbs-5/",
+     "outlet": "24/7 Wall St.",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Micron Stock Rallies as Semiconductors Rebound",
-     "url": "https://wisevoter.com/world/us/2026/11/27/micron-stock-rises-chip-stocks-rebound",
-     "outlet": "Wisevoter",
-     "date": "Nov 27, 2026"
+     "title": "Micron, SanDisk, and SK Hynix Are Rising in Pre-Market Today — What's Driving Memory Stocks?",
+     "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks",
+     "outlet": "TipRanks",
+     "date": "Nov 30, 2026"
     },
     {
-     "title": "Micron Stock (MU) Falls 4.5% on TrendForce Memory Outlook (Nov 25)",
-     "url": "https://www.heygotrade.com/en/news/micron-mu-stock-news-november-26-2026/",
-     "outlet": "Gotrade",
-     "date": "Nov 26, 2026"
+     "title": "Micron Technology Inc Stock (MU) Opened Up by 6.27% on Nov 30: What Investors Need To Know",
+     "url": "https://www.tradingkey.com/news/market-movers/262327889-market-movers-mu-20261130",
+     "outlet": "TradingKey",
+     "date": "Nov 30, 2026"
+    },
+    {
+     "title": "Closing Look — Monday, November 30, 2026",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
+     "outlet": "CappNotes",
+     "date": "Dec 1, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
-   "updatedAt": "2026-11-28T02:54:15.955Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
+   "updatedAt": "2026-12-01T11:40:56.492Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$646.95",
-     "note": "+7.60% on Nov 27"
+     "value": "$690.46",
+     "note": "+6.73% on Nov 30"
     },
     {
-     "label": "Past month",
-     "value": "-30.75%",
-     "note": "as of Nov 27"
+     "label": "Two-day bounce",
+     "value": "about +15%",
+     "note": "from $601.25 on Nov 25"
     },
     {
      "label": "Last year's sales",
@@ -1050,20 +1050,20 @@
      "note": "up 256%, FY ended Aug"
     },
     {
-     "label": "Gross margin",
-     "value": "87%",
-     "note": "last quarter"
+     "label": "Buyback plan",
+     "value": "$35.2B",
+     "note": "can start Dec 9"
     }
    ],
-   "whyMoved": "Micron fell from $778.31 on November 13 to $594.51 on November 20, bounced, then dropped 4.5% to $601.25 on November 25 before jumping 7.60% to $646.95 on Friday, November 27, as chip stocks rebounded. The November 25 drop came after research firm TrendForce said Chinese cloud companies cut their 2027 memory orders and BNP Paribas warned memory demand could peak sooner than expected. This matters because Micron's profit comes from memory prices: last quarter it kept 87 cents of every sales dollar after making the chips, so even a small fall in prices cuts profit fast. NAND storage chips are about a quarter of Micron's sales, and TrendForce sees NAND prices entering a downward cycle.",
+   "whyMoved": "Micron rose 6.73% to $690.46 on Monday, November 30, after jumping 7.6% to $646.95 on Friday, November 27, so it is up about 15% from its $601.25 close on November 25. The spark came from South Korea: its main stock index, the KOSPI, jumped 6.2% after officials agreed to expand a 10.76 trillion won (about $8.1 billion) fund that buys shares during sell-offs, and rival SK Hynix doubled its daily share buyback to 700,000 shares. When Micron's two biggest rivals rise, traders often buy Micron too, because all three live on the same memory prices. That matters because Micron's profit depends almost entirely on what memory sells for, so any sign prices stay high lifts its expected earnings fast.",
    "watch": [
     {
      "date": "Dec 9",
-     "what": "Some CHIPS Act limits end, letting Micron return more cash to owners; a large buyback plan would show management confidence."
+     "what": "The $35.2 billion buyback can start; quick, large buying would show management thinks the stock is cheap."
     },
     {
      "date": "Dec 17",
-     "what": "Quarterly results; sales near $61.5 billion and a gross margin near 86% would match guidance, while weaker 2027 order comments would feed peak-demand fears."
+     "what": "Quarterly results; sales near the $61.5 billion Micron guided would be on plan, while weaker 2027 order comments would feed fears the memory boom is peaking."
     }
    ]
   },
@@ -1139,7 +1139,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-11-30T11:40:30.238Z",
+   "checkedAt": "2026-12-01T11:40:56.492Z",
    "updatedAt": "2026-11-28T02:54:15.954Z"
   }
  ],
