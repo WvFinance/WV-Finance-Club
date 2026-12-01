@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-27T20:12:56Z",
+ "updated": "2026-12-01T00:18:32Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 174.73,
-   "week": -7.8,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 42% above today's price.",
+   "price": 182.13,
+   "week": 8.7,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 37% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 248.61
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 84.82,
-   "week": 2.0,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 20% above today's price.",
+   "price": 83.83,
+   "week": 4.8,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 21% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.65
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 254.12,
-   "week": -1.3,
-   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $326, 28% above today's price.",
+   "price": 258.74,
+   "week": 4.8,
+   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $326, 26% above today's price.",
    "buy": 59,
    "analysts": 62,
    "target": 326.34
@@ -34,24 +34,11 @@
  ],
  "movers": [
   {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "price": 57.38,
-   "week": 23.8,
-   "why": "Up 23.8% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Roblox Soars 9% as Oppenheimer Says GTA VI Hasn\u2019t Dented Engagement, Lifts Target to $55",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-soars-9-oppenheimer-says-192333551.html",
-    "source": "TIKR",
-    "date": "2026-11-23"
-   }
-  },
-  {
    "ticker": "PINS",
    "name": "Pinterest",
-   "price": 20.32,
-   "week": 20.3,
-   "why": "Up 20.3% in the last 5 market days, with mostly good news this week.",
+   "price": 20.07,
+   "week": 22.9,
+   "why": "Up 22.9% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Pinterest Stocks Jump 5.43% as Change-of-Control Pay Moves Keep Sale Talk Alive",
     "url": "https://finance.yahoo.com/markets/stocks/articles/pinterest-stocks-jump-5-43-181045795.html",
@@ -60,16 +47,29 @@
    }
   },
   {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "price": 153.87,
-   "week": 15.5,
-   "why": "Up 15.5% in the last 5 market days, with mostly good news this week.",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "price": 152.55,
+   "week": 21.5,
+   "why": "Up 21.5% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "CHTR climbs around 3.5% after major advisory firms boost holdings and technical signals turn bullish",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekZrRG9MZlhYVmN6RmdTSGxzUnZLMTNQbkNXcFVWZFYwRE1neHVFNGlvaVdIeXpNS3I5bXQ0NFAyUDdzR1hacWwyUEQ2Y0NpLWRlOUdtbURpN0gxeEU4OHNJOE5CMkNUSU02d2tYZ2VTajZ3V3ZUZ3RweE9GdFFTSTRnZTFLclBwTU5KQzFLYw?oc=5",
-    "source": "Traders Union",
-    "date": "2026-11-25"
+    "title": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-expanding-buyback-program-215026906.html",
+    "source": "Insider Monkey",
+    "date": "2026-11-30"
+   }
+  },
+  {
+   "ticker": "RBLX",
+   "name": "Roblox",
+   "price": 56.69,
+   "week": 21.3,
+   "why": "Up 21.3% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Roblox Stock Survived the GTA VI Launch. Now It\u2019s Time for an AI Glow-Up.",
+    "url": "https://finance.yahoo.com/m/90988743-c933-3b92-95df-010d61b59761/roblox-stock-survived-the-gta.html",
+    "source": "Barrons.com",
+    "date": "2026-11-30"
    }
   }
  ]
