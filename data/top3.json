@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T00:18:32Z",
+ "updated": "2026-12-02T09:20:44Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 182.13,
-   "week": 8.7,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 37% above today's price.",
+   "price": 195.71,
+   "week": 9.8,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 27% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 248.61
@@ -14,31 +14,31 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 83.83,
-   "week": 4.8,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 21% above today's price.",
+   "price": 83.23,
+   "week": -1.3,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 22% above today's price.",
    "buy": 24,
    "analysts": 25,
-   "target": 101.65
+   "target": 101.86
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 258.74,
-   "week": 4.8,
-   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $326, 26% above today's price.",
-   "buy": 59,
-   "analysts": 62,
-   "target": 326.34
+   "price": 262.48,
+   "week": 2.8,
+   "why": "58 of 61 Wall Street experts say Buy. Their average price goal is $326, 24% above today's price.",
+   "buy": 58,
+   "analysts": 61,
+   "target": 326.5
   }
  ],
  "movers": [
   {
    "ticker": "PINS",
    "name": "Pinterest",
-   "price": 20.07,
-   "week": 22.9,
-   "why": "Up 22.9% in the last 5 market days, with mostly good news this week.",
+   "price": 21.29,
+   "week": 26.0,
+   "why": "Up 26.0% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Pinterest Stocks Jump 5.43% as Change-of-Control Pay Moves Keep Sale Talk Alive",
     "url": "https://finance.yahoo.com/markets/stocks/articles/pinterest-stocks-jump-5-43-181045795.html",
@@ -47,29 +47,29 @@
    }
   },
   {
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "price": 152.55,
-   "week": 21.5,
-   "why": "Up 21.5% in the last 5 market days, with mostly good news this week.",
+   "ticker": "SNAP",
+   "name": "Snap",
+   "price": 5.94,
+   "week": 20.7,
+   "why": "Up 20.7% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-expanding-buyback-program-215026906.html",
-    "source": "Insider Monkey",
-    "date": "2026-11-30"
+    "title": "Stock Market Today, Dec. 1: Snap Surges as Wells Fargo Raises Price Target on Subscription Revenue Momentum",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQmczZk94X2EwYmpYdFAwbmF6dU5RemxDdEVBNlpHNXN2RFNmMGtsQVItRVIybm1WWHFmVHJqVV9XTmJkMW9vUUowNnFNSlV1Z3B5YkJsUkRRc0RCYlh3cnQ4a09vQ2wtM2pMZ09oMnNrUXdGcXA0dEpqNTctM3ZlYlJWVVNyODZ5MUdPc2FsZ0x5T2pmV2RhUEJYOE5hSW1OWnU4QW1SYjdGSmdsY0loZ0hwbE51ajBUNDdmbFZlRkRrdDZUWS10dzF1bTQweF80Z0ZITzJ1UFZ6bWlDN1R0SG53VUtweTVPZm9WenVJOElqWVdpVk9LUjJZTTBXM25xNUM5bmdkOUdPOFlDdUdELU16WWVlXzQ?oc=5",
+    "source": "The Globe and Mail",
+    "date": "2026-12-01"
    }
   },
   {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "price": 56.69,
-   "week": 21.3,
-   "why": "Up 21.3% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "price": 146.86,
+   "week": 14.8,
+   "why": "Up 14.8% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Roblox Stock Survived the GTA VI Launch. Now It\u2019s Time for an AI Glow-Up.",
-    "url": "https://finance.yahoo.com/m/90988743-c933-3b92-95df-010d61b59761/roblox-stock-survived-the-gta.html",
-    "source": "Barrons.com",
-    "date": "2026-11-30"
+    "title": "CHTR Stock Posts 2nd Consecutive Day Of Gains: Retail Turns Bullish \u2014 'The Gift That Keeps On Giving'",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTUJQZnZDUDN6VnJXbUxrMjYwMVNVNGFCWThvTW11X3kwUEtxeVFUdk9JdnFBbU5peVFSTXRfMGd2OVhQZmVxZU02THJKVlppcGlZNW1ZcUY4c1BRaDhURlJZelIzT0llVE5zZGZPMlhjT01sWmdvcE1OSHFCZ0UxTFNzMm83X3Jxd2I0UzloN2FJazFDdXFsMENMRHd0dw?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2026-11-26"
    }
   }
  ]
