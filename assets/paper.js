@@ -415,6 +415,7 @@ function renderChallenge(){
 document.addEventListener("wvfc:dweek",()=>{renderChallenge();loadChallenge();});
 
 /* ---------- Order form ---------- */
+const amtIn=$("#pt-amt"),amtNote=$("#pt-amtnote");
 const symIn=$("#pt-sym"),qtyIn=$("#pt-qty"),kindIn=$("#pt-kind"),msg=$("#pt-msg");
 // A typed name like "nike" becomes its ticker (NKE) using the search list (app.js).
 const cleanSym=()=>window.WVFC_APP&&window.WVFC_APP.ticker?window.WVFC_APP.ticker(symIn.value):symIn.value.trim().toUpperCase();
@@ -461,7 +462,7 @@ function formChanged(){
   $("#pt-help").textContent=help();
   const go=$("#pt-go");go.textContent=k==="market"?SIDE[side()]+(marketOpen()?" now":" at market open"):"Place "+KIND[k].toLowerCase()+" order";
   go.className="btn "+(side()==="sell"||side()==="short"?"sell":"primary");
-  renderEst();
+  if(amtIn.value&&!amtBusy)fromAmount();else renderEst();
 }
 function renderEst(){const q=+qtyIn.value,est=$("#pt-est"),k=kindIn.value,lim=+$("#pt-limit").value;
   if(!(q>0)){est.textContent="";return;}
@@ -471,7 +472,17 @@ function renderEst(){const q=+qtyIn.value,est=$("#pt-est"),k=kindIn.value,lim=+$
 $("#pt-check").addEventListener("click",checkPrice);
 symIn.addEventListener("change",checkPrice);
 symIn.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();checkPrice();}});
-qtyIn.addEventListener("input",renderEst);
+qtyIn.addEventListener("input",()=>{amtIn.value="";amtNote.hidden=true;renderEst();});
+// "Or amount ($)": type dollars and it fills in the whole shares that much buys (trades are whole shares only).
+let amtBusy=false;
+async function fromAmount(){const a=+amtIn.value;amtNote.hidden=true;if(!(a>0)){return;}
+  if(!cleanSym()){amtNote.hidden=false;amtNote.textContent="Type a stock first, then the amount.";return;}
+  if(!shown||shown.symbol!==cleanSym()){amtBusy=true;try{await checkPrice();}finally{amtBusy=false;}}if(!shown)return;
+  const k=kindIn.value,lim=+$("#pt-limit").value,px=(k==="limit"||k==="stop_limit")&&lim>0?lim:+shown.price;
+  const n=Math.floor(a/px);qtyIn.value=n>0?String(n):"";amtNote.hidden=false;
+  amtNote.textContent=n>0?`${fmt$(a)} buys ${n} share${n===1?"":"s"} of ${shown.symbol} (about ${fmt$(n*px)}). Only whole shares can be traded.`:`That's less than 1 share. 1 share of ${shown.symbol} is about ${fmt$(px)}.`;
+  renderEst();}
+let amtT;amtIn.addEventListener("input",()=>{clearTimeout(amtT);amtT=setTimeout(fromAmount,350);});
 $("#pt-limit").addEventListener("input",renderEst);
 kindIn.addEventListener("change",formChanged);
 $("#pt-side").addEventListener("change",formChanged);
@@ -503,7 +514,7 @@ $("#pt-form").addEventListener("submit",async e=>{e.preventDefault();
       $("#pt-why").value="";document.dispatchEvent(new CustomEvent("wvfc:traded"));}
     else{const{data,error}=await db.rpc("paper_place_order",args);if(error)throw error;
       toast(data.status==="filled"?`Your ${KIND[k].toLowerCase()} order went through right away`:data.status==="failed"?`Your order didn't go through: ${data.note}`:`Order placed. It will wait until ${data.symbol} reaches your price.`);}
-    qtyIn.value="";$("#pt-limit").value="";$("#pt-stop").value="";$("#pt-trail").value="";$("#pt-est").textContent="";await load();}
+    qtyIn.value="";amtIn.value="";amtNote.hidden=true;$("#pt-limit").value="";$("#pt-stop").value="";$("#pt-trail").value="";$("#pt-est").textContent="";await load();}
   catch(e){msg.textContent=errText(e);}
   finally{busy=false;b.disabled=false;b.textContent=label;}
 });
