@@ -36,25 +36,25 @@ const pendingInvite=()=>{try{return localStorage.getItem("ss.invite");}catch(e){
 let user=null;
 
 /* ---------- Log in and create account ---------- */
-// Steps: "login", "choose" (Join a class or Just me), then "class" or "me" (the sign-up form).
+// Steps: "login", "choose" (Join a class, Just me or I'm a teacher), then "class", "me" or "teacher" (the sign-up form).
 let mode="login",kind="class";
 const card=$("#gate-form");
-function setMode(m){mode=m;const login=m==="login",choose=m==="choose",signup=m==="class"||m==="me";
+function setMode(m){mode=m;const login=m==="login",choose=m==="choose",signup=m==="class"||m==="me"||m==="teacher",teach=m==="teacher";
   $("#g-choose").hidden=!choose;$("#g-fields").hidden=choose;card.classList.toggle("wide",choose);
   $("#g-back").hidden=!signup;
-  const tag=$("#g-tag");tag.hidden=!signup;tag.textContent=m==="class"?"Join a class":"Just me";tag.classList.toggle("g",m==="class");
-  $("#auth-title").textContent=login?"Log in":m==="class"?"Join your class":"Start investing on your own";
+  const tag=$("#g-tag");tag.hidden=!signup;tag.textContent=m==="class"?"Join a class":teach?"I'm a teacher":"Just me";tag.classList.toggle("g",m==="class"||teach);
+  $("#auth-title").textContent=login?"Log in":m==="class"?"Join your class":teach?"Start your class":"Start investing on your own";
   $("#auth-go").textContent=login?"Log in":"Create account";
-  $("#l-club").hidden=m!=="class";$("#g-found").hidden=true;$("#l-name").hidden=!signup;
+  $("#l-club").hidden=m!=="class";$("#g-found").hidden=true;$("#l-name").hidden=!signup;$("#l-cname").hidden=!teach;$("#l-sname").hidden=!teach;
   $("#l-email").textContent=m==="class"?"School email":"Email";
   $("#auth-email").placeholder=m==="class"?"you@school.org":"you@email.com";
   $("#auth-pass").setAttribute("autocomplete",login?"current-password":"new-password");
   $("#auth-pass").placeholder=login?"Your password":"At least 8 characters";
-  const hint=$("#g-hint");hint.hidden=!signup;hint.textContent=m==="class"?"Don't have a code? Ask your teacher or club leader.":"Joining a class later? You can add a class code anytime from your Home page.";
+  const hint=$("#g-hint");hint.hidden=!signup;hint.textContent=m==="class"?"Don't have a code? Ask your teacher or club leader.":teach?"You'll get a class code right away. Give it to your students so they can join.":"Joining a class later? You can add a class code anytime from your Home page.";
   $("#auth-q").textContent=login?"New here?":"Already have an account?";
   $("#auth-switch").textContent=login?"Create an account":"Log in";
   msg.textContent="";
-  if(m==="class")$("#auth-club").focus();else if(m==="me")$("#auth-name").focus();}
+  if(m==="class")$("#auth-club").focus();else if(teach)$("#auth-cname").focus();else if(m==="me")$("#auth-name").focus();}
 function openSignin(m){
   const pw=$("#auth-pass");if(pw.type!=="password")pw.type="password";
   root.classList.add("signin");setMode(m==="choose"?"choose":"login");
@@ -95,7 +95,8 @@ card.addEventListener("submit",async e=>{e.preventDefault();
   const email=$("#auth-email").value.trim(),password=$("#auth-pass").value,name=$("#auth-name").value.trim(),go=$("#auth-go");
   msg.textContent="";
   const need=!email||!/^\S+@\S+\.\S+$/.test(email)?"Type your email.":password.length<8?(mode==="login"?"Type your password.":"Pick a password with at least 8 characters."):
-    mode!=="login"&&!name?"Type your name.":mode==="class"&&!$("#auth-club").value.trim()?"Type your class code.":"";
+    mode!=="login"&&!name?"Type your name.":mode==="class"&&!$("#auth-club").value.trim()?"Type your class code.":
+    mode==="teacher"&&$("#auth-cname").value.trim().length<2?"Type a name for your class.":mode==="teacher"&&$("#auth-sname").value.trim().length<2?"Type the name of your school.":"";
   if(need){msg.textContent=need;return;}
   go.disabled=true;
   try{
@@ -106,6 +107,11 @@ card.addEventListener("submit",async e=>{e.preventDefault();
     else if(mode==="class"){const code=$("#auth-club").value.trim().toLowerCase();await checkSchool(code,email);
       // The database checks the class code again when the account is made, so this check can't be skipped.
       r=await db.auth.signUp({email,password,options:{data:{school_code:code,name}}});}
+    else if(mode==="teacher"){
+      // The database makes the class and its code when the account is made (supabase/teacher-classes.sql).
+      r=await db.auth.signUp({email,password,options:{data:{account:"teacher",name,class_name:$("#auth-cname").value.trim(),school_name:$("#auth-sname").value.trim()}}});
+      if(r.error&&/database error/i.test(r.error.message||""))throw new Error("Teacher sign-up isn't turned on yet. Try again soon.");
+      if(!r.error)try{sessionStorage.setItem("ss.newclass","1");}catch(e){}}
     else r=await db.auth.signUp({email,password,options:{data:{account:"individual",name}}});
     if(r.error){if(mode==="me"&&/class code|school code|database error/i.test(r.error.message||""))throw new Error("Just me accounts aren't turned on yet. Try again soon, or join with a class code.");throw r.error;}
     if(!r.data.session){setMode("login");msg.textContent="Account made. Check your email for the confirm link, then log in.";return;}
@@ -166,6 +172,10 @@ async function loadSchool(){
   window.WVFC_LINK=!link?null:db===dbSecond?{...link,me:link.other,other:link.me,second:true}:{...link,second:false};
   // A profile with no school is a "Just me" account (supabase/individual.sql).
   try{const{data,error}=await db.from("profiles").select("school_id,role").maybeSingle();if(!error&&data){school=data.school_id||"me";if(data.role)role=data.role;}}catch(e){}
+  // A class a teacher made on the site isn't in data/schools.json, so its name (and, for its teacher, its code)
+  // comes from the database (supabase/teacher-classes.sql). Before that file is run this just finds nothing.
+  window.WVFC_CLASSES=[];window.WVFC_CLASS=null;
+  if(school!=="me")try{const{data}=await db.rpc("my_class");if(data&&data[0]){window.WVFC_CLASS=data[0];window.WVFC_CLASSES.push(data[0]);}}catch(e){}
   window.WVFC_ROLE=role;window.WVFC_INDIVIDUAL=school==="me"&&role!=="admin";
   logVisit();
   window.WVFC_NAME=(n=>n.includes("@")?noEmail(n):n)(String(user.user_metadata&&user.user_metadata.name||"").trim());
@@ -187,10 +197,14 @@ function logVisit(){try{const k="ss.visit."+user.id,t=new Date().toLocaleDateStr
 // Admin only: a "Viewing" menu at the top to look at any school as if logged in there.
 async function adminSchoolPick(own){
   let schools=[];try{const r=await fetch("data/schools.json",{cache:"no-cache"});schools=(await r.json()).schools||[];}catch(e){}
+  // Plus every class a teacher made on the site.
+  try{const{data}=await db.rpc("admin_classes");window.WVFC_ALL_CLASSES=data||[];
+    for(const c of data||[])if(!schools.some(s=>s.id===c.id)){schools.push({id:c.id,name:c.name});window.WVFC_CLASSES.push(c);}}catch(e){}
   if(!schools.length)return own;
   let pick=own;try{const v=localStorage.getItem("wvfc.viewSchool");if(schools.some(s=>s.id===v))pick=v;}catch(e){}
   const sel=$("#school-pick");
   sel.replaceChildren(...schools.map(s=>{const o=document.createElement("option");o.value=s.id;o.textContent=s.name;o.selected=s.id===pick;return o;}));
+  window.WVFC_CLASS=(window.WVFC_ALL_CLASSES||[]).find(c=>c.id===pick)||null;
   sel.addEventListener("change",()=>{try{localStorage.setItem("wvfc.viewSchool",sel.value);}catch(e){}location.reload();});
   $("#school-pick-wrap").hidden=false;
   return pick;

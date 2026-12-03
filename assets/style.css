@@ -25,14 +25,14 @@ html[data-school="mvhs"]{
 }
 html[data-school="mvhs"] .mast{--band-ink:#111111; --band-ink-2:#555551}
 /* Simple Street "Just me" accounts: Midnight Blue (navy with a bright blue accent). */
-html[data-school="me"]{
+html[data-school="me"],html[data-school="class"]{
   --bg:#070d1f; --surface:#0e1830; --surface-2:#15223f; --ink-2:#b4bdd3; --muted:#8792ad; --line:#22305a;
   --brand-2:#7fb0ff; --green:#2f7bff; --on-green:#ffffff;
   --mast:#0b1530; --band:#070d1f; --band-ink-2:#a9b4cc;
   --gold:#7fb0ff; --gold-soft:#16264a; --on-gold:#07122b;
 }
-html[data-school="me"] .mast{border-bottom:1px solid #1c2a52}
-html[data-school="me"] .bmotto{color:#7fb0ff}
+html[data-school="me"] .mast,html[data-school="class"] .mast{border-bottom:1px solid #1c2a52}
+html[data-school="me"] .bmotto,html[data-school="class"] .bmotto{color:#7fb0ff}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
@@ -348,6 +348,18 @@ html.guest .guestbar{display:flex;align-items:center;justify-content:space-betwe
 .gchoice .gd{color:#a6b1cc;font-size:14px;line-height:1.45}
 .gchoice ul{margin:2px 0 0;padding:0;list-style:none;font-size:13px;color:#cfd7ea;display:grid;gap:4px}
 .gchoice li::before{content:"✓ ";color:#7fb0ff;font-weight:700}
+.gchoice.gteach{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px;padding:14px 18px}
+.gchoice.gteach .gic{flex:none}
+.gchoice.gteach b{display:block;margin:0;font-size:17px}
+/* Class code box: the teacher's code to give students (Class Portfolio and Class Trading). */
+.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin:0 0 18px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.codebox.fresh{border-color:var(--brand-2);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand-2) 25%,transparent)}
+.codebox .cbhi{display:block;font-family:var(--f-display);font-size:18px;margin-bottom:2px}
+.codebox .cblabel{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.codebox .cbrow{display:flex;align-items:center;gap:12px}
+.codebox .cbcode{font-family:var(--f-mono);font-size:26px;font-weight:600;letter-spacing:.06em;color:var(--brand-2)}
+.codebox .cbhow{margin:0;flex:1 1 260px;color:var(--ink-2);font-size:14px}
+#trade>.codebox{margin-top:4px}
 .gic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#16264a}.gic.gold{background:#3a3112}
 .gback{appearance:none;border:0;background:none;color:#9aa6c2;font:inherit;font-size:14px;padding:0;cursor:pointer;justify-self:start}
 .gback:hover{color:#fff}
