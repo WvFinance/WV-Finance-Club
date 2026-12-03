@@ -416,7 +416,8 @@ document.addEventListener("wvfc:dweek",()=>{renderChallenge();loadChallenge();})
 
 /* ---------- Order form ---------- */
 const symIn=$("#pt-sym"),qtyIn=$("#pt-qty"),kindIn=$("#pt-kind"),msg=$("#pt-msg");
-const cleanSym=()=>symIn.value.trim().toUpperCase();
+// A typed name like "nike" becomes its ticker (NKE) using the search list (app.js).
+const cleanSym=()=>window.WVFC_APP&&window.WVFC_APP.ticker?window.WVFC_APP.ticker(symIn.value):symIn.value.trim().toUpperCase();
 const side=()=>(document.querySelector('input[name="pt-side"]:checked')||{}).value||"buy";
 const buying=()=>side()==="buy"||side()==="cover";
 let shown=null;
@@ -424,7 +425,7 @@ function fill(sym,qty,sd){symIn.value=sym;qtyIn.value=qty||"";
   const r=document.querySelector(`input[name="pt-side"][value="${sd||"buy"}"]`);if(r)r.checked=true;
   formChanged();checkPrice();$("#pt-form").scrollIntoView({behavior:"smooth",block:"start"});}
 async function checkPrice(){
-  const s=cleanSym();msg.textContent="";if(!s){$("#pt-price").textContent="";shown=null;renderEst();return;}
+  const s=cleanSym();if(s&&symIn.value.trim().toUpperCase()!==s)symIn.value=s;msg.textContent="";if(!s){$("#pt-price").textContent="";shown=null;renderEst();return;}
   $("#pt-price").textContent="Checking…";
   try{const q=await quote(s);shown=q;const own=G.pos.find(p=>p.symbol===q.symbol);
     const day=q.prev_close?q.price/q.prev_close-1:null;
