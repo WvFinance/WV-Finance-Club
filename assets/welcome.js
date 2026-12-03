@@ -39,3 +39,46 @@ function show(id){
 if(window.WVFC_SESSION)start(window.WVFC_SESSION);
 document.addEventListener("wvfc:login",e=>start(e.detail));
 })();
+// Teacher Guide pop-up: once per teacher account, the first time they sign in after starting a class.
+// Shows their class code and the few things a teacher needs. Closing it starts the teacher tour (tour.js waits for .welc).
+(function(){
+"use strict";
+const key=id=>"ss.tguide.done."+id;
+function get(k){try{return localStorage.getItem(k);}catch(e){return "1";}}
+function set(k){try{localStorage.setItem(k,"1");}catch(e){}}
+function show(id,code){
+  const wrap=document.createElement("div");wrap.className="welc";
+  wrap.innerHTML='<div class="welc-box tguide" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="tg-h">'+
+    '<h2 id="tg-h">Welcome!</h2>'+
+    '<div class="tgcode"><span class="cblabel">Class code</span><span class="cbcode"></span><button type="button" class="btn small tgcopy">Copy</button></div>'+
+    '<ol class="tgsteps">'+
+    '<li><b>Give students the code.</b> They tap Sign in, then Create an account, then Join a class, and type it.</li>'+
+    '<li><b>Class Trading:</b> buy and sell stocks for your Class Portfolio.</li>'+
+    '<li><b>Students:</b> see every student and every trade they make.</li>'+
+    '<li><b>Leaderboard:</b> your class ranked by how much their $50,000 has grown.</li></ol>'+
+    '<p class="tgnote">Everything is pretend money. Students can\'t lose real money.</p>'+
+    '<button class="btn primary tggo" type="button">Got it, show me around</button>'+
+    '<a class="tgmore" href="schools/#guide" target="_blank" rel="noopener">Read the full Teacher Guide</a></div>';
+  wrap.querySelector(".cbcode").textContent=code||"";
+  if(!code)wrap.querySelector(".tgcode").hidden=true;
+  const copy=wrap.querySelector(".tgcopy");
+  copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(code);copy.textContent="Copied!";}catch(e){copy.textContent=code;}setTimeout(()=>{copy.textContent="Copy";},1800);});
+  const close=()=>{if(id)set(key(id));wrap.remove();removeEventListener("keydown",esc);};
+  const esc=e=>{if(e.key==="Escape")close();};
+  wrap.querySelector(".tggo").addEventListener("click",close);
+  addEventListener("keydown",esc);
+  document.body.appendChild(wrap);wrap.firstChild.focus();
+}
+window.SS_TEACHER_GUIDE={show};
+let started=false;
+async function start(detail){
+  if(started)return;started=true;
+  const user=detail&&detail.user;if(!user||get(key(user.id)))return;
+  const role=await (window.WVFC_ROLE_READY||Promise.resolve("student"));
+  if(role!=="teacher")return;
+  await new Promise(r=>{const t=setInterval(()=>{if(!document.getElementById("intro")){clearInterval(t);r();}},200);});
+  const c=window.WVFC_CLASS;show(user.id,c&&c.code);
+}
+if(window.WVFC_SESSION)start(window.WVFC_SESSION);
+document.addEventListener("wvfc:login",e=>start(e.detail));
+})();
