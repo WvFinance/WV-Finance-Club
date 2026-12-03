@@ -84,6 +84,23 @@ function place(){if(!ui)return;const s=steps[i],t=ui.tip,h=ui.hole,a=t.querySele
   t.style.left=left+"px";t.style.top=top+"px";
   a.style.left=Math.max(14,Math.min(tw-30,cx-left-8))+"px";a.style.top=below?"-7px":"";a.style.bottom=below?"":"-7px";}
 function start(){steps=(teacher()?TEACHER:STUDENT).filter(shown);if(!ui)build();ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
-function stop(){if(!ui)return;ui.tip.hidden=true;ui.hole.hidden=true;ui.shade.hidden=true;try{localStorage.setItem("ss.tour.done","1");}catch(e){}}
+function stop(){if(!ui)return;ui.tip.hidden=true;ui.hole.hidden=true;ui.shade.hidden=true;if(uid)try{localStorage.setItem(doneKey(uid),"1");}catch(e){}}
 window.SS_TOUR={start,stop,go:n=>go(n)};
+
+// Runs by itself once per account, the first time someone signs in (after the opening animation
+// and, for students, after the welcome box is closed). The "Take the tour" link at the bottom runs it again.
+const doneKey=id=>"ss.tour.done."+id;
+const getLS=k=>{try{return localStorage.getItem(k);}catch(e){return "1";}};
+let uid=null;
+async function auto(detail){
+  const user=detail&&detail.user;if(!user||uid)return;uid=user.id;
+  const link=$("#tour-link");if(link)link.hidden=false;
+  if(getLS(doneKey(uid)))return;
+  const r=await (window.WVFC_ROLE_READY||Promise.resolve("student"));
+  if(r!=="student"&&r!=="teacher")return;
+  await new Promise(ok=>{const t=setInterval(()=>{if(!$("#intro")&&!$(".welc")){clearInterval(t);ok();}},300);});
+  setTimeout(start,600);}
+const lk=$("#tour-link a");if(lk)lk.addEventListener("click",e=>{e.preventDefault();start();});
+if(window.WVFC_SESSION)auto(window.WVFC_SESSION);
+document.addEventListener("wvfc:login",e=>auto(e.detail));
 })();

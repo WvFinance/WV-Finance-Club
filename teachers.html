@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Teacher Guide · Simple Street</title>
+<meta name="description" content="How to use Simple Street with your class: setting up, every page explained, and what the money words mean.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/app/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/app/favicon-96.png?v=2">
+<link rel="shortcut icon" href="favicon.ico?v=2">
+<link rel="stylesheet" href="assets/fonts.css?v=2026111201">
+<style>
+:root{--bg:#0b1530;--card:#111d3d;--card2:#0e1938;--line:#22305a;--ink:#e8edf8;--soft:#a9b4cf;--blue:#2f7bff;--sky:#7fb0ff;--up:#3ccf8e;--down:#ff6b6b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--sky)}
+.wrap{max-width:780px;margin:0 auto;padding:24px 16px 56px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font:900 22px/1.05 "Inter Tight",sans-serif}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;border:0;border-radius:10px;padding:9px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+h1{font:800 32px/1.15 "Inter Tight",sans-serif;margin:0 0 6px}
+.lead{color:var(--soft);margin:0 0 20px;font-size:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 20px}
+.card.key{border-color:var(--blue)}
+h2{font:700 22px/1.25 "Inter Tight",sans-serif;margin:0 0 12px}
+h3{font-size:17px;margin:18px 0 6px}
+h3:first-of-type{margin-top:4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 6px}
+p:last-child,ul:last-child,ol:last-child{margin-bottom:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.toc li{margin:0}
+.toc a{display:block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px;color:var(--ink);background:var(--card2)}
+.toc a:hover{border-color:var(--sky)}
+.steps{list-style:none;padding:0;counter-reset:s;margin:0}
+.steps>li{counter-increment:s;position:relative;padding:0 0 16px 46px;margin:0}
+.steps>li:last-child{padding-bottom:0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:grid;place-items:center}
+.steps b{display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.tabs span{font-size:13px;font-weight:600;padding:5px 10px;border-radius:8px;background:var(--card2);border:1px solid var(--line);color:var(--soft)}
+.tabs span.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.k{font-weight:600;background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px;white-space:nowrap}
+.tip{background:rgba(47,123,255,.12);border-left:3px solid var(--blue);border-radius:8px;padding:10px 14px;margin:12px 0 0}
+.page{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.page:first-of-type{border-top:0;padding-top:0;margin-top:0}
+.page h3{margin-top:0}
+dl{margin:0}
+.terms{display:grid;grid-template-columns:minmax(130px,190px) 1fr;gap:0}
+.terms dt,.terms dd{margin:0;padding:9px 10px;border-top:1px solid var(--line)}
+.terms dt{font-weight:600}
+.terms dt:first-child,.terms dt:first-child+dd{border-top:0}
+.terms dd{color:var(--ink)}
+.terms dd em{color:var(--soft);font-style:normal}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:first-of-type{border-top:0;padding-top:0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}
+.foot{color:var(--soft);font-size:14px;text-align:center;margin-top:28px}
+@media (max-width:560px){h1{font-size:27px}.card{padding:16px}.terms{grid-template-columns:1fr}.terms dd{border-top:0;padding-top:0}.top .btn.ghost{display:none}}
+@media print{
+  :root{--bg:#fff;--card:#fff;--card2:#f3f5fa;--line:#cfd6e6;--ink:#111;--soft:#444;--sky:#1a56c8}
+  .top .btn,.toc{display:none}
+  .card{break-inside:avoid-page}
+  .tabs span.on{color:#fff}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <a class="brand" href="./" aria-label="Simple Street home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2f7bff"/><g transform="translate(4 7) scale(.9)"><path d="M27 74 C36 82 66 82 66 66 C66 51 34 55 34 39 C34 28 44 25 52 25 C60 25 65 22 70.5 16.5" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path d="M84 3 L81.5 29 L58 5.5 Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></g></svg><b>Simple<br>Street</b></a>
+    <span><button class="btn ghost" type="button" onclick="window.print()">Print</button> <a class="btn" href="./">Open the site</a></span>
+  </div>
+
+  <h1>Teacher Guide</h1>
+  <p class="lead">How to use Simple Street with your class, what every page shows, and what the money words mean. It takes about 10 minutes to read.</p>
+
+  <ul class="toc" aria-label="On this page">
+    <li><a href="#start">Get started</a></li>
+    <li><a href="#accounts">Class vs Personal</a></li>
+    <li><a href="#pages">Every page</a></li>
+    <li><a href="#stock">A stock's page</a></li>
+    <li><a href="#trading">Buying and selling</a></li>
+    <li><a href="#teacher">Your teacher tools</a></li>
+    <li><a href="#words">Word list</a></li>
+    <li><a href="#ideas">Class ideas</a></li>
+    <li><a href="#faq">Questions</a></li>
+  </ul>
+
+  <section class="card key">
+    <h2>The short version</h2>
+    <ul>
+      <li>Simple Street is a free website where students practice investing with <b>$50,000 of pretend money</b>.</li>
+      <li>They buy and sell real stocks at real prices, but no real money is ever used. Nobody can win or lose real money.</li>
+      <li>Every stock has a short news brief in plain English that explains what the company does and why its price moved.</li>
+      <li>Your class gets its own leaderboard, so students can see who has grown their money the most.</li>
+      <li>There are no ads, and nothing on the site is financial advice.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="start">
+    <h2>Get started in 5 steps</h2>
+    <ol class="steps">
+      <li id="create-class"><b>Create your class</b>
+        Go to <a href="./">simplestreet.com.co</a>, tap <span class="k">Sign in</span>, then <span class="k">Create an account</span>, and pick <span class="k">I'm a teacher</span>. Type your class name, school, name, email and a password, then tap <span class="k">Create account</span>. Your class is ready right away.</li>
+      <li><b>Give your students the class code</b>
+        A box at the top of Class Portfolio says <b>Your class is ready!</b> and shows your class code, like <span class="k">lee4821</span>, with a <span class="k">Copy</span> button. It's also at the top of your Class Trading tab. Write it on the board or post it in your class page.</li>
+      <li><b>Students make their accounts</b>
+        Each student opens the site, taps <span class="k">Create account</span>, picks <span class="k">Join a class</span>, and types the class code, their name, their school email and a password. A check mark with your class name shows when the code is right.</li>
+      <li><b>Students start trading</b>
+        They open <span class="k">Paper Trading</span>, and their $50,000 is ready. They search for a stock, read about it, and buy their first shares.</li>
+      <li><b>Watch how they do</b>
+        Open <span class="k">Leaderboard</span> to see the class ranked, and <span class="k">Class Trading</span> to see what each student owns and why they bought it.</li>
+    </ol>
+    <p class="tip">The site works on school Chromebooks, phones and laptops. Students can add it to their phone's home screen like an app.</p>
+  </section>
+
+  <section class="card" id="accounts">
+    <h2>Class account vs Personal account</h2>
+    <p>Each email can have two separate accounts. Each one has its own $50,000.</p>
+    <ul>
+      <li><b>Class account:</b> made with a class code. It shows your school's colors, your Class Portfolio and your class leaderboard. This is the one for school.</li>
+      <li><b>Personal account:</b> made with <span class="k">Just me</span>. It's for practicing on their own, outside of class. Personal accounts never show up on your class leaderboard.</li>
+    </ul>
+    <p>If a student has both, a <span class="k">Class</span> / <span class="k">Personal</span> switch shows at the top of the page.</p>
+  </section>
+
+  <section class="card" id="pages">
+    <h2>Every page, explained</h2>
+    <p>These are the tabs across the top of the site. A tab with a small arrow opens a menu with more pages.</p>
+    <div class="tabs" aria-hidden="true"><span class="on">Class Portfolio ▾</span><span>Paper Trading</span><span>News</span><span>Feed</span><span>Discover ▾</span><span>Leaderboard ▾</span></div>
+    <p>The search bar at the very top works on every page. Type a company name or its ticker, like <span class="k">Nike</span> or <span class="k">NKE</span>.</p>
+
+    <div class="page">
+      <h3>Class Portfolio</h3>
+      <p>The stocks your whole class owns together. Only teachers can buy and sell here, so the class can vote on picks and you make the trades.</p>
+      <ul>
+        <li><b>Overview:</b> what the class's money is worth now and how much it changed today. It also shows how the market did today and why, plus upcoming dates for your stocks, like when a company reports its results.</li>
+        <li><b>All positions:</b> each stock the class owns, how many dollars are in it, and how much it's up or down.</li>
+        <li><b>What we own by sector:</b> a circle chart showing how the money is split across kinds of businesses, like tech, banks or energy.</li>
+        <li><b>Club vs S&amp;P 500:</b> did your class beat the market? It compares your class's money to putting the same money in the S&amp;P 500.</li>
+        <li><b>News:</b> news briefs for only the stocks your class owns.</li>
+        <li><b>Submit Suggestion:</b> students suggest stocks to buy or topics for class. Votes are private.</li>
+      </ul>
+    </div>
+
+    <div class="page">
+      <h3>Paper Trading <span style="color:var(--soft);font-weight:400">(students)</span></h3>
+      <p>Each student's own trading game with $50,000 of pretend money. They place orders, see what they own, and see their trades. Prices are real, and trades only go through when the real market is open (weekdays 8:30am to 3pm Central time). Orders placed at night wait and go through when the market opens.</p>
+      <p>For your account, this tab is called <span class="k">Class Trading</span>. See <a href="#teacher">Your teacher tools</a>.</p>
+    </div>
+
+    <div class="page">
+      <h3>News</h3>
+      <p>Plain-English briefs on the market and on popular stocks. Pick one from the list on the left.</p>
+      <ul>
+        <li><b>The market:</b> briefs for the S&amp;P 500, Nasdaq, Dow, Russell 2000, Bitcoin and Ethereum. A recap of why the market moved is written every weekday evening.</li>
+        <li><b>How the news feels:</b> a colored bar showing how much of today's news is good, bad or in between.</li>
+        <li><b>Upcoming:</b> dates coming up, like when companies report results.</li>
+        <li><b>Live headlines:</b> the newest news stories from news sites.</li>
+      </ul>
+    </div>
+
+    <div class="page">
+      <h3>Feed</h3>
+      <p>A stream of trades to learn from. Use the buttons at the top to filter it.</p>
+      <ul>
+        <li><b>Your stocks:</b> trades in the stocks you own or watch.</li>
+        <li><b>Friends:</b> classmates' trades and the reason they wrote for them. It shows how many shares, never dollars. Students can react with 👍 🔥 🤔.</li>
+        <li><b>Congress:</b> stock trades that members of Congress reported, which by law they must share.</li>
+        <li><b>Insiders:</b> trades by people who run a company, like its CEO, in their own company's stock.</li>
+        <li><b>Big investors:</b> what large investing firms bought and sold.</li>
+        <li><b>Following:</b> only the people and stocks you chose to follow.</li>
+      </ul>
+    </div>
+
+    <div class="page">
+      <h3>Discover</h3>
+      <p>Ways to find new stocks to research. Everything here is an idea to look into, not advice to buy.</p>
+      <ul>
+        <li><b>Industries:</b> stocks grouped by kind of business, like tech, banks or cars.</li>
+        <li><b>Movers today:</b> the stocks that went up or down the most today.</li>
+        <li><b>Top 3 Today:</b> three stocks in the news worth reading about today, with the reason why.</li>
+        <li><b>New on the market:</b> companies that just started selling stock to the public (an IPO).</li>
+        <li><b>Most searched:</b> what people on Simple Street are looking up the most.</li>
+        <li><b>Find stocks with filters:</b> narrow the list by price, industry, dividends, or how a stock has done this year.</li>
+        <li><b>Surprise me:</b> opens a random stock.</li>
+      </ul>
+    </div>
+
+    <div class="page">
+      <h3>Leaderboard</h3>
+      <p>Your class ranked by how much each student's $50,000 has grown, as a percent. Only names show, never emails. A student who has made $1,000 is up 2%.</p>
+    </div>
+
+    <div class="page">
+      <h3>My Portfolio <span style="color:var(--soft);font-weight:400">(students)</span></h3>
+      <p>A student's own home page: what their account is worth, a chart against the S&amp;P 500, the stocks they own, their stocks by sector, and all their past trades. Teacher accounts don't have this tab.</p>
+    </div>
+  </section>
+
+  <section class="card" id="stock">
+    <h2>A stock's page</h2>
+    <p>Search for any stock to open its page. From top to bottom:</p>
+    <ul>
+      <li><b>Chart:</b> the price over time. Each bar is one day. <span class="up">Green</span> means it closed higher than it opened, <span class="down">red</span> means lower.</li>
+      <li><b>Buy / Sell:</b> jumps to Paper Trading with this stock filled in.</li>
+      <li><b>What Wall Street experts say:</b> how many professional analysts say buy, hold or sell.</li>
+      <li><b>Stocks like this:</b> similar companies to compare.</li>
+      <li><b>The brief:</b> what the company does, a row of key numbers, why the price moved and what that means for the money, what the bulls say (reasons it could go up), what the bears say (reasons it could go down), and what to watch next.</li>
+      <li><b>The numbers:</b> P/E, dividend, company size and more, each with a one-line meaning. You can compare it with a second stock. See the <a href="#words">Word list</a>.</li>
+      <li><b>My watchlist:</b> stocks a student wants to keep an eye on without buying.</li>
+      <li><b>Latest headlines:</b> the newest news about this stock.</li>
+    </ul>
+    <p class="tip">Briefs are written fresh every weekday morning when there's new news, and every stock gets a full rewrite on Friday night. The brief shows the date it was last checked.</p>
+  </section>
+
+  <section class="card" id="trading">
+    <h2>Buying and selling</h2>
+    <p>In Paper Trading, students type a ticker, tap <span class="k">Check price</span>, and pick what to do.</p>
+    <h3>What to do</h3>
+    <dl class="terms">
+      <dt>Buy</dt><dd>Buy shares. You make money if the price goes up.</dd>
+      <dt>Sell</dt><dd>Sell shares you own.</dd>
+      <dt>Short</dt><dd>A bet that the price will go down. You make money if it falls and lose money if it rises.</dd>
+      <dt>Buy to cover</dt><dd>Ends a short bet.</dd>
+    </dl>
+    <h3>Order type</h3>
+    <dl class="terms">
+      <dt>Market</dt><dd>Trade right now at today's price. <em>The easiest one. Start here.</em></dd>
+      <dt>Limit</dt><dd>Only trade at your price or better. <em>Example: "Buy Nike only if it drops to $70."</em></dd>
+      <dt>Stop</dt><dd>Trade once the price crosses a line you set. Often used to sell before a loss gets bigger. <em>Example: "Sell if it falls to $60."</em></dd>
+      <dt>Stop-limit</dt><dd>A stop order that also has a lowest (or highest) price you'll accept.</dd>
+      <dt>Trailing stop</dt><dd>A stop line that moves up as the price goes up. <em>Example: "Sell if it drops 10% from its highest point."</em></dd>
+    </dl>
+    <p class="tip">Students can add a short <b>Why?</b> to a market order, like "their new phone is selling well." Classmates see it on the Feed. It's a great habit: every trade needs a reason.</p>
+  </section>
+
+  <section class="card" id="teacher">
+    <h2>Your teacher tools</h2>
+    <p>Teacher accounts have a <span class="k">Class Trading</span> tab instead of Paper Trading. It has two parts.</p>
+    <h3>Buy and sell for the Class Portfolio</h3>
+    <ol>
+      <li>Type the ticker, like <span class="k">COST</span>, and how many dollars to spend.</li>
+      <li>Pick its sector, and if you like, the student who pitched it and why the class bought it.</li>
+      <li>Tap <span class="k">Buy for the Class Portfolio</span>. It uses the real price right now.</li>
+    </ol>
+    <p>Below that is <b>What the class owns</b>, with a <span class="k">Sell</span> button next to each stock.</p>
+    <h3>See your students</h3>
+    <p>A list of every student in your class. Tap a name to see the stocks they own, their open orders and their recent trades. This is view only: nobody can trade for a student. You only see students in your own class.</p>
+    <p class="tip">The Buy and Sell buttons on any stock's page bring you straight to Class Trading with that stock filled in.</p>
+  </section>
+
+  <section class="card" id="words">
+    <h2>Word list</h2>
+    <dl class="terms">
+      <dt>Stock / share</dt><dd>A tiny piece of a company. Own a share of Apple and you own a small part of Apple.</dd>
+      <dt>Ticker</dt><dd>A stock's short code. Apple is AAPL, Nike is NKE.</dd>
+      <dt>Portfolio</dt><dd>All the stocks someone owns, together.</dd>
+      <dt>S&amp;P 500</dt><dd>500 of the biggest US companies, tracked as one number. It's the usual way to tell how "the market" did.</dd>
+      <dt>Nasdaq</dt><dd>A group of stocks heavy in tech companies.</dd>
+      <dt>Dow</dt><dd>30 large, well-known US companies, tracked as one number.</dd>
+      <dt>Russell 2000</dt><dd>2,000 smaller US companies, tracked as one number.</dd>
+      <dt>Sector</dt><dd>The kind of business a company is in, like tech, health care or energy.</dd>
+      <dt>Company size</dt><dd>What the whole company is worth: the share price times all its shares. Also called market cap.</dd>
+      <dt>P/E</dt><dd>Price compared to profit. How many dollars you pay for each $1 the company earns in a year. Higher usually means people expect more growth. "No profit yet" means the company is losing money.</dd>
+      <dt>EPS</dt><dd>Profit per share: the year's profit split across every share.</dd>
+      <dt>Dividend</dt><dd>Cash some companies pay owners each year just for holding the stock.</dd>
+      <dt>Profit margin</dt><dd>Out of every $1 of sales, how much is left as profit.</dd>
+      <dt>Sales growth</dt><dd>How much more the company sold than a year ago.</dd>
+      <dt>52-week range</dt><dd>The lowest and highest price in the past year.</dd>
+      <dt>Beta</dt><dd>How jumpy a stock is. Above 1 moves more than the market, below 1 moves less.</dd>
+      <dt>Earnings</dt><dd>The day a company reports how much it sold and earned. Prices often jump that day.</dd>
+      <dt>Bulls / Bears</dt><dd>Bulls think a price will go up. Bears think it will go down.</dd>
+      <dt>Analyst</dt><dd>A person paid to study companies and say buy, hold or sell.</dd>
+      <dt>IPO</dt><dd>The first time a company sells its stock to the public.</dd>
+      <dt>Fund / ETF</dt><dd>One stock that holds many stocks inside it, like a basket.</dd>
+      <dt>Insider</dt><dd>Someone who runs a company, like its CEO. They must report when they trade their own company's stock.</dd>
+      <dt>Paper trading</dt><dd>Practice trading with pretend money.</dd>
+      <dt>Up / down %</dt><dd>How much something grew or shrank. $50,000 that grows to $55,000 is up 10%.</dd>
+    </dl>
+  </section>
+
+  <section class="card" id="ideas">
+    <h2>Ideas for class</h2>
+    <ul>
+      <li><b>Stock pitch Friday:</b> a student reads a brief, pitches the stock in one minute, the class votes in Submit Suggestion, and you buy the winner for the Class Portfolio.</li>
+      <li><b>Beat the market:</b> check Club vs S&amp;P 500 each week. Are we ahead? Why or why not?</li>
+      <li><b>Bulls vs bears:</b> split the class on one stock. Each side argues using the brief.</li>
+      <li><b>Every trade needs a why:</b> ask students to fill in the Why box on each trade, and talk about the best ones from the Feed.</li>
+      <li><b>Word of the week:</b> pick one term from the Word list and find it on a real stock's page.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="faq">
+    <h2>Questions</h2>
+    <details><summary>Is any real money used?</summary><p>No. All money is pretend. Students can't buy real stocks, connect a bank, or lose real money.</p></details>
+    <details><summary>Does it cost anything?</summary><p>No. Simple Street is free for students and teachers, with no ads.</p></details>
+    <details><summary>What do you save about students?</summary><p>Only what the site needs: email, name, class, and what they do in the trading game. We never sell it or share it with advertisers. Read the full <a href="privacy.html">Privacy and Terms</a>.</p></details>
+    <details><summary>Can students see each other's money?</summary><p>They see the class leaderboard (names and percent up or down) and friends' trades on the Feed (shares, never dollars). Emails are never shown.</p></details>
+    <details><summary>Why didn't a student's order go through?</summary><p>The market is closed at night, on weekends and on holidays. Orders placed then wait and go through when the market opens. Limit and stop orders wait until the price reaches the student's number.</p></details>
+    <details><summary>A student typed the wrong class code. What now?</summary><p>They can add a class later from their home page with <span class="k">Join a class</span>, or from the Class / Personal switch at the top.</p></details>
+    <details><summary>Is this financial advice?</summary><p>No. Briefs, Top 3 and Movers are ideas to research and learn from, not tips to buy.</p></details>
+  </section>
+
+  <p class="foot">Pretend money only. Not financial advice. · <a href="privacy.html">Privacy and Terms</a> · <a href="./">Back to Simple Street</a></p>
+</main>
+</body>
+</html>
