@@ -68,18 +68,19 @@ function build(){
 .tr-skip{position:absolute;top:4px;right:4px;border:0;background:none;color:#5a6688;font-size:24px;cursor:pointer;line-height:1;width:40px;height:40px;border-radius:10px}
 .tr-btn,.tr-skip{min-height:40px}.tr-btn:focus-visible,.tr-skip:focus-visible{outline:3px solid #2f7bff;outline-offset:2px}
 .tr-tip h4{padding-right:30px}
+.tr-dsa{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-size:14px;color:#5a6688;cursor:pointer}.tr-dsa input{width:18px;height:18px;margin:0;accent-color:#2f7bff}
 .tr-dots{display:flex;gap:5px;margin:0 0 12px}.tr-dots i{width:7px;height:7px;border-radius:50%;background:#d5dbea}.tr-dots i.on{background:#2f7bff}`;
   document.head.append(css);
   const shade=document.createElement("div");shade.className="tr-shade";
   const hole=document.createElement("div");hole.className="tr-hole";
   const tip=document.createElement("div");tip.className="tr-tip";tip.setAttribute("role","dialog");tip.setAttribute("aria-modal","true");tip.setAttribute("aria-labelledby","tr-h");tip.setAttribute("aria-describedby","tr-p");
-  tip.innerHTML=`<button class="tr-skip" type="button" aria-label="Close the tour">×</button><span class="tr-arrow" aria-hidden="true"></span><h4 id="tr-h"></h4><p id="tr-p"></p><div class="tr-dots" aria-hidden="true"></div><div class="tr-row"><span class="tr-n"></span><button class="tr-btn" type="button" data-a="back">Back</button><button class="tr-btn go" type="button" data-a="next">Next</button></div>`;
+  tip.innerHTML=`<button class="tr-skip" type="button" aria-label="Close the tour">×</button><span class="tr-arrow" aria-hidden="true"></span><h4 id="tr-h"></h4><p id="tr-p"></p><div class="tr-dots" aria-hidden="true"></div><div class="tr-row"><span class="tr-n"></span><button class="tr-btn" type="button" data-a="back">Back</button><button class="tr-btn go" type="button" data-a="next">Next</button></div><label class="tr-dsa"><input type="checkbox"> Don't show this again</label>`;
   tip.querySelector(".tr-skip").onclick=stop;
   tip.querySelector('[data-a="back"]').onclick=()=>go(i-1);
   tip.querySelector('[data-a="next"]').onclick=()=>i>=steps.length-1?stop():go(i+1);
   document.body.append(shade,hole,tip);ui={shade,hole,tip};
   addEventListener("resize",place);addEventListener("scroll",()=>{if(ui&&!ui.tip.hidden)place();},{passive:true});addEventListener("keydown",e=>{if(!ui||ui.tip.hidden)return;if(e.key==="Escape"){e.stopImmediatePropagation();stop();return;}
-    if(e.key==="Tab"){const f=[...ui.tip.querySelectorAll("button")].filter(b=>!b.hidden);const k=f.indexOf(document.activeElement);e.preventDefault();f[(k+(e.shiftKey?-1:1)+f.length)%f.length].focus();return;}
+    if(e.key==="Tab"){const f=[...ui.tip.querySelectorAll("button,input")].filter(b=>!b.hidden);const k=f.indexOf(document.activeElement);e.preventDefault();f[(k+(e.shiftKey?-1:1)+f.length)%f.length].focus();return;}
     if(/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||""))return;if(e.key==="ArrowRight")ui.tip.querySelector('[data-a="next"]').click();if(e.key==="ArrowLeft"&&i>0)go(i-1);});
 }
 let ticket=0;
@@ -106,20 +107,26 @@ function place(){if(!ui)return;const s=steps[i],t=ui.tip,h=ui.hole,a=t.querySele
   a.style.left=Math.max(14,Math.min(tw-30,cx-left-8))+"px";a.style.top=below?"-7px":"";a.style.bottom=below?"":"-7px";}
 const isGuest=()=>document.documentElement.classList.contains("guest")&&!window.WVFC_SESSION;
 let back=null;
-function start(){steps=(isGuest()?GUEST:teacher()?TEACHER:STUDENT).filter(shown);if(!ui)build();back=document.activeElement;ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
+function start(){steps=(isGuest()?GUEST:teacher()?TEACHER:STUDENT).filter(shown);if(!ui)build();ui.tip.querySelector(".tr-dsa input").checked=off;back=document.activeElement;ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
 function stop(){if(!ui||ui.tip.hidden)return;ticket++;ui.tip.hidden=true;ui.hole.hidden=true;ui.shade.hidden=true;
   try{localStorage.setItem(doneKey(uid||"guest"),"1");}catch(e){}
+  // "Don't show this again": also saved in the account, so it stays off on every computer and Chromebook.
+  if(ui.tip.querySelector(".tr-dsa input").checked&&uid&&!off){off=true;const s=window.WVFC_SESSION;
+    if(s&&s.db&&s.user&&s.user.id===uid)s.db.auth.updateUser({data:{tour_off:true}}).catch(()=>{});}
   if(back&&back.focus&&document.contains(back))back.focus({preventScroll:true});}
 window.SS_TOUR={start,stop,go:n=>go(n)};
 
-// Runs by itself once per account, the first time someone signs in (after the opening animation
-// and, for students, after the welcome box is closed). The "Take the tour" link at the bottom runs it again.
+// Runs by itself once per account in each browser, the first time someone signs in (after the opening
+// animation and, for students, after the welcome box is closed). Ticking "Don't show this again" turns it off
+// in the account itself (user_metadata.tour_off), so a new computer won't show it either.
+// The "Take the tour" link at the bottom always runs it again.
 const doneKey=id=>"ss.tour.done."+id;
 const getLS=k=>{try{return localStorage.getItem(k);}catch(e){return "1";}};
-let uid=null;
+let uid=null,off=false;
 async function auto(detail){
   const user=detail&&detail.user;if(!user||uid)return;uid=user.id;
-  if(getLS(doneKey(uid)))return;
+  off=!!(user.user_metadata&&user.user_metadata.tour_off);
+  if(off||getLS(doneKey(uid)))return;
   const r=await (window.WVFC_ROLE_READY||Promise.resolve("student"));
   if(r!=="student"&&r!=="teacher")return;
   await new Promise(ok=>{const t=setInterval(()=>{if(!$("#intro")&&!$(".welc")){clearInterval(t);ok();}},300);});
