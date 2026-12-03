@@ -49,7 +49,7 @@ function set(k){try{localStorage.setItem(k,"1");}catch(e){}}
 function show(id,code){
   const wrap=document.createElement("div");wrap.className="welc";
   wrap.innerHTML='<div class="welc-box tguide" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="tg-h">'+
-    '<h2 id="tg-h">Welcome, teacher!</h2>'+
+    '<h2 id="tg-h">Welcome!</h2>'+
     '<div class="tgcode"><span class="cblabel">Class code</span><span class="cbcode"></span><button type="button" class="btn small tgcopy">Copy</button></div>'+
     '<ol class="tgsteps">'+
     '<li><b>Give students the code.</b> They tap Sign in, then Create an account, then Join a class, and type it.</li>'+
