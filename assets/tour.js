@@ -45,7 +45,7 @@ const GUEST=[
   {el:"#s-brief .about",alt:"#s-brief",open:openApple,t:"2. Learn how it makes money",b:"Every company gets a short brief in plain English. \"What they do\" explains how it makes money. Below it: why the price moved and reasons it could go up or down."},
   {el:"#s-trade",open:openApple,t:"3. Practice with paper money",b:"Think it's a good buy? Tap Buy to practice with pretend money. Prices are real, the money isn't."},
   {el:"#tab-trade",t:"4. Paper Trading",b:"Your trading game lives here. Make a free account and you start with $50,000 in pretend money."},
-  {el:"#forschools-link",t:"Teachers: start here",b:"For Schools shows how to start a class, get a class code, and a ready-to-use lesson."},
+  {el:"#forschools-link",t:"Teachers: start here",b:"Tap Class to see how to start a class, get a class code, and a ready-to-use lesson."},
   {t:"You're all set!",b:"Open this tour again anytime with \"Take the tour\" at the bottom of the page."}
 ];
 const val=v=>typeof v==="function"?v():v;
