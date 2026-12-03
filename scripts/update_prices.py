@@ -10,6 +10,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
+from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SCHOOLS = ROOT / "data" / "schools.json"
@@ -32,6 +33,12 @@ def yahoo_closes(ticker, start):
     for ts, c in zip(res.get("timestamp", []), closes):
         if c is not None:
             out[dt.datetime.fromtimestamp(ts, tz).date().isoformat()] = round(c, 4)
+    # GitHub sometimes starts this job hours late, even during the next trading day. Today's bar is then a
+    # price from the middle of the day, not a close, so leave today out until the market has closed
+    # (4:15pm New York time, a little after the 4pm close). The next run fills it in with the real close.
+    ny = dt.datetime.now(ZoneInfo("America/New_York"))
+    if ny.time() < dt.time(16, 15):
+        out.pop(ny.date().isoformat(), None)
     return out
 
 

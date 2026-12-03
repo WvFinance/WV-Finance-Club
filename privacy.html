@@ -59,7 +59,7 @@ th{color:var(--soft);font-weight:600;border-top:0}
       <tbody>
         <tr><td>Email and password</td><td>So you can log in. Your password is scrambled (hashed) by our login service, so nobody, including us, can read it.</td></tr>
         <tr><td>Your name</td><td>Shown on leaderboards and to your teacher. A first name and last initial, like Sam R., is enough.</td></tr>
-        <tr><td>Your school and class code</td><td>Only if you join a class. It puts you on your school's leaderboard and Class Portfolio.</td></tr>
+        <tr><td>Your school and class code</td><td>Only if you join a class. It puts you on your class leaderboard and Class Portfolio.</td></tr>
         <tr><td>Your trading game activity</td><td>Your pretend cash, the stocks you own, your trades and waiting orders, and your account value each day.</td></tr>
         <tr><td>Your watchlist</td><td>The stocks you chose to follow.</td></tr>
         <tr><td>Friends and invite links</td><td>Only if you use them, to show your friends leaderboard and Feed.</td></tr>
@@ -75,7 +75,7 @@ th{color:var(--soft);font-weight:600;border-top:0}
       <li><b>You</b> can see everything in your own account.</li>
       <li><b>Other students and players</b> only see your leaderboard name and your % gain. They can't see what you own or what you traded.</li>
       <li><b>Your friends</b> also see your trades from the last 30 days on the Feed: the stock, buy or sell, and the number of shares, never dollar amounts, plus any reason you add.</li>
-      <li><b>Your teacher</b> can see the trading game accounts of students at their own school, so they can help and grade. Teachers can't see other schools.</li>
+      <li><b>Your teacher</b> can see the trading game accounts of students in their own class, so they can help and grade. Teachers can't see other classes.</li>
       <li><b>Site admins</b> (the students who run Simple Street) can see accounts so they can fix problems and keep the site safe.</li>
     </ul>
     <p>These rules are built into the database, not just the web page, so they can't be skipped by changing the page.</p>
@@ -88,8 +88,8 @@ th{color:var(--soft);font-weight:600;border-top:0}
       <li><b>Supabase</b> stores logins and the trading game.</li>
       <li><b>GitHub Pages</b> hosts the website.</li>
       <li><b>Cloudflare</b> runs our news brief server and the Suggestions box. It counts requests per internet address for one day to stop spam.</li>
-      <li><b>Finnhub</b> and <b>TradingView</b> provide prices, charts and headlines. TradingView's charts load from TradingView's own site.</li>
-      <li><b>Google Gemini</b> writes news briefs when you search a stock. It only receives the stock and news articles, never your name or email.</li>
+      <li><b>Finnhub</b>, <b>Yahoo Finance</b> and <b>TradingView</b> provide prices, charts and headlines. TradingView's charts load from TradingView's own site. Insider trades come from the <b>SEC</b>, and Congress trades from <b>Bargo</b>.</li>
+      <li><b>Claude</b> (by Anthropic) writes the daily news briefs, and <b>Google Gemini</b> writes one when you search a stock that doesn't have one yet. They only receive the stock and news articles, never your name or email.</li>
     </ul>
     <p>Your browser also remembers a few settings on your own device, like staying logged in, your last color theme, and an invite link you opened.</p>
   </section>
