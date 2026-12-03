@@ -474,6 +474,32 @@ $("#q").addEventListener("keydown",e=>{
 $("#q").addEventListener("blur",()=>setTimeout(()=>{sugg=[];showSuggest();},150));
 $("#searchform").addEventListener("submit",e=>{e.preventDefault();// A name like "apple" opens the top match; a ticker, or a symbol like NYSE:F, works as before.
   if(!/^[A-Z]+:/i.test($("#q").value.trim())){const top=findStocks($("#q").value)[0];if(top){sugg=[top];pickSuggest(0);return;}}const s=normSym($("#q").value);if(!s){toast("Type a ticker, like AAPL or NYSE:F");return;}$("#q").value="";$("#q").blur();openStock(s);showTab("search",true);});
+/* ---------- The same suggestions in the stock ticker boxes on Paper Trading and Class Trading ---------- */
+// Type letters of a name or ticker, pick a match, and the ticker is filled in (crypto is left out: it can't be traded here).
+// Works for boxes added later too (Class Trading draws its form after login), so it listens on the whole page.
+const TRADE_BOXES=["pt-sym","cb-sym"];let tb={inp:null,list:[],at:-1,ul:null};
+function tbShow(){const{inp,ul,list,at}=tb;if(!inp||!ul)return;
+  ul.replaceChildren(...list.map((s,i)=>el("li",{role:"option",id:inp.id+"-sg"+i,class:i===at?"on":"","aria-selected":String(i===at),
+    onmousedown:e=>{e.preventDefault();tbPick(i);}},el("b",{text:s.t}),el("span",{text:s.n}))));
+  ul.hidden=!list.length;inp.setAttribute("aria-expanded",String(!!list.length));
+  if(at>=0)inp.setAttribute("aria-activedescendant",inp.id+"-sg"+at);else inp.removeAttribute("aria-activedescendant");}
+function tbPick(i){const s=tb.list[i],inp=tb.inp;if(!s||!inp)return;tb.list=[];tb.at=-1;tbShow();
+  inp.value=s.t;inp.dispatchEvent(new Event("input",{bubbles:true}));inp.dispatchEvent(new Event("change",{bubbles:true}));
+  // Paper Trading checks the price on "change"; Class Trading moves on to the dollar amount.
+  if(inp.id==="cb-sym"){const a=$("#cb-amt");if(a)a.focus();}}
+function tbBox(inp){if(tb.inp===inp&&tb.ul&&tb.ul.isConnected)return;
+  if(tb.ul)tb.ul.remove();const ul=el("ul",{class:"suggest tradesuggest",role:"listbox",id:inp.id+"-suggest",hidden:true});
+  const host=inp.parentElement;if(getComputedStyle(host).position==="static")host.style.position="relative";host.append(ul);
+  inp.setAttribute("role","combobox");inp.setAttribute("aria-autocomplete","list");inp.setAttribute("aria-controls",ul.id);inp.setAttribute("autocomplete","off");
+  tb={inp,list:[],at:-1,ul};}
+document.addEventListener("focusin",e=>{if(TRADE_BOXES.includes(e.target.id)){loadStocks();tbBox(e.target);}});
+document.addEventListener("input",async e=>{const inp=e.target;if(!TRADE_BOXES.includes(inp.id)||!e.isTrusted)return;tbBox(inp);await loadStocks();
+  tb.list=findStocks(inp.value).filter(s=>s.i>=0);tb.at=-1;tbShow();});
+document.addEventListener("keydown",e=>{const inp=e.target;if(inp!==tb.inp||!tb.list.length)return;const n=tb.list.length;
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();tb.at=e.key==="ArrowDown"?(tb.at+1>=n?-1:tb.at+1):(tb.at<=-1?n-1:tb.at-1);tbShow();}
+  else if(e.key==="Escape"){tb.list=[];tbShow();}
+  else if(e.key==="Enter"&&tb.at>=0){e.preventDefault();e.stopPropagation();tbPick(tb.at);}},true);
+document.addEventListener("focusout",e=>{if(e.target===tb.inp)setTimeout(()=>{tb.list=[];tbShow();},150);});
 function saveWatch(){store.set("wvfc.watch",JSON.stringify(S.watch));if(window.WVFC_ACCOUNT)window.WVFC_ACCOUNT.saveWatch(S.watch);}
 // Lets the account page (beta.html) load a saved watchlist and open stocks.
 // account.js tells us the member's school once they're logged in; boot() waits for it.

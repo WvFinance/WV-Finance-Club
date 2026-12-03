@@ -1252,3 +1252,6 @@ html[data-school="me"] .suggest{background:#0f1a36;border-color:#2a3d6e}
 @media (max-width:600px){.tguide .tgsteps{font-size:14px;gap:6px}}
 .tguide .tgsteps li{padding-left:2px}.tguide .tgsteps li::before{content:none}
 .tguide .tgcode .btn.tgcopy{width:auto;padding:6px 12px;font-size:14px}
+/* Stock suggestions under the Paper Trading / Class Trading ticker box: same look as the top search bar. */
+.tradesuggest{top:calc(100% + 4px);z-index:30}
+html[data-school="class"] .tradesuggest,html[data-school="me"] .tradesuggest{background:#0f1a36;border-color:#2a3d6e}
