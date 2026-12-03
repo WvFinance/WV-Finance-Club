@@ -770,11 +770,11 @@ function classCodeBox(){
   let fresh=false;try{fresh=sessionStorage.getItem("ss.newclass")==="1";}catch(e){}
   const copy=el("button",{type:"button",class:"btn small",text:"Copy",onclick:async e=>{const b=e.currentTarget;
     try{await navigator.clipboard.writeText(c.code);b.textContent="Copied!";}catch(err){b.textContent=c.code;}setTimeout(()=>{b.textContent="Copy";},1800);}});
+  // A small box: "Class code  lee4821  Copy" (Charlie, 2026-12-03: no how-to text).
   return el("div",{class:"codebox"+(fresh?" fresh":"")},
-    el("div",{},fresh?el("b",{class:"cbhi",text:"Your class is ready!"}):"",
-      el("div",{class:"cblabel",text:"Class code"+(role==="admin"?` for ${c.name}`:"")}),
-      el("div",{class:"cbrow"},el("span",{class:"cbcode",text:c.code}),copy)),
-    el("p",{class:"cbhow",text:"Give this code to your students. On simplestreet.com.co they tap Sign in, then Create an account, then Join a class, and type the code."}));
+    fresh?el("b",{class:"cbhi",text:"Your class is ready!"}):"",
+    el("span",{class:"cblabel",text:"Class code"+(role==="admin"?` for ${c.name}`:"")}),
+    el("span",{class:"cbcode",text:c.code}),copy);
 }
 function renderClassCode(){const box=$("#class-code");if(!box)return;const b=classCodeBox();box.hidden=!b;box.replaceChildren(...(b?[b]:[]));}
 
