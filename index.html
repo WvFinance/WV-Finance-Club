@@ -16,13 +16,14 @@
 <meta name="apple-mobile-web-app-title" content="Simple Street">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="assets/fonts.css?v=2026111201">
-<link rel="stylesheet" href="assets/style.css?v=2026120301">
+<link rel="stylesheet" href="assets/style.css?v=2026120310">
 <link rel="stylesheet" href="assets/glow.css?v=2026112910">
 <script>
 // The site opens for everyone, no login needed. Supabase keeps a login in this browser; without one the visitor is a guest.
 try{document.documentElement.classList.add(Object.keys(localStorage).some(k=>/^sb-.*-auth-token$/.test(k))?"unlocked":"guest");}catch(e){document.documentElement.classList.add("guest");}
-// Use the last school colors right away (app.js sets the real school after login).
-try{const t=localStorage.getItem("wvfc.theme");if(t)document.documentElement.dataset.school=t;}catch(e){}
+// One Simple Street look for everyone: "me" (glow) for personal accounts and visitors, "class" (plain blue) for class accounts.
+// Use the last look right away so the page doesn't flash another color (app.js sets the real one after login).
+try{const t=localStorage.getItem("wvfc.theme");document.documentElement.dataset.school=t==="me"||!t?"me":"class";}catch(e){document.documentElement.dataset.school="me";}
 // Opening animation: play it once per visit, and never for people who turn off motion.
 try{if(sessionStorage.getItem("ss.intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("nointro");else sessionStorage.setItem("ss.intro","1");}catch(e){document.documentElement.classList.add("nointro");}
 </script>
@@ -106,7 +107,7 @@ setTimeout(done,5400);})();
         <div class="gfound" id="g-found" hidden></div>
         <label id="l-cname" hidden>Class name<input id="auth-cname" type="text" placeholder="Like Mr. Lee's Finance Class" autocomplete="off" maxlength="50"></label>
         <label id="l-sname" hidden>Your school<input id="auth-sname" type="text" placeholder="Like Naperville North High School" autocomplete="organization" maxlength="80"></label>
-        <label id="l-name" hidden>Your name<input id="auth-name" type="text" placeholder="First and last name" autocomplete="name" maxlength="40"></label>
+        <label id="l-name" hidden>Your name<input id="auth-name" type="text" placeholder="First name and last initial, like Sam R." autocomplete="name" maxlength="40"><span class="gnhint" id="g-namehint">This shows on leaderboards. A first name and last initial is fine.</span></label>
         <label><span id="l-email">Email</span><input id="auth-email" type="email" placeholder="you@email.com" autocomplete="email"></label>
         <label>Password<input id="auth-pass" type="text" data-pw placeholder="Your password" autocomplete="current-password" minlength="8"></label>
         <button class="gbtn" id="auth-go" type="submit">Log in</button>
@@ -129,6 +130,7 @@ setTimeout(done,5400);})();
       <div class="acctsw" id="acct-switch" role="group" aria-label="Switch account" hidden>
         <button type="button" data-acct="class">Class</button><button type="button" data-acct="personal">Personal</button>
       </div>
+      <a class="btn forschools guestonly" id="forschools-link" href="schools/">For Schools</a>
       <button type="button" class="btn primary signinbtn" id="signin-btn">Sign in</button>
       <label class="schoolpick" id="school-pick-wrap" hidden><span>Viewing</span><select id="school-pick" aria-label="Which school to view"></select></label>
     </div>
@@ -196,7 +198,7 @@ setTimeout(done,5400);})();
 
 <div class="guestbar" id="guest-bar">
   <div><b>Welcome to Simple Street!</b> Look up any stock and read plain-English news, free. Make a free account to practice trading with $50,000 in pretend money.</div>
-  <div class="gbbtns"><button type="button" class="btn primary" data-signin="choose">Create account</button><button type="button" class="btn" data-signin="login">Sign in</button></div>
+  <div class="gbbtns"><button type="button" class="btn primary" data-signin="choose">Create account</button><button type="button" class="btn" data-tour>Take the tour</button></div>
 </div>
 
 <!-- PORTFOLIO -->
@@ -600,16 +602,16 @@ setTimeout(done,5400);})();
 <footer>
   <div class="wrap footbar">
     <span class="chip asof" id="news-asof">News briefs</span>
-    <p class="legal">Pretend money only. Not financial advice. · <span id="tour-link" hidden><a href="#">Take the tour</a> · </span><a href="teachers.html">Teacher Guide</a> · <a href="privacy.html">Privacy and Terms</a></p>
+    <p class="legal">Pretend money only. Not financial advice. · <a href="#" data-tour>Take the tour</a> · <a href="schools/">For Schools</a> · <a href="schools/#guide">Teacher Guide</a> · <a href="privacy.html">Privacy and Terms</a> · Contact: <a href="mailto:charlie.rice.simplestreet@gmail.com">charlie.rice.simplestreet@gmail.com</a></p>
     <button type="button" class="logout" id="logout">Log Out</button>
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="config.js?v=2026111201"></script>
-<script src="assets/app.js?v=2026120301"></script>
+<script src="assets/app.js?v=2026120310"></script>
 <script src="assets/vendor/supabase-2.118.0.js"></script>
-<script src="assets/account.js?v=2026120301"></script>
+<script src="assets/account.js?v=2026120310"></script>
 <script src="assets/paper.js?v=2026113060"></script>
 <script src="assets/feed.js?v=2026113021"></script>
 <script src="assets/top3.js?v=2026112910"></script>
@@ -619,7 +621,7 @@ setTimeout(done,5400);})();
 <script src="assets/numbers.js?v=2026112701"></script>
 <script src="assets/ratings.js?v=2026112910"></script>
 <script src="assets/welcome.js?v=2026120101"></script>
-<script src="assets/tour.js?v=2026120301"></script>
+<script src="assets/tour.js?v=2026120310"></script>
 <script>
 // Lets phones and Chromebooks install Simple Street as an app.
 if("serviceWorker" in navigator&&location.protocol==="https:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));

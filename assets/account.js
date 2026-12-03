@@ -45,6 +45,7 @@ function setMode(m){mode=m;const login=m==="login",choose=m==="choose",signup=m=
   const tag=$("#g-tag");tag.hidden=!signup;tag.textContent=m==="class"?"Join a class":teach?"I'm a teacher":"Just me";tag.classList.toggle("g",m==="class"||teach);
   $("#auth-title").textContent=login?"Log in":m==="class"?"Join your class":teach?"Start your class":"Start investing on your own";
   $("#auth-go").textContent=login?"Log in":"Create account";
+  $("#auth-name").placeholder=teach?"Like Ms. Lee":"First name and last initial, like Sam R.";$("#g-namehint").hidden=teach;
   $("#l-club").hidden=m!=="class";$("#g-found").hidden=true;$("#l-name").hidden=!signup;$("#l-cname").hidden=!teach;$("#l-sname").hidden=!teach;
   $("#l-email").textContent=m==="class"?"School email":"Email";
   $("#auth-email").placeholder=m==="class"?"you@school.org":"you@email.com";

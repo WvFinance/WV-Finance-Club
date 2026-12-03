@@ -35,8 +35,21 @@ const TEACHER=[
   {el:"#tab-discover",t:"Discover",b:"Industries, today's biggest movers, Top 3 Today and new companies. Good for finding stocks for class pitches."},
   {t:"You're all set!",b:"Give your students your class code so they can join. For more, open the Teacher Guide at the bottom of any page."}
 ];
+// Visitors who aren't signed in: how to look up a company, learn how it makes money, and get to paper trading.
+// "open" runs before the step (it opens a real stock page), then the step waits for its box to show up.
+const openApple=()=>{const a=window.WVFC_APP;if(a&&(a.tk()!=="AAPL"||$("#search").hidden))a.openStock("AAPL");};
+const GUEST=[
+  {t:"Welcome to Simple Street!",b:"Learn how companies make money, then practice investing with pretend money. This quick tour takes about a minute."},
+  {el:"#searchform",t:"1. Look up a company",b:"Type a company name or its ticker, like Apple or AAPL. Let's open Apple."},
+  {el:"#s-brief .about",alt:"#s-brief",open:openApple,t:"2. Learn how it makes money",b:"Every company gets a short brief in plain English. \"What they do\" explains how it makes money. Below it: why the price moved and reasons it could go up or down."},
+  {el:"#s-trade",open:openApple,t:"3. Practice with paper money",b:"Think it's a good buy? Tap Buy to practice with pretend money. Prices are real, the money isn't."},
+  {el:"#tab-trade",t:"4. Paper Trading",b:"Your trading game lives here. Make a free account and you start with $50,000 in pretend money."},
+  {el:"#forschools-link",t:"Teachers: start here",b:"For Schools shows how to start a class, get a class code, and a ready-to-use lesson."},
+  {t:"You're all set!",b:"Open this tour again anytime with \"Take the tour\" at the bottom of the page."}
+];
 const val=v=>typeof v==="function"?v():v;
-const shown=s=>{if(!s.el)return true;const e=$(s.el);if(!e||e.hidden)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+const find=s=>s.el&&($(s.el)||(s.alt&&$(s.alt)));
+const shown=s=>{if(!s.el||s.open)return true;const e=$(s.el);if(!e||e.hidden)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
 
 let steps=[],i=0,ui=null;
 function build(){
@@ -51,28 +64,35 @@ function build(){
 .tr-n{font-size:13px;color:#5a6688;margin-right:auto}
 .tr-btn{font:600 14px/1 "IBM Plex Sans",system-ui,sans-serif;border-radius:9px;padding:9px 14px;border:1px solid #cfd6e6;background:#fff;color:#10193a;cursor:pointer}
 .tr-btn.go{background:#2f7bff;border-color:#2f7bff;color:#fff}
-.tr-skip{position:absolute;top:8px;right:10px;border:0;background:none;color:#5a6688;font-size:20px;cursor:pointer;line-height:1}
+.tr-skip{position:absolute;top:4px;right:4px;border:0;background:none;color:#5a6688;font-size:24px;cursor:pointer;line-height:1;width:40px;height:40px;border-radius:10px}
+.tr-btn,.tr-skip{min-height:40px}.tr-btn:focus-visible,.tr-skip:focus-visible{outline:3px solid #2f7bff;outline-offset:2px}
+.tr-tip h4{padding-right:30px}
 .tr-dots{display:flex;gap:5px;margin:0 0 12px}.tr-dots i{width:7px;height:7px;border-radius:50%;background:#d5dbea}.tr-dots i.on{background:#2f7bff}`;
   document.head.append(css);
   const shade=document.createElement("div");shade.className="tr-shade";
   const hole=document.createElement("div");hole.className="tr-hole";
-  const tip=document.createElement("div");tip.className="tr-tip";tip.setAttribute("role","dialog");tip.setAttribute("aria-live","polite");
-  tip.innerHTML=`<button class="tr-skip" type="button" aria-label="Close the tour">×</button><span class="tr-arrow"></span><h4></h4><p></p><div class="tr-dots"></div><div class="tr-row"><span class="tr-n"></span><button class="tr-btn" type="button" data-a="back">Back</button><button class="tr-btn go" type="button" data-a="next">Next</button></div>`;
+  const tip=document.createElement("div");tip.className="tr-tip";tip.setAttribute("role","dialog");tip.setAttribute("aria-modal","true");tip.setAttribute("aria-labelledby","tr-h");tip.setAttribute("aria-describedby","tr-p");
+  tip.innerHTML=`<button class="tr-skip" type="button" aria-label="Close the tour">×</button><span class="tr-arrow" aria-hidden="true"></span><h4 id="tr-h"></h4><p id="tr-p"></p><div class="tr-dots" aria-hidden="true"></div><div class="tr-row"><span class="tr-n"></span><button class="tr-btn" type="button" data-a="back">Back</button><button class="tr-btn go" type="button" data-a="next">Next</button></div>`;
   tip.querySelector(".tr-skip").onclick=stop;
   tip.querySelector('[data-a="back"]').onclick=()=>go(i-1);
   tip.querySelector('[data-a="next"]').onclick=()=>i>=steps.length-1?stop():go(i+1);
   document.body.append(shade,hole,tip);ui={shade,hole,tip};
-  addEventListener("resize",place);addEventListener("keydown",e=>{if(!ui||ui.tip.hidden)return;if(e.key==="Escape")stop();if(e.key==="ArrowRight")ui.tip.querySelector('[data-a="next"]').click();if(e.key==="ArrowLeft"&&i>0)go(i-1);});
+  addEventListener("resize",place);addEventListener("scroll",()=>{if(ui&&!ui.tip.hidden)place();},{passive:true});addEventListener("keydown",e=>{if(!ui||ui.tip.hidden)return;if(e.key==="Escape"){e.stopImmediatePropagation();stop();return;}
+    if(e.key==="Tab"){const f=[...ui.tip.querySelectorAll("button")].filter(b=>!b.hidden);const k=f.indexOf(document.activeElement);e.preventDefault();f[(k+(e.shiftKey?-1:1)+f.length)%f.length].focus();return;}
+    if(/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||""))return;if(e.key==="ArrowRight")ui.tip.querySelector('[data-a="next"]').click();if(e.key==="ArrowLeft"&&i>0)go(i-1);});
 }
-function go(n){i=Math.max(0,Math.min(n,steps.length-1));const s=steps[i],t=ui.tip;
+let ticket=0;
+async function go(n){i=Math.max(0,Math.min(n,steps.length-1));const s=steps[i],t=ui.tip,me=++ticket;
+  if(s.open){s.open();for(let k=0;k<40&&!find(s);k++)await new Promise(r=>setTimeout(r,150));if(me!==ticket)return;}
   t.querySelector("h4").textContent=val(s.t);t.querySelector("p").textContent=val(s.b);
   t.querySelector(".tr-dots").innerHTML=steps.map((_,k)=>`<i class="${k===i?"on":""}"></i>`).join("");
   t.querySelector(".tr-n").textContent=`${i+1} of ${steps.length}`;
   t.querySelector('[data-a="back"]').hidden=i===0;
   t.querySelector('[data-a="next"]').textContent=i===0?"Start":i===steps.length-1?"Done":"Next";
-  const e=s.el&&$(s.el);if(e)e.scrollIntoView({block:"nearest",inline:"center"});
-  requestAnimationFrame(place);}
-function place(){if(!ui)return;const s=steps[i],t=ui.tip,h=ui.hole,a=t.querySelector(".tr-arrow");const e=s.el&&$(s.el);
+  const e=find(s);if(e)e.scrollIntoView({block:e.offsetHeight>innerHeight*.5?"start":"center",inline:"center"});
+  requestAnimationFrame(place);setTimeout(place,350);
+  t.querySelector('[data-a="next"]').focus({preventScroll:true});}
+function place(){if(!ui)return;const s=steps[i],t=ui.tip,h=ui.hole,a=t.querySelector(".tr-arrow");const e=find(s);
   const W=innerWidth,H=innerHeight,tw=t.offsetWidth,th=t.offsetHeight;
   if(!e){ui.shade.hidden=false;h.hidden=true;a.hidden=true;t.style.left=(W-tw)/2+"px";t.style.top=Math.max(12,(H-th)/2)+"px";return;}
   ui.shade.hidden=true;h.hidden=false;a.hidden=false;
@@ -83,8 +103,12 @@ function place(){if(!ui)return;const s=steps[i],t=ui.tip,h=ui.hole,a=t.querySele
   const cx=r.left+r.width/2,left=Math.max(12,Math.min(W-tw-12,cx-tw/2));
   t.style.left=left+"px";t.style.top=top+"px";
   a.style.left=Math.max(14,Math.min(tw-30,cx-left-8))+"px";a.style.top=below?"-7px":"";a.style.bottom=below?"":"-7px";}
-function start(){steps=(teacher()?TEACHER:STUDENT).filter(shown);if(!ui)build();ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
-function stop(){if(!ui)return;ui.tip.hidden=true;ui.hole.hidden=true;ui.shade.hidden=true;if(uid)try{localStorage.setItem(doneKey(uid),"1");}catch(e){}}
+const isGuest=()=>document.documentElement.classList.contains("guest")&&!window.WVFC_SESSION;
+let back=null;
+function start(){steps=(isGuest()?GUEST:teacher()?TEACHER:STUDENT).filter(shown);if(!ui)build();back=document.activeElement;ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
+function stop(){if(!ui||ui.tip.hidden)return;ticket++;ui.tip.hidden=true;ui.hole.hidden=true;ui.shade.hidden=true;
+  try{localStorage.setItem(doneKey(uid||"guest"),"1");}catch(e){}
+  if(back&&back.focus&&document.contains(back))back.focus({preventScroll:true});}
 window.SS_TOUR={start,stop,go:n=>go(n)};
 
 // Runs by itself once per account, the first time someone signs in (after the opening animation
@@ -94,13 +118,19 @@ const getLS=k=>{try{return localStorage.getItem(k);}catch(e){return "1";}};
 let uid=null;
 async function auto(detail){
   const user=detail&&detail.user;if(!user||uid)return;uid=user.id;
-  const link=$("#tour-link");if(link)link.hidden=false;
   if(getLS(doneKey(uid)))return;
   const r=await (window.WVFC_ROLE_READY||Promise.resolve("student"));
   if(r!=="student"&&r!=="teacher")return;
   await new Promise(ok=>{const t=setInterval(()=>{if(!$("#intro")&&!$(".welc")){clearInterval(t);ok();}},300);});
   setTimeout(start,600);}
-const lk=$("#tour-link a");if(lk)lk.addEventListener("click",e=>{e.preventDefault();start();});
+document.addEventListener("click",e=>{const a=e.target.closest("[data-tour]");if(a){e.preventDefault();start();}});
+// A visitor who isn't signed in gets the visitor tour once, on their first visit, after the opening animation.
+(function guestAuto(){let n=0;const t=setInterval(()=>{n++;
+  if(window.WVFC_SESSION||n>100){clearInterval(t);return;}
+  const ready=isGuest()&&!$("#intro")&&window.WVFC_APP&&document.querySelector('.tabs .tab[aria-selected="true"]')&&!document.documentElement.classList.contains("signin");
+  if(!ready)return;clearInterval(t);
+  if(getLS(doneKey("guest")))return;
+  setTimeout(()=>{if(isGuest()&&!window.WVFC_SESSION&&(!ui||ui.tip.hidden))start();},700);},300);})();
 if(window.WVFC_SESSION)auto(window.WVFC_SESSION);
 document.addEventListener("wvfc:login",e=>auto(e.detail));
 })();

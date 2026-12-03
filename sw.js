@@ -27,6 +27,8 @@ self.addEventListener("fetch", e => {
   const fresh = req.mode === "navigate" || /\.(html|css|js)$/.test(url.pathname) ? fetch(req.url, { cache: "no-cache", credentials: "same-origin" }) : fetch(req);
   e.respondWith(
     fresh.then(res => {
+      // A page that moved (like /schools to /schools/) must be sent as a redirect, or the browser refuses it.
+      if (res.redirected && req.mode === "navigate") return Response.redirect(res.url, 302);
       if (res.ok && res.type === "basic") {
         const copy = res.clone();
         caches.open(CACHE).then(c => c.put(req, copy)).catch(() => {});

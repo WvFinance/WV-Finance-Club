@@ -752,11 +752,12 @@ async function renderSchools(){
     el("p",{class:"meta",style:"margin-top:12px",text:"Ranked by % gain, so a school with fewer picks can still win. Prices are the latest daily closes."}));
 }
 
-// The header always says Simple Street. Class members see their club's name under it and their school's colors.
+// The header always says Simple Street. Class members see their class's name next to it.
 function showBrand(sc){
   document.title="Simple Street";
-  // Classes teachers made on the site get the Simple Street blue look (no glow).
-  const id=S.individual?"me":sc.custom?"class":sc.id;
+  // One Simple Street look for every school: class accounts get the plain blue look, personal accounts and visitors the glow.
+  // The class code and membership still decide which class someone is in.
+  const id=S.individual?"me":"class";
   document.documentElement.dataset.school=id;try{localStorage.setItem("wvfc.theme",id);}catch(e){}
   $("#school-name").textContent=S.individual?"":(sc.club||sc.name);
   $("#brand-link").setAttribute("href",S.guest?"#news":S.individual?"#mine":"#portfolio");

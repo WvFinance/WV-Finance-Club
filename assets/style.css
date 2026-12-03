@@ -1238,3 +1238,8 @@ details.fold.watchfold>summary:hover{color:inherit}
 .welc-box .dsa input{width:16px;height:16px;margin:0;accent-color:var(--green)}
 @media (max-width:600px){.welc-box{padding:18px}.welc-box h2{font-size:20px;margin-bottom:12px}.welc-box ul{gap:8px;margin-bottom:16px}.welc-box li{font-size:14px}}
 .welc-box:focus{outline:none}
+/* For Schools link next to Sign in (visitors only), and the name hint on the sign-up form. */
+html.guest .btn.forschools{display:inline-flex;white-space:nowrap;text-decoration:none}
+.gcard .gnhint{font-weight:400;font-size:12px;color:#7f8aa6;margin-top:-2px}
+/* The glow look makes --surface-2 see-through, so the search suggestions need a solid background or the tabs show through. */
+html[data-school="me"] .suggest{background:#0f1a36;border-color:#2a3d6e}
