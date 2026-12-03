@@ -1241,3 +1241,14 @@ html.guest .btn.forschools{display:inline-flex;white-space:nowrap;text-decoratio
 .gcard .gnhint{font-weight:400;font-size:12px;color:#7f8aa6;margin-top:-2px}
 /* The glow look makes --surface-2 see-through, so the search suggestions need a solid background or the tabs show through. */
 html[data-school="me"] .suggest{background:#0f1a36;border-color:#2a3d6e}
+/* Teacher Guide pop-up (welcome.js) */
+.tguide .tgcode{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface-2)}
+.tguide .tgcode .cblabel{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tguide .tgcode .cbcode{font-family:var(--f-mono);font-size:18px;font-weight:600;letter-spacing:.05em;color:var(--brand-2);margin-right:auto}
+.tguide .tgsteps{margin:0 0 14px;padding-left:20px;display:grid;gap:8px;color:var(--ink-2);font-size:15px}
+.tguide .tgsteps b{color:var(--ink)}
+.tguide .tgnote{margin:0 0 16px;font-size:13px;color:var(--muted)}
+.tguide .tgmore{display:block;text-align:center;margin-top:12px;font-size:14px}
+@media (max-width:600px){.tguide .tgsteps{font-size:14px;gap:6px}}
+.tguide .tgsteps li{padding-left:2px}.tguide .tgsteps li::before{content:none}
+.tguide .tgcode .btn.tgcopy{width:auto;padding:6px 12px;font-size:14px}
