@@ -772,7 +772,6 @@ function classCodeBox(){
     try{await navigator.clipboard.writeText(c.code);b.textContent="Copied!";}catch(err){b.textContent=c.code;}setTimeout(()=>{b.textContent="Copy";},1800);}});
   // A small box: "Class code  lee4821  Copy" (Charlie, 2026-12-03: no how-to text).
   return el("div",{class:"codebox"+(fresh?" fresh":"")},
-    fresh?el("b",{class:"cbhi",text:"Your class is ready!"}):"",
     el("span",{class:"cblabel",text:"Class code"+(role==="admin"?` for ${c.name}`:"")}),
     el("span",{class:"cbcode",text:c.code}),copy);
 }
