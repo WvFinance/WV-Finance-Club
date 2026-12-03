@@ -2,7 +2,7 @@
 -- Safe to run again.
 --
 -- What it does:
---   1. A list of schools, each with its own sign-up code (Waubonsie wvhs01, Neuqua nvhs01, Metea mvhs01).
+--   1. A list of schools, each with its own sign-up code (the real codes are set in Supabase, never written here).
 --   2. The database itself checks the school code (and, if set, the school email ending) before any account is made.
 --      The website can't skip this check, unlike the old club password that was checked in the page.
 --   3. Every account is tied to one school. Everyone who already has an account is put in Waubonsie.
@@ -22,9 +22,9 @@ create table if not exists public.schools (
 );
 
 insert into public.schools (id, name, code) values
-  ('wvhs', 'Waubonsie Valley', 'wvhs01'),
-  ('nvhs', 'Neuqua Valley', 'nvhs01'),
-  ('mvhs', 'Metea Valley', 'mvhs01')
+  ('wvhs', 'Waubonsie Valley', 'change-me-wvhs'),
+  ('nvhs', 'Neuqua Valley', 'change-me-nvhs'),
+  ('mvhs', 'Metea Valley', 'change-me-mvhs')
 on conflict (id) do nothing;
 
 create table if not exists public.profiles (
