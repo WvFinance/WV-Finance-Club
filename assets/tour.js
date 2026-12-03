@@ -7,19 +7,33 @@ const $=s=>document.querySelector(s);
 const role=()=>window.WVFC_ROLE||"student";
 const teacher=()=>role()==="teacher";
 
-const STEPS=[
-  {t:"Welcome to Simple Street",b:()=>teacher()?"This quick tour shows what each part of the site does. It takes about a minute.":"This quick tour shows what each part of the site does. It takes about a minute."},
-  {el:"#searchform",t:"Search any stock",b:"Type a company name or its short code, like Nike or NKE. You'll get its chart, a plain-English news brief and what the numbers mean."},
-  {el:"#tab-portfolio",t:"Class Portfolio",b:()=>teacher()?"The stocks your whole class owns together. Only you can buy and sell here. Tap the arrow for the sector chart, Club vs S&P 500 and class news.":"The stocks your whole class owns together. Tap the arrow for the sector chart, Club vs S&P 500 and class news."},
-  {el:'#pv-overview a.btn[href="#ideas"]',t:"Submit Suggestion",b:()=>teacher()?"Students suggest stocks for the class to buy or topics to talk about, and vote on them. Votes are private. A fun way to pick what the class buys next.":"Got a stock the class should buy, or a topic to talk about? Suggest it here and vote on other ideas. Votes are private."},
-  {el:"#tab-mine",t:"My Portfolio",b:"Your home page: what your account is worth, a chart against the S&P 500, your stocks and your past trades."},
-  {el:"#tab-trade",t:()=>teacher()?"Class Trading":"Paper Trading",b:()=>teacher()?"Buy and sell for the Class Portfolio here. Below that, tap any student to see what they own and why they bought it.":"Your $50,000 of pretend money. Look up a stock, pick Buy or Sell, and place your order. Prices are real."},
-  {el:"#tab-news",t:"News",b:"Short, simple briefs on the market and popular stocks: what happened, why it matters, and what to watch next."},
-  {el:"#tab-feed",t:"Feed",b:"Trades to learn from: classmates' trades and why they made them, plus trades by Congress, company bosses and big investors."},
-  {el:"#tab-discover",t:"Discover",b:"Ways to find new stocks: industries, today's biggest movers, Top 3 Today, new companies and filters."},
-  {el:"#tab-district",t:"Leaderboard",b:()=>teacher()?"Your class ranked by how much each student's $50,000 has grown. Only names show, never emails.":"See where you rank in your class. It's based on how much your $50,000 has grown."},
+// Two tours: one for students, one for teachers. Each step points at a real button.
+const SEARCH={el:"#searchform",t:"Search any stock",b:"Type a company name or ticker, like Nike or NKE. You'll get its chart, a plain-English news brief and what the numbers mean."};
+const STUDENT=[
+  {t:"Welcome to Simple Street!",b:"You have $50,000 of pretend money to invest in real stocks. This quick tour shows you around. It takes about a minute."},
+  SEARCH,
+  {el:"#tab-mine",t:"My Portfolio",b:"Your home page: what your money is worth, a chart against the S&P 500, the stocks you own and your past trades."},
+  {el:"#tab-trade",t:"Paper Trading",b:"Where you buy and sell. Type a ticker, pick Buy or Sell, and place your order. Prices are real, the money is pretend."},
+  {el:"#tab-portfolio",t:"Class Portfolio",b:"The stocks your whole class owns together. Your teacher makes these trades. Tap the arrow to see the sector chart and class news."},
+  {el:'#pv-overview a.btn[href="#ideas"]',t:"Submit Suggestion",b:"Think the class should buy a stock? Suggest it here and vote on your classmates' ideas. Votes are private."},
+  {el:"#tab-news",t:"News",b:"Short, simple briefs on the market and popular stocks: what happened, why it matters and what to watch next."},
+  {el:"#tab-feed",t:"Feed",b:"See your classmates' trades and why they made them, plus trades by Congress, company bosses and big investors."},
+  {el:"#tab-discover",t:"Discover",b:"Looking for ideas? Browse industries, today's biggest movers, Top 3 Today and brand-new companies."},
+  {el:"#tab-district",t:"Leaderboard",b:"See where you rank in your class. It's based on how much your $50,000 has grown."},
   {el:"#acct-switch",t:"Class or Personal",b:"Switch between your class account and your personal one. Each has its own $50,000."},
-  {t:"You're all set!",b:()=>teacher()?"Give your students your class code and they can join. You can take this tour again from the link at the bottom of any page.":"Start by searching a stock you know. You can take this tour again from the link at the bottom of any page."}
+  {t:"You're all set!",b:"Try it now: search a company you know, read its brief, and make your first trade."}
+];
+const TEACHER=[
+  {t:"Welcome, teacher!",b:"This quick tour shows what your students see and the tools only you have. It takes about a minute."},
+  {el:"#tab-portfolio",t:"Class Portfolio",b:"The stocks your whole class owns together. Only you can buy and sell here. Tap the arrow for the sector chart, Club vs S&P 500 and class news."},
+  {el:'#pv-overview a.btn[href="#ideas"]',t:"Submit Suggestion",b:"Students suggest stocks for the class to buy or topics to talk about, and vote on them. Votes are private. A fun way to pick what the class buys next."},
+  {el:"#tab-trade",t:"Class Trading",b:"Your teacher tools. Buy and sell for the Class Portfolio at real prices. Below that, tap any student to see what they own and why they bought it. View only."},
+  {el:"#tab-district",t:"Leaderboard",b:"Your class ranked by how much each student's $50,000 has grown. Only names show, never emails."},
+  SEARCH,
+  {el:"#tab-news",t:"News",b:"Plain-English briefs on the market and popular stocks. Great for a 5-minute class starter."},
+  {el:"#tab-feed",t:"Feed",b:"Your students' trades with the reason they wrote for each one, plus trades by Congress, company bosses and big investors."},
+  {el:"#tab-discover",t:"Discover",b:"Industries, today's biggest movers, Top 3 Today and new companies. Good for finding stocks for class pitches."},
+  {t:"You're all set!",b:"Give your students your class code so they can join. For more, open the Teacher Guide at the bottom of any page."}
 ];
 const val=v=>typeof v==="function"?v():v;
 const shown=s=>{if(!s.el)return true;const e=$(s.el);if(!e||e.hidden)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
@@ -69,7 +83,7 @@ function place(){if(!ui)return;const s=steps[i],t=ui.tip,h=ui.hole,a=t.querySele
   const cx=r.left+r.width/2,left=Math.max(12,Math.min(W-tw-12,cx-tw/2));
   t.style.left=left+"px";t.style.top=top+"px";
   a.style.left=Math.max(14,Math.min(tw-30,cx-left-8))+"px";a.style.top=below?"-7px":"";a.style.bottom=below?"":"-7px";}
-function start(){steps=STEPS.filter(shown);if(!ui)build();ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
+function start(){steps=(teacher()?TEACHER:STUDENT).filter(shown);if(!ui)build();ui.tip.hidden=false;ui.hole.hidden=false;go(0);}
 function stop(){if(!ui)return;ui.tip.hidden=true;ui.hole.hidden=true;ui.shade.hidden=true;try{localStorage.setItem("ss.tour.done","1");}catch(e){}}
 window.SS_TOUR={start,stop,go:n=>go(n)};
 })();
