@@ -25,7 +25,7 @@ const STUDENT=[
 ];
 const TEACHER=[
   {t:"Welcome, teacher!",b:"This quick tour shows what your students see and the tools only you have. It takes about a minute."},
-  {el:"#tab-portfolio",t:"Class Portfolio",b:"The stocks your whole class owns together. Only you can buy and sell here. Tap the arrow for the sector chart, Club vs S&P 500 and class news."},
+  {el:"#tab-portfolio",t:"Class Portfolio",b:"The stocks your whole class owns together. Only you can buy and sell here. Tap the arrow for the sector chart and Club vs S&P 500."},
   {el:'#pv-overview a.btn[href="#ideas"]',t:"Submit Suggestion",b:"Students suggest stocks for the class to buy or topics to talk about, and vote on them. Votes are private. A fun way to pick what the class buys next."},
   {el:"#tab-trade",t:"Class Trading",b:"Your teacher tools. Buy and sell for the Class Portfolio at real prices. Below that, tap any student to see what they own and why they bought it. View only."},
   {el:"#tab-district",t:"Leaderboard",b:"Your class ranked by how much each student's $50,000 has grown. Only names show, never emails."},
