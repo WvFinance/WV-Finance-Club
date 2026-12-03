@@ -91,6 +91,10 @@ setTimeout(done,5400);})();
             <b>Just me</b><span class="gd">Learn and practice investing on your own.</span>
             <ul><li>$50,000 in paper money</li><li>Plain-English news briefs</li><li>Public leaderboard</li></ul>
           </button>
+          <button type="button" class="gchoice gteach" role="radio" aria-checked="false" data-kind="teacher">
+            <span class="gic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7fb0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 20h10M12 16v4M7 9h6M7 12h4"/></svg></span>
+            <span><b>I'm a teacher</b><span class="gd">Start a class and get a code to give your students.</span></span>
+          </button>
         </div>
         <button class="gbtn" type="button" id="g-continue">Continue</button>
       </div>
@@ -98,8 +102,10 @@ setTimeout(done,5400);})();
         <button type="button" class="gback" id="g-back" hidden>← Back</button>
         <div><span class="gtag" id="g-tag" hidden></span></div>
         <h2 id="auth-title">Log in</h2>
-        <label id="l-club" hidden>Class code<input id="auth-club" type="text" placeholder="Like wvhs01" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+        <label id="l-club" hidden>Class code<input id="auth-club" type="text" placeholder="Like abcd1234" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
         <div class="gfound" id="g-found" hidden></div>
+        <label id="l-cname" hidden>Class name<input id="auth-cname" type="text" placeholder="Like Mr. Lee's Finance Class" autocomplete="off" maxlength="50"></label>
+        <label id="l-sname" hidden>Your school<input id="auth-sname" type="text" placeholder="Like Naperville North High School" autocomplete="organization" maxlength="80"></label>
         <label id="l-name" hidden>Your name<input id="auth-name" type="text" placeholder="First and last name" autocomplete="name" maxlength="40"></label>
         <label><span id="l-email">Email</span><input id="auth-email" type="email" placeholder="you@email.com" autocomplete="email"></label>
         <label>Password<input id="auth-pass" type="text" data-pw placeholder="Your password" autocomplete="current-password" minlength="8"></label>
@@ -135,7 +141,7 @@ setTimeout(done,5400);})();
   </div>
   <form class="wrap acctpop" id="acct-pop" hidden>
     <div><h3 class="h3" id="ap-title">Add a personal account</h3><p class="meta" id="ap-text"></p></div>
-    <div class="jcrow"><input class="inp" id="ap-code" type="text" placeholder="Class code, like wvhs01" aria-label="Class code" autocomplete="off" autocapitalize="none" spellcheck="false" hidden><button class="btn primary" type="submit" id="ap-go">Make it</button><button class="btn" type="button" id="ap-cancel">Cancel</button></div>
+    <div class="jcrow"><input class="inp" id="ap-code" type="text" placeholder="Class code, like abcd1234" aria-label="Class code" autocomplete="off" autocapitalize="none" spellcheck="false" hidden><button class="btn primary" type="submit" id="ap-go">Make it</button><button class="btn" type="button" id="ap-cancel">Cancel</button></div>
     <p class="meta" id="ap-msg" role="alert"></p>
   </form>
 </header>
@@ -196,6 +202,7 @@ setTimeout(done,5400);})();
 <!-- PORTFOLIO -->
 <section role="tabpanel" id="portfolio" aria-labelledby="tab-portfolio">
  <div class="pview" id="pv-overview">
+  <div id="class-code" hidden></div>
   <div class="sechead">
     <div>
       <h2>Class Portfolio</h2>
@@ -299,7 +306,7 @@ setTimeout(done,5400);})();
   <div class="panel" id="mine-news" hidden></div>
   <form class="panel joinclass" id="join-class" hidden>
     <div><h3 class="h3">Part of a club or class?</h3><p class="meta" id="join-text" hidden></p></div>
-    <div class="jcrow"><input class="inp" id="join-code" type="text" placeholder="Class code, like wvhs01" aria-label="Class code" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="btn primary" type="submit" id="join-go">Join a class</button></div>
+    <div class="jcrow"><input class="inp" id="join-code" type="text" placeholder="Class code, like abcd1234" aria-label="Class code" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="btn primary" type="submit" id="join-go">Join a class</button></div>
     <p class="meta" id="join-msg" role="alert"></p>
   </form>
  </div>

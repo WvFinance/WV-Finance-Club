@@ -27,8 +27,9 @@ function start(d){if(ST)return;ST=d;
   // with their students below it.
   if(!admin){const t=$("#trade");for(const id of ["#pt-loading","#pt-join","#pt-game"])$(id).style.display="none";
     t.querySelector(".sechead h2").textContent="Class Trading";
-    t.querySelector(".sechead .sub").textContent="You're the club sponsor, so you buy and sell for your school's Class Portfolio here. Below that is what your students are buying in Paper Trading (view only).";
-    t.append($("#st-loading"),$("#st-body"));}
+    const sub=t.querySelector(".sechead .sub");if(sub)sub.textContent="You're the teacher, so you buy and sell for your Class Portfolio here. Below that is what your students are buying in Paper Trading (view only).";
+    const code=window.WVFC_APP&&window.WVFC_APP.codeBox&&window.WVFC_APP.codeBox();
+    t.append(...(code?[code]:[]),$("#st-loading"),$("#st-body"));}
   if(admin)$("#st-sub").textContent=admin?"Admin view: every school's Class Portfolio and students. Only your account can see all schools. Students' game accounts are view only.":"Buy and sell for your school's Class Portfolio, and see what your students are buying in Paper Trading (view only). Only teachers can see this tab.";
   const home=admin?"#staff":"#trade";if($(home)&&!$(home).hidden)load();}
 document.addEventListener("wvfc:staff",e=>start(e.detail));
@@ -124,10 +125,22 @@ function renderTeachers(){
   const m=el("p",{class:"ptmsg",role:"alert"});
   const form=el("form",{class:"ptrow",onsubmit:async e=>{e.preventDefault();m.textContent="";await setRole(inp.value,"teacher",m);}},inp,el("button",{class:"btn primary",type:"submit",text:"Make a teacher"}));
   box.replaceChildren(el("h3",{class:"h3",text:"Teachers"}),
-    el("p",{class:"meta",text:"A teacher first makes an account with their school's code, like a student. Then type their email here. They'll see only their own school's students."}),
+    el("p",{class:"meta",text:"Teachers can start their own class from the sign-up screen (I'm a teacher). To make someone a teacher at one of the first 3 schools, they make an account with that school's code, then type their email here. A teacher sees only their own class's students."}),
     form,m,
     list.length?el("ul",{class:"ptlist"},list.map(t=>el("li",{},el("b",{text:t.email}),el("span",{class:"meta",text:t.school||""}),
-      el("button",{type:"button",class:"btn small",style:"margin-left:auto",text:"Remove teacher",onclick:e=>{e.currentTarget.disabled=true;setRole(t.email,"student",m);}})))):el("p",{class:"meta",text:"No teachers yet."}));
+      el("button",{type:"button",class:"btn small",style:"margin-left:auto",text:"Remove teacher",onclick:e=>{e.currentTarget.disabled=true;setRole(t.email,"student",m);}})))):el("p",{class:"meta",text:"No teachers yet."}),
+    classList());
+}
+// Every class teachers made on the site (supabase/teacher-classes.sql), with its code and how many students joined.
+function classList(){
+  const list=(window.WVFC_ALL_CLASSES||[]).filter(c=>c.custom);
+  const td=(t,k)=>el("td",{class:k||"",text:String(t==null?"–":t)});
+  return el("div",{},el("h4",{class:"pth4",text:"Classes teachers made"}),
+    list.length?el("div",{class:"tablewrap"},el("table",{class:"pos"},
+      el("thead",{},el("tr",{},["Class","School","Teacher","Code","Students","Started"].map((t,i)=>el("th",{class:i>3?"num":"",text:t})))),
+      el("tbody",{},list.map(c=>el("tr",{},td(c.name),td(c.school_name),td(c.teacher||c.teacher_email),td(c.code),td(c.students,"num"),
+        td(new Date(c.created_at).toLocaleDateString("en-US",{month:"short",day:"numeric"}),"num"))))))
+    :el("p",{class:"meta",text:"No teacher has started a class yet."}));
 }
 async function setRole(email,role,m){
   const{data,error}=await ST.db.rpc("staff_set_role",{target_email:email,new_role:role});
@@ -141,7 +154,7 @@ async function setRole(email,role,m){
 const SECTORS=["Tech","Banks","Health","Energy","Shopping","Food & drinks","Media","Industrial","Real estate","Utilities","Materials","Other"];
 let stocks=null,classBusy=false;
 async function stockList(){if(!stocks){try{const r=await fetch("data/stocks.json");stocks=new Map(((await r.json()).stocks||[]).map(x=>[x[0],x]));}catch(e){stocks=new Map();}}return stocks;}
-const schoolName=id=>{const s=schools.find(x=>x.id===id);return s?s.name:(people.find(p=>p.school_id===id)||{}).school||"your school";};
+const schoolName=id=>{const s=schools.find(x=>x.id===id);const c=window.WVFC_CLASS;return s?s.name:c&&c.id===id?c.name:(people.find(p=>p.school_id===id)||{}).school||"your class";};
 async function renderClass(){
   const box=$("#st-class"),app=window.WVFC_APP;if(!app||!app.picks){box.hidden=true;return;}box.hidden=false;
   const picks=app.picks(),rows=(await app.classRows()).filter(r=>r.school_id===ST.school&&r.sold_at).sort((a,b)=>b.sold_at<a.sold_at?-1:1);
@@ -157,8 +170,8 @@ async function renderClass(){
     el("div",{class:"wide"},el("button",{class:"btn primary",type:"submit",id:"cb-go",text:"Buy for the Class Portfolio"})));
   const td=(t,k)=>el("td",{class:k||"",text:t});
   const held=picks.map(p=>({p,c:app.calc(p)}));
-  box.replaceChildren(el("h3",{class:"h3",text:`${name} Class Portfolio`}),
-    el("p",{class:"meta",text:(ST.role==="admin"?`You're trading for ${name}. Use the Viewing menu at the top to pick another school. `:"Only the club sponsor can buy and sell here. ")+"Trades use the real price right now, looked up by the database."}),
+  box.replaceChildren(el("h3",{class:"h3",text:/class$/i.test(name)?`${name} Portfolio`:`${name} Class Portfolio`}),
+    el("p",{class:"meta",text:(ST.role==="admin"?`You're trading for ${name}. Use the Viewing menu at the top to pick another school. `:"Only the teacher can buy and sell here. ")+"Trades use the real price right now, looked up by the database."}),
     form,m,
     el("h4",{class:"pth4",text:"What the class owns"}),
     picks.length?el("div",{class:"tablewrap"},el("table",{class:"pos"},
