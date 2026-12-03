@@ -454,8 +454,11 @@ setTimeout(done,5400);})();
           <option value="trailing_stop">Trailing stop: a stop that follows the price</option>
         </select>
         <p class="pthelp" id="pt-help"></p>
-        <label class="ptlabel" for="pt-qty">Shares</label>
-        <input class="ptinp" id="pt-qty" type="number" min="1" step="1" inputmode="numeric" placeholder="How many shares">
+        <div class="ptprices ptqty">
+          <div><label class="ptlabel" for="pt-qty">Shares</label><input class="ptinp" id="pt-qty" type="number" min="1" step="1" inputmode="numeric" placeholder="How many shares"></div>
+          <div><label class="ptlabel" for="pt-amt">Or amount ($)</label><input class="ptinp" id="pt-amt" type="number" min="1" step="any" inputmode="decimal" placeholder="Like 500"></div>
+        </div>
+        <p class="pthelp" id="pt-amtnote" hidden></p>
         <div class="ptprices">
           <div id="pt-stop-box" hidden><label class="ptlabel" for="pt-stop">Stop price ($)</label><input class="ptinp" id="pt-stop" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Like 180.00"></div>
           <div id="pt-limit-box" hidden><label class="ptlabel" for="pt-limit">Limit price ($)</label><input class="ptinp" id="pt-limit" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Like 175.00"></div>
@@ -612,7 +615,7 @@ setTimeout(done,5400);})();
 <script src="assets/app.js?v=2026120410"></script>
 <script src="assets/vendor/supabase-2.118.0.js"></script>
 <script src="assets/account.js?v=2026120350"></script>
-<script src="assets/paper.js?v=2026120410"></script>
+<script src="assets/paper.js?v=2026120420"></script>
 <script src="assets/feed.js?v=2026113021"></script>
 <script src="assets/top3.js?v=2026112910"></script>
 <script src="assets/discover.js?v=2026112701"></script>
