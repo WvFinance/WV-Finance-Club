@@ -185,7 +185,7 @@ async function loadSchool(){
   if(role==="teacher"){$("#tab-mine").hidden=true;$("#tab-trade").textContent="Class Trading";
     // Teachers already have the News tab, so the Class Portfolio menu skips its own News page for them (Charlie, 2026-12-03).
     const cn=document.querySelector('#pf-menu [data-view="classnews"]');if(cn)cn.hidden=true;}
-  if(role==="teacher"||role==="admin"){$("#tab-staff").hidden=role!=="admin";
+  if(role==="teacher"||role==="admin"){$("#tab-staff").hidden=false;
     window.WVFC_STAFF={db,role,school};document.dispatchEvent(new CustomEvent("wvfc:staff",{detail:window.WVFC_STAFF}));}
   // The admin's personal account gets a Users tab with every personal account (users.js, supabase/personal-users.sql).
   if(window.WVFC_INDIVIDUAL)db.rpc("users_admin").then(({data})=>{if(data!==true)return;$("#tab-users").hidden=false;

@@ -23,18 +23,19 @@ const STAT={open:"Waiting",filled:"Went through",canceled:"Canceled",failed:"Did
 let ST=null,loaded=false,people=[],schools=[];
 function start(d){if(ST)return;ST=d;
   const admin=d.role==="admin";
-  // Teachers (club sponsors) have no separate Students tab: their Paper Trading tab becomes the Class Portfolio,
-  // with their students below it.
+  // Teachers: their Paper Trading tab becomes Class Trading (buy and sell for the Class Portfolio), and their
+  // students and every trade the students made are on the Students tab (Charlie, 2026-12-03).
   if(!admin){const t=$("#trade");for(const id of ["#pt-loading","#pt-join","#pt-game"])$(id).style.display="none";
     t.querySelector(".sechead h2").textContent="Class Trading";
-    const sub=t.querySelector(".sechead .sub");if(sub)sub.textContent="You're the teacher, so you buy and sell for your Class Portfolio here. Below that is what your students are buying in Paper Trading (view only).";
+    const sub=t.querySelector(".sechead .sub");if(sub)sub.textContent="You're the teacher, so you buy and sell for your Class Portfolio here. See what your students are buying on the Students tab.";
     const code=window.WVFC_APP&&window.WVFC_APP.codeBox&&window.WVFC_APP.codeBox();
-    t.append(...(code?[code]:[]),$("#st-loading"),$("#st-body"));}
+    t.append(...(code?[code]:[]),$("#st-class"));
+    $("#st-sub").textContent="Your students' Paper Trading accounts and every trade they make. View only: nobody can trade for a student.";}
   if(admin)$("#st-sub").textContent=admin?"Admin view: every school's Class Portfolio and students. Only your account can see all schools. Students' game accounts are view only.":"Buy and sell for your school's Class Portfolio, and see what your students are buying in Paper Trading (view only). Only teachers can see this tab.";
-  const home=admin?"#staff":"#trade";if($(home)&&!$(home).hidden)load();}
+  if(!$("#staff").hidden||(!admin&&!$("#trade").hidden))load();}
 document.addEventListener("wvfc:staff",e=>start(e.detail));
 if(window.WVFC_STAFF)start(window.WVFC_STAFF);
-document.addEventListener("wvfc:tab",e=>{if(ST&&!loaded&&e.detail===(ST.role==="admin"?"staff":"trade"))load();});
+document.addEventListener("wvfc:tab",e=>{if(ST&&!loaded&&(e.detail==="staff"||(ST.role!=="admin"&&e.detail==="trade")))load();});
 
 async function load(){
   loaded=true;if(ST.role==="admin")loadAdmin();$("#st-loading").hidden=false;$("#st-loading").textContent="Loading students…";
@@ -58,7 +59,37 @@ function shown(){
   const school=ST.role==="admin"?$("#st-school").value:"all",q=$("#st-find").value.trim().toLowerCase();
   return students().filter(p=>(school==="all"||p.school_id===school)&&(!q||(p.name||"").toLowerCase().includes(q)||(p.email||"").toLowerCase().includes(q)));
 }
-function render(){renderClass();renderTiles();renderList();renderTeachers();}
+function render(){renderClass();renderTiles();renderList();renderTeachers();loadAllTrades();}
+
+/* ---------- Every trade by the students shown, newest first ---------- */
+// Reads each student's recent trades (the same view-only data as tapping a student, up to 50 each).
+let allTrades=null,tradesFor="",tradesShown=25;
+async function loadAllTrades(){
+  const box=$("#st-trades");if(!box)return;
+  const list=shown().filter(p=>p.joined&&p.trades>0),key=list.map(p=>p.user_id).join();
+  if(key===tradesFor&&allTrades){drawTrades();return;}
+  tradesFor=key;allTrades=null;tradesShown=25;
+  box.replaceChildren(el("h3",{class:"h3",text:"All student trades"}),el("p",{class:"meta",text:list.length?"Loading trades…":"No trades yet. Trades show here as soon as your students make them."}));
+  if(!list.length){allTrades=[];return;}
+  const out=[];let i=0;
+  const worker=async()=>{while(i<list.length){const p=list[i++];
+    try{const{data}=await ST.db.rpc("staff_student",{target:p.user_id});
+      for(const t of (data&&data.trades)||[])out.push({...t,who:p.name||p.email});}catch(e){}}};
+  await Promise.all(Array.from({length:Math.min(6,list.length)},worker));
+  if(key!==tradesFor)return;
+  allTrades=out.sort((a,b)=>new Date(b.at)-new Date(a.at));drawTrades();
+}
+function drawTrades(){
+  const box=$("#st-trades"),rows=allTrades.slice(0,tradesShown);
+  const td=(t,k)=>el("td",{class:k||"",text:t});
+  box.replaceChildren(el("h3",{class:"h3",text:"All student trades"}),
+    el("p",{class:"meta",text:allTrades.length?`${allTrades.length} trade${allTrades.length===1?"":"s"}, newest first.`:"No trades yet."}),
+    allTrades.length?el("div",{class:"tablewrap"},el("table",{class:"pos sttable"},
+      el("thead",{},el("tr",{},["When","Student","Did","Stock","Shares","Price","Total"].map((t,k)=>el("th",{class:k>3?"num":"",text:t})))),
+      el("tbody",{},rows.map(t=>el("tr",{},td(when(t.at)),td(t.who),el("td",{},el("span",{class:"pttag "+t.side,text:DID[t.side]||t.side})),
+        el("td",{},el("b",{class:"stsym",text:t.symbol})),td(String(+t.shares),"num"),td(fmt$(t.price),"num"),td(fmt$(t.total),"num")))))):"",
+    allTrades.length>tradesShown?el("button",{type:"button",class:"btn small",text:"Show more",onclick:()=>{tradesShown+=50;drawTrades();}}):"");
+}
 function renderTiles(){
   const list=shown(),play=list.filter(p=>p.joined);
   const avg=play.length?play.reduce((s,p)=>s+(+p.gain_pct),0)/play.length:null;
@@ -288,5 +319,5 @@ function renderHealth(st,prices,news,owned){
   box.replaceChildren(...parts);
 }
 $("#st-school").addEventListener("change",()=>{$("#st-detail").hidden=true;render();});
-$("#st-find").addEventListener("input",()=>{renderTiles();renderList();});
+$("#st-find").addEventListener("input",()=>{renderTiles();renderList();clearTimeout(loadAllTrades._t);loadAllTrades._t=setTimeout(loadAllTrades,400);});
 })();
