@@ -3,6 +3,8 @@ name: Update prices
 on:
   schedule:
     - cron: "30 21 * * 1-5"   # weekdays after the market closes (4:30pm Eastern in winter)
+    - cron: "15 1 * * 2-6"    # backup run in case GitHub skips or delays the one above
+    - cron: "0 10 * * 2-6"    # second backup, early next morning before the 6am briefs
   push:
     branches: [main]
     paths: [data/portfolio.json, data/portfolios/**, data/schools.json, scripts/update_prices.py, .github/workflows/update-prices.yml]
