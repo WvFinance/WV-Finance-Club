@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="Simple Street">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="assets/fonts.css?v=2026111201">
-<link rel="stylesheet" href="assets/style.css?v=2026120101">
+<link rel="stylesheet" href="assets/style.css?v=2026120301">
 <link rel="stylesheet" href="assets/glow.css?v=2026112910">
 <script>
 // The site opens for everyone, no login needed. Supabase keeps a login in this browser; without one the visitor is a guest.
@@ -91,6 +91,10 @@ setTimeout(done,5400);})();
             <b>Just me</b><span class="gd">Learn and practice investing on your own.</span>
             <ul><li>$50,000 in paper money</li><li>Plain-English news briefs</li><li>Public leaderboard</li></ul>
           </button>
+          <button type="button" class="gchoice gteach" role="radio" aria-checked="false" data-kind="teacher">
+            <span class="gic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7fb0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 20h10M12 16v4M7 9h6M7 12h4"/></svg></span>
+            <span><b>I'm a teacher</b><span class="gd">Start a class and get a code to give your students.</span></span>
+          </button>
         </div>
         <button class="gbtn" type="button" id="g-continue">Continue</button>
       </div>
@@ -100,6 +104,8 @@ setTimeout(done,5400);})();
         <h2 id="auth-title">Log in</h2>
         <label id="l-club" hidden>Class code<input id="auth-club" type="text" placeholder="The code from your teacher" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
         <div class="gfound" id="g-found" hidden></div>
+        <label id="l-cname" hidden>Class name<input id="auth-cname" type="text" placeholder="Like Mr. Lee's Finance Class" autocomplete="off" maxlength="50"></label>
+        <label id="l-sname" hidden>Your school<input id="auth-sname" type="text" placeholder="Like Naperville North High School" autocomplete="organization" maxlength="80"></label>
         <label id="l-name" hidden>Your name<input id="auth-name" type="text" placeholder="First and last name" autocomplete="name" maxlength="40"></label>
         <label><span id="l-email">Email</span><input id="auth-email" type="email" placeholder="you@email.com" autocomplete="email"></label>
         <label>Password<input id="auth-pass" type="text" data-pw placeholder="Your password" autocomplete="current-password" minlength="8"></label>
@@ -196,6 +202,7 @@ setTimeout(done,5400);})();
 <!-- PORTFOLIO -->
 <section role="tabpanel" id="portfolio" aria-labelledby="tab-portfolio">
  <div class="pview" id="pv-overview">
+  <div id="class-code" hidden></div>
   <div class="sechead">
     <div>
       <h2>Class Portfolio</h2>
@@ -600,14 +607,14 @@ setTimeout(done,5400);})();
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="config.js?v=2026111201"></script>
-<script src="assets/app.js?v=2026113040"></script>
+<script src="assets/app.js?v=2026120301"></script>
 <script src="assets/vendor/supabase-2.118.0.js"></script>
-<script src="assets/account.js?v=2026113001"></script>
+<script src="assets/account.js?v=2026120301"></script>
 <script src="assets/paper.js?v=2026113060"></script>
 <script src="assets/feed.js?v=2026113021"></script>
 <script src="assets/top3.js?v=2026112910"></script>
 <script src="assets/discover.js?v=2026112701"></script>
-<script src="assets/staff.js?v=2026111701"></script>
+<script src="assets/staff.js?v=2026120301"></script>
 <script src="assets/users.js?v=2026111701"></script>
 <script src="assets/numbers.js?v=2026112701"></script>
 <script src="assets/ratings.js?v=2026112910"></script>

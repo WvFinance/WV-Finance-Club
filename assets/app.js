@@ -205,6 +205,12 @@ function renderCompare(){
 }
 function renderPicks(){
   const wrap=$("#picks");wrap.replaceChildren();
+  if(!S.picks.length&&S.school&&S.school.custom){
+    const teach=window.WVFC_ROLE==="teacher"||window.WVFC_ROLE==="admin";
+    wrap.append(el("div",{class:"empty"},el("h3",{text:"No stocks yet"}),
+      el("p",{text:teach?"Your Class Portfolio is empty. Pick its first stock in Class Trading, then your students can follow how it does here.":"Your teacher hasn't picked the class's first stock yet. Check back soon!"}),
+      teach?el("a",{class:"btn primary",href:"#trade",text:"Go to Class Trading"}):""));
+    return;}
   if(!S.picks.length){
     wrap.append(el("div",{class:"empty"},el("h3",{text:"No picks yet"}),
       el("p",{text:"The portfolio fills up after each debate. Here's how a stock gets in:"}),
@@ -472,7 +478,7 @@ function saveWatch(){store.set("wvfc.watch",JSON.stringify(S.watch));if(window.W
 // Lets the account page (beta.html) load a saved watchlist and open stocks.
 // account.js tells us the member's school once they're logged in; boot() waits for it.
 let schoolSet;const schoolReady=new Promise(r=>{schoolSet=r;});
-window.WVFC_APP={schoolName(){return S.school&&!S.individual?S.school.name:"";},setSchool(id){schoolSet(id);},setMine(list){const m=[...new Set(list.map(bare))];if(S.mine&&m.join()===S.mine.join())return;S.mine=m;rendered.news=null;document.dispatchEvent(new CustomEvent("wvfc:mine"));if(S.loaded)renderTape();renderNews();renderHomeNews();loadMineBriefs();loadEarnings();if(!$("#news").hidden)renderNewsFeed();},setWatch(list){S.watch=list;store.set("wvfc.watch",JSON.stringify(list));renderWatch();},mine:()=>S.mine||[],watch:()=>(S.watch||[]).map(bare),openStock(sym){openStock(sym);showTab("search",true);},tk:()=>bare(S.tk),prices:()=>S.prices,refreshPicks:()=>refreshPicks(),sectorPie:(...a)=>sectorPie(...a),sectorsFor:t=>sectorsFor(t),stockName:t=>stockName(t),picks:()=>S.picks,classRows:()=>classRows(),calc:p=>calc(p)};
+window.WVFC_APP={schoolName(){return S.school&&!S.individual?S.school.name:"";},codeBox:()=>classCodeBox(),setSchool(id){schoolSet(id);},setMine(list){const m=[...new Set(list.map(bare))];if(S.mine&&m.join()===S.mine.join())return;S.mine=m;rendered.news=null;document.dispatchEvent(new CustomEvent("wvfc:mine"));if(S.loaded)renderTape();renderNews();renderHomeNews();loadMineBriefs();loadEarnings();if(!$("#news").hidden)renderNewsFeed();},setWatch(list){S.watch=list;store.set("wvfc.watch",JSON.stringify(list));renderWatch();},mine:()=>S.mine||[],watch:()=>(S.watch||[]).map(bare),openStock(sym){openStock(sym);showTab("search",true);},tk:()=>bare(S.tk),prices:()=>S.prices,refreshPicks:()=>refreshPicks(),sectorPie:(...a)=>sectorPie(...a),sectorsFor:t=>sectorsFor(t),stockName:t=>stockName(t),picks:()=>S.picks,classRows:()=>classRows(),calc:p=>calc(p)};
 function renderWatch(){
   const box=$("#wl");box.replaceChildren();const on=S.watch.some(w=>bare(w)===bare(S.tk));
   $("#wl-toggle").textContent=on?"On watchlist ✓":"Add to watchlist";
@@ -717,7 +723,7 @@ function classRows(){
 const dbPick=r=>({ticker:r.ticker,symbol:r.symbol||r.ticker,name:r.name||r.ticker,sector:r.sector||"",entryDate:r.entry_date,entryPrice:+r.entry_price,
   invested:+r.invested,shares:+r.shares,spyEntryPrice:r.spy_entry_price?+r.spy_entry_price:undefined,pitchedBy:r.pitched_by||"",thesis:r.thesis||"",dbId:r.id});
 function schoolPicks(sc){
-  if(!pfCache[sc.id])pfCache[sc.id]=Promise.all([loadJSON(sc.portfolio).then(j=>j.picks||[]).catch(()=>[]),classRows()]).then(([file,rows])=>{
+  if(!pfCache[sc.id])pfCache[sc.id]=Promise.all([(sc.portfolio?loadJSON(sc.portfolio):Promise.resolve({})).then(j=>j.picks||[]).catch(()=>[]),classRows()]).then(([file,rows])=>{
     rows=rows.filter(r=>r.school_id===sc.id);
     const soldFile=new Set(rows.filter(r=>r.from_file).map(r=>r.ticker+"|"+r.entry_date));
     return file.filter(p=>!soldFile.has(String(p.ticker||"").toUpperCase()+"|"+p.entryDate))
@@ -749,11 +755,27 @@ async function renderSchools(){
 // The header always says Simple Street. Class members see their club's name under it and their school's colors.
 function showBrand(sc){
   document.title="Simple Street";
-  const id=S.individual?"me":sc.id;
+  // Classes teachers made on the site get the Simple Street blue look (no glow).
+  const id=S.individual?"me":sc.custom?"class":sc.id;
   document.documentElement.dataset.school=id;try{localStorage.setItem("wvfc.theme",id);}catch(e){}
   $("#school-name").textContent=S.individual?"":(sc.club||sc.name);
   $("#brand-link").setAttribute("href",S.guest?"#news":S.individual?"#mine":"#portfolio");
+  renderClassCode();
 }
+// The class code box: the teacher of a class (and the admin) sees the code to give students.
+// A teacher who just made their class sees "Your class is ready!" once.
+function classCodeBox(){
+  const c=window.WVFC_CLASS,role=window.WVFC_ROLE;if(!c||!c.code||(role!=="teacher"&&role!=="admin")||S.individual)return null;
+  let fresh=false;try{fresh=sessionStorage.getItem("ss.newclass")==="1";}catch(e){}
+  const copy=el("button",{type:"button",class:"btn small",text:"Copy",onclick:async e=>{const b=e.currentTarget;
+    try{await navigator.clipboard.writeText(c.code);b.textContent="Copied!";}catch(err){b.textContent=c.code;}setTimeout(()=>{b.textContent="Copy";},1800);}});
+  return el("div",{class:"codebox"+(fresh?" fresh":"")},
+    el("div",{},fresh?el("b",{class:"cbhi",text:"Your class is ready!"}):"",
+      el("div",{class:"cblabel",text:"Class code"+(role==="admin"?` for ${c.name}`:"")}),
+      el("div",{class:"cbrow"},el("span",{class:"cbcode",text:c.code}),copy)),
+    el("p",{class:"cbhow",text:"Give this code to your students. On simplestreet.com.co they tap Sign in, then Create an account, then Join a class, and type the code."}));
+}
+function renderClassCode(){const box=$("#class-code");if(!box)return;const b=classCodeBox();box.hidden=!b;box.replaceChildren(...(b?[b]:[]));}
 
 // The strip across the top of the log in screen: the same moving ticker as inside the site.
 function renderGateTick(){
@@ -827,6 +849,8 @@ async function boot(){
   const sid=await Promise.race([schoolReady,new Promise(r=>setTimeout(()=>r(null),10000))]);
   // Guests get the Simple Street look, like "Just me" accounts.
   S.guest=sid==="guest";S.individual=sid==="me"||S.guest;
+  // Classes teachers made on the site come from the database (account.js), not data/schools.json.
+  for(const c of window.WVFC_CLASSES||[])if(!S.schools.some(sc=>sc.id===c.id))S.schools.push({id:c.id,name:c.name,club:c.name,portfolio:null,custom:true});
   S.school=S.schools.find(sc=>sc.id===sid)||S.schools[0];
   showBrand(S.school);
   S.picks=S.individual?[]:await schoolPicks(S.school);
