@@ -17,7 +17,7 @@ const STUDENT=[
   {el:"#tab-portfolio",t:"Class Portfolio",b:"The stocks your whole class owns together. Your teacher makes these trades. Tap the arrow to see the sector chart and class news."},
   {el:'#pv-overview a.btn[href="#ideas"]',t:"Submit Suggestion",b:"Think the class should buy a stock? Suggest it here and vote on your classmates' ideas. Votes are private."},
   {el:"#tab-news",t:"News",b:"Short, simple briefs on the market and popular stocks: what happened, why it matters and what to watch next."},
-  {el:"#tab-feed",t:"Feed",b:"See your classmates' trades and why they made them, plus trades by Congress, company bosses and big investors."},
+  {el:"#tab-feed",t:"Feed",b:"See your classmates' trades and why they made them, plus trades by Congress, CEOs and big investors."},
   {el:"#tab-discover",t:"Discover",b:"Looking for ideas? Browse industries, today's biggest movers, Top 3 Today and brand-new companies."},
   {el:"#tab-district",t:"Leaderboard",b:"See where you rank in your class. It's based on how much your $50,000 has grown."},
   {el:"#acct-switch",t:"Class or Personal",b:"Switch between your class account and your personal one. Each has its own $50,000."},
@@ -30,9 +30,9 @@ const TEACHER=[
   {el:"#tab-trade",t:"Class Trading",b:"Your teacher tools. Buy and sell for the Class Portfolio at real prices. Below that, tap any student to see what they own and why they bought it. View only."},
   {el:"#tab-district",t:"Leaderboard",b:"Your class ranked by how much each student's $50,000 has grown. Only names show, never emails."},
   SEARCH,
-  {el:"#tab-news",t:"News",b:"Plain-English briefs on the market and popular stocks. Great for a 5-minute class starter."},
-  {el:"#tab-feed",t:"Feed",b:"Your students' trades with the reason they wrote for each one, plus trades by Congress, company bosses and big investors."},
-  {el:"#tab-discover",t:"Discover",b:"Industries, today's biggest movers, Top 3 Today and new companies. Good for finding stocks for class pitches."},
+  {el:"#tab-news",t:"News",b:"Plain-English briefs on the market and popular stocks."},
+  {el:"#tab-feed",t:"Feed",b:"Your students' trades with the reason they wrote for each one, plus trades by Congress, CEOs and big investors."},
+  {el:"#tab-discover",t:"Discover",b:"Industries, today's biggest movers, Top 3 Today and new companies."},
   {t:"You're all set!",b:"Give your students your class code so they can join. For more, open the Teacher Guide at the bottom of any page."}
 ];
 // Visitors who aren't signed in: how to look up a company, learn how it makes money, and get to paper trading.
