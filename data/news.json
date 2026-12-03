@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "briefs": [
   {
    "bear": [
@@ -54,7 +54,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-02T23:05:59.697Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-02T23:05:59.697Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "The S&P 500 tracks about 500 of the biggest US companies, like Apple, Nvidia and JPMorgan. Bigger companies count more, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -137,7 +137,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-02T23:05:59.696Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-02T23:05:59.696Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange. It is full of tech companies like Apple, Microsoft and Nvidia, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -224,7 +224,7 @@
    "updatedAt": "2026-12-02T11:42:56.935Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "Apple makes the iPhone, Mac computers, iPads, Apple Watch and AirPods. It also earns money from services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -301,7 +301,7 @@
    "updatedAt": "2026-12-02T11:42:56.940Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "Amazon runs the world's biggest online store and the Prime membership. It also owns AWS, which rents computer power and storage over the internet to other companies.",
    "keyNumbers": [
     {
@@ -382,7 +382,7 @@
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank accounts and credit cards, makes loans, and helps big companies and rich clients invest and raise money.",
    "keyNumbers": [
     {
@@ -454,7 +454,7 @@
    ],
    "updatedAt": "2026-12-02T11:42:56.992Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, turns them into gasoline and other fuels, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -551,7 +551,7 @@
    ],
    "updatedAt": "2026-12-02T11:42:56.940Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "Johnson & Johnson is a giant health care company. It makes prescription medicines for cancer, immune diseases and brain disorders, plus medical devices used in surgery, heart care and eye care.",
    "keyNumbers": [
     {
@@ -645,7 +645,7 @@
     }
    ],
    "updatedAt": "2026-12-02T23:05:59.691Z",
-   "checkedAt": "2026-12-02T23:05:59.691Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "Bitcoin is the first and biggest cryptocurrency, a digital money that runs on a public network instead of a bank. Its supply is capped at 21 million coins, and its price moves on demand from people and big funds.",
    "keyNumbers": [
     {
@@ -733,7 +733,7 @@
     }
    ],
    "updatedAt": "2026-12-02T23:05:59.696Z",
-   "checkedAt": "2026-12-02T23:05:59.696Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "about": "Ether is the coin of Ethereum, a network that runs apps, digital tokens and stablecoins. People pay fees in ether to use the network, and it is the second-biggest cryptocurrency after bitcoin.",
    "keyNumbers": [
     {
@@ -807,7 +807,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "about": "MGM Resorts runs big casino hotels like the Bellagio and MGM Grand in Las Vegas, plus casinos in Macau through MGM China. It also co-owns BetMGM, an online sports betting and casino app.",
    "keyNumbers": [
@@ -886,7 +886,7 @@
      "date": "Dec 2, 2026"
     }
    ],
-   "checkedAt": "2026-12-02T23:05:59.695Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "updatedAt": "2026-12-02T23:05:59.695Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies, like Apple, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index, and companies with higher share prices count more.",
    "keyNumbers": [
@@ -969,7 +969,7 @@
      "date": "Nov 30, 2026"
     }
    ],
-   "checkedAt": "2026-12-02T23:05:59.697Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "updatedAt": "2026-12-02T23:05:59.697Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, from regional banks to young biotech firms. Most of them sell mainly inside the US, so it shows how the US economy is treating smaller businesses.",
    "keyNumbers": [
@@ -1009,32 +1009,44 @@
   {
    "ticker": "MU",
    "symbol": "MU",
-   "sentiment": "bullish",
-   "headline": "Micron jumps 6% to $731.58 as it signs memory deals running past 2031",
+   "sentiment": "neutral",
+   "headline": "Micron slips 1.65% to $719.51 as a probe into Nvidia's China sales hits chip stocks",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "South Korea reported record November chip exports of $62.98 billion, up 264.9% from a year earlier, a sign memory demand is still booming. Micron's $35.16 billion buyback (buying its own shares) can begin December 9, when some CHIPS Act limits end; spending all of it would cut the share count by about 5%. Micron made $133.19 billion in sales in its last fiscal year, up 256%, and expects about $61.5 billion in the current quarter alone. Wall Street expects Micron to spend about $55 billion on new factories in fiscal 2027, with new plants opening in mid-2027 and mid-2028.",
+   "summary": "CEO Sanjay Mehrotra said on December 1 that Micron expects memory supply in 2027 and 2028 to be even tighter than in 2026, meaning buyers will compete harder for chips. South Korea reported record November chip exports of $62.98 billion, up 264.9% from a year earlier, a sign memory demand is still booming. Micron made $133.19 billion in sales in its last fiscal year, up 256%, and expects about $61.5 billion in the current quarter alone. Even after this week's rally, Micron is still down 23.6% over the past three months, according to Zacks.",
    "bull": [
     "CFO Mark Murphy said the stock trades below 4 times next year's expected profit, very cheap for a company whose sales more than tripled last year.",
     "Micron generated $58.9 billion of free cash flow (cash left after paying for factories) last fiscal year and has only about $5 billion of debt, so it can afford the buyback.",
-    "Micron's NAND storage chip prices rose 30% in its June-August quarter while it sold about 10% more chips, showing customers will pay more."
+    "From the chip sector's November 20 low through December 1, chip stocks added more than $2 trillion in value with Micron among the leaders, showing buyers came back quickly after the fall."
    ],
    "bear": [
-    "Even after the rally, Micron is still more than 40% below its June peak of $1,255, showing how fast memory stocks can fall when traders fear prices will drop.",
-    "Micron expects its memory supply to grow in the low-20% range in both 2027 and 2028, and new factories coming online could eventually push prices down.",
-    "After December 9 the buyback is still limited by rules tied to CHIPS Act money, like keeping research spending above $3 billion, so it may not all be used quickly."
+    "A lawsuit filed June 25 says Micron, Samsung and SK hynix worked together to cut DRAM output and raise prices; a judge refused to throw it out on November 14, and the companies must answer by December 7.",
+    "Nvidia's boss Jensen Huang testifies before the Senate on December 3, and more bad news about chips reaching China could bring new export rules that slow AI chip sales.",
+    "Micron expects its memory supply to grow in the low-20% range in both 2027 and 2028, and new factories coming online could eventually push prices down."
    ],
    "nextEvent": "Dec 17: Micron quarterly earnings report",
    "sources": [
     {
+     "title": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares",
+     "url": "https://startupfortune.com/micron-falls-to-719-as-chip-selloff-and-a-dram-lawsuit-weigh-on-the-shares",
+     "outlet": "Startup Fortune",
+     "date": "Dec 3, 2026"
+    },
+    {
+     "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ's NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
+     "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 2, 2026"
+    },
+    {
+     "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 2, 2026"
+    },
+    {
      "title": "MU, SNDK, SKHY Start December Hot — Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
      "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-start-december-031037103.html",
      "outlet": "Stocktwits via Yahoo Finance",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Micron Stocks Gain 2.14% as $35 Billion Buyback Window Nears",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-gain-2-14-182348329.html",
-     "outlet": "GuruFocus via Yahoo Finance",
      "date": "Dec 1, 2026"
     },
     {
@@ -1051,18 +1063,18 @@
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
-   "updatedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
+   "updatedAt": "2026-12-03T11:41:12.215Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$731.58",
-     "note": "+5.96% on Dec 1"
+     "value": "$719.51",
+     "note": "-1.65% on Dec 2"
     },
     {
-     "label": "Three-day climb",
-     "value": "about +22%",
-     "note": "from $601.25 on Nov 25"
+     "label": "Below June peak",
+     "value": "about 43%",
+     "note": "peak ~$1,255 on Jun 25"
     },
     {
      "label": "Buyback plan",
@@ -1075,8 +1087,12 @@
      "note": "on next year's forecast"
     }
    ],
-   "whyMoved": "Micron rose 5.96% to $731.58 on December 1, its third straight big gain after closing at $646.95 on November 27 and $690.46 on November 30, so it is up about 22% from $601.25 on November 25. Micron said it has added new long-term supply deals on top of the 26 it described at its last earnings call, some running past 2031, and the first 26 came with $32 billion in customer deposits and promises. CEO Sanjay Mehrotra said even the lowest prices in these deals give Micron bigger profit margins than its best years in the past. Micron's profit depends almost entirely on what memory sells for, so locking in high minimum prices for years makes its future earnings much less likely to crash.",
+   "whyMoved": "Micron fell 1.65% to $719.51 on December 2, giving back part of a three-day jump that had lifted it about 22% from $601.25 on November 25 to $731.58 on December 1. The drop came after reports that the US Justice Department sent Nvidia subpoenas (orders to hand over information) in probes of AI chips that may have been smuggled into China, which pulled down chip stocks across the board; SanDisk fell about 5% and Seagate about 3%. Nothing changed inside Micron's own business that day, and the rally before it came from new long-term supply deals, some running past 2031, whose lowest prices still give Micron bigger profit margins than its best past years. Micron's profit depends almost entirely on what memory sells for, so a sector-wide scare can move the stock even when its own price deals stay in place.",
    "watch": [
+    {
+     "date": "Dec 7",
+     "what": "Micron, Samsung and SK hynix must answer the DRAM price lawsuit; a quick settlement would remove a worry, while a long fight keeps it hanging over the stock."
+    },
     {
      "date": "Dec 9",
      "what": "The $35.16 billion buyback can start; quick, large buying would show management thinks the stock is cheap."
@@ -1159,7 +1175,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-02T11:42:56.992Z",
+   "checkedAt": "2026-12-03T11:41:12.218Z",
    "updatedAt": "2026-11-28T02:54:15.954Z"
   }
  ],
