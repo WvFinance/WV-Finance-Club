@@ -193,7 +193,7 @@ async function renderClass(){
   const m=el("p",{class:"ptmsg",role:"alert"});
   const inp=(id,attrs)=>el("input",Object.assign({class:"ptinp",id},attrs));
   const form=el("form",{class:"stbuy",autocomplete:"off",onsubmit:e=>{e.preventDefault();buy(m);}},
-    el("div",{},el("label",{class:"ptlabel",for:"cb-sym",text:"Stock ticker"}),inp("cb-sym",{maxlength:40,placeholder:"Like COST",autocapitalize:"characters",spellcheck:"false",required:true})),
+    el("div",{},el("label",{class:"ptlabel",for:"cb-sym",text:"Stock ticker or name"}),inp("cb-sym",{maxlength:40,placeholder:"Like COST or Costco",autocapitalize:"none",spellcheck:"false",required:true})),
     el("div",{},el("label",{class:"ptlabel",for:"cb-amt",text:"Dollars to spend"}),inp("cb-amt",{type:"number",min:1,step:"0.01",inputmode:"decimal",placeholder:"Like 1000",required:true})),
     el("div",{},el("label",{class:"ptlabel",for:"cb-sec",text:"Sector"}),el("select",{class:"ptinp",id:"cb-sec"},SECTORS.map(x=>el("option",{value:x,text:x})))),
     el("div",{},el("label",{class:"ptlabel",for:"cb-who",text:"Pitched by (optional)"}),inp("cb-who",{maxlength:60,placeholder:"Student's name"})),
@@ -218,7 +218,7 @@ async function renderClass(){
 }
 async function buy(m){
   if(classBusy)return;m.textContent="";
-  const sym=$("#cb-sym").value.trim().toUpperCase(),amt=+$("#cb-amt").value;
+  const sym=(window.WVFC_APP&&window.WVFC_APP.ticker?window.WVFC_APP.ticker($("#cb-sym").value):$("#cb-sym").value.trim().toUpperCase()),amt=+$("#cb-amt").value;
   if(!sym){m.textContent="Type a ticker first, like COST.";return;}
   if(!(amt>=1)){m.textContent="Enter how many dollars to spend.";return;}
   const st=(await stockList()).get(sym);

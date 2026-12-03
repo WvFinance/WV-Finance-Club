@@ -474,6 +474,9 @@ $("#q").addEventListener("keydown",e=>{
 $("#q").addEventListener("blur",()=>setTimeout(()=>{sugg=[];showSuggest();},150));
 $("#searchform").addEventListener("submit",e=>{e.preventDefault();// A name like "apple" opens the top match; a ticker, or a symbol like NYSE:F, works as before.
   if(!/^[A-Z]+:/i.test($("#q").value.trim())){const top=findStocks($("#q").value)[0];if(top){sugg=[top];pickSuggest(0);return;}}const s=normSym($("#q").value);if(!s){toast("Type a ticker, like AAPL or NYSE:F");return;}$("#q").value="";$("#q").blur();openStock(s);showTab("search",true);});
+// "nike" -> "NKE": an exact ticker stays as it is; otherwise the best stock match by name; otherwise what was typed.
+function tickerFor(q){const raw=String(q||"").trim(),up=raw.toUpperCase();if(!raw||!stockList)return up;
+  if(stockList.some(s=>s.i>=0&&s.t===up))return up;const top=findStocks(raw).filter(s=>s.i>=0)[0];return top?top.t:up;}
 /* ---------- The same suggestions in the stock ticker boxes on Paper Trading and Class Trading ---------- */
 // Type letters of a name or ticker, pick a match, and the ticker is filled in (crypto is left out: it can't be traded here).
 // Works for boxes added later too (Class Trading draws its form after login), so it listens on the whole page.
@@ -504,7 +507,7 @@ function saveWatch(){store.set("wvfc.watch",JSON.stringify(S.watch));if(window.W
 // Lets the account page (beta.html) load a saved watchlist and open stocks.
 // account.js tells us the member's school once they're logged in; boot() waits for it.
 let schoolSet;const schoolReady=new Promise(r=>{schoolSet=r;});
-window.WVFC_APP={schoolName(){return S.school&&!S.individual?S.school.name:"";},codeBox:()=>classCodeBox(),setSchool(id){schoolSet(id);},setMine(list){const m=[...new Set(list.map(bare))];if(S.mine&&m.join()===S.mine.join())return;S.mine=m;rendered.news=null;document.dispatchEvent(new CustomEvent("wvfc:mine"));if(S.loaded)renderTape();renderNews();renderHomeNews();loadMineBriefs();loadEarnings();if(!$("#news").hidden)renderNewsFeed();},setWatch(list){S.watch=list;store.set("wvfc.watch",JSON.stringify(list));renderWatch();},mine:()=>S.mine||[],watch:()=>(S.watch||[]).map(bare),openStock(sym){openStock(sym);showTab("search",true);},tk:()=>bare(S.tk),prices:()=>S.prices,refreshPicks:()=>refreshPicks(),sectorPie:(...a)=>sectorPie(...a),sectorsFor:t=>sectorsFor(t),stockName:t=>stockName(t),picks:()=>S.picks,classRows:()=>classRows(),calc:p=>calc(p)};
+window.WVFC_APP={ticker:q=>tickerFor(q),schoolName(){return S.school&&!S.individual?S.school.name:"";},codeBox:()=>classCodeBox(),setSchool(id){schoolSet(id);},setMine(list){const m=[...new Set(list.map(bare))];if(S.mine&&m.join()===S.mine.join())return;S.mine=m;rendered.news=null;document.dispatchEvent(new CustomEvent("wvfc:mine"));if(S.loaded)renderTape();renderNews();renderHomeNews();loadMineBriefs();loadEarnings();if(!$("#news").hidden)renderNewsFeed();},setWatch(list){S.watch=list;store.set("wvfc.watch",JSON.stringify(list));renderWatch();},mine:()=>S.mine||[],watch:()=>(S.watch||[]).map(bare),openStock(sym){openStock(sym);showTab("search",true);},tk:()=>bare(S.tk),prices:()=>S.prices,refreshPicks:()=>refreshPicks(),sectorPie:(...a)=>sectorPie(...a),sectorsFor:t=>sectorsFor(t),stockName:t=>stockName(t),picks:()=>S.picks,classRows:()=>classRows(),calc:p=>calc(p)};
 function renderWatch(){
   const box=$("#wl");box.replaceChildren();const on=S.watch.some(w=>bare(w)===bare(S.tk));
   $("#wl-toggle").textContent=on?"On watchlist ✓":"Add to watchlist";
