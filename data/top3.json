@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T09:20:44Z",
+ "updated": "2026-12-03T13:44:18Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 195.71,
-   "week": 9.8,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 27% above today's price.",
+   "price": 198.88,
+   "week": 18.0,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 25% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 248.61
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 83.23,
-   "week": -1.3,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 22% above today's price.",
+   "price": 82.71,
+   "week": -2.1,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 23% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.86
@@ -24,52 +24,52 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 262.48,
-   "week": 2.8,
-   "why": "58 of 61 Wall Street experts say Buy. Their average price goal is $326, 24% above today's price.",
-   "buy": 58,
-   "analysts": 61,
-   "target": 326.5
+   "price": 262.47,
+   "week": 4.0,
+   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $326, 24% above today's price.",
+   "buy": 59,
+   "analysts": 62,
+   "target": 326.34
   }
  ],
  "movers": [
   {
-   "ticker": "PINS",
-   "name": "Pinterest",
-   "price": 21.29,
-   "week": 26.0,
-   "why": "Up 26.0% in the last 5 market days, with mostly good news this week.",
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "price": 357.15,
+   "week": 21.0,
+   "why": "Up 21.0% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Pinterest Stocks Jump 5.43% as Change-of-Control Pay Moves Keep Sale Talk Alive",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/pinterest-stocks-jump-5-43-181045795.html",
-    "source": "GuruFocus.com",
-    "date": "2026-11-27"
+    "title": "Dell Technologies Inc. Cl C stock rises Wednesday, outperforms market",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQREt1Z0sxckc4eWg3aVBzMldvUERwU1hMbG1YZklEbzREbzdFaVZLcG0yc0RBNTMyQlBjZmVrMERWMEYtejZyb2E0SkJSdnNIRTJtR2YwcXNHeGFDNUVzUFJ2eFFiTW5hNkMzVVdNQ09yXzg1OEt0b1k2T2Y1SDZLakREbnlJZ3JWYVBva01hWXhZLUZZYnJnTnpOeGROYk50cmRDcWpFZkNDS3NjNlhfUFU0b1g0X2p5OFlLTmtGQk03TFFvN2tTMU1lUVVhdWFReXV2a19DbGRJcWZEeUE?oc=5",
+    "source": "MarketWatch",
+    "date": "2026-12-02"
    }
   },
   {
    "ticker": "SNAP",
    "name": "Snap",
-   "price": 5.94,
-   "week": 20.7,
-   "why": "Up 20.7% in the last 5 market days, with mostly good news this week.",
+   "price": 5.8,
+   "week": 18.6,
+   "why": "Up 18.6% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Stock Market Today, Dec. 1: Snap Surges as Wells Fargo Raises Price Target on Subscription Revenue Momentum",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQmczZk94X2EwYmpYdFAwbmF6dU5RemxDdEVBNlpHNXN2RFNmMGtsQVItRVIybm1WWHFmVHJqVV9XTmJkMW9vUUowNnFNSlV1Z3B5YkJsUkRRc0RCYlh3cnQ4a09vQ2wtM2pMZ09oMnNrUXdGcXA0dEpqNTctM3ZlYlJWVVNyODZ5MUdPc2FsZ0x5T2pmV2RhUEJYOE5hSW1OWnU4QW1SYjdGSmdsY0loZ0hwbE51ajBUNDdmbFZlRkRrdDZUWS10dzF1bTQweF80Z0ZITzJ1UFZ6bWlDN1R0SG53VUtweTVPZm9WenVJOElqWVdpVk9LUjJZTTBXM25xNUM5bmdkOUdPOFlDdUdELU16WWVlXzQ?oc=5",
-    "source": "The Globe and Mail",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-1-224733325.html",
+    "source": "Motley Fool",
     "date": "2026-12-01"
    }
   },
   {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "price": 146.86,
-   "week": 14.8,
-   "why": "Up 14.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "price": 153.92,
+   "week": 17.0,
+   "why": "Up 17.0% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "CHTR Stock Posts 2nd Consecutive Day Of Gains: Retail Turns Bullish \u2014 'The Gift That Keeps On Giving'",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTUJQZnZDUDN6VnJXbUxrMjYwMVNVNGFCWThvTW11X3kwUEtxeVFUdk9JdnFBbU5peVFSTXRfMGd2OVhQZmVxZU02THJKVlppcGlZNW1ZcUY4c1BRaDhURlJZelIzT0llVE5zZGZPMlhjT01sWmdvcE1OSHFCZ0UxTFNzMm83X3Jxd2I0UzloN2FJazFDdXFsMENMRHd0dw?oc=5",
-    "source": "Yahoo Finance",
-    "date": "2026-11-26"
+    "title": "Lumentum Ends Higher With Marvell After a Premarket Slide. Marvell\u2019s CEO Is \u201cIncreasingly Optimistic\u201d the Deal Closes by 2027",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-ends-higher-marvell-premarket-024024388.html",
+    "source": "TIKR",
+    "date": "2026-12-03"
    }
   }
  ]
