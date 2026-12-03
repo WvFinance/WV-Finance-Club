@@ -73,7 +73,7 @@ $("#g-continue").addEventListener("click",()=>setMode(kind));
 const AUTH_ERR=[[/invalid login credentials/i,"That email and password don't match. Try again."],
   [/email not confirmed/i,"Confirm your email first. Check your inbox for the link."],[/password should be|weak password/i,"Pick a longer password, at least 8 characters."],
   [/already registered|already been registered/i,"That email already has an account. Log in, then add your other account from the Class / Personal switcher at the top."],[/rate limit|too many/i,"Too many tries. Wait a minute and try again."],[/club password|school code|class code/,"That's not a class code. Ask your teacher or club leader for it."],[/database error saving new user/i,"That class code or email wasn't accepted. Check both and try again."],[/fetch|network/i,"Couldn't reach the login server. Check your internet and try again."]];
-// New class accounts need their school's code (like wvhs01). This first look only gives a clear message;
+// New class accounts need their school's code (from their teacher). This first look only gives a clear message;
 // the real check happens inside the database (supabase/district.sql and supabase/individual.sql).
 async function checkSchool(code,email){
   if(!code)throw new Error("class code");

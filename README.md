@@ -67,7 +67,7 @@ Charts, search and headlines come from TradingView's free widgets and need no ac
 
 ## Member accounts
 
-Each member logs in with their own email and password (their school code, like wvhs01, is needed once, to make an account). Their watchlist (on the page that opens from the search bar at the top) is saved to their account, so it follows them to any device. The **My Portfolio** tab shows the stocks, shorts and waiting orders they have in the trading game below. Only they can see it.
+Each member logs in with their own email and password (their class code from their teacher is needed once, to make an account). Their watchlist (on the page that opens from the search bar at the top) is saved to their account, so it follows them to any device. The **My Portfolio** tab shows the stocks, shorts and waiting orders they have in the trading game below. Only they can see it.
 
 Logins and data are stored in [Supabase](https://supabase.com). `supabase/setup.sql` creates the tables and the rules that let each member see only their own data; run it once in Supabase's SQL Editor (it also removes the old `holdings` table that held Fidelity/Schwab uploads). The project address and publishable key are in `config.js` (the publishable key is meant to be public). Code: `assets/account.js`.
 
