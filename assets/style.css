@@ -352,13 +352,11 @@ html.guest .guestbar{display:flex;align-items:center;justify-content:space-betwe
 .gchoice.gteach .gic{flex:none}
 .gchoice.gteach b{display:block;margin:0;font-size:17px}
 /* Class code box: the teacher's code to give students (Class Portfolio and Class Trading). */
-.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin:0 0 18px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.codebox{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 14px;padding:8px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);max-width:100%}
 .codebox.fresh{border-color:var(--brand-2);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand-2) 25%,transparent)}
-.codebox .cbhi{display:block;font-family:var(--f-display);font-size:18px;margin-bottom:2px}
+.codebox .cbhi{flex-basis:100%;font-family:var(--f-display);font-size:14px}
 .codebox .cblabel{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.codebox .cbrow{display:flex;align-items:center;gap:12px}
-.codebox .cbcode{font-family:var(--f-mono);font-size:26px;font-weight:600;letter-spacing:.06em;color:var(--brand-2)}
-.codebox .cbhow{margin:0;flex:1 1 260px;color:var(--ink-2);font-size:14px}
+.codebox .cbcode{font-family:var(--f-mono);font-size:17px;font-weight:600;letter-spacing:.05em;color:var(--brand-2)}
 #trade>.codebox{margin-top:4px}
 .gic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#16264a}.gic.gold{background:#3a3112}
 .gback{appearance:none;border:0;background:none;color:#9aa6c2;font:inherit;font-size:14px;padding:0;cursor:pointer;justify-self:start}
