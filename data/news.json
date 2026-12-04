@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-03T23:06:09.886Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-03T23:06:09.886Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "The S&P 500 tracks about 500 of the biggest US companies, like Apple, Nvidia and JPMorgan. Bigger companies count more, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -131,7 +131,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-03T23:06:09.885Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-03T23:06:09.885Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, led by big tech companies like Apple, Microsoft and Nvidia. Because it is full of tech, it often moves more than other indexes when tech stocks rise or fall.",
    "keyNumbers": [
     {
@@ -218,7 +218,7 @@
    "updatedAt": "2026-12-02T11:42:56.935Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "Apple makes the iPhone, Mac computers, iPads, Apple Watch and AirPods. It also earns money from services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -252,156 +252,165 @@
   },
   {
    "bear": [
-    "If the bonds turn into shares, there will be more Amazon shares, which can shrink each owner's slice; Amazon is spending about $1.39 billion on contracts to limit that.",
-    "Heavy spending has squeezed free cash flow (cash left after big investments) to about $1.2 billion over the past year, so Amazon is borrowing to keep building.",
-    "Amazon's September-quarter profit per share of $1.89 came in below the about $1.96 analysts expected, a reminder that heavy spending can eat into earnings."
+    "Free cash flow was negative over the 12 months through September, so Amazon is spending more than it brings in while it builds AI data centers.",
+    "The $13 billion of new bonds can turn into shares, which could slightly shrink each owner's slice of the company if the stock climbs past about $341.",
+    "The stock is still about 9% below its 52-week high of $284.02, and it closed only about 1% above its 50-day average of $255.70."
    ],
    "bull": [
-    "The new bonds cost only 0.75% interest a year, far less than most companies pay, so Amazon gets cheap money for its building plans.",
-    "AWS sales grew 39% last quarter, and managers expect more than 40% growth in both 2027 and 2028, which matters because AWS is Amazon's most profitable business.",
-    "Amazon's own AI chips passed a $25 billion yearly sales pace and grew more than 100% from a year earlier, so it relies less on buying expensive chips from others."
+    "JPMorgan named Amazon one of its top two stocks and kept a $365 target, about 41% above the price, saying its AWS growth guesses may be too low.",
+    "Customers using AWS's AgentCore tools put twice as many AI agents to work in the last three months as in the nine months before, a sign AI demand is real.",
+    "Ad sales of $19.6 billion grew 11% last quarter and are expected to speed up to the high teens this quarter, and ads are very profitable."
    ],
-   "headline": "Amazon rises to $262.48 as it borrows $13B and shows off a fast new AI model",
-   "nextEvent": "Amazon's holiday-quarter results, expected in early 2027",
-   "sentiment": "bullish",
+   "headline": "Amazon falls 1.41% to $258.78 as worries grow about the cost of AI",
+   "nextEvent": "Amazon's holiday-quarter results, expected by early February 2027",
+   "sentiment": "neutral",
    "sources": [
+    {
+     "title": "Amazon closes at $258.78 as AI financing concerns weigh",
+     "url": "https://journalarta.com/en/2026/12/04/amazon-closes-at-258-78-as-ai-financing-concerns-weigh/",
+     "outlet": "JournalArta",
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
+     "url": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 3, 2026"
+    },
+    {
+     "title": "Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December.",
+     "url": "https://www.fool.com/investing/2026/12/03/prediction-amazon-will-be-1-of-the-dow-s-best-stocks-of-2027-here-s-why-it-s-a-buy-in-december/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 3, 2026"
+    },
     {
      "title": "Amazon Stock Price Rises 1.45% to $262.48 as Company Prices $13 Billion Bond Offering and Unveils AI Model",
      "url": "https://www.kotakneo.com/news/stocks/amazon-stock-price-rises-as-company-prices-13-billion-convertible-bond-offering-and-unveils-new-ai-model/",
      "outlet": "Kotak Neo",
-     "date": "Dec 2, 2026"
-    },
-    {
-     "title": "Stock Market Today, December 1, 2026: Warren Buffett Has Died, Berkshire Says",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
-     "outlet": "Stock Titan",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Amazon Is Bouncing on Black Friday After a Rough Week. Where's the Price Target?",
-     "url": "https://247wallst.com/investing/2026/12/01/amazon-is-bouncing-on-black-friday-after-a-rough-week-wheres-the-price-target/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets",
-     "url": "https://www.newstribune.com/news/2026/dec/01/cyber-monday-sales-to-top-15-billion-in-us/",
-     "outlet": "Reuters via News Tribune",
      "date": "Dec 1, 2026"
     }
    ],
-   "summary": "Amazon plans to spend about $220 billion in 2026, mostly on AI data centers, and spent $77.26 billion in the September quarter alone, up 120%. It expects fourth-quarter operating profit of $28.5 billion to $33.5 billion, up from $25 billion a year earlier. Adobe estimated a record $15.2 billion to $15.7 billion of US Cyber Monday online spending, and Amazon is the biggest online store. Amazon also earned $201.94 billion in sales in the September quarter, up 12.1%.",
+   "summary": "On December 3 JPMorgan analyst Doug Anmuth said AWS sales could grow 42% this quarter and 43% in 2027, up from 39% last quarter, after attending Amazon's cloud conference. AWS boss Matt Garman said of its homemade AI chips, 'We can't keep them on the shelf.' Amazon showed off Ergo, an AI model that runs on its own Trainium3 chips, on December 1. Analysts' average price target is $327.94, about 27% above the December 3 close.",
    "ticker": "AMZN",
-   "updatedAt": "2026-12-02T11:42:56.940Z",
+   "updatedAt": "2026-12-04T11:41:28.677Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
-   "about": "Amazon runs the world's biggest online store and the Prime membership. It also owns AWS, which rents computer power and storage over the internet to other companies.",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
+   "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells ads, Prime memberships and devices like Echo and Kindle.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$262.48",
-     "note": "+1.45% on Dec 1"
-    },
-    {
-     "label": "New borrowing",
-     "value": "$13B",
-     "note": "0.75% rate, due Jan 2030"
+     "value": "$258.78",
+     "note": "-1.41% on Dec 3"
     },
     {
      "label": "AWS cloud growth",
      "value": "+39%",
-     "note": "fastest in ~5 years"
+     "note": "to $46B, Q3"
     },
     {
-     "label": "Custom chip sales",
-     "value": "$25B+ a year",
-     "note": "pace hit in Q2 2026"
+     "label": "Ad sales",
+     "value": "$19.6B",
+     "note": "up 11%, Q3"
+    },
+    {
+     "label": "JPMorgan target",
+     "value": "$365",
+     "note": "a top-2 pick, Dec 3"
     }
    ],
-   "whyMoved": "Amazon rose for a third straight day, climbing 1.45% to $262.48 on December 1 after starting the day as low as $251.11, and it is now up 7.4% from its $244.43 close on November 25. That morning Amazon said it would borrow $13 billion (up to $15 billion) through bonds that pay only 0.75% a year and can turn into Amazon shares at $341.23, about 30% above the stock price. At its AWS cloud conference in Las Vegas, Amazon also unveiled Ergo, an AI model for writing software that can run on customers' own computers, plus a new chip called Trainium3SR. For the money, AWS earns most of Amazon's profit, so cheap borrowing to build more AI data centers and new products that bring in cloud customers both support its biggest profit engine.",
+   "whyMoved": "Amazon fell 1.41% to $258.78 on December 3, its second straight drop and its biggest one-day fall since November 25, even as the S&P 500 inched up 0.06%. It had been flat at $262.47 on December 2 after borrowing $13 billion through bonds that can turn into shares at about 30% above the stock price. Investors are worried about how much Amazon is spending on AI data centers: its free cash flow (cash left after paying for buildings and equipment) was negative over the 12 months through September. For the money, AWS brings in about two-thirds of Amazon's operating profit, so the bet is that this spending turns into faster cloud growth later.",
    "watch": [
     {
      "date": "Dec 4",
      "what": "The $13 billion bond sale is expected to close; a smooth close means Amazon has the cash locked in."
     },
     {
-     "date": "Early 2027",
-     "what": "Holiday-quarter results; operating profit inside the $28.5 billion to $33.5 billion range would be on plan, while AWS growth under 39% would hurt the cloud story."
+     "date": "Early Feb 2027",
+     "what": "Holiday-quarter results; AWS growth near JPMorgan's 42% guess would back the AI spending, while growth under 39% would hurt the cloud story."
     }
    ]
   },
   {
    "bear": [
-    "Expenses grew 12% last quarter while sales grew 8%, and costs growing faster than sales squeezes profit.",
-    "The stock is below its 20-day and 50-day averages, showing the November selling has not fully reversed.",
-    "The $2.7 billion set aside for bad loans included a $539 million increase in reserves, a sign the bank expects more borrowers to miss payments."
+    "The stock is down 7.67% in a month, worse than the 1.74% drop for the S&P 500 and the 1.15% drop for finance stocks, per Zacks.",
+    "Inflation at 3.8% and possible rate hikes could slow the economy and lead to more loans going bad, which banks must pay for.",
+    "At about 13 times next year's profit, JPMorgan costs more than its industry's 11.8 times, so it has less room for a miss."
    ],
    "bull": [
-    "JPMorgan earned a 20% return on tangible equity last quarter, meaning it made 20 cents a year for every dollar of shareholder money, which is very high for a bank.",
-    "Analysts tracked by Stockanalysis.com have an average target of $373.65, and Barclays kept a Buy rating with a $425 target on November 5.",
-    "GuruFocus puts JPMorgan's fair value at $332.86, above the November 27 price, and ETFs kept buying during the slide."
+    "In the Fed's toughest test, with 10% unemployment and stocks falling 58%, JPMorgan's safety cushion would only drop from 14.6% to 12.6%, still far above the 4.5% minimum.",
+    "Expected 2026 profit of $24.95 per share is up 22.66%, and that guess has not been cut in the last 30 days.",
+    "Higher interest rates in December, January and March, as J.P. Morgan economists expect, would let the bank charge more on loans than it pays on many deposits."
    ],
-   "headline": "JPMorgan bounces 4% to $322.96 after a two-week bank stock slide",
-   "nextEvent": "",
+   "headline": "JPMorgan slips 1.29% to $320.91 as banks lag and rate hikes come into view",
+   "nextEvent": "Jan 14, 2027: fourth-quarter earnings",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "JPMorgan Chase (JPM) Stock Price Prediction: JPMorgan holds above short-term support as traders watch a weak momentum backdrop",
-     "url": "https://blockchain.news/news/20261127-price-prediction-jpm-jpmorgan-holds-above-short-term-support",
-     "outlet": "Blockchain.News",
-     "date": "Nov 27, 2026"
+     "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
+     "url": "https://www.zacks.com/stock/news/3039763/jpmorgan-chase-co-jpm-stock-dips-while-market-gains-key-facts",
+     "outlet": "Zacks",
+     "date": "Dec 3, 2026"
     },
     {
-     "title": "JPMorgan Chase (JPM) Sees $92.2 Million in Net ETF Buying on Nov. 23",
-     "url": "https://sg.finance.yahoo.com/news/jpmorgan-chase-jpm-sees-92-110101868.html",
-     "outlet": "Yahoo Finance (GuruFocus)",
-     "date": "Nov 25, 2026"
+     "title": "How JPMorgan Chase Would Fare in a Recession, Based on Its 2026 Fed Stress Test",
+     "url": "https://www.fool.com/investing/2026/12/03/how-jpmorgan-chase-would-fare-in-a-recession-based-on-its-2026-fed-stress-test/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 3, 2026"
+    },
+    {
+     "title": "JPMorgan, BofA and Citi have a warning about AI and your money",
+     "url": "https://www.thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money",
+     "outlet": "TheStreet",
+     "date": "Dec 1, 2026"
     },
     {
      "title": "Bank stocks recover from Friday's tumble",
      "url": "https://seekingalpha.com/news/4675724-bank-stocks-recover-from-fridays-tumble",
      "outlet": "Seeking Alpha",
      "date": "Nov 23, 2026"
-    },
-    {
-     "title": "Bank stocks set to bounce back after Friday's crash",
-     "url": "https://seekingalpha.com/news/4675559-bank-stocks-set-to-bounce-back-after-fridays-crash",
-     "outlet": "Seeking Alpha",
-     "date": "Nov 23, 2026"
     }
    ],
-   "summary": "Earlier in November, big bank stocks formed a 'death cross,' a chart pattern where the short-term average price falls below the long-term one, which some traders see as a warning. JPMorgan's stock still sits below its 20-day average of $329.57 and its 50-day average of $334.21. The bank set aside $2.7 billion last quarter for loans that may go bad, including $2.2 billion already written off. The stock pays a dividend yield of about 1.88%.",
+   "summary": "Analysts expect fourth-quarter profit of $5.94 per share on $50.95 billion of sales when JPMorgan reports on January 14, 2027. For all of 2026 they expect $24.95 per share, up 22.66%. Inflation is running hot, with the Fed's favorite price measure up 3.8% from a year earlier in October, and Fed Governor Christopher Waller said a half-point hike should be considered in December. CEO Jamie Dimon has said JPMorgan will not let outside AI 'agents' log into customer accounts, and customers who give them access take on the risk.",
    "ticker": "JPM",
-   "updatedAt": "2026-11-28T02:54:15.954Z",
+   "updatedAt": "2026-12-04T11:41:28.737Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
-   "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank accounts and credit cards, makes loans, and helps big companies and rich clients invest and raise money.",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
+   "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase checking accounts and credit cards, makes loans to people and companies, and helps big companies raise money and trade stocks and bonds.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$322.96",
-     "note": "Nov 27 close"
+     "value": "$320.91",
+     "note": "-1.29% on Dec 3"
     },
     {
-     "label": "Two-week move",
-     "value": "-6.7%",
-     "note": "from $346.19 on Nov 13"
+     "label": "Next profit guess",
+     "value": "$5.94/share",
+     "note": "Q4, up 13.6%, Jan 14"
     },
     {
-     "label": "Last quarter profit",
-     "value": "$15.3B",
-     "note": "$5.57 per share"
+     "label": "Safety cushion",
+     "value": "14.6%",
+     "note": "vs 4.5% required"
     },
     {
      "label": "Price vs. profit",
-     "value": "13.3x",
-     "note": "P/E, GuruFocus"
+     "value": "13x",
+     "note": "next year, Zacks"
     }
    ],
-   "whyMoved": "JPMorgan fell from $346.19 on November 13 to $310.53 on November 20 as bank stocks tumbled with the whole market, then climbed back to $322.96 by November 27, a 4.0% bounce. Bank stocks recovered on Monday, November 23, with the SPDR S&P Bank fund up 1.7%, though that only erased Friday's losses, not the drop from the week before. Big funds were buyers on the way back: ETFs bought a net $180 million of JPMorgan stock on November 20 and $92.2 million on November 23. For the money, JPMorgan earns mostly from the gap between what it charges on loans and pays on deposits, plus fees; last quarter sales rose 8% to $50.9 billion, but costs rose faster, up 12% to $27.3 billion.",
-   "watch": []
+   "whyMoved": "JPMorgan fell 1.29% to $320.91 on December 3 while the S&P 500 edged up 0.06%, giving back gains after closing at $325.10 on December 2. Bank stocks as a group fell about 1.15% over the past month, and Zacks says JPMorgan lost 7.67% in that stretch, more than the market's 1.74% drop. For the money, JPMorgan earns mostly from the gap between what it charges on loans and what it pays on deposits, plus fees for trading and deals. J.P. Morgan's own economists now expect the Federal Reserve to raise interest rates by a quarter point in December, January and March, which can widen that gap but also makes it harder for borrowers to repay loans.",
+   "watch": [
+    {
+     "date": "Dec 9",
+     "what": "The Fed's rate decision; a quarter-point hike is what J.P. Morgan's economists expect, while a half-point hike would be a bigger shock to borrowers."
+    },
+    {
+     "date": "Jan 14",
+     "what": "Fourth-quarter results; profit near $5.94 per share would be on plan, while higher money set aside for bad loans would be a warning."
+    }
+   ]
   },
   {
    "ticker": "XOM",
@@ -448,7 +457,7 @@
    ],
    "updatedAt": "2026-12-02T11:42:56.992Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, turns them into gasoline and other fuels, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -545,7 +554,7 @@
    ],
    "updatedAt": "2026-12-02T11:42:56.940Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "Johnson & Johnson is a giant health care company. It makes prescription medicines for cancer, immune diseases and brain disorders, plus medical devices used in surgery, heart care and eye care.",
    "keyNumbers": [
     {
@@ -633,7 +642,7 @@
     }
    ],
    "updatedAt": "2026-12-03T23:06:09.883Z",
-   "checkedAt": "2026-12-03T23:06:09.883Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "Bitcoin is the first and biggest digital currency, created in 2009. It is not run by any bank or government; a worldwide network of computers keeps track of who owns each coin.",
    "keyNumbers": [
     {
@@ -727,7 +736,7 @@
     }
    ],
    "updatedAt": "2026-12-03T23:06:09.885Z",
-   "checkedAt": "2026-12-03T23:06:09.885Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "about": "Ether is the digital currency of Ethereum, a network where people run apps for payments, games and trading without a bank in the middle. It is the second-biggest crypto after bitcoin.",
    "keyNumbers": [
     {
@@ -805,7 +814,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "updatedAt": "2026-11-28T02:54:15.954Z",
    "about": "MGM Resorts runs big casino hotels like the Bellagio and MGM Grand in Las Vegas, plus casinos in Macau through MGM China. It also co-owns BetMGM, an online sports betting and casino app.",
    "keyNumbers": [
@@ -884,7 +893,7 @@
      "date": "Dec 2, 2026"
     }
    ],
-   "checkedAt": "2026-12-03T23:06:09.885Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "updatedAt": "2026-12-03T23:06:09.885Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies, like Apple, JPMorgan, Nvidia and Walmart. It is the oldest major US stock index, and companies with higher share prices count more in it.",
    "keyNumbers": [
@@ -967,7 +976,7 @@
      "date": "Nov 30, 2026"
     }
    ],
-   "checkedAt": "2026-12-03T23:06:09.885Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
    "updatedAt": "2026-12-03T23:06:09.885Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, small factories and young health care firms. It shows how smaller businesses are doing, and they often feel interest rates and the US economy more than giants do.",
    "keyNumbers": [
@@ -1007,38 +1016,38 @@
   {
    "ticker": "MU",
    "symbol": "MU",
-   "sentiment": "neutral",
-   "headline": "Micron slips 1.65% to $719.51 as a probe into Nvidia's China sales hits chip stocks",
+   "sentiment": "bullish",
+   "headline": "Micron jumps 5.8% to $761.10 after Goldman Sachs raises it to Buy",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "CEO Sanjay Mehrotra said on December 1 that Micron expects memory supply in 2027 and 2028 to be even tighter than in 2026, meaning buyers will compete harder for chips. South Korea reported record November chip exports of $62.98 billion, up 264.9% from a year earlier, a sign memory demand is still booming. Micron made $133.19 billion in sales in its last fiscal year, up 256%, and expects about $61.5 billion in the current quarter alone. Even after this week's rally, Micron is still down 23.6% over the past three months, according to Zacks.",
+   "summary": "CEO Sanjay Mehrotra said on December 1 that he expects memory supply in 2027 and 2028 to be even tighter than in 2026, and Micron says most of its 2027 HBM (the special stacked memory used in AI chips) is already sold at much higher prices. Research firm TrendForce expects regular DRAM contract prices to rise 10% to 15% in the last three months of 2026. Micron has new long-term supply deals with some customers that run past 2031. A $35.16 billion share buyback can start on December 9.",
    "bull": [
-    "CFO Mark Murphy said the stock trades below 4 times next year's expected profit, very cheap for a company whose sales more than tripled last year.",
-    "Micron generated $58.9 billion of free cash flow (cash left after paying for factories) last fiscal year and has only about $5 billion of debt, so it can afford the buyback.",
-    "From the chip sector's November 20 low through December 1, chip stocks added more than $2 trillion in value with Micron among the leaders, showing buyers came back quickly after the fall."
+    "Goldman's $1,100 target is about 45% above the December 3 close, and the firm says 2028 AI building will be bigger than 2027.",
+    "More than 75% of Micron's fiscal 2027 shipments are already promised to customers, so a big part of next year's sales is locked in.",
+    "Micron told investors it does not see when supply and demand will balance, and new factory space is not expected until late 2028, which keeps chips scarce."
    ],
    "bear": [
-    "A lawsuit filed June 25 says Micron, Samsung and SK hynix worked together to cut DRAM output and raise prices; a judge refused to throw it out on November 14, and the companies must answer by December 7.",
-    "Nvidia's boss Jensen Huang testifies before the Senate on December 3, and more bad news about chips reaching China could bring new export rules that slow AI chip sales.",
-    "Micron expects its memory supply to grow in the low-20% range in both 2027 and 2028, and new factories coming online could eventually push prices down."
+    "Goldman cut its target from $1,250 to $1,100 and still called 2028 demand a meaningful risk, so even the bulls are less sure than before.",
+    "TrendForce's main forecast has DRAM price increases shrinking through 2027, going flat in late 2027 and falling in 2028, which would squeeze profit.",
+    "The stock is still about 39% below its 52-week high of $1,255 and swung by 11% to 19% in single days in late November, showing how jumpy it is."
    ],
    "nextEvent": "Dec 17: Micron quarterly earnings report",
    "sources": [
     {
-     "title": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares",
-     "url": "https://startupfortune.com/micron-falls-to-719-as-chip-selloff-and-a-dram-lawsuit-weigh-on-the-shares",
-     "outlet": "Startup Fortune",
+     "title": "Why Micron Stock Is Up Today",
+     "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 3, 2026"
+    },
+    {
+     "title": "Micron Rises 3% on Goldman Sachs Upgrade to Buy and $1,100 Price Target; SanDisk Gains 2%, Western Digital Holds Steady",
+     "url": "https://247wallst.com/investing/2026/12/03/micron-rises-2-on-goldman-sachs-upgrade-to-buy-and-1100-price-target-sandisk-gains-2-western-digital-holds-steady/",
+     "outlet": "24/7 Wall St.",
      "date": "Dec 3, 2026"
     },
     {
      "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ's NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
      "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/",
      "outlet": "24/7 Wall St.",
-     "date": "Dec 2, 2026"
-    },
-    {
-     "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
-     "outlet": "Yahoo Finance",
      "date": "Dec 2, 2026"
     },
     {
@@ -1052,44 +1061,38 @@
      "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/",
      "outlet": "The Motley Fool",
      "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Why Micron Stock Is Gaining Today",
-     "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/",
-     "outlet": "The Motley Fool",
-     "date": "Nov 30, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
-   "updatedAt": "2026-12-03T11:41:12.215Z",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
+   "updatedAt": "2026-12-04T11:41:28.740Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$719.51",
-     "note": "-1.65% on Dec 2"
+     "value": "$761.10",
+     "note": "+5.78% on Dec 3"
     },
     {
-     "label": "Below June peak",
-     "value": "about 43%",
-     "note": "peak ~$1,255 on Jun 25"
+     "label": "Goldman target",
+     "value": "$1,100",
+     "note": "Buy, cut from $1,250"
     },
     {
-     "label": "Buyback plan",
-     "value": "$35.16B",
-     "note": "can start Dec 9"
+     "label": "Quarter sales goal",
+     "value": "$61.5B",
+     "note": "plus or minus $1.5B"
     },
     {
-     "label": "Price vs. profit",
-     "value": "~4x",
-     "note": "on next year's forecast"
+     "label": "Up this year",
+     "value": "about 158%",
+     "note": "per 24/7 Wall St., Dec 3"
     }
    ],
-   "whyMoved": "Micron fell 1.65% to $719.51 on December 2, giving back part of a three-day jump that had lifted it about 22% from $601.25 on November 25 to $731.58 on December 1. The drop came after reports that the US Justice Department sent Nvidia subpoenas (orders to hand over information) in probes of AI chips that may have been smuggled into China, which pulled down chip stocks across the board; SanDisk fell about 5% and Seagate about 3%. Nothing changed inside Micron's own business that day, and the rally before it came from new long-term supply deals, some running past 2031, whose lowest prices still give Micron bigger profit margins than its best past years. Micron's profit depends almost entirely on what memory sells for, so a sector-wide scare can move the stock even when its own price deals stay in place.",
+   "whyMoved": "Micron rose 5.78% to $761.10 on December 3, a day after slipping to $719.51, and it is now up about 27% from $601.25 on November 25. The jump came when Goldman Sachs analyst James Schneider raised the stock from Neutral to Buy, calling the recent drop a good entry point. Goldman expects about 57 gigawatts of new AI data centers to be built in 2028, up from about 35 gigawatts in 2027, which pushes back on the fear that the memory boom is about to peak. Micron's profit depends almost entirely on what memory chips sell for, so more data centers competing for a limited supply of chips means higher prices and fatter profits; chip peers AMD and SK hynix also rose about 6% to 7% that day.",
    "watch": [
     {
      "date": "Dec 7",
-     "what": "Micron, Samsung and SK hynix must answer the DRAM price lawsuit; a quick settlement would remove a worry, while a long fight keeps it hanging over the stock."
+     "what": "Micron, Samsung and SK hynix must answer a lawsuit claiming they cut DRAM output to raise prices; a quick settlement would remove a worry."
     },
     {
      "date": "Dec 9",
@@ -1097,7 +1100,7 @@
     },
     {
      "date": "Dec 17",
-     "what": "Quarterly results; sales near the $61.5 billion Micron guided would be on plan, while weaker comments on 2027 prices would feed fears the memory boom is peaking."
+     "what": "Quarterly results; sales near the $61.5 billion Micron guided would be on plan, while weaker comments on 2027 prices would feed fears the boom is peaking."
     }
    ]
   },
@@ -1105,13 +1108,18 @@
    "ticker": "DPZ",
    "symbol": "DPZ",
    "sentiment": "bullish",
-   "headline": "Domino's climbs to $358.30, up 4.9% in two weeks after a Baird upgrade",
-   "about": "Domino's Pizza is the world's biggest pizza chain, with stores in over 90 countries. Most stores are owned by franchisees, who pay Domino's fees and buy dough and supplies from it.",
+   "headline": "JPMorgan lifts its Domino's target to $360 as the stock dips near $350",
+   "about": "Domino's Pizza is the world's biggest pizza chain, with over 21,000 stores in more than 90 markets. Most stores are owned by franchisees, who pay Domino's fees and buy dough and supplies from it.",
    "keyNumbers": [
     {
-     "label": "Stock price",
-     "value": "$358.30",
-     "note": "Nov 27 close"
+     "label": "Price on Dec 1",
+     "value": "$350.68",
+     "note": "down from $358.30, Nov 27"
+    },
+    {
+     "label": "JPMorgan target",
+     "value": "$360",
+     "note": "raised from $350, Dec 1"
     },
     {
      "label": "US same-store sales",
@@ -1119,27 +1127,22 @@
      "note": "last quarter, vs +5.2%"
     },
     {
-     "label": "Baird target",
-     "value": "$400",
-     "note": "raised from $320, Nov 13"
-    },
-    {
      "label": "Price vs. profit",
-     "value": "19.9x",
-     "note": "P/E, MarketBeat"
+     "value": "19.3x",
+     "note": "5-year middle: 26.4x"
     }
    ],
-   "whyMoved": "Domino's rose from $341.72 on November 13 to $361.53 on November 25, then eased to $358.30 on November 27, a 4.9% gain over two weeks. The push started November 13, when Baird analyst Chris O'Cull raised the stock to Outperform with a $400 target, saying he sees a clearer path to better sales, especially bigger order sizes in the fourth quarter. Domino's earns most of its money from franchise fees and from selling dough and supplies to its stores, so it needs more pizzas sold at existing stores. That is the weak spot: US same-store sales (sales at stores open at least a year) grew just 0.3% last quarter, down from 5.2% a year earlier.",
-   "summary": "Last quarter's profit was $4.60 per share, beating the $4.33 analysts expected, on sales of $1.19 billion, up 3.4%. Even after the rally, the stock is down about 19.7% in 2026. State Street cut its stake by 53.1% in the third quarter, while EVP Frank Garrido sold 2,850 shares at $348.52 on November 17. The quarterly dividend is $1.99 per share.",
+   "whyMoved": "Domino's traded around $350.68 on December 1, down about 2% from $358.30 on November 27, after a rally that began when Baird raised the stock to Outperform with a $400 target on November 13. That same day, December 1, JPMorgan analyst John Ivankoe kept his Overweight rating and raised his target to $360 from $350, while BTIG repeated its Buy rating with a $425 target. Domino's earns most of its money from franchise fees and from selling dough and supplies to its stores, so it needs more pizzas sold at existing stores. That is the weak spot: US same-store sales (sales at stores open at least a year) grew only 0.3% last quarter, down from 5.2% a year earlier.",
+   "summary": "Last quarter's profit was $4.60 per share, beating the $4.33 analysts expected, on sales of $1.19 billion, up 3.4%. Not every analyst is cheering: Bank of America kept Buy but cut its target to $410 from $455, and StoneX cut to $400 from $430. Insiders sold about $2.66 million of stock in the last three months and bought none, including EVP Frank Garrido's 2,850 shares at $348.52 on November 17. The quarterly dividend is $1.99 per share.",
    "bull": [
-    "Baird's $400 target is about 12% above the November 27 price, and its upgrade drove a 15.5% one-month rally.",
-    "Profit per share of $4.60 beat estimates and rose from $4.08 a year earlier, helped by wider margins and new stores around the world.",
-    "MarketBeat's analyst average target is $380.69, with 18 Buy-type ratings versus 1 Sell."
+    "BTIG's $425 target is about 21% above the December 1 price, and Baird ($400) and JPMorgan ($360) both raised their views in the past three weeks.",
+    "At about 19.3 times its yearly profit, the stock is cheaper than its five-year middle of about 26.4 times, so expectations are lower than usual.",
+    "Profit per share of $4.60 beat estimates and rose from $4.08 a year earlier, helped by new stores around the world."
    ],
    "bear": [
-    "US same-store sales grew only 0.3%, and the finance chief said full-year growth should land toward the low end of the plan.",
-    "Global retail sales grew 3.2% to $4.84 billion, about half the 6.3% growth a year earlier.",
-    "Baird warned weaker 2026 results could slow how many new stores open in 2027, and international same-store sales rose just 0.2%."
+    "US same-store sales grew just 0.3%, and the finance chief said full-year growth should land toward the low end of the plan.",
+    "Bank of America and StoneX both cut their targets, by $45 and $30, showing some analysts expect less growth than before.",
+    "The stock is still well below its 52-week high of $442.35, and insiders have only sold shares lately."
    ],
    "watch": [
     {
@@ -1154,10 +1157,10 @@
    "nextEvent": "Dec 15: dividend record date",
    "sources": [
     {
-     "title": "Domino's Pizza Inc DPZ stock: State Street Corp cuts stake",
-     "url": "https://www.marketbeat.com/instant-alerts/filing-dominos-pizza-inc-dpz-stock-state-street-corp-cuts-stake-2026-11-26/",
-     "outlet": "MarketBeat",
-     "date": "Nov 26, 2026"
+     "title": "DPZ Maintained Overweight by JP Morgan, Price Target Raised to $360",
+     "url": "https://www.gurufocus.com/news/9232762/dpz-maintained-overweight-by-jp-morgan-price-target-raised-to-360",
+     "outlet": "GuruFocus",
+     "date": "Dec 1, 2026"
     },
     {
      "title": "Domino's Pizza (DPZ) Shares Climbed, What Is Driving Attention Today?",
@@ -1173,8 +1176,79 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-03T11:41:12.218Z",
-   "updatedAt": "2026-11-28T02:54:15.954Z"
+   "checkedAt": "2026-12-04T11:41:28.740Z",
+   "updatedAt": "2026-12-04T11:41:28.732Z"
+  },
+  {
+   "ticker": "INTC",
+   "symbol": "INTC",
+   "sentiment": "neutral",
+   "headline": "Intel drops 3.26% to $60.50 as chip stocks slide despite Tesla chip talk",
+   "about": "Intel designs and makes computer chips, including the processors inside most Windows laptops and many data center servers. It also runs a 'foundry' business that builds chips designed by other companies.",
+   "keyNumbers": [
+    {
+     "label": "Stock price",
+     "value": "$60.50",
+     "note": "-3.26% on Dec 2"
+    },
+    {
+     "label": "Below June peak",
+     "value": "about 57%",
+     "note": "peak $140.94, Jun 22"
+    },
+    {
+     "label": "Quarterly sales",
+     "value": "$16.51B",
+     "note": "up 20.9%, Sept quarter"
+    },
+    {
+     "label": "Custom chip pace",
+     "value": "$5B+ a year",
+     "note": "was $200M before CEO Tan"
+    }
+   ],
+   "whyMoved": "Intel fell 3.26% to $60.50 on December 2, from $62.54 the day before, after three straight gains that had lifted it from $59.20. The drop came as chip stocks sold off together after Nvidia's boss was questioned about AI chips being smuggled into China; Nvidia fell 3.16% the same day. A report from The Information that Tesla talked about having Intel build its AI chips, if Tesla's own Terafab plant falls behind, was not enough to lift the stock. For the money, Intel's biggest hope is its foundry business, which makes chips for other companies, but no deal, chip volume or dollar amount with Tesla has been announced.",
+   "summary": "Intel already licenses its newest 14A chip-making process to Terafab, the SpaceX-Tesla chip venture, which aims for first test chips by mid-2027 and full production in late 2028. At a UBS conference on December 1, Intel said its custom chip business is now running above $5 billion a year, and finance chief Dave Zinsner said capacity for its Granite Rapids server chips will more than double in 2027. Last quarter Intel made $16.51 billion in sales, up 20.9%, but profit fell to $3.32 billion from $4.06 billion. The stock is still about 68% above its one-year low of $36.05 from December 2025.",
+   "bull": [
+    "Custom chips grew from about $200 million a year when CEO Lip-Bu Tan arrived to over $5 billion a year now, showing outside customers are signing up.",
+    "Doubling Granite Rapids server chip capacity in 2027 means Intel expects much more data center demand, its most profitable kind of sale.",
+    "Tesla and SpaceX already use Intel's 14A process through Terafab, and a direct Tesla order would be a big win for Intel's factories."
+   ],
+   "bear": [
+    "Terafab is behind schedule: a key ASML machine slipped from late 2026 to early 2027 because its test line is not ready.",
+    "AMD's tech chief warned that rising memory costs could cause a double-digit drop in PC shipments in 2027, and PCs are still Intel's core business.",
+    "Profit fell to $3.32 billion last quarter from $4.06 billion even as sales grew, and the stock is about 57% below its June peak."
+   ],
+   "watch": [
+    {
+     "date": "Jan 28",
+     "what": "Fourth-quarter results; a signed foundry deal with real volumes, or rising profit, would back the rebound, while another profit drop would hurt."
+    }
+   ],
+   "nextEvent": "Jan 28, 2027: fourth-quarter earnings",
+   "sources": [
+    {
+     "title": "Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html",
+     "outlet": "Yahoo Finance (GuruFocus)",
+     "date": "Dec 3, 2026"
+    },
+    {
+     "title": "Intel Stock (INTC) Falls 3.3% as Chip Stocks Slide (Dec 2)",
+     "url": "https://www.heygotrade.com/en/news/intel-intc-stock-news-december-3-2026/",
+     "outlet": "Gotrade",
+     "date": "Dec 3, 2026"
+    },
+    {
+     "title": "Intel stock gains to $60.40 as three-session rise faces a wider test",
+     "url": "https://journalarta.com/en/2026/12/01/intel-stock-gains-to-60-40-as-three-session-rise-faces-a-wider-test/",
+     "outlet": "JournalArta",
+     "date": "Dec 1, 2026"
+    }
+   ],
+   "name": "Intel",
+   "checkedAt": "2026-12-04T11:41:28.740Z",
+   "updatedAt": "2026-12-04T11:41:28.736Z"
   }
  ],
  "market": {
