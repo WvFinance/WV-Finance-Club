@@ -119,7 +119,9 @@ async function askOneModel(apiKey, model, prompt, system) {
 }
 
 // Turns Gemini's reply into a finished brief, or throws if anything is missing.
-export function checkBrief(text, articles, { needTwoOutlets = true } = {}) {
+// quiet: a small company with only 1 or 2 articles; fewer sources and reasons are accepted.
+export function checkBrief(text, articles, { needTwoOutlets = true, quiet = false } = {}) {
+  const need = quiet ? 1 : 3;
   const start = text.indexOf("{"), end = text.lastIndexOf("}");
   if (start < 0 || end < start) throw new Error("no JSON in reply");
   const b = JSON.parse(text.slice(start, end + 1));
@@ -128,12 +130,12 @@ export function checkBrief(text, articles, { needTwoOutlets = true } = {}) {
   // A headline that runs long is cut at a word instead of throwing the whole brief away.
   if (b.headline.length >= 90) b.headline = b.headline.slice(0, 86).replace(/\s+\S*$/, "").replace(/[,;:\s-]+$/, "") + "…";
   if (!b.summary) throw new Error("summary missing");
-  if (!Array.isArray(b.bull) || b.bull.length < 3 || !Array.isArray(b.bear) || b.bear.length < 3) throw new Error("needs 3 bull and 3 bear reasons");
+  if (!Array.isArray(b.bull) || b.bull.length < need || !Array.isArray(b.bear) || b.bear.length < need) throw new Error(`needs ${need} bull and ${need} bear reasons`);
   const picked = [...new Set((b.sources || []).map(Number))].filter(n => n >= 1 && n <= articles.length);
   const sources = picked.map(n => articles[n - 1]).map(a => ({ title: a.title, url: a.url, outlet: a.outlet, date: a.date }));
   const outlets = new Set(sources.map(s => s.outlet));
   const outletsAvailable = new Set(articles.map(a => a.outlet)).size;
-  if (sources.length < 3) throw new Error(`used ${sources.length} articles from ${outlets.size} outlets`);
+  if (sources.length < Math.min(need, articles.length)) throw new Error(`used ${sources.length} articles from ${outlets.size} outlets`);
   // Two outlets are wanted, but when nearly all the news comes from one site (Google News is
   // sometimes down) the second try accepts one outlet instead of showing no brief at all.
   if (needTwoOutlets && outlets.size < Math.min(2, outletsAvailable)) throw new Error(`used ${sources.length} articles from ${outlets.size} outlets`);
@@ -157,12 +159,12 @@ export function checkBrief(text, articles, { needTwoOutlets = true } = {}) {
 }
 
 // One rewrite if the wording is too hard; keeps whichever version has fewer problems.
-async function simplify(apiKey, model, prompt, articles, brief) {
+async function simplify(apiKey, model, prompt, articles, brief, opts) {
   const problems = wordingProblems(brief);
   if (!problems.length) return brief;
   try {
     const ask = `${prompt}\n\nHere is a draft of the brief:\n${JSON.stringify({ ...brief, sources: undefined })}\n\nRewrite it so a high school student understands it easily. Fix these problems:\n- ${problems.join("\n- ")}\nKeep the same facts. Reply with the full JSON object, with the same "sources" numbers as before: ${JSON.stringify(brief.sourceNumbers)}.`;
-    const again = checkBrief(await askGemini(apiKey, model, ask), articles);
+    const again = checkBrief(await askGemini(apiKey, model, ask), articles, opts);
     return wordingProblems(again).length <= problems.length ? again : brief;
   } catch (e) {
     if (e instanceof BriefError) throw e;
@@ -175,6 +177,16 @@ async function simplify(apiKey, model, prompt, articles, brief) {
 // beforeAI runs just before Gemini is first used, so the daily limits only count real briefs
 // (typos and stocks with no news don't use up the day's briefs; index.js gives a fund's count back if it has no news).
 // listing: the ticker's row on the site's stock list (funds.js); a fund gets a brief built from its holdings' news.
+// A stock with only 1 or 2 articles (even looking back 2 months) still gets a shorter "quiet" brief:
+// what the company does plus the news there is, with dates, so the reader isn't left with nothing.
+const quietNote = (n, days) => `NOTE: this is a small company with little news. There ${n === 1 ? "is only 1 article" : `are only ${n} articles`}, from the last ${days === 14 ? "two weeks" : "two months"}. This overrides the rules above:
+- Write a shorter brief from what there is. Use every article; 1 or 2 is fine.
+- Start the summary by saying when the latest news came out (like "The latest news came out on Nov 20.").
+- "about" matters most here: explain what the company does in plain words. If you don't know the company, use only what the articles say.
+- "whyMoved" may be an empty string if the articles don't explain a price move.
+- Give 1 to 3 bull and 1 to 3 bear reasons, each from the articles or from what the company does.
+- "keyNumbers" only from the articles; use [] if they have none. Never make up a number, date or fact.`;
+
 export async function writeBrief(apiKey, symbol, model, { beforeAI, listing, kv, finnhubKey } = {}) {
   const ticker = symbol.split(":").pop();
   let counted = false;
@@ -184,16 +196,21 @@ export async function writeBrief(apiKey, symbol, model, { beforeAI, listing, kv,
     await startAI();
     fund = await fundInfo(listing, { kv, ask: (system, prompt) => askGemini(apiKey, model, prompt, system) });
   }
-  const articles = await gatherNews(ticker, fund);
-  if (articles.filter(a => !a.official).length < 3) throw new BriefError(`only ${articles.length} recent articles`, "no-news");
+  const articles = await gatherNews(ticker, fund, { name: listing?.name });
+  const news = articles.filter(a => !a.official).length;
+  // Under 3 articles is a "quiet" brief; no articles at all (or a ticker not on the site's list) is still no brief.
+  if (!news || (news < 3 && !listing)) throw new BriefError(`only ${news} articles`, "no-news");
+  const quiet = news < 3;
   await startAI();
-  const prompt = `Write the news brief for ${symbol}.${fund ? `\n\n${fundNote(fund)}` : ""}\n\nArticles:\n\n${articleBlock(articles)}`;
+  const name = listing?.name ? ` (${listing.name})` : "";
+  const prompt = `Write the news brief for ${symbol}${name}.${fund ? `\n\n${fundNote(fund)}` : ""}${quiet ? `\n\n${quietNote(news, articles.days)}` : articles.days > 14 ? "\n\nThere was little news in the last two weeks, so some articles are up to two months old. Say the dates so readers know how old the news is." : ""}\n\nArticles:\n\n${articleBlock(articles)}`;
+  const opts = { quiet };
   let lastError;
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       // The second try tells Gemini what went wrong the first time.
-      const ask = attempt && lastError && !/^Gemini /.test(lastError.message || "") ? `${prompt}\n\nYour last answer was rejected (${lastError.message}). Fix that: use at least 3 articles (from 2 different outlets if you can), a headline under 90 characters, and exactly 3 bull and 3 bear reasons.` : prompt;
-      const brief = explainJargon(await simplify(apiKey, model, prompt, articles, checkBrief(await askGemini(apiKey, model, ask), articles, { needTwoOutlets: attempt === 0 })));
+      const ask = attempt && lastError && !/^Gemini /.test(lastError.message || "") ? `${prompt}\n\nYour last answer was rejected (${lastError.message}). Fix that: ${quiet ? "use every article, a headline under 90 characters, and 1 to 3 bull and bear reasons" : "use at least 3 articles (from 2 different outlets if you can), a headline under 90 characters, and exactly 3 bull and 3 bear reasons"}.` : prompt;
+      const brief = explainJargon(await simplify(apiKey, model, prompt, articles, checkBrief(await askGemini(apiKey, model, ask), articles, { ...opts, needTwoOutlets: attempt === 0 && !quiet }), opts));
       // Education only: a brief that still gives buy/sell advice after the rewrite is never shown.
       if (givesAdvice(brief)) throw new Error("brief gives buy/sell advice");
       // The stock price shown must be the real one (Finnhub), never a number the AI misread.
@@ -203,6 +220,8 @@ export async function writeBrief(apiKey, symbol, model, { beforeAI, listing, kv,
       }
       delete brief.sourceNumbers;
       if (fund) { brief.fund = true; brief.name = brief.name || fund.name; }
+      // The site shows a short "not much news lately" note on these, with the newest article's date.
+      if (quiet || articles.days > 14) { brief.quiet = true; brief.newestNews = articles.filter(a => !a.official)[0]?.date || ""; }
       return brief;
     } catch (e) {
       if (e instanceof BriefError) throw e;

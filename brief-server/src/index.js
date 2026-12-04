@@ -74,7 +74,7 @@ export default {
       const t = (url.searchParams.get("symbol") || "AAPL").toUpperCase().split(":").pop();
       if (!/^[A-Z][A-Z0-9.\-]{0,9}$/.test(t)) return json({ error: "bad ticker" }, 400, headers);
       if (!(await countUp(env, "checks:" + today(), Number(env.CHECK_LIMIT || 30)))) return json({ error: "Feed checks are used up for today." }, 429, headers);
-      return json(await checkFeeds(t), 200, headers);
+      return json(await checkFeeds(t, (await findListing(t).catch(() => null))?.name), 200, headers);
     }
     if (url.pathname === "/recent-errors") return json((await env.BRIEFS.get("errors", "json")) || [], 200, headers);
     if (url.pathname !== "/brief") return json({ error: "not found" }, 404, headers);
@@ -114,7 +114,7 @@ export default {
       if (["limit-minute", "daily", "visitor", "no-news"].includes(e.kind)) for (const k of counted) await countDown(env, k);
       if (e.kind === "no-news") {
         // A real ticker just has quiet news; only a ticker that isn't on the list might be a typo.
-        if (listing) return json({ error: `There isn't enough recent news about ${listing.name} (${ticker}) to write a brief right now. Try again in a few days.` }, 404, headers);
+        if (listing) return json({ error: `We couldn't find any news about ${listing.name} (${ticker}) from the last two months, so there's no brief yet. Try again in a few days.` }, 404, headers);
         return json({ error: `We couldn't find enough recent news for ${ticker}. Make sure you typed the stock's ticker symbol, not the company name (for example NFLX for Netflix).` }, 404, headers);
       }
       if (e.kind === "limit-minute") return json({ error: "Lots of people are asking for briefs right now. Try again in a minute." }, 429, headers);
