@@ -700,8 +700,10 @@ function whyBlock(n){return n.whyMoved?el("div",{class:"blk"},el("h4",{text:"Why
 
 // The brief shows "Why it moved", the summary and "What they do" in full.
 // Bulls and bears are drop-downs; What to watch next is always open (titles green/red, text inside white).
+// Small companies with little news get a shorter brief built from older news; say so plainly.
+function quietLine(n){return n.quiet?el("p",{class:"quietnote",text:`Not much news about this company lately${n.newestNews?`. The newest story is from ${n.newestNews.replace(/, \d{4}$/,"")}`:""}, so this brief is shorter and uses older news.`}):null;}
 function briefParts(n){
-  const body=[whyBlock(n),n.summary?el("p",{class:"lede",text:n.summary}):null,aboutLine(n)].filter(Boolean);
+  const body=[quietLine(n),whyBlock(n),n.summary?el("p",{class:"lede",text:n.summary}):null,aboutLine(n)].filter(Boolean);
   const box=body.length?el("div",{class:"bmore"},...body):null;
   // Always shown in full, no "Read more" (Charlie, 2026-11-29).
   if(box)box.classList.add("open");const btn=null;

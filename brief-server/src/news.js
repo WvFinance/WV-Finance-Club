@@ -3,10 +3,11 @@
 // Used by the brief server before Gemini writes the brief.
 
 import { isWeakSource } from "./fact-check.js";
-import { secLookup, secFacts } from "./sec.js";
+import { secLookup, secFacts, companyNames } from "./sec.js";
 
 const UA = "Mozilla/5.0 (compatible; WVFC-brief-server/1.0; +https://wvfinance.github.io)";
 const DAYS = 14;
+const QUIET_DAYS = 60;      // a small company with little news gets a brief from up to 2 months back
 const MAX_ARTICLES = 15;
 const FULL_TEXT = 6;        // how many articles to read in full
 const PAGE_CAP = 200000;    // most characters read from one article page
@@ -97,8 +98,8 @@ export function parseYahoo(xml) {
 }
 
 // Keeps recent, real, non-duplicate articles, newest first.
-export function cleanArticles(lists, now = new Date(), max = MAX_ARTICLES) {
-  const cutoff = now.getTime() - DAYS * 86400000;
+export function cleanArticles(lists, now = new Date(), max = MAX_ARTICLES, days = DAYS) {
+  const cutoff = now.getTime() - days * 86400000;
   const seen = new Set();
   const out = [];
   // Each feed newest first, then take turns between feeds so every brief gets a mix of outlets.
@@ -156,11 +157,12 @@ const FEEDS = {
 const lookup = ticker => secLookup(ticker).catch(e => { console.warn("SEC lookup failed:", String(e.message || e)); return null; });
 
 // What each feed returned, for the /news-check test (no AI, no cost).
-export async function checkFeeds(ticker) {
+export async function checkFeeds(ticker, listName) {
   const company = await lookup(ticker);
-  const out = { company: company ? company.short : "not found at the SEC (searching by ticker)" };
+  const searchName = company?.short || (listName ? companyNames(listName.replace(/\s+\d[\d.]*%.*$/, "")).short : undefined);
+  const out = { company: company ? company.short : searchName ? `not found at the SEC (searching by list name "${searchName}")` : "not found at the SEC (searching by ticker)" };
   for (const [name, f] of Object.entries(FEEDS)) {
-    try { const items = await f(ticker, company?.short); out[name] = { items: items.length, recent: cleanArticles([items]).length }; }
+    try { const items = await f(ticker, searchName); out[name] = { items: items.length, recent: cleanArticles([items]).length, last60days: cleanArticles([items], new Date(), MAX_ARTICLES, QUIET_DAYS).length }; }
     catch (e) { out[name] = { error: String(e.message || e) }; }
   }
   try { const f = await secFacts(company); out.SEC = f ? f.text : "no recent quarterly numbers"; }
@@ -184,14 +186,24 @@ function fundFeeds(fund) {
 }
 
 // fund: from funds.js when the ticker is a fund, otherwise leave it out.
-export async function gatherNews(ticker, fund = null) {
+// name: the company name from the site's stock list, used to search when the SEC doesn't know
+// the company (companies from other countries, like BTQ from Canada, file different reports).
+// The list that comes back has .days: 14 normally, or 60 when the last two weeks had under 3 articles.
+export async function gatherNews(ticker, fund = null, { name } = {}) {
   // Funds don't file company reports, so the SEC is only asked about companies.
   const company = fund ? null : await lookup(ticker);
+  const searchName = company?.short || (name ? companyNames(name.replace(/\s+\d[\d.]*%.*$/, "")).short : undefined);
   const official = fund ? Promise.resolve(null) : secFacts(company).catch(e => { console.warn("SEC failed:", String(e.message || e)); return null; });
-  const feeds = await Promise.allSettled(fund ? fundFeeds(fund) : Object.values(FEEDS).map(f => f(ticker, company?.short)));
+  const feeds = await Promise.allSettled(fund ? fundFeeds(fund) : Object.values(FEEDS).map(f => f(ticker, searchName)));
   for (const f of feeds) if (f.status === "rejected") console.warn("news feed failed:", String(f.reason));
   // Price "predictions" and copy-paste sites are left out before the AI ever sees them (fact-check.js).
-  const articles = cleanArticles(feeds.filter(f => f.status === "fulfilled").map(f => f.value.filter(a => !isWeakSource(a))), new Date(), fund ? MAX_ARTICLES + 3 : MAX_ARTICLES);
+  const lists = feeds.filter(f => f.status === "fulfilled").map(f => f.value.filter(a => !isWeakSource(a)));
+  const max = fund ? MAX_ARTICLES + 3 : MAX_ARTICLES;
+  let days = DAYS;
+  let articles = cleanArticles(lists, new Date(), max, days);
+  // Small companies can go weeks without news. Rather than no brief at all, look back further
+  // in what the feeds already sent (no extra calls); the brief then says the news is older.
+  if (articles.length < 3) { days = QUIET_DAYS; articles = cleanArticles(lists, new Date(), max, days); }
 
   // Google News links only redirect in a browser, so read full text from direct links (Yahoo, Bing).
   const direct = articles.filter(a => !/news\.google\.com/.test(a.url)).slice(0, FULL_TEXT);
@@ -201,5 +213,7 @@ export async function gatherNews(ticker, fund = null) {
   }));
   // The company's official numbers go first, so the brief can quote real results.
   const facts = await official;
-  return facts ? [facts, ...articles] : articles;
+  const out = facts ? [facts, ...articles] : articles;
+  out.days = days;
+  return out;
 }
