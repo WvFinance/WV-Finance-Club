@@ -3,167 +3,163 @@
  "briefs": [
   {
    "bear": [
-    "Markets widely expect the Fed to raise rates again on December 9, which makes borrowing more expensive for companies and shoppers.",
-    "The 10-year bond rate at about 5.08% means safe bonds pay well, which can pull money away from stocks.",
-    "Big tech names like Meta (about -2.9%) and Microsoft (about -2.0%) fell, and they make up a large share of the index."
+    "Nvidia fell 7.8% and was the biggest drag on the index, and it is one of the largest companies in it.",
+    "OpenAI's sales pace of about $50 billion is about 20% below its own goal, which raises doubts about the money chip and cloud companies expect from AI.",
+    "US employers cut 6,000 jobs in November and earlier months were revised down by 78,000, a sign the economy may be cooling."
    ],
    "bull": [
-    "The index is still up 7.2% from its November 20 low of 6,910.39, so the late-November bounce is holding.",
-    "Cybersecurity stocks rose 13% to 14% on the NSA warning, since governments and businesses may need to spend more on new security.",
-    "Oil falling about 3% to about $84 a barrel lowers fuel and shipping costs for many companies in the index."
+    "More stocks in the index rose than fell on Friday, so the drop came mostly from a few AI giants rather than the whole market.",
+    "The 10-year bond rate fell to 5.01% from 5.07% after the jobs report, which lowers borrowing costs for companies and home buyers.",
+    "After Friday's drop, the index costs about 17 times expected profits, its cheapest level since 2023, according to The Spokesman-Review."
    ],
-   "headline": "S&P 500 ends nearly flat as cybersecurity jumps and bitcoin tumbles",
+   "headline": "S&P 500 falls 1.47% as Nvidia and AI stocks erase the week's gain",
    "market": true,
    "name": "S&P 500",
-   "nextEvent": "Dec 4: November jobs report",
+   "nextEvent": "Dec 9: Fed interest rate decision",
    "order": 1,
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "sources": [
     {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+     "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "title": "THE CLOSING BELL: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+     "url": "https://www.961bbb.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+     "outlet": "Associated Press",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
-     "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm",
+     "title": "Wall Street sinks as Nvidia fuels fresh AI jitters",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+     "outlet": "The Spokesman-Review",
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
+     "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
      "outlet": "24/7 Wall St.",
-     "date": "Dec 3, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html",
-     "outlet": "The Motley Fool",
-     "date": "Dec 2, 2026"
+     "date": "Dec 4, 2026"
     }
    ],
-   "summary": "Nvidia CEO Jensen Huang told a Senate committee that computers with Nvidia chips are being smuggled, and the stock fell 0.76% to $150.57 after being down 3% to 4% early. C3.ai sank after pulling its forecast for fiscal 2027, and DexCom fell about 16% on a proposed Medicare change for glucose monitors. Tesla and SpaceX were reported to be in talks about a merger worth about $3.6 trillion combined. Oil fell about 3% to about $84 a barrel while gold rose more than 2% to about $3,760 an ounce.",
+   "summary": "US employers cut 6,000 jobs in November when about 90,000 new jobs were expected, but the unemployment rate fell to 4.0%. Weaker hiring pushed the 10-year bond rate down to 5.01% from 5.07%, which helped home builders D.R. Horton (+1.7%) and Lennar (+1%) on hopes for cheaper mortgages. Ulta Beauty rose 5.9% and Kroger 3.8% after both beat profit forecasts and raised their outlooks. Oracle, a big OpenAI partner, fell almost 10% to a more than three-year low.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-03T23:06:09.886Z",
+   "updatedAt": "2026-12-04T23:05:45.191Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "The S&P 500 tracks about 500 of the biggest US companies, like Apple, Nvidia and JPMorgan. Bigger companies count more, so it is the most common way to measure how the whole US stock market is doing.",
+   "checkedAt": "2026-12-04T23:05:45.191Z",
+   "about": "The S&P 500 tracks about 500 of the biggest US companies, from Apple and Nvidia to Walmart, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,405.98",
-     "note": "Dec 3 close"
+     "value": "7,297.07",
+     "note": "close, Dec 4"
     },
     {
-     "label": "Thursday",
-     "value": "+0.06%",
-     "note": "+4.72 points"
+     "label": "Friday's move",
+     "value": "-1.47%",
+     "note": "down 108.91 points"
     },
     {
-     "label": "Since Nov 20 low",
-     "value": "+7.2%",
-     "note": "from 6,910.39"
+     "label": "Week change",
+     "value": "about 0%",
+     "note": "vs 7,297.49 on Nov 27"
     },
     {
-     "label": "10-year rate",
-     "value": "5.08%",
-     "note": "Dec 3, unchanged"
+     "label": "10-year bond rate",
+     "value": "5.01%",
+     "note": "down from 5.07%"
     }
    ],
-   "whyMoved": "The S&P 500 rose 4.72 points, or 0.06%, to 7,405.98 on Thursday, December 3, after being down as much as 0.6% in the morning. The NSA, a US spy agency, told government agencies and companies to switch to new kinds of security codes, saying AI companies had found ways that could weaken the ones used today. That sent cybersecurity stocks soaring, with Zscaler up 14.2%, Palo Alto Networks up 14.2% and CrowdStrike up 13.6% and chip makers AMD up about 6% and Intel about 4%. Those gains balanced out drops in Meta, Microsoft, Amazon and Apple, so the index ended almost exactly where it started.",
+   "whyMoved": "The S&P 500 fell 108.91 points, or 1.47%, to 7,297.07 on Friday, December 4, wiping out its whole gain for the week since it closed at 7,297.49 on November 27. The Wall Street Journal reported that OpenAI's yearly sales pace is about $50 billion, roughly flat since late September and about 20% below its own goal, and Nvidia fell 7.8% after a report that it will delay its quarterly report. That matters because a handful of AI giants make up a big slice of the index, so when buyers doubt that AI spending will pay off, those few stocks can pull the whole index down. Even so, more stocks in the index rose than fell, which shows the drop was about AI, not the whole economy.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The November jobs report comes out at 8:30 a.m. ET; a private report on Wednesday showed 76,000 new jobs, so a much bigger number could make more Fed rate hikes likely."
-    },
-    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; markets widely expect another quarter-point hike, so the Fed's plans for 2027 may matter even more than the decision."
+     "what": "The Fed announces its interest rate decision at 2 p.m. ET; about 92% of traders expected a quarter-point hike before the jobs report. A hike as expected means little surprise, while any hint of more hikes next year would weigh on stocks."
     }
    ]
   },
   {
    "bear": [
-    "Huang admitted chips are being smuggled, which could bring tighter rules on Nvidia, one of the index's biggest companies.",
-    "C3.ai fell about 34% after pulling its fiscal 2027 forecast, showing investors punish software companies that can't promise growth.",
-    "The 10-year bond rate of 5.08% makes the future profits of fast-growing tech companies worth less today."
+    "Nvidia, AMD and Broadcom each fell about 8%, and these big chip makers make up a large part of the index.",
+    "OpenAI's sales pace is about 20% below its own goal, so its plans to buy chips and data centers may shrink.",
+    "Oracle, which builds data centers for OpenAI, fell almost 10% to a more than three-year low."
    ],
    "bull": [
-    "Cybersecurity companies jumped 13% to 14% on the NSA warning, since governments and businesses may now need to spend more on new security.",
-    "Chip makers AMD (about +6%) and Intel (about +4%) rose, a sign buyers still want companies tied to computing power.",
-    "The index is up 9.5% from its November 20 low of 22,617.73, so most of the recent rebound has held."
+    "The 10-year bond rate fell to 5.01% from 5.07%, and lower rates make the future profits of tech companies worth more today.",
+    "Anthropic joins the Nasdaq-100 on December 21, adding a fast-growing AI company to the group of the 100 biggest Nasdaq stocks.",
+    "SentinelOne jumped 18% after strong results, showing buyers still reward tech companies that beat expectations."
    ],
-   "headline": "Nasdaq rises 0.34% as cybersecurity and chip stocks jump on encryption news",
+   "headline": "Nasdaq drops 2.37% as OpenAI sales worries and Nvidia sink chip stocks",
    "market": true,
    "name": "Nasdaq",
-   "nextEvent": "Dec 4: November jobs report",
+   "nextEvent": "Dec 9: Fed interest rate decision",
    "order": 2,
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "sources": [
     {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+     "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "title": "THE CLOSING BELL: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+     "url": "https://www.961bbb.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+     "outlet": "Associated Press",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
-     "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 3, 2026"
+     "title": "Wall Street sinks as Nvidia fuels fresh AI jitters",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+     "outlet": "The Spokesman-Review",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html",
-     "outlet": "The Motley Fool",
-     "date": "Dec 2, 2026"
+     "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 4, 2026"
     }
    ],
-   "summary": "Nvidia fell 0.76% to $150.57 after CEO Jensen Huang told senators that computers with its chips are being smuggled, recovering from a drop of 3% to 4% earlier. C3.ai sank about 34% after it pulled its forecast for fiscal 2027. Quantum computing stocks rallied, with IonQ up about 13% during the day. Anthropic's stock hit a record high, topping its first-day peak of $115.10.",
+   "summary": "Nvidia also faces questions from senators about its chips ending up in China, and it was reported it will delay its quarterly filing. Anthropic rose about 1.25% and will join the Nasdaq-100 before trading opens on December 21. SentinelOne jumped 18% after better-than-expected sales and a higher yearly forecast. The 10-year bond rate fell to 5.01% after a weak jobs report, which usually helps fast-growing tech companies.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-03T23:06:09.885Z",
+   "updatedAt": "2026-12-04T23:05:45.190Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, led by big tech companies like Apple, Microsoft and Nvidia. Because it is full of tech, it often moves more than other indexes when tech stocks rise or fall.",
+   "checkedAt": "2026-12-04T23:05:45.190Z",
+   "about": "The Nasdaq Composite tracks more than 3,000 companies listed on the Nasdaq exchange, and it is packed with tech companies like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "24,773.02",
-     "note": "Dec 3 close"
+     "value": "24,186.78",
+     "note": "close, Dec 4"
     },
     {
-     "label": "Thursday",
-     "value": "+0.34%",
-     "note": "+84.01 points"
+     "label": "Friday's move",
+     "value": "-2.37%",
+     "note": "down 586.24 points"
     },
     {
-     "label": "Since Nov 20 low",
-     "value": "+9.5%",
-     "note": "from 22,617.73"
+     "label": "Nvidia",
+     "value": "-7.8%",
+     "note": "filing delay report"
     },
     {
-     "label": "Palo Alto",
-     "value": "+14.2%",
-     "note": "Dec 3"
+     "label": "Chip stock index",
+     "value": "down 5%+",
+     "note": "PHLX chip index, Dec 4"
     }
    ],
-   "whyMoved": "The Nasdaq rose 84.01 points, or 0.34%, to 24,773.02 on Thursday, December 3, winning back part of Wednesday's 0.59% drop. The NSA warned that AI companies had privately reported discoveries that could weaken today's security codes, and told agencies to move to newer, stronger codes. Cybersecurity companies that sell that protection jumped: Zscaler and Palo Alto Networks rose 14.2%, CrowdStrike 13.6% and Cloudflare 13.3%. Chip makers AMD (up about 6%) and Intel (about 4%) also rose, which mattered because chip and software companies earn a big part of the profits in this index.",
+   "whyMoved": "The Nasdaq fell 586.24 points, or 2.37%, to 24,186.78 on Friday, December 4, the worst of the major indexes, after closing at 24,773.02 on Thursday. The Wall Street Journal reported that OpenAI's yearly sales pace is about $50 billion, about 20% below its own goal, and the Financial Times said OpenAI is struggling to raise $20 billion. Chip makers sank because their sales depend on companies like OpenAI buying huge amounts of computing power: Nvidia fell 7.8%, AMD 8%, Broadcom 7.9% and CoreWeave 12.2%. If AI customers slow their spending, the profits these chip companies are expected to earn shrink, and that is what the stock prices reflect.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The November jobs report comes out at 8:30 a.m. ET; a private report on Wednesday showed 76,000 new jobs, so a much bigger number could make more Fed rate hikes likely."
+     "date": "Dec 9",
+     "what": "The Fed announces its interest rate decision at 2 p.m. ET; about 92% of traders expected a quarter-point hike before the jobs report. A hike as expected means little surprise, while any hint of more hikes next year would weigh on stocks."
     },
     {
-     "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; markets widely expect another quarter-point hike, so the Fed's plans for 2027 may matter even more than the decision."
+     "date": "Dec 21",
+     "what": "Anthropic joins the Nasdaq-100 before the open; index funds must buy its shares, which shows how much weight investors give new AI companies."
     }
    ]
   },
@@ -602,83 +598,75 @@
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
    "sentiment": "bearish",
-   "headline": "Bitcoin drops about 10% to a two-year low after an NSA warning on encryption",
-   "summary": "Companies tied to bitcoin fell hard: Strategy dropped about 15% and Coinbase about 8%. Coinbase CEO Brian Armstrong called it a \"Code Red\" for cryptography but said there is no immediate threat. Glassnode estimates more than 6 million bitcoin, about 30% of all coins, sit in wallets whose public keys are already visible, which could be at risk only if far more powerful computers are built. US bitcoin funds had $190 million of new money on December 2, the first inflow after 10 days of withdrawals.",
+   "headline": "Bitcoin crashes about 14% to near $45,600, its lowest since 2024",
+   "summary": "Bitcoin is down about 60% from its record of nearly $126,000 in October 2025, and its total value fell below $1 trillion. Holders sold coins at a record $4 billion loss on December 3, beating the June 2022 high of $3.2 billion. Weak US jobs data and a 7.8% drop in Nvidia added to a sell-off in risky investments. Bitcoin developers aim to write upgrade plans for stronger security codes by the end of January 2027.",
    "bull": [
-    "Officials from the NSA and other agencies said the AI discoveries do not present an immediate and widespread threat to codes in use.",
-    "US bitcoin funds took in $190 million on December 2, ending a 10-day streak of withdrawals.",
-    "Bitcoin Core developer Matt Corallo said the immediate effect on bitcoin is probably small."
+    "CoinShares said there is \"no demonstrated attack that compromises Bitcoin,\" and officials said there is no immediate threat to the codes.",
+    "Developers aim to write upgrade plans for stronger, quantum-safe security codes by the end of January 2027, which would answer the main worry.",
+    "Long-term holders' average cost is about $48,000, close to today's price, so many patient owners are not deep in losses."
    ],
    "bear": [
-    "Bitcoin is about 31% lower than a month ago and hit its lowest level since August 2024.",
-    "Bitcoin funds lost a record $6.2 billion in November, so big buyers have been leaving.",
-    "Traders put the odds of a Fed rate hike on December 9 at about 90%, and higher rates usually hurt crypto."
+    "Bitcoin funds lost $715.6 million in one day after a record $6.2 billion left in November, so big buyers keep leaving.",
+    "More than $1 billion of borrowed-money bets were forced to close in 24 hours, and each forced sale pushes the price lower.",
+    "The Fed is expected to raise rates on December 9, and higher rates usually hurt risky investments like crypto."
    ],
    "nextEvent": "Dec 9: Fed interest rate decision",
    "sources": [
     {
-     "title": "Current price of Bitcoin for December 3, 2026",
-     "url": "https://fortune.com/article/price-of-bitcoin-12-03-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 3, 2026"
+     "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Bitcoin Today (3 December 2026): BTC Drops Below $56,000 After Encryption Warning, What Is Actually Known",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-today-3-december-2026-nsa-encryption-warning",
-     "outlet": "Admirals",
-     "date": "Dec 3, 2026"
+     "title": "Bitcoin price news: BTC falls under $50,000 for first time since 2024",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+     "outlet": "CoinDesk",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Bitcoin Today (3 December 2026): BTC Breaks Two-Year Low After Encryption Warning",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-3-december-2026-encryption-warning",
-     "outlet": "Admirals",
-     "date": "Dec 3, 2026"
+     "title": "Bitcoin breaks $50,000 as traders eye a drop toward $40,000",
+     "url": "https://crypto.news/bitcoin-below-50000-traders-eye-40000/",
+     "outlet": "crypto.news",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
+     "title": "Bitcoin's slide below $50,000 squeezes both old-school holders and ETF buyers",
+     "url": "https://cryptobriefing.com/bitcoin-below-50000-holders-etf-losses/",
+     "outlet": "Crypto Briefing",
+     "date": "Dec 4, 2026"
     }
    ],
-   "updatedAt": "2026-12-03T23:06:09.883Z",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "Bitcoin is the first and biggest digital currency, created in 2009. It is not run by any bank or government; a worldwide network of computers keeps track of who owns each coin.",
+   "updatedAt": "2026-12-04T23:05:45.189Z",
+   "checkedAt": "2026-12-04T23:05:45.189Z",
+   "about": "Bitcoin is the first and biggest digital currency; it is not run by any bank or government, and its price is set only by what buyers and sellers will pay.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $53,600",
-     "note": "Dec 3 evening"
+     "value": "$45,578",
+     "note": "Dec 4"
     },
     {
-     "label": "One day",
-     "value": "about -9%",
-     "note": "from about $58,900"
+     "label": "Day move",
+     "value": "-13.6%",
+     "note": "from $52,761 Dec 3"
     },
     {
-     "label": "One month",
-     "value": "about -31%",
-     "note": "from about $77,000"
+     "label": "From record",
+     "value": "about -60%",
+     "note": "peak near $126,000"
     },
     {
-     "label": "Fear and Greed",
-     "value": "13 of 100",
-     "note": "extreme fear"
+     "label": "ETF outflow",
+     "value": "$715.6M",
+     "note": "one day, Dec 3"
     }
    ],
-   "whyMoved": "Bitcoin fell from about $58,900 on Wednesday, December 2, to about $53,600 by Thursday evening, after dipping near $51,000, its lowest since August 2024. The NSA told agencies to move fast to new security codes after AI companies privately reported discoveries that could weaken codes used today. Bitcoin's ownership depends on that kind of code, so investors worried, even though officials said there is no immediate, widespread threat and no attack on bitcoin has been shown. About $810 million of borrowed bets were forced to close in 24 hours, mostly bets on prices rising, which made the drop bigger.",
+   "whyMoved": "Bitcoin fell about 13.6% on Friday, December 4, from about $52,761 to about $45,578, and it was near $59,000 on Wednesday. The drop began after a December 2 warning from the NSA and other US agencies to switch faster to new security codes, because AI discoveries could one day weaken the math that protects bitcoin wallets, even though officials said there is no immediate threat. As prices fell, more than $1 billion of bets made with borrowed money were forced to close within 24 hours, which added more selling. Bitcoin funds lost $715.6 million in a single day, and the average fund buyer paid about $74,600 per coin, so many big holders are now sitting on losses of more than 30%.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The November jobs report comes out at 8:30 a.m. ET; a private report on Wednesday showed 76,000 new jobs, so a much bigger number could make more Fed rate hikes likely."
-    },
-    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders put the odds of a quarter-point hike at about 90%, so holding rates steady would be a big surprise."
-    },
-    {
-     "date": "Dec 10",
-     "what": "November inflation (CPI) numbers come out; hotter prices would add to the case for more rate hikes, which usually hurts crypto."
+     "what": "The Fed announces its interest rate decision at 2 p.m. ET; about 92% of traders expected a quarter-point hike before the jobs report. A hike as expected means little surprise, while any hint of more hikes next year would weigh on stocks."
     }
    ]
   },
@@ -690,89 +678,75 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "bearish",
-   "headline": "Ether slides to about $1,530 on encryption fears, then bounces back",
-   "summary": "Ether closed November at $1,663.07, down 26.2%, after falling 37.1% from a November 4 high of $2,446.05. US ether funds had withdrawals on 18 of 20 November trading days, totaling $1.49 billion. Solana, a rival network, said it plans to upgrade to protection against future quantum computers by March 31, 2027, which puts pressure on Ethereum to show its own plan. About $810 million of borrowed crypto bets were forced to close in 24 hours, adding to the selling.",
+   "headline": "Ether sinks about 13% to near $1,400, its lowest since April 2025",
+   "summary": "Ether is down about 31% from about $2,272 a month ago and about 50% from a year ago, according to Fortune. Its record high was nearly $5,000 in August 2025. Ethereum developers set aside a planned anti-censorship feature for the upcoming Hegota upgrade to focus on quantum-safe signatures. The iShares Ethereum Trust, a fund that holds ether, fell 4.77% during the stock market day.",
    "bull": [
-    "Officials said the AI discoveries do not present an immediate and widespread threat to codes in use.",
-    "Eight big tech companies, including Amazon, Apple, Google and Microsoft, backed moving to new security standards, so tools for the switch are coming.",
-    "Ether fund withdrawals had nearly stopped on December 1, at about $500,000 compared with $130.7 million the day before."
+    "Officials said there is no immediate, widespread threat to the security codes that protect Ethereum.",
+    "Ethereum developers moved quantum-safe signatures up their to-do list for the Hegota upgrade, which addresses the main worry directly.",
+    "Ether is still the second-biggest digital currency, with a total value of about $233 billion before Friday's drop."
    ],
    "bear": [
-    "Ether touched about $1,530 on Thursday, right at its November 21 low of $1,538.60, and a break below it would be a new low for this drop.",
-    "Ether funds lost $1.49 billion in November, so big buyers have been leaving.",
-    "Traders put the odds of a Fed rate hike on December 9 at about 90%, and higher rates usually hurt crypto."
+    "Ether broke below $1,400 and its lowest point since April 2025, so there is no recent floor where buyers stepped in.",
+    "About $138.5 million of borrowed-money ether bets were forced to close in 24 hours, and forced sales push the price lower.",
+    "The Fed is expected to raise rates on December 9, and higher rates usually hurt risky investments like crypto."
    ],
    "nextEvent": "Dec 9: Fed interest rate decision",
    "sources": [
     {
-     "title": "Current price of Bitcoin for December 3, 2026",
-     "url": "https://fortune.com/article/price-of-bitcoin-12-03-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 3, 2026"
-    },
-    {
-     "title": "Bitcoin Today (3 December 2026): BTC Drops Below $56,000 After Encryption Warning, What Is Actually Known",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-today-3-december-2026-nsa-encryption-warning",
-     "outlet": "Admirals",
-     "date": "Dec 3, 2026"
-    },
-    {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
-    },
-    {
-     "title": "Ethereum falls 26% in November as ETF outflows hit $1.49B",
-     "url": "https://crypto.news/ethereum-price-november-2026-etf-outflows-december",
-     "outlet": "crypto.news",
-     "date": "Dec 2, 2026"
-    },
-    {
-     "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming?",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/",
+     "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/",
      "outlet": "The Motley Fool",
-     "date": "Dec 2, 2026"
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400",
+     "url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/",
+     "outlet": "Crypto Briefing",
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "Current price of Ethereum for December 4, 2026",
+     "url": "https://fortune.com/article/price-of-ethereum-12-04-2026/",
+     "outlet": "Fortune",
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "Bitcoin breaks $50,000 as traders eye a drop toward $40,000",
+     "url": "https://crypto.news/bitcoin-below-50000-traders-eye-40000/",
+     "outlet": "crypto.news",
+     "date": "Dec 4, 2026"
     }
    ],
-   "updatedAt": "2026-12-03T23:06:09.885Z",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "Ether is the digital currency of Ethereum, a network where people run apps for payments, games and trading without a bank in the middle. It is the second-biggest crypto after bitcoin.",
+   "updatedAt": "2026-12-04T23:05:45.190Z",
+   "checkedAt": "2026-12-04T23:05:45.190Z",
+   "about": "Ethereum is the second-biggest digital currency; its network runs apps and digital tokens, and ether is the coin used to pay fees on it.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,625",
-     "note": "Dec 3 evening"
+     "value": "$1,399.50",
+     "note": "Dec 4"
     },
     {
-     "label": "Morning low",
-     "value": "about $1,530",
-     "note": "Dec 3, about -8%"
+     "label": "Day move",
+     "value": "-13.1%",
+     "note": "from $1,610.95 Dec 3"
     },
     {
-     "label": "November",
-     "value": "-26.2%",
-     "note": "closed at $1,663.07"
+     "label": "From record",
+     "value": "about -72%",
+     "note": "peak near $5,000, Aug 2025"
     },
     {
-     "label": "Total value",
-     "value": "about $233 billion",
-     "note": "all ether coins"
+     "label": "Liquidations",
+     "value": "$138.5M",
+     "note": "24 hours, ether bets"
     }
    ],
-   "whyMoved": "Ether dropped about 8% to about $1,530 on Thursday morning, December 3, close to its November 21 low of $1,538.60, then climbed back to about $1,625 by the evening. The NSA told agencies to switch to newer security codes after AI companies reported discoveries that could weaken codes used today, and Ethereum uses the same family of codes as bitcoin to prove who owns coins. Officials said there is no immediate, widespread threat, which helped prices recover from the morning low. Ether's value depends on people using the network and on big funds holding it, so fear like this can push holders to sell quickly.",
+   "whyMoved": "Ether fell about 13.1% on Friday, December 4, from about $1,610.95 to about $1,399.50, its lowest since April 2025. It dropped along with bitcoin after US agencies including the NSA warned that AI discoveries could one day weaken the security codes that protect both networks, though officials said there is no immediate threat. About $138.5 million of borrowed-money bets on ether were forced to close in 24 hours, the second most after bitcoin, which added more selling. Ether's value depends on people using its network, so a drop like this makes it harder for the apps and projects built on Ethereum to raise money.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The November jobs report comes out at 8:30 a.m. ET; a private report on Wednesday showed 76,000 new jobs, so a much bigger number could make more Fed rate hikes likely."
-    },
-    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; traders put the odds of a quarter-point hike at about 90%, so holding rates steady would be a big surprise."
-    },
-    {
-     "date": "Dec 10",
-     "what": "November inflation (CPI) numbers come out; hotter prices would add to the case for more rate hikes, which usually hurts crypto."
+     "what": "The Fed announces its interest rate decision at 2 p.m. ET; about 92% of traders expected a quarter-point hike before the jobs report. A hike as expected means little surprise, while any hint of more hikes next year would weigh on stocks."
     }
    ]
   },
@@ -854,79 +828,75 @@
    "order": 3,
    "symbol": "AMEX:DIA",
    "sentiment": "neutral",
-   "headline": "Dow slips 100 points, ending its longest winning streak since May 2025",
-   "summary": "Money kept moving toward tech and cybersecurity companies, most of which are not in the Dow, after the NSA warned that AI discoveries could weaken today's security codes. Oil fell about 3% to about $84 a barrel, which lowers fuel costs for airlines, shippers and stores. Gold rose more than 2% to about $3,760 an ounce. Tesla and SpaceX were reported to be in talks about a merger worth about $3.6 trillion combined.",
+   "headline": "Dow drops 396 points as member Nvidia sinks, but holds up better than tech",
+   "summary": "US employers cut 6,000 jobs in November versus about 90,000 expected, while unemployment fell to 4.0%. Hourly pay rose 3% over the past year to $38.10. The 10-year bond rate fell to 5.01%, which lowers borrowing costs for big Dow companies. Oil fell about 1.4% to $91.63 a barrel for Brent crude, a small break on fuel costs for airlines, shippers and factories.",
    "bull": [
-    "The Dow is still up 6.3% from its November 20 low of 48,147.33, even after Thursday's small dip.",
-    "Oil falling about 3% to about $84 a barrel cuts fuel and shipping costs for many Dow companies.",
-    "Cisco's 7.51% jump shows Dow members can gain from the new focus on computer security."
+    "The Dow lost only 0.77% while the Nasdaq lost 2.37%, because few of its 30 members are AI chip makers.",
+    "Investors moved money into health care, real estate and household-goods stocks, areas where many Dow members do business.",
+    "The 10-year bond rate dropped to 5.01% from 5.07%, easing borrowing costs for big companies like Caterpillar and Home Depot."
    ],
    "bear": [
-    "Microsoft, Amazon and Apple all fell at least 1%, and big members like these can drag the whole index.",
-    "Markets widely expect a Fed rate hike on December 9, which raises borrowing costs for Dow companies and their customers.",
-    "Nvidia faces more government pressure after admitting its chips are being smuggled, and it is one of the Dow's members."
+    "Nvidia, a Dow member, fell 7.8% and faces Senate questions about its chips ending up in China.",
+    "The jobs report showed 6,000 jobs lost in November and 78,000 fewer jobs in September and October than first reported, which could mean less spending at Dow stores and banks.",
+    "The Fed is expected to raise rates on December 9, which makes loans more expensive for Dow companies and their customers."
    ],
-   "nextEvent": "Dec 4: November jobs report",
+   "nextEvent": "Dec 9: Fed interest rate decision",
    "sources": [
     {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+     "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "title": "THE CLOSING BELL: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+     "url": "https://www.961bbb.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+     "outlet": "Associated Press",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
-     "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm",
+     "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
+     "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
      "outlet": "24/7 Wall St.",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html",
-     "outlet": "The Motley Fool",
-     "date": "Dec 2, 2026"
+     "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 4, 2026"
     }
    ],
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "updatedAt": "2026-12-03T23:06:09.885Z",
-   "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies, like Apple, JPMorgan, Nvidia and Walmart. It is the oldest major US stock index, and companies with higher share prices count more in it.",
+   "checkedAt": "2026-12-04T23:05:45.190Z",
+   "updatedAt": "2026-12-04T23:05:45.190Z",
+   "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies such as Goldman Sachs, Microsoft, Home Depot, Caterpillar and Nvidia, and it is weighted by share price, so pricier stocks move it more.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "51,156.87",
-     "note": "Dec 3 close"
+     "value": "50,760.79",
+     "note": "close, Dec 4"
     },
     {
-     "label": "Thursday",
-     "value": "-0.20%",
-     "note": "-100.45 points"
+     "label": "Friday's move",
+     "value": "-0.77%",
+     "note": "down 396.08 points"
     },
     {
-     "label": "Streak ended",
-     "value": "7 days",
-     "note": "longest since May 2025"
+     "label": "Week change",
+     "value": "about 0%",
+     "note": "vs 50,774.94 on Nov 27"
     },
     {
-     "label": "Since Nov 20 low",
-     "value": "+6.3%",
-     "note": "from 48,147.33"
+     "label": "Nvidia",
+     "value": "-7.8%",
+     "note": "Dow member, Dec 4"
     }
    ],
-   "whyMoved": "The Dow fell 100.45 points, or 0.20%, to 51,156.87 on Thursday, December 3, ending a seven-day winning streak that was its longest since May 2025. Several of its 30 members fell, including Microsoft (about -2%), Amazon (about -1.4%) and Apple (about -1.2%). Nvidia, also a Dow member, slipped 0.76% to $150.57 after CEO Jensen Huang told senators that computers with its chips are being smuggled. Cisco, another member, rose 7.51% after announcing a partnership, which kept the Dow's loss small because the Dow is weighted by share price, not company size.",
+   "whyMoved": "The Dow fell 396.08 points, or 0.77%, to 50,760.79 on Friday, December 4, after closing at 51,156.87 on Thursday, leaving it about flat for the week. Nvidia, one of the Dow's 30 members, fell 7.8% after a report that it will delay its quarterly filing and a WSJ report that its big customer OpenAI is about 20% behind its sales goal. The Dow fell only about half as much as the S&P 500 because most of its members are banks, factories, stores and health companies rather than AI chip makers. Investors moved money into health care, real estate and household-goods companies, which helps Dow members that sell everyday products.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The November jobs report comes out at 8:30 a.m. ET; a private report on Wednesday showed 76,000 new jobs, so a much bigger number could make more Fed rate hikes likely."
-    },
-    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; markets widely expect another quarter-point hike, so the Fed's plans for 2027 may matter even more than the decision."
+     "what": "The Fed announces its interest rate decision at 2 p.m. ET; about 92% of traders expected a quarter-point hike before the jobs report. A hike as expected means little surprise, while any hint of more hikes next year would weigh on stocks."
     }
    ]
   },
@@ -937,79 +907,75 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "neutral",
-   "headline": "Russell 2000 barely moves as small companies sit out the cybersecurity rally",
-   "summary": "Some smaller tech names like IonQ jumped about 13% during the day as quantum computing stocks rallied on the encryption news. Oil fell about 3% to about $84 a barrel, easing costs for smaller businesses. The 10-year bond rate stayed near 5.08%, keeping loans expensive. Charles Schwab's Liz Ann Sonders said profitable Russell 2000 companies are up more than 20% this year, versus about 2% to 3% for money-losing ones.",
+   "headline": "Russell 2000 slips just 0.21% as smaller companies dodge the AI sell-off",
+   "summary": "US employers cut 6,000 jobs in November, while about 90,000 new jobs were expected, which raises questions about the economy that small US businesses depend on. Unemployment still fell to 4.0%, its lowest since January 2025. Home builders rose on hopes for cheaper mortgages, with the 30-year mortgage rate near 7.21%. Traders still expect the Fed to raise rates on December 9, but pulled back on bets for more hikes next year.",
    "bull": [
-    "The index is up 7.6% from its November 20 low of 2,581.79, so the rebound in smaller companies is holding.",
-    "Profitable small companies are up more than 20% this year, according to Schwab, so solid businesses in the index are rewarded.",
-    "Oil falling about 3% to about $84 a barrel lowers costs for small businesses that have less room to absorb them."
+    "The index finished the week up about 0.8%, beating the S&P 500, as investors moved away from AI giants.",
+    "The 10-year bond rate fell to 5.01% from 5.07%, lowering borrowing costs for smaller companies that rely on loans.",
+    "Traders cut bets on more Fed rate hikes next year after the jobs report, which would help smaller companies with loans."
    ],
    "bear": [
-    "Markets expect a Fed rate hike on December 9, and Bank of America says each quarter-point hike cuts these companies' profits by about 2%.",
-    "The index is still about 9.6% below its August 12 record of 3,045.48.",
-    "The 10-year bond rate stayed near 5.08%, keeping borrowing costs high for smaller firms."
+    "US employers cut 6,000 jobs in November, and smaller companies depend more on US shoppers than big global firms do.",
+    "The Fed is still expected to raise rates on December 9, which makes the loans many small companies carry more expensive.",
+    "The 30-year mortgage rate near 7.21% is about a full point higher than a year ago, which slows home building and local businesses."
    ],
-   "nextEvent": "Dec 4: November jobs report",
+   "nextEvent": "Dec 9: Fed interest rate decision",
    "sources": [
     {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+     "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "title": "Wall Street sinks as Nvidia fuels fresh AI jitters",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+     "outlet": "The Spokesman-Review",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
-     "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm",
+     "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
+     "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
      "outlet": "24/7 Wall St.",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "The Russell 2000 Is Splitting in Two, and Wall Street's Top Strategists Are Picking Sides",
-     "url": "https://247wallst.com/investing/2026/11/30/the-russell-2000-is-splitting-in-two-and-wall-streets-top-strategists-are-picking-sides/",
-     "outlet": "24/7 Wall St.",
-     "date": "Nov 30, 2026"
+     "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 4, 2026"
     }
    ],
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "updatedAt": "2026-12-03T23:06:09.885Z",
-   "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, small factories and young health care firms. It shows how smaller businesses are doing, and they often feel interest rates and the US economy more than giants do.",
+   "checkedAt": "2026-12-04T23:05:45.190Z",
+   "updatedAt": "2026-12-04T23:05:45.190Z",
+   "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses that mostly sell inside the US are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,778.70",
-     "note": "Dec 3 close"
+     "value": "2,772.90",
+     "note": "close, Dec 4"
     },
     {
-     "label": "Thursday",
-     "value": "-0.09%",
-     "note": "-2.54 points"
+     "label": "Friday's move",
+     "value": "-0.21%",
+     "note": "down 5.79 points"
     },
     {
-     "label": "Since Nov 20 low",
-     "value": "+7.6%",
-     "note": "from 2,581.79"
+     "label": "Week change",
+     "value": "+0.8%",
+     "note": "vs 2,750.30 on Nov 27"
     },
     {
-     "label": "Record close",
-     "value": "3,045.48",
-     "note": "Aug 12, about 9.6% above"
+     "label": "10-year bond rate",
+     "value": "5.01%",
+     "note": "down from 5.07%"
     }
    ],
-   "whyMoved": "The Russell 2000 slipped 2.54 points, or 0.09%, to 2,778.70 on Thursday, December 3, after two straight gains. Thursday's big moves came in large cybersecurity and chip companies after the NSA's warning about security codes, and few of those giants are in this index of smaller companies. Small companies borrow more, often at rates that change, so they care most about the Fed's December 9 decision, where markets widely expect another quarter-point hike. Bank of America estimates each quarter-point hike cuts Russell 2000 operating profits by about 2%.",
+   "whyMoved": "The Russell 2000 slipped 5.79 points, or 0.21%, to 2,772.90 on Friday, December 4, after closing at 2,778.70 on Thursday, while the tech-heavy Nasdaq fell 2.37%. The big drop came from AI giants like Nvidia (-7.8%) after reports about OpenAI missing its sales goal, and very few of those giants are in this index of smaller companies. The weak jobs report pushed the 10-year bond rate down to 5.01% from 5.07%, which matters a lot here because smaller companies borrow more and pay higher interest. That helped the index finish the week up about 0.8%, while the S&P 500 ended the week about flat.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The November jobs report comes out at 8:30 a.m. ET; a private report on Wednesday showed 76,000 new jobs, so a much bigger number could make more Fed rate hikes likely."
-    },
-    {
      "date": "Dec 9",
-     "what": "The Fed announces its interest rate decision; markets widely expect another quarter-point hike, so the Fed's plans for 2027 may matter even more than the decision."
+     "what": "The Fed announces its interest rate decision at 2 p.m. ET; about 92% of traders expected a quarter-point hike before the jobs report. A hike as expected means little surprise, while any hint of more hikes next year would weigh on stocks."
     }
    ]
   },
@@ -1252,34 +1218,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-03",
-  "why": "On Thursday, December 3, the S&P 500 and Nasdaq edged up while the Dow slipped, ending a 7-day winning streak, and smaller companies in the Russell 2000 barely moved. The NSA, a US spy agency, warned that new AI discoveries could weaken today's computer security codes, so cybersecurity stocks like Palo Alto Networks jumped about 14% while bitcoin fell about 10%. Nvidia dipped about 1% as its boss told senators its chips are being smuggled to China.",
+  "date": "2026-12-04",
+  "why": "On Friday, December 4, stocks fell, led by the tech-heavy Nasdaq, after a report said OpenAI's sales are about 20% below its own goal, raising doubts that AI spending will pay off. Nvidia dropped about 7.8% on news it will delay a quarterly report, and AMD and Broadcom each lost about 8%. A surprise report that US employers cut 6,000 jobs in November also worried investors, while smaller companies in the Russell 2000 barely slipped.",
   "sources": [
    {
-    "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+    "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
     "outlet": "Yahoo Finance",
-    "date": "Dec 3, 2026"
+    "date": "Dec 4, 2026"
    },
    {
-    "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-    "outlet": "The Motley Fool",
-    "date": "Dec 3, 2026"
+    "title": "THE CLOSING BELL: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+    "url": "https://www.961bbb.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+    "outlet": "Associated Press",
+    "date": "Dec 4, 2026"
    },
    {
-    "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
-    "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm",
-    "outlet": "24/7 Wall St.",
-    "date": "Dec 3, 2026"
+    "title": "Wall Street sinks as Nvidia fuels fresh AI jitters",
+    "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+    "outlet": "The Spokesman-Review",
+    "date": "Dec 4, 2026"
    },
    {
-    "title": "Stocks Traded Choppy & Finish Mixed as Encryption Fears Rattled Crypto and Lifted Cybersecurity: Daily Market Summary for Thursday, December 3, 2026",
-    "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/",
-    "outlet": "Vista Partners",
-    "date": "Dec 3, 2026"
+    "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+    "outlet": "Yahoo Finance",
+    "date": "Dec 4, 2026"
    }
   ],
-  "updatedAt": "2026-12-03T23:04:21.936Z"
+  "updatedAt": "2026-12-04T23:03:11.288Z"
  }
 }
