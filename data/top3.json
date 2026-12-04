@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T13:44:18Z",
+ "updated": "2026-12-04T19:52:41Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 198.88,
-   "week": 18.0,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 25% above today's price.",
+   "price": 194.36,
+   "week": 11.2,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 28% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 248.61
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 82.71,
-   "week": -2.1,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 23% above today's price.",
+   "price": 83.15,
+   "week": -2.0,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 22% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.86
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 262.47,
-   "week": 4.0,
-   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $326, 24% above today's price.",
+   "price": 254.7,
+   "week": 0.2,
+   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $326, 28% above today's price.",
    "buy": 59,
    "analysts": 62,
    "target": 326.34
@@ -34,41 +34,41 @@
  ],
  "movers": [
   {
-   "ticker": "DELL",
-   "name": "Dell Technologies",
-   "price": 357.15,
-   "week": 21.0,
-   "why": "Up 21.0% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "price": 265.11,
+   "week": 22.1,
+   "why": "Up 22.1% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Dell Technologies Inc. Cl C stock rises Wednesday, outperforms market",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQREt1Z0sxckc4eWg3aVBzMldvUERwU1hMbG1YZklEbzREbzdFaVZLcG0yc0RBNTMyQlBjZmVrMERWMEYtejZyb2E0SkJSdnNIRTJtR2YwcXNHeGFDNUVzUFJ2eFFiTW5hNkMzVVdNQ09yXzg1OEt0b1k2T2Y1SDZLakREbnlJZ3JWYVBva01hWXhZLUZZYnJnTnpOeGROYk50cmRDcWpFZkNDS3NjNlhfUFU0b1g0X2p5OFlLTmtGQk03TFFvN2tTMU1lUVVhdWFReXV2a19DbGRJcWZEeUE?oc=5",
-    "source": "MarketWatch",
-    "date": "2026-12-02"
+    "title": "Zscaler Stocks Jump 11.56% as Security Rally Lifts Its CrowdStrike Deal Value",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stocks-jump-11-56-121216012.html",
+    "source": "GuruFocus.com",
+    "date": "2026-12-04"
    }
   },
   {
-   "ticker": "SNAP",
-   "name": "Snap",
-   "price": 5.8,
-   "week": 18.6,
-   "why": "Up 18.6% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CSCO",
+   "name": "Cisco Systems",
+   "price": 108.6,
+   "week": 11.9,
+   "why": "Up 11.9% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Stock Market Today, Dec. 1: Snap Surges as Wells Fargo Raises Price Target on Subscription Revenue Momentum",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-1-224733325.html",
-    "source": "Motley Fool",
-    "date": "2026-12-01"
+    "title": "Why Cisco (CSCO) Might be Well Poised for a Surge",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-csco-might-well-162003517.html",
+    "source": "Zacks",
+    "date": "2026-12-04"
    }
   },
   {
-   "ticker": "MRVL",
-   "name": "Marvell Technology",
-   "price": 153.92,
-   "week": 17.0,
-   "why": "Up 17.0% in the last 5 market days, with mostly good news this week.",
+   "ticker": "IBM",
+   "name": "International Business Machines",
+   "price": 272.78,
+   "week": 10.0,
+   "why": "Up 10.0% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Lumentum Ends Higher With Marvell After a Premarket Slide. Marvell\u2019s CEO Is \u201cIncreasingly Optimistic\u201d the Deal Closes by 2027",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-ends-higher-marvell-premarket-024024388.html",
-    "source": "TIKR",
+    "title": "IBM Stock Rises as Post-Quantum Security Push Gains Momentum",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGZmVDd4R0Q2bVlSZW5rMHduZVYwdWNxREEwNExDS2lUU3N5WEoyZ1ZTcGtrMmp6akJ0T0Jvd2lKRU5QRjJQUEJwbzhDNnBycFNGYXhVenp4UmsxYnhWbkYyeG8wa3UxbjRfcmMzTGQtV3dEZ080RUVDZFdrZFI2Z284a3hTaTlYWVJKVXdSWTA4NDhiMlU4QzBxdnNYVFdxZVhHMFNpcHRfeUR2MkF5OTFkM25lek1vLW9DdHN3?oc=5",
+    "source": "Benzinga",
     "date": "2026-12-03"
    }
   }
