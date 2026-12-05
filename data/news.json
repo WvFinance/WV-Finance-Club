@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "briefs": [
   {
    "bear": [
@@ -165,331 +165,321 @@
   },
   {
    "bear": [
-    "Insiders sold about $168.8 million of Apple stock in the past three months and bought none, which can mean leaders think the price is already high.",
-    "The trailing price-to-profit ratio of 39.1 is well above Apple's 5-year middle of 31.4, so the stock could drop if growth slows even a little.",
-    "Well-known investor Michael Burry disclosed a bet against Apple (a short, which pays off if the price falls), adding to worries the stock is too expensive."
+    "App Store growth slowed from 7% in October to 6% in November, and services are the part of Apple that earns the most profit per dollar.",
+    "At about 38 times its yearly profit, GuruFocus says the stock costs about 15% more than its $300.29 estimate of fair value, so bad news can push it down fast.",
+    "The OpenAI lawsuit shows a fight over talent and secrets with a company that plans to sell its own devices, which could become a new rival."
    ],
    "bull": [
-    "The Motley Fool notes Apple is not spending hundreds of billions on AI data centers like its rivals, so it keeps far more cash, which is why some investors treat it as a safe place during AI stock sell-offs.",
-    "GuruFocus gives Apple a perfect 10 out of 10 for both profitability and growth, showing the business itself is in very good shape.",
-    "Even after two down days the stock is up about 3.7% over the past month and still above its 50-day average of $344.07, so the longer trend is still upward."
+    "Apple dropped only 0.28% on December 4 while the Nasdaq fell 2.37% and Nvidia fell 7.81%, showing investors see it as steadier than AI chip stocks.",
+    "Last quarter's sales rose 12% to $114.5 billion and profit per share rose 14% to $2.10, so the business is still growing at a good pace.",
+    "App Store sales outside of games grew 21% in November, which shows people are still paying for new kinds of apps."
    ],
-   "headline": "Apple dips to $351.19 as Buffett, its biggest fan, dies and a top boss sells shares",
+   "headline": "Apple slips to $345.87, down 3.5% from its record, as App Store growth slows",
    "nextEvent": "Apple's holiday-quarter results, expected in late January 2027",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "Is Apple the Safe Haven in This AI Sell-Off?",
-     "url": "https://www.fool.com/investing/2026/12/01/is-apple-the-safe-haven-in-this-ai-sell-off/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Apple (AAPL): CEO John Ternus Honors Warren Buffett's Legacy",
-     "url": "https://www.gurufocus.com/news/9233915/apple-aapl-ceo-john-ternus-honors-warren-buffetts-legacy",
+     "title": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
+     "url": "https://www.gurufocus.com/news/9238062/apple-stocks-fall-143-as-november-app-store-growth-slows-to-6",
      "outlet": "GuruFocus",
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "Apple Alleges 481 Secrets Stolen by OpenAI Are 'Tip' of Iceberg",
+     "url": "https://www.claimsjournal.com/news/national/2026/12/01/341580.htm",
+     "outlet": "Bloomberg via Claims Journal",
      "date": "Dec 1, 2026"
     },
     {
-     "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-     "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Apple stock holds above its 50-day average as lawsuit expands",
-     "url": "https://journalarta.com/en/2026/12/02/apple-stock-holds-above-its-50-day-average-as-lawsuit-expands/",
-     "outlet": "JournalArta",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Apple COO Sabih Khan Sells $38.8 Million in Largest Sale Since October",
-     "url": "https://www.tokenpost.com/news/investing/65963",
-     "outlet": "TokenPost",
-     "date": "Dec 1, 2026"
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
-   "summary": "Apple's chief operating officer, Sabih Khan, sold 110,000 shares for about $38.8 million at an average of $352.82, Apple's third-largest sale by a company insider this year. Apple widened its trade-secrets lawsuit against OpenAI, now claiming OpenAI took at least 481 secrets instead of 104; OpenAI denies it and sued Apple back on November 27. CEO John Ternus, who recently took over from Tim Cook, paid tribute to Buffett on December 1. Apple made $132.18 billion in profit on $478.83 billion of sales in fiscal 2026.",
+   "summary": "Not counting games, App Store sales grew 21% in November, led by work, social and photo apps, and Evercore kept its positive rating. In a December 1 court filing, Apple said OpenAI took at least 481 of its trade secrets by hiring away Apple workers, and called that number 'the tip of the iceberg.' OpenAI denies it and sued Apple back in federal court in San Jose. The fight matters because OpenAI is now building its own devices, which would compete with Apple.",
    "ticker": "AAPL",
-   "updatedAt": "2026-12-02T11:42:56.935Z",
+   "updatedAt": "2026-12-05T02:56:24.641Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "Apple makes the iPhone, Mac computers, iPads, Apple Watch and AirPods. It also earns money from services like the App Store, iCloud, Apple Music and Apple Pay.",
+   "checkedAt": "2026-12-05T02:56:24.641Z",
+   "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$351.19",
-     "note": "-0.79% on Dec 1"
+     "value": "$345.87",
+     "note": "-0.28% on Dec 4"
     },
     {
-     "label": "From record",
-     "value": "-2.1%",
-     "note": "record $358.54, Nov 27"
+     "label": "App Store growth",
+     "value": "6%",
+     "note": "Nov vs. a year ago"
     },
     {
-     "label": "Yearly sales",
-     "value": "$478.8B",
-     "note": "up 15.1%, fiscal 2026"
+     "label": "Services sales",
+     "value": "$31.57B",
+     "note": "record, last quarter"
     },
     {
      "label": "Price vs. profit",
-     "value": "~39x",
-     "note": "5-year middle: ~31x"
+     "value": "about 38x",
+     "note": "per GuruFocus, Dec 4"
     }
    ],
-   "whyMoved": "Apple slipped two days in a row, falling 1.27% to $354.00 on November 30 and 0.79% to $351.19 on December 1, while the S&P 500 rose both days. It is now 2.1% below its record close of $358.54 on November 27. On December 1 Berkshire Hathaway said Warren Buffett had died at 96; Berkshire first bought Apple in 2016 and Apple is still its largest holding, though it has trimmed the stake. For the money, nothing about Apple's business changed: it still earns most of its profit from the iPhone and from services like the App Store, but at about 39 times its yearly profit the stock already prices in years of steady growth, so small worries can move it.",
+   "whyMoved": "Apple fell four days in a row, from its record close of $358.54 on November 27 to $345.87 on December 4, a drop of about 3.5%. The biggest step down was 1.17% on December 3, after research firm Evercore ISI said App Store sales grew only 6% in November compared with a year earlier, down from 7% in October, mostly because spending on games slowed. On December 4 Apple slipped just 0.28% while the Nasdaq fell 2.37%, so it held up far better than chip and AI stocks. For the money, this matters because services like the App Store brought in a record $31.57 billion last quarter, about 28% of Apple's sales, and they earn much more profit per dollar than iPhones, so slower App Store growth chips at Apple's most profitable business.",
    "watch": [
     {
+     "date": "Early Jan",
+     "what": "December App Store numbers; growth back above 7% would ease worries, while growth below 6% would mean the slowdown is spreading."
+    },
+    {
      "date": "Late Jan 2027",
-     "what": "Apple reports holiday-quarter results; sales growth of 7% to 10% would match its own plan, while weaker growth would make the high price harder to defend."
+     "what": "Holiday-quarter results; services growth is the number to watch after the App Store slowdown."
     }
    ]
   },
   {
    "bear": [
-    "Free cash flow was negative over the 12 months through September, so Amazon is spending more than it brings in while it builds AI data centers.",
-    "The $13 billion of new bonds can turn into shares, which could slightly shrink each owner's slice of the company if the stock climbs past about $341.",
-    "The stock is still about 9% below its 52-week high of $284.02, and it closed only about 1% above its 50-day average of $255.70."
+    "The OpenAI report sent the Nasdaq down 2.37% on December 4, and if AI companies grow slower, they may rent less computing from AWS.",
+    "Trainium 4 systems won't arrive until the second half of 2027, so the newest chip won't help sales for more than a year.",
+    "Adding about 2 million Nvidia chips will cost a huge amount of money before it brings in any profit."
    ],
    "bull": [
-    "JPMorgan named Amazon one of its top two stocks and kept a $365 target, about 41% above the price, saying its AWS growth guesses may be too low.",
-    "Customers using AWS's AgentCore tools put twice as many AI agents to work in the last three months as in the nine months before, a sign AI demand is real.",
-    "Ad sales of $19.6 billion grew 11% last quarter and are expected to speed up to the high teens this quarter, and ads are very profitable."
+    "Bedrock, AWS's AI service, has more than 300,000 customers, up more than 2.5 times in a year, showing businesses are paying for AI tools.",
+    "Rosenblatt's $360 target is about 41% above the December 4 close, and the firm says Trainium 4 is ahead of schedule.",
+    "Amazon's own chips cost less than Nvidia's for some AI work, which could help AWS keep more profit from each AI customer."
    ],
-   "headline": "Amazon falls 1.41% to $258.78 as worries grow about the cost of AI",
+   "headline": "Amazon falls 1.65% to $254.52 as an OpenAI sales report hits AI stocks",
    "nextEvent": "Amazon's holiday-quarter results, expected by early February 2027",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "Amazon closes at $258.78 as AI financing concerns weigh",
-     "url": "https://journalarta.com/en/2026/12/04/amazon-closes-at-258-78-as-ai-financing-concerns-weigh/",
-     "outlet": "JournalArta",
+     "title": "Amazon falls 1.65% to $254.52 on Dec 4",
+     "url": "https://www.marketalleys.com/post/amazon-falls-1-65-to-254-52-on-dec-4-2026-12-04",
+     "outlet": "MarketAlleys",
      "date": "Dec 4, 2026"
     },
     {
-     "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
-     "url": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 3, 2026"
+     "title": "Amazon Tests Support as AWS AI Fuels Bullish Targets",
+     "url": "https://www.tradingpedia.com/2026/12/04/amazon-tests-support-as-aws-ai-fuels-bullish-targets/",
+     "outlet": "Tradingpedia",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December.",
-     "url": "https://www.fool.com/investing/2026/12/03/prediction-amazon-will-be-1-of-the-dow-s-best-stocks-of-2027-here-s-why-it-s-a-buy-in-december/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "title": "Amazon falls 2.03% despite unveiling Trainium 4 AI chip",
+     "url": "https://www.el-fondo.com/en/news/amazon-falls-203-despite-unveiling-trainium-4-ai-chip",
+     "outlet": "El Fondo",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Amazon Stock Price Rises 1.45% to $262.48 as Company Prices $13 Billion Bond Offering and Unveils AI Model",
-     "url": "https://www.kotakneo.com/news/stocks/amazon-stock-price-rises-as-company-prices-13-billion-convertible-bond-offering-and-unveils-new-ai-model/",
-     "outlet": "Kotak Neo",
-     "date": "Dec 1, 2026"
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
-   "summary": "On December 3 JPMorgan analyst Doug Anmuth said AWS sales could grow 42% this quarter and 43% in 2027, up from 39% last quarter, after attending Amazon's cloud conference. AWS boss Matt Garman said of its homemade AI chips, 'We can't keep them on the shelf.' Amazon showed off Ergo, an AI model that runs on its own Trainium3 chips, on December 1. Analysts' average price target is $327.94, about 27% above the December 3 close.",
+   "summary": "At re:Invent, AWS boss Matt Garman previewed Trainium 4, Amazon's own AI chip, with 10 times the computing power of Trainium 3, but big systems using it won't arrive until the second half of 2027. AWS also plans to add about 2 million more Nvidia chips over the next two years. Amazon released Ergo, an open AI model for writing software. Rosenblatt kept its Buy rating and $360 target, saying Trainium3 gives more than twice the AI output per dollar of Nvidia's GB300.",
    "ticker": "AMZN",
-   "updatedAt": "2026-12-04T11:41:28.677Z",
+   "updatedAt": "2026-12-05T02:56:24.648Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells ads, Prime memberships and devices like Echo and Kindle.",
+   "checkedAt": "2026-12-05T02:56:24.648Z",
+   "about": "Amazon runs the biggest online store in the US and the Prime membership. It also owns AWS, which rents computing power and AI tools to other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$258.78",
-     "note": "-1.41% on Dec 3"
+     "value": "$254.52",
+     "note": "-1.65% on Dec 4"
     },
     {
-     "label": "AWS cloud growth",
-     "value": "+39%",
-     "note": "to $46B, Q3"
+     "label": "Bedrock customers",
+     "value": "300,000+",
+     "note": "up 2.5x in a year"
     },
     {
-     "label": "Ad sales",
-     "value": "$19.6B",
-     "note": "up 11%, Q3"
+     "label": "Rosenblatt target",
+     "value": "$360",
+     "note": "Buy, after re:Invent"
     },
     {
-     "label": "JPMorgan target",
-     "value": "$365",
-     "note": "a top-2 pick, Dec 3"
+     "label": "Trainium 4 speed",
+     "value": "10x",
+     "note": "vs. Trainium 3, late 2027"
     }
    ],
-   "whyMoved": "Amazon fell 1.41% to $258.78 on December 3, its second straight drop and its biggest one-day fall since November 25, even as the S&P 500 inched up 0.06%. It had been flat at $262.47 on December 2 after borrowing $13 billion through bonds that can turn into shares at about 30% above the stock price. Investors are worried about how much Amazon is spending on AI data centers: its free cash flow (cash left after paying for buildings and equipment) was negative over the 12 months through September. For the money, AWS brings in about two-thirds of Amazon's operating profit, so the bet is that this spending turns into faster cloud growth later.",
+   "whyMoved": "Amazon rose to $262.48 on December 1 during its AWS re:Invent cloud conference, then fell three days in a row to $254.52 on December 4, ending the week about flat from $254.12 on November 27. The biggest drop, 1.65% on December 4, came after The Wall Street Journal reported that OpenAI's yearly sales pace was about $50 billion at the end of November, nearly 20% below its own goal, which made investors worry that AI spending could slow. For the money, AWS earns most of Amazon's profit and is spending heavily on AI data centers and chips, so investors want proof that AI customers will keep paying for all that new computing power.",
    "watch": [
     {
-     "date": "Dec 4",
-     "what": "The $13 billion bond sale is expected to close; a smooth close means Amazon has the cash locked in."
-    },
-    {
      "date": "Early Feb 2027",
-     "what": "Holiday-quarter results; AWS growth near JPMorgan's 42% guess would back the AI spending, while growth under 39% would hurt the cloud story."
+     "what": "Holiday-quarter results; faster AWS growth would show AI spending is paying off, while slower growth would add to the AI worries."
     }
    ]
   },
   {
    "bear": [
-    "The stock is down 7.67% in a month, worse than the 1.74% drop for the S&P 500 and the 1.15% drop for finance stocks, per Zacks.",
-    "Inflation at 3.8% and possible rate hikes could slow the economy and lead to more loans going bad, which banks must pay for.",
-    "At about 13 times next year's profit, JPMorgan costs more than its industry's 11.8 times, so it has less room for a miss."
+    "Employers cut 6,000 jobs in November and added only about 47,000 a month over three months, and a weaker job market can lead to more unpaid loans.",
+    "Higher rates make mortgages, car loans and business loans more expensive, which can mean fewer new loans for JPMorgan to make.",
+    "Last December's Goldman conference brought a cost warning and a 4.66% drop, so investors will listen closely to Barnum on December 9."
    ],
    "bull": [
-    "In the Fed's toughest test, with 10% unemployment and stocks falling 58%, JPMorgan's safety cushion would only drop from 14.6% to 12.6%, still far above the 4.5% minimum.",
-    "Expected 2026 profit of $24.95 per share is up 22.66%, and that guess has not been cut in the last 30 days.",
-    "Higher interest rates in December, January and March, as J.P. Morgan economists expect, would let the bank charge more on loans than it pays on many deposits."
+    "A Fed hike on December 9 would let banks charge more on loans, and JPMorgan's economists expect two more hikes by March 2027, which could widen its lending profits.",
+    "The unemployment rate fell to 4.0% and hourly pay rose 3% from a year earlier, so many borrowers can still pay their bills.",
+    "JPMorgan fell only 0.95% on December 4 while the S&P 500 dropped 1.47%, holding up better than the overall market."
    ],
-   "headline": "JPMorgan slips 1.29% to $320.91 as banks lag and rate hikes come into view",
-   "nextEvent": "Jan 14, 2027: fourth-quarter earnings",
+   "headline": "JPMorgan slips to $317.85 as a weak jobs report lands days before a Fed rate hike",
+   "nextEvent": "Dec 9: Fed decision and CFO talk at Goldman Sachs conference",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
-     "url": "https://www.zacks.com/stock/news/3039763/jpmorgan-chase-co-jpm-stock-dips-while-market-gains-key-facts",
-     "outlet": "Zacks",
-     "date": "Dec 3, 2026"
+     "title": "Fed rate hike seen next week, with two on tap in 2027",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/fed-rate-hike-seen-next-week-with-two-on-tap-in-20/",
+     "outlet": "Reuters via The Spokesman-Review",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "How JPMorgan Chase Would Fare in a Recession, Based on Its 2026 Fed Stress Test",
-     "url": "https://www.fool.com/investing/2026/12/03/how-jpmorgan-chase-would-fare-in-a-recession-based-on-its-2026-fed-stress-test/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
+     "url": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 2, 2026"
     },
     {
-     "title": "JPMorgan, BofA and Citi have a warning about AI and your money",
-     "url": "https://www.thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money",
-     "outlet": "TheStreet",
-     "date": "Dec 1, 2026"
+     "title": "JPMorgan Aktie: Der 9. Dezember wird zum Stresstest",
+     "url": "https://aktiencheck.de/artikel/jpmorgan-aktie-goldman-konferenz-9-dezember-barnum-2026-12-02",
+     "outlet": "Aktiencheck",
+     "date": "Dec 2, 2026"
     },
     {
-     "title": "Bank stocks recover from Friday's tumble",
-     "url": "https://seekingalpha.com/news/4675724-bank-stocks-recover-from-fridays-tumble",
-     "outlet": "Seeking Alpha",
-     "date": "Nov 23, 2026"
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
-   "summary": "Analysts expect fourth-quarter profit of $5.94 per share on $50.95 billion of sales when JPMorgan reports on January 14, 2027. For all of 2026 they expect $24.95 per share, up 22.66%. Inflation is running hot, with the Fed's favorite price measure up 3.8% from a year earlier in October, and Fed Governor Christopher Waller said a half-point hike should be considered in December. CEO Jamie Dimon has said JPMorgan will not let outside AI 'agents' log into customer accounts, and customers who give them access take on the risk.",
+   "summary": "J.P. Morgan's own economists expect three quarter-point hikes in a row, in December, January and March, which would lift the Fed's rate range to 4.50%-4.75%. JPMorgan economist Michael Feroli expects all Fed members to vote for the December hike. On December 9 finance chief Jeremy Barnum speaks at the Goldman Sachs Financial Services Conference. At that same event a year ago, the bank warned about higher costs and the stock fell 4.66% in one day.",
    "ticker": "JPM",
-   "updatedAt": "2026-12-04T11:41:28.737Z",
+   "updatedAt": "2026-12-05T02:56:24.729Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase checking accounts and credit cards, makes loans to people and companies, and helps big companies raise money and trade stocks and bonds.",
+   "checkedAt": "2026-12-05T02:56:24.729Z",
+   "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank branches and credit cards, makes loans, and helps big companies raise money and trade stocks and bonds.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$320.91",
-     "note": "-1.29% on Dec 3"
+     "value": "$317.85",
+     "note": "-0.95% on Dec 4"
     },
     {
-     "label": "Next profit guess",
-     "value": "$5.94/share",
-     "note": "Q4, up 13.6%, Jan 14"
+     "label": "Jobs in November",
+     "value": "-6,000",
+     "note": "90,000 gain was expected"
     },
     {
-     "label": "Safety cushion",
-     "value": "14.6%",
-     "note": "vs 4.5% required"
+     "label": "Fed rate now",
+     "value": "3.75%-4%",
+     "note": "hike expected Dec 9"
     },
     {
-     "label": "Price vs. profit",
-     "value": "13x",
-     "note": "next year, Zacks"
+     "label": "Inflation",
+     "value": "3.8%",
+     "note": "Fed's measure, October"
     }
    ],
-   "whyMoved": "JPMorgan fell 1.29% to $320.91 on December 3 while the S&P 500 edged up 0.06%, giving back gains after closing at $325.10 on December 2. Bank stocks as a group fell about 1.15% over the past month, and Zacks says JPMorgan lost 7.67% in that stretch, more than the market's 1.74% drop. For the money, JPMorgan earns mostly from the gap between what it charges on loans and what it pays on deposits, plus fees for trading and deals. J.P. Morgan's own economists now expect the Federal Reserve to raise interest rates by a quarter point in December, January and March, which can widen that gap but also makes it harder for borrowers to repay loans.",
+   "whyMoved": "JPMorgan fell two days in a row, from $325.10 on December 2 to $320.91 on December 3 and $317.85 on December 4, a drop of about 2.2%. On December 4 the government said employers cut 6,000 jobs in November when economists expected a gain of about 90,000, a sign the economy is cooling. Even so, traders still expect the Federal Reserve to raise interest rates by a quarter point on December 9, to 4.00%-4.25%, because inflation is running at 3.8%. For the money, JPMorgan earns most of its profit from the gap between what it charges on loans and what it pays on savings, so higher rates can help, but fewer jobs can mean more people who fall behind on their loans and credit cards.",
    "watch": [
     {
      "date": "Dec 9",
-     "what": "The Fed's rate decision; a quarter-point hike is what J.P. Morgan's economists expect, while a half-point hike would be a bigger shock to borrowers."
+     "what": "The Fed decision and Barnum's talk at the same time; a quarter-point hike is expected, and any warning about 2027 costs or bad loans would be bad news."
     },
     {
-     "date": "Jan 14",
-     "what": "Fourth-quarter results; profit near $5.94 per share would be on plan, while higher money set aside for bad loans would be a warning."
+     "date": "Jan 14, 2027",
+     "what": "Fourth-quarter results; the money set aside for bad loans will show whether the weaker job market is hurting borrowers."
     }
    ]
   },
   {
    "ticker": "XOM",
    "symbol": "NYSE:XOM",
-   "sentiment": "bullish",
-   "headline": "Oil jumps over $4 after tankers hit mines; Exxon sets 5 million barrel-a-day 2027 goal",
-   "summary": "Even after the jump, Brent was about 19% lower than a month earlier, when it was $117.21, though still about 48.5% higher than a year ago. Exxon's operating profit was about $19 billion in the July-September quarter, up from about $5 billion in January-March, helped by high fuel prices. Exxon will skip its usual December planning event and instead release its 2027 numbers by the end of December.",
+   "sentiment": "neutral",
+   "headline": "Exxon sets a $28B-$30B 2027 budget and 5 million barrel-a-day goal as oil slides",
+   "summary": "Exxon kept its stock buyback at $20 billion, money it uses to buy back its own shares. Its 2027 goal assumes the Strait of Hormuz, the narrow sea lane that carries much Middle East oil, stays fully open all year, even though Iran claims tanker attacks there and shipments fell sharply this year. Guyana is expected to pump more than 1 million barrels a day in 2027 from six production ships. The stock is about 13% below its record close of $187.25 from October 30, but still up about 37% this year.",
    "bull": [
-    "Exxon's Guyana fields are set to top 1 million barrels a day, with the Uaru project ramping up in early 2027 and Whiptail starting in the second half, adding cheap new oil.",
-    "Rebuilt Gulf Coast refineries will make about 100,000 extra barrels a day of diesel, and better diesel output has already added about $3.5 billion of profit in 2026.",
-    "Exxon has returned about 44% over the past year including dividends, versus about 9% for the S&P 500, showing how well it has held up."
+    "The 5 million barrel-a-day goal is about 10% more than this year's average, and more barrels sold usually means more profit.",
+    "Exxon says its Permian and Guyana oil still makes money at about $35 a barrel, far below today's price near $90, so it has a big cushion.",
+    "Exxon kept its $20 billion buyback and has raised its dividend for 44 years in a row, showing it has plenty of cash."
    ],
    "bear": [
-    "Exxon is still about 13% below its October 30 high, because oil fell sharply in November as Gulf supply recovered.",
-    "Brent and US oil both posted monthly losses in November, and a think tank at China's oil company CNOOC says China's oil demand may have peaked, which could weigh on prices.",
-    "Exxon's managers said it is hard to know when today's unusually high fuel profits return to normal, so part of this year's earnings may not last."
+    "Brent was headed for a loss of about $5 a barrel this week, and lower oil prices shrink Exxon's profit on every barrel.",
+    "The 2027 plan assumes the Strait of Hormuz stays fully open; Iran has threatened Gulf oil terminals, so any closure could cut Exxon's Middle East output.",
+    "2027 spending of up to $30 billion is $1 billion more than 2026's range, and Citi kept a Neutral rating on December 2, saying growth slows after 2030."
    ],
    "nextEvent": "Dec 10: Exxon pays its $1.07 dividend",
    "sources": [
     {
-     "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-     "url": "https://arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
-     "outlet": "Arab News (Reuters)",
-     "date": "Dec 2, 2026"
+     "title": "ExxonMobil Says Growth Plans Next Year Hinge on Hormuz Reopening",
+     "url": "https://www.rigzone.com/news/exxonmobil_says_growth_plans_next_year_hinge_on_hormuz_reopening-03-dec-2026-185231-article/",
+     "outlet": "Rigzone",
+     "date": "Dec 3, 2026"
     },
     {
-     "title": "Current price of oil as of December 1, 2026",
-     "url": "https://fortune.com/article/price-of-oil-12-01-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 1, 2026"
+     "title": "ExxonMobil Sets 2027 Capex at $28B to $30B",
+     "url": "https://wisevoter.com/world/us/2026/12/03/exxonmobil-2027-capex-buyback-output-plan",
+     "outlet": "Wisevoter",
+     "date": "Dec 3, 2026"
     },
     {
-     "title": "Is ExxonMobil Stock's Next Growth Already Underway?",
-     "url": "https://www.trefis.com/stock/xom/articles/630155/is-exxonmobil-stock-s-next-growth-already-underway/2026-12-01",
-     "outlet": "Trefis",
-     "date": "Dec 1, 2026"
+     "title": "Exxon Just Hit an All-Time High. Buy, Sell, or Hold?",
+     "url": "https://www.fool.com/investing/2026/12/03/exxon-just-hit-an-all-time-high-buy-sell-or-hold/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 3, 2026"
     },
     {
-     "title": "Exxon, Chevron and ConocoPhillips Are Down. Here's What Their Dividends Tell Investors",
-     "url": "https://247wallst.com/investing/2026/11/23/exxon-chevron-and-conocophillips-are-down-heres-what-their-dividends-tell-investors/",
-     "outlet": "24/7 Wall St.",
-     "date": "Nov 23, 2026"
+     "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+     "outlet": "Oilprice.com",
+     "date": "Dec 4, 2026"
+    },
+    {
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
-   "updatedAt": "2026-12-02T11:42:56.992Z",
+   "updatedAt": "2026-12-05T02:56:29.987Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, turns them into gasoline and other fuels, and makes chemicals and plastics.",
+   "checkedAt": "2026-12-05T02:56:29.987Z",
+   "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$162.11",
-     "note": "+0.38% on Dec 1"
-    },
-    {
-     "label": "Brent oil",
-     "value": "$95.08",
-     "note": "a barrel, Dec 2 morning"
+     "value": "$162.30",
+     "note": "+0.58% on Dec 4"
     },
     {
      "label": "2027 output goal",
-     "value": "~5M barrels/day",
-     "note": "2M from the Permian"
+     "value": "5M barrels/day",
+     "note": "oil and gas combined"
     },
     {
-     "label": "Quarterly dividend",
-     "value": "$1.07",
-     "note": "paid Dec 10, up 4%"
+     "label": "2027 spending",
+     "value": "$28B-$30B",
+     "note": "set Dec 3"
+    },
+    {
+     "label": "Brent oil",
+     "value": "$91.63",
+     "note": "-1.41% on Dec 4"
     }
    ],
-   "whyMoved": "Exxon has climbed three days in a row, from $160.18 on November 27 to $161.50 on November 30 and $162.11 on December 1, after sliding from $170.59 on November 13 to $156.90 on November 23. On December 1 oil rose more than $4 a barrel after three tankers hit sea mines leaving the Strait of Hormuz, the narrow sea lane that carries much of the Middle East's oil, and Brent reached $95.08 early on December 2. The same day Exxon said it expects to pump about 5 million barrels of oil and gas a day in 2027, with 2 million from Texas's Permian basin and more than 1 million from Guyana. Exxon earns more when oil prices are high and when it pumps more, so both pieces of news point to bigger profits, while its refineries also gain because Middle East fighting has cut fuel supply.",
+   "whyMoved": "Exxon rose from $160.18 on November 27 to $163.06 on December 2, dipped 1.04% to $161.37 on December 3, and gained 0.58% to $162.30 on December 4, up about 1.3% for the week. On December 3 Exxon laid out its 2027 plan: pump about 5 million barrels of oil and gas a day, about 10% more than its 4.53 million average so far in 2026, while spending $28 billion to $30 billion. Oil prices worked against it: that same day Brent oil fell 1.41% to $91.63 a barrel and was on track for a loss of about $5 a barrel for the week as US supplies grew and demand in China weakened. For the money, Exxon earns more when it pumps more and when oil prices are high, so its bigger output goal helps, but each drop in oil prices takes some of that extra profit away.",
    "watch": [
     {
      "date": "Dec 10",
-     "what": "Exxon pays its raised $1.07 per share dividend, its 44th straight year of increases."
+     "what": "Exxon pays its $1.07 per share dividend."
     },
     {
-     "date": "Late Dec",
-     "what": "Exxon releases its 2027 plan numbers; confirming about 5 million barrels a day and steady spending would be good news, while a lower output goal would disappoint."
-    },
-    {
-     "date": "Jan 28, 2027",
-     "what": "Fourth-quarter results; profit near the $19 billion of the September quarter would show high fuel profits are holding."
+     "date": "Jan 2027",
+     "what": "Fourth-quarter results; output close to 5 million barrels a day and steady profit despite lower oil would back the new plan."
     }
    ]
   },
@@ -497,30 +487,24 @@
    "ticker": "JNJ",
    "symbol": "NYSE:JNJ",
    "sentiment": "neutral",
-   "headline": "J&J cuts 2026 profit forecast by $0.90 a share for its Ollin eye-drug deal",
-   "summary": "J&J's once-a-day pill Icotyde helped 69.8% of Crohn's disease patients in a mid-stage study, versus 47% on a dummy pill, and put 57.1% into remission versus 39.4%. Icotyde became the first pill approved in the US for psoriasis in March 2026, and testing for ulcerative colitis has begun. On December 1 J&J also announced more than $850 million of new factories and research sites in California and Puerto Rico, part of a $55 billion US building plan through early 2029. J&J expects the Ollin deal to close before the end of 2026 if regulators approve.",
+   "headline": "J&J rebounds 1.48% to $268.29 as health stocks rise ahead of its Dec 8 review",
+   "summary": "On December 1 the FDA approved J&J's VARIPULSE Pro, a tool that treats an irregular heartbeat called AFib; it delivers energy in 3.8 seconds, about five times faster than before. The same day, J&J's eczema drug JNJ-7528 hit its main goal in a mid-stage study, and J&J plans a final-stage study. On December 8 J&J holds an all-day Enterprise Business Review, where CEO Joaquin Duato and finance chief Joe Wolk will lay out long-term plans for medicines and devices.",
    "bull": [
-    "Scotiabank analyst Louise Chen called the Crohn's results competitive and expects Icotyde to reach more than $10 billion in yearly sales at its peak, which would make it one of J&J's biggest drugs.",
-    "The profit cut is a one-time accounting hit: the Ollin deal lowers 2027 profit by only about $0.07 a share, so the long-term picture barely changes.",
-    "The new plants in Puerto Rico alone add more than 675 jobs, and making more medicine in the US helps J&J avoid trade tariffs on imported drugs."
+    "Health care rose 1.57% on December 4 while tech fell 3.84%, and J&J's steady medicine and device sales make it a place investors go when riskier stocks drop.",
+    "The VARIPULSE Pro approval helps J&J compete in heart-rhythm treatment, where a study of 225 patients had 100% success during the procedure.",
+    "A new eczema drug that may need a shot only every 12 weeks gives J&J another possible big seller to replace older drugs."
    ],
    "bear": [
-    "At about 40 times its past year's profit, versus a 5-year middle of about 25, the stock was priced for good news before this forecast cut.",
-    "Insiders sold about $154.4 million of J&J stock over the past year and bought none.",
-    "Rival Crohn's drugs are strong: Lilly's Omvoh kept 91% of patients in remission without steroids after three years, so Icotyde will face tough competition."
+    "The 2026 profit goal fell by about $0.90 a share, below the $11.12 analysts expected, and the Ollin deal will also cut 2027 profit by about $0.07 a share.",
+    "J&J did not share any numbers for the eczema results yet, so it is hard to judge how good the drug really is.",
+    "Even after the bounce, the stock ended the week about 2.6% below its November 27 close."
    ],
    "nextEvent": "Dec 8: J&J Enterprise Business Review",
    "sources": [
     {
-     "title": "J&J's Icotyde shows potential past psoriasis on mid-stage Crohn's win",
-     "url": "https://www.clinicaltrialsarena.com/news/jandj-icotyde-crohns-disease-phase-iib/",
-     "outlet": "Clinical Trials Arena",
-     "date": "Dec 2, 2026"
-    },
-    {
-     "title": "J&J's bowel disease drug improves symptoms in mid-stage study",
-     "url": "https://www.regionalmedianews.com/news/national/health/jjs-bowel-disease-drug-improves-symptoms-in-mid-stage-study/",
-     "outlet": "Reuters via Regional Media News",
+     "title": "J&J's Eczema Drug Wins Phase II Goal, Gets FDA Nod for AFib Treatment",
+     "url": "https://finance.yahoo.com/healthcare/articles/j-js-eczema-drug-wins-175200286.html",
+     "outlet": "Zacks via Yahoo Finance",
      "date": "Dec 1, 2026"
     },
     {
@@ -530,63 +514,53 @@
      "date": "Dec 1, 2026"
     },
     {
-     "title": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
-     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+     "title": "Johnson & Johnson to Host Enterprise Business Review",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026",
      "outlet": "Johnson & Johnson",
-     "date": "Dec 1, 2026"
+     "date": "Oct 27, 2026"
     },
     {
-     "title": "JNJ Keeps 2026 Sales Outlook, Ollin Biosciences Deal on Track",
-     "url": "https://www.gurufocus.com/news/9233442/jnj-keeps-2026-sales-outlook-ollin-biosciences-deal-on-track",
-     "outlet": "GuruFocus",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Johnson & Johnson to acquire Ollin Biosciences",
-     "url": "https://www.healio.com/news/ophthalmology/20261117/johnson-johnson-to-acquire-ollin-biosciences",
-     "outlet": "Healio",
-     "date": "Nov 17, 2026"
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
-   "updatedAt": "2026-12-02T11:42:56.940Z",
+   "updatedAt": "2026-12-05T02:56:24.728Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "about": "Johnson & Johnson is a giant health care company. It makes prescription medicines for cancer, immune diseases and brain disorders, plus medical devices used in surgery, heart care and eye care.",
+   "checkedAt": "2026-12-05T02:56:24.728Z",
+   "about": "Johnson & Johnson makes prescription medicines for cancer, immune diseases and brain disorders, and medical devices like heart tools and surgery equipment.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$265.81",
-     "note": "-1.90% on Dec 1"
+     "value": "$268.29",
+     "note": "+1.48% on Dec 4"
     },
     {
-     "label": "2026 profit/share",
+     "label": "2026 profit goal",
      "value": "$10.15-$10.25",
-     "note": "was $11.05-$11.15"
+     "note": "per share, cut from $11.05+"
     },
     {
-     "label": "2026 sales goal",
-     "value": "$101.0B-$101.4B",
-     "note": "unchanged"
+     "label": "Ollin deal cost",
+     "value": "about $0.90",
+     "note": "per share, 2026 profit"
     },
     {
-     "label": "Crohn's pill result",
-     "value": "69.8%",
-     "note": "improved vs 47% on dummy pill"
+     "label": "Up this year",
+     "value": "about 31%",
+     "note": "per Zacks, Dec 1"
     }
    ],
-   "whyMoved": "J&J fell 1.65% to $270.96 on November 30 and another 1.90% to $265.81 on December 1, about 7% below its $285.75 close on November 13. After the close on December 1, J&J lowered its 2026 adjusted profit forecast to $10.15 to $10.25 a share from $11.05 to $11.15, below the $11.12 analysts expected. The cut comes from its deal to buy Ollin Biosciences for up to $3.3 billion: because of how the purchase is counted, most of the cost hits profit right away, about $0.90 a share in 2026 and $0.07 in 2027. J&J kept its 2026 sales goal of $101.0 billion to $101.4 billion, so the business itself is not shrinking; it is spending today's profit on an eye drug it hopes will sell for years.",
+   "whyMoved": "J&J fell from $275.51 on November 27 to $265.81 on December 1 after it cut its 2026 profit goal to $10.15 to $10.25 a share from $11.05 to $11.15, mostly because of the cost of buying eye-drug maker Ollin Biosciences. It then bounced 1.48% to $268.29 on December 4, when health care was the best part of the market, up 1.57%, as investors sold tech and AI stocks. For the money, the cut is about accounting, not a weaker business: the cost of the deal hits profit right away, while J&J hopes the eye drug earns money for years. Still, the stock ended the week about 2.6% lower.",
    "watch": [
     {
      "date": "Dec 8",
-     "what": "J&J's Enterprise Business Review on its medicine and device plans; clear long-term sales goals would be good news, while vague answers on new drugs would disappoint."
+     "what": "Enterprise Business Review; clear long-term sales goals for medicines and devices would be good news, while vague plans would disappoint."
     },
     {
-     "date": "End of 2026",
-     "what": "The Ollin deal is expected to close if regulators approve; a delay would push back its eye drug's path to market."
-    },
-    {
-     "date": "Jan 19, 2027",
-     "what": "Expected full-year results; profit near the new $10.15 to $10.25 range would show no other surprises."
+     "date": "Jan 2027",
+     "what": "Full-year results; profit inside the new $10.15 to $10.25 range would show there were no other surprises."
     }
    ]
   },
@@ -753,71 +727,79 @@
   {
    "ticker": "MGM",
    "symbol": "MGM",
-   "sentiment": "bullish",
-   "headline": "MGM rises 9% in a week to $35.29 as MGM China pays a $200M special dividend",
-   "summary": "Last quarter MGM lost $0.11 per share, missing forecasts for a small profit, on flat sales of $4.21 billion. Las Vegas Strip sales fell 2% to $1.95 billion, and the average room rate fell 8% to $218. BetMGM's profit more than doubled to $86 million. On November 16 MGM named Uber and Zoox its rideshare and robotaxi partner in Las Vegas.",
+   "sentiment": "neutral",
+   "headline": "MGM falls 7% in a week to $32.77 as Macau gambling drops 11% in November",
+   "summary": "MGM China is paying a special dividend on about December 18, and MGM's share is about $200 million. All Nevada casinos together won about $1.4 billion in October, up 3.52%. Research firm CLSA cut its forecast for Macau gambling in 2027 by 8.1%. MGM's stock is down about 9% over the past year.",
    "bull": [
-    "MGM China hit a record 17.1% share of Macau's casino market, and its cash is flowing back to MGM through dividends.",
-    "Director Keith Meister bought 1,738,074 shares for about $51.5 million on October 30, a sign an insider expects the stock to rise.",
-    "Zacks upgraded MGM from Strong Sell to Hold on November 23, and analysts' average target is $44.24."
+    "Las Vegas Strip gambling grew 7.32% in October to $803.7 million, a good sign for MGM's biggest US market.",
+    "The roughly $200 million special dividend from MGM China arrives around December 18 and can help pay for MGM's stock buybacks.",
+    "Even with November's drop, Macau gambling for the first 11 months of 2026 was up 0.5% from a year earlier."
    ],
    "bear": [
-    "Las Vegas, MGM's home base, is shrinking: room rates and revenue per room both fell 8% last quarter.",
-    "Chief legal officer John McManus sold 20,000 shares for about $686,000 on November 24.",
-    "Morgan Stanley rates the stock Underweight and trimmed its target to $28, below today's price."
+    "Macau gambling fell 11% in November, its sixth monthly drop in a row, and Macau has been MGM's strongest business.",
+    "China's new rules on gambling travel and moving money start January 1, 2027, which could keep more big gamblers away from Macau.",
+    "CLSA cut its 2027 Macau forecast by 8.1%, a sign experts expect the slowdown to last."
    ],
    "nextEvent": "Feb 2027: MGM fourth-quarter results",
    "sources": [
     {
-     "title": "MGM Resorts International (MGM) Stock Climbs +29.7% Over 30 Days as Takeover Overhang Clears",
-     "url": "https://tickeron.com/blogs/mgm-resorts-international-mgm-stock-climbs-29-7-over-30-days-as-takeover-overhang-clears-48879/",
-     "outlet": "Tickeron",
-     "date": "Nov 27, 2026"
+     "title": "Macau Casino Revenue Falls 11% in November",
+     "url": "https://wisevoter.com/world/2026/12/01/macau-casino-revenue-falls-november-2026",
+     "outlet": "Wisevoter",
+     "date": "Dec 1, 2026"
     },
     {
-     "title": "MGM Resorts International (NYSE:MGM) Stock Moved Up to Hold by Zacks Research",
-     "url": "https://www.marketbeat.com/instant-alerts/analyst-mgm-resorts-international-nyse-mgm-stock-moved-up-to-hold-by-zacks-research-2026-11-25/",
-     "outlet": "MarketBeat",
+     "title": "Report: Nevada gaming revenue up 3.52% in October",
+     "url": "https://www.fox5vegas.com/2026/11/30/report-nevada-gaming-revenue-up-352-october/",
+     "outlet": "FOX5 Las Vegas",
+     "date": "Nov 30, 2026"
+    },
+    {
+     "title": "MGM Resorts to Receive $200M Special Dividend from MGM China Holdings (MGM)",
+     "url": "https://www.gurufocus.com/news/9220253/mgm-resorts-to-receive-200m-special-dividend-from-mgm-china-holdings-mgm",
+     "outlet": "GuruFocus",
      "date": "Nov 25, 2026"
-    },
-    {
-     "title": "MGM Resorts officer sells $685,938 in common stock",
-     "url": "https://www.investing.com/news/insider-trading-news/mgm-resorts-officer-sells-685938-in-common-stock-93CH-5049473",
-     "outlet": "Investing.com",
-     "date": "Nov 24, 2026"
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "updatedAt": "2026-11-28T02:54:15.954Z",
-   "about": "MGM Resorts runs big casino hotels like the Bellagio and MGM Grand in Las Vegas, plus casinos in Macau through MGM China. It also co-owns BetMGM, an online sports betting and casino app.",
+   "checkedAt": "2026-12-05T02:56:24.731Z",
+   "updatedAt": "2026-12-05T02:56:24.731Z",
+   "about": "MGM Resorts runs big casino hotels on the Las Vegas Strip, like the Bellagio and MGM Grand, and owns most of MGM China in Macau. It also co-owns BetMGM, an online sports betting app.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$35.29",
-     "note": "Nov 27 close"
+     "value": "$32.77",
+     "note": "-2.06% on Dec 4"
     },
     {
-     "label": "Past 30 days",
-     "value": "~+30%",
-     "note": "from $27.27 on Oct 28"
+     "label": "Macau gambling",
+     "value": "-11%",
+     "note": "November vs. a year ago"
     },
     {
-     "label": "Macau sales",
-     "value": "$1.14B",
-     "note": "record quarter"
+     "label": "Strip gambling",
+     "value": "+7.32%",
+     "note": "October vs. a year ago"
     },
     {
-     "label": "Price vs. profit",
-     "value": "13x",
-     "note": "P/E, MarketBeat"
+     "label": "China dividend",
+     "value": "about $200M",
+     "note": "paid around Dec 18"
     }
    ],
-   "whyMoved": "MGM dipped to $32.36 on November 20, then rose five days in a row to $35.29 on November 27, up 9.1% in a week, including a 4.1% jump on November 23. On November 24 MGM China's board declared a special dividend, and MGM, which owns about 56% of MGM China, expects to get about $200 million, on top of about $260 million already received this year. Tickeron says the stock is up about 30% since October 28, when Barry Diller's People Inc., its biggest owner with about 26%, agreed to vote with the board and not raise its stake above 29.9%, ending months of takeover uncertainty. Macau is now MGM's strongest business, with record sales, while the Las Vegas Strip is weaker, so cash flowing up from Macau helps pay for MGM's roughly $1.4 billion of planned stock buybacks.",
+   "whyMoved": "MGM fell from $35.29 on November 27 to $32.77 on December 4, down about 7% for the week, including a 2.06% drop on December 4. On December 1 Macau said casino gambling fell 11% in November to about $2.33 billion, its sixth monthly drop in a row, and China announced new rules starting January 1, 2027 that target gambling trips and moving money for gambling. For the money, Macau has been MGM's strongest business lately, and MGM owns 56% of MGM China, so fewer gamblers there means less cash flowing back to MGM. Las Vegas looked better: Strip casinos won $803.7 million in October, up 7.32% from a year earlier.",
    "watch": [
     {
+     "date": "Jan 1, 2027",
+     "what": "Macau's December gambling number comes out; another big drop would show the slowdown is getting worse."
+    },
+    {
+     "date": "Jan 2027",
+     "what": "China's new gambling travel rules take effect; a bigger drop in Macau visitors would hurt MGM China."
+    },
+    {
      "date": "Feb 2027",
-     "what": "Fourth-quarter results; sales near the $4.4 billion analysts expect, plus steadier Las Vegas room rates, would be good, while another loss would hurt."
+     "what": "Fourth-quarter results; steady Las Vegas sales could make up for weaker Macau, while losses in both would hurt."
     }
    ]
   },
@@ -982,239 +964,223 @@
   {
    "ticker": "MU",
    "symbol": "MU",
-   "sentiment": "bullish",
-   "headline": "Micron jumps 5.8% to $761.10 after Goldman Sachs raises it to Buy",
+   "sentiment": "neutral",
+   "headline": "Micron drops 4.47% to $727.08 as an OpenAI sales report revives AI spending fears",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "CEO Sanjay Mehrotra said on December 1 that he expects memory supply in 2027 and 2028 to be even tighter than in 2026, and Micron says most of its 2027 HBM (the special stacked memory used in AI chips) is already sold at much higher prices. Research firm TrendForce expects regular DRAM contract prices to rise 10% to 15% in the last three months of 2026. Micron has new long-term supply deals with some customers that run past 2031. A $35.16 billion share buyback can start on December 9.",
+   "summary": "Micron reports its quarter on December 17 and expects about $61.5 billion in sales with an 86.25% gross margin, the share of sales left after making the chips. Its $35.16 billion stock buyback can start on December 9. Analysts expect profit per share to more than double to about $174.62 in fiscal 2027. The stock is still about 206% higher than a year ago.",
    "bull": [
-    "Goldman's $1,100 target is about 45% above the December 3 close, and the firm says 2028 AI building will be bigger than 2027.",
-    "More than 75% of Micron's fiscal 2027 shipments are already promised to customers, so a big part of next year's sales is locked in.",
-    "Micron told investors it does not see when supply and demand will balance, and new factory space is not expected until late 2028, which keeps chips scarce."
+    "More than 75% of Micron's 2027 output is already promised to customers, so much of next year's sales is locked in.",
+    "Micron's operating margin is near a record of about 75%, and a canceled SK Hynix factory would mean less new supply, which helps keep prices high.",
+    "The $35.16 billion buyback that can start December 9 is a big source of buying for the stock."
    ],
    "bear": [
-    "Goldman cut its target from $1,250 to $1,100 and still called 2028 demand a meaningful risk, so even the bulls are less sure than before.",
-    "TrendForce's main forecast has DRAM price increases shrinking through 2027, going flat in late 2027 and falling in 2028, which would squeeze profit.",
-    "The stock is still about 39% below its 52-week high of $1,255 and swung by 11% to 19% in single days in late November, showing how jumpy it is."
+    "The OpenAI report revived fears that AI spending could slow, and Micron fell 4.47% with chip stocks on December 4.",
+    "At 4.4 times next year's profit, Micron is priced like it was in 2017 and 2018, right before the last memory boom peaked and profit fell 79%.",
+    "The stock is still about 42% below its 52-week high of $1,255 and moves 4% to 6% in a single day, showing how jumpy it is."
    ],
    "nextEvent": "Dec 17: Micron quarterly earnings report",
    "sources": [
     {
-     "title": "Why Micron Stock Is Up Today",
-     "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
+     "title": "Why Did Micron Stock Drop on Friday?",
+     "url": "https://www.fool.com/investing/2026/12/04/why-did-micron-stock-drop-on-friday/",
      "outlet": "The Motley Fool",
-     "date": "Dec 3, 2026"
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Micron Rises 3% on Goldman Sachs Upgrade to Buy and $1,100 Price Target; SanDisk Gains 2%, Western Digital Holds Steady",
-     "url": "https://247wallst.com/investing/2026/12/03/micron-rises-2-on-goldman-sachs-upgrade-to-buy-and-1100-price-target-sandisk-gains-2-western-digital-holds-steady/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 3, 2026"
+     "title": "Micron Sinks 6% as Report of OpenAI Sales Shortfall Revives AI Spending Fears",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sinks-6-report-openai-154533263.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ's NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
-     "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 2, 2026"
-    },
-    {
-     "title": "MU, SNDK, SKHY Start December Hot — Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-start-december-031037103.html",
-     "outlet": "Stocktwits via Yahoo Finance",
-     "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Should You Buy Micron Stock Before Dec. 9?",
-     "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 1, 2026"
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "updatedAt": "2026-12-04T11:41:28.740Z",
+   "checkedAt": "2026-12-05T02:56:24.733Z",
+   "updatedAt": "2026-12-05T02:56:24.733Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$761.10",
-     "note": "+5.78% on Dec 3"
-    },
-    {
-     "label": "Goldman target",
-     "value": "$1,100",
-     "note": "Buy, cut from $1,250"
+     "value": "$727.08",
+     "note": "-4.47% on Dec 4"
     },
     {
      "label": "Quarter sales goal",
      "value": "$61.5B",
-     "note": "plus or minus $1.5B"
+     "note": "results Dec 17"
     },
     {
-     "label": "Up this year",
-     "value": "about 158%",
-     "note": "per 24/7 Wall St., Dec 3"
+     "label": "2027 output sold",
+     "value": "75%+",
+     "note": "already promised"
+    },
+    {
+     "label": "Price vs. profit",
+     "value": "4.4x",
+     "note": "next year's, Dec 3"
     }
    ],
-   "whyMoved": "Micron rose 5.78% to $761.10 on December 3, a day after slipping to $719.51, and it is now up about 27% from $601.25 on November 25. The jump came when Goldman Sachs analyst James Schneider raised the stock from Neutral to Buy, calling the recent drop a good entry point. Goldman expects about 57 gigawatts of new AI data centers to be built in 2028, up from about 35 gigawatts in 2027, which pushes back on the fear that the memory boom is about to peak. Micron's profit depends almost entirely on what memory chips sell for, so more data centers competing for a limited supply of chips means higher prices and fatter profits; chip peers AMD and SK hynix also rose about 6% to 7% that day.",
+   "whyMoved": "Micron jumped 5.78% to $761.10 on December 3 after a Goldman Sachs upgrade, then fell 4.47% to $727.08 on December 4. The drop came after The Wall Street Journal reported that OpenAI's yearly sales pace was about $50 billion at the end of November, nearly 20% below its own goal, which made investors fear AI companies could spend less on data centers. Memory rival SK Hynix also fell 5.77% after reports it canceled a planned memory chip factory in New York, which some investors read as a sign of weaker demand. For the money, Micron's profit depends almost entirely on what memory chips sell for, so any hint of less AI building raises fear that today's very high chip prices could fall.",
    "watch": [
-    {
-     "date": "Dec 7",
-     "what": "Micron, Samsung and SK hynix must answer a lawsuit claiming they cut DRAM output to raise prices; a quick settlement would remove a worry."
-    },
     {
      "date": "Dec 9",
      "what": "The $35.16 billion buyback can start; quick, large buying would show management thinks the stock is cheap."
     },
     {
      "date": "Dec 17",
-     "what": "Quarterly results; sales near the $61.5 billion Micron guided would be on plan, while weaker comments on 2027 prices would feed fears the boom is peaking."
+     "what": "Quarterly results; sales near $61.5 billion and confident comments about memory supply in 2028 would ease fears that the boom is peaking."
     }
    ]
   },
   {
    "ticker": "DPZ",
    "symbol": "DPZ",
-   "sentiment": "bullish",
-   "headline": "JPMorgan lifts its Domino's target to $360 as the stock dips near $350",
-   "about": "Domino's Pizza is the world's biggest pizza chain, with over 21,000 stores in more than 90 markets. Most stores are owned by franchisees, who pay Domino's fees and buy dough and supplies from it.",
+   "sentiment": "neutral",
+   "headline": "Domino's edges up to $357.70 as its half-price pizza deal runs through Dec 9",
+   "about": "Domino's is the world's largest pizza chain, with more than 22,000 stores. About 99% are run by franchise owners who pay Domino's fees and buy dough and supplies from it.",
    "keyNumbers": [
     {
-     "label": "Price on Dec 1",
-     "value": "$350.68",
-     "note": "down from $358.30, Nov 27"
+     "label": "Stock price",
+     "value": "$357.70",
+     "note": "+0.35% on Dec 4"
     },
     {
-     "label": "JPMorgan target",
-     "value": "$360",
-     "note": "raised from $350, Dec 1"
+     "label": "Stores",
+     "value": "22,706",
+     "note": "7,257 US, 15,449 abroad"
     },
     {
-     "label": "US same-store sales",
-     "value": "+0.3%",
-     "note": "last quarter, vs +5.2%"
+     "label": "Dividend yield",
+     "value": "about 2.2%",
+     "note": "$1.99 each quarter"
     },
     {
-     "label": "Price vs. profit",
-     "value": "19.3x",
-     "note": "5-year middle: 26.4x"
+     "label": "Down this year",
+     "value": "about 15%",
+     "note": "per Wisevoter, Dec 2"
     }
    ],
-   "whyMoved": "Domino's traded around $350.68 on December 1, down about 2% from $358.30 on November 27, after a rally that began when Baird raised the stock to Outperform with a $400 target on November 13. That same day, December 1, JPMorgan analyst John Ivankoe kept his Overweight rating and raised his target to $360 from $350, while BTIG repeated its Buy rating with a $425 target. Domino's earns most of its money from franchise fees and from selling dough and supplies to its stores, so it needs more pizzas sold at existing stores. That is the weak spot: US same-store sales (sales at stores open at least a year) grew only 0.3% last quarter, down from 5.2% a year earlier.",
-   "summary": "Last quarter's profit was $4.60 per share, beating the $4.33 analysts expected, on sales of $1.19 billion, up 3.4%. Not every analyst is cheering: Bank of America kept Buy but cut its target to $410 from $455, and StoneX cut to $400 from $430. Insiders sold about $2.66 million of stock in the last three months and bought none, including EVP Frank Garrido's 2,850 shares at $348.52 on November 17. The quarterly dividend is $1.99 per share.",
+   "whyMoved": "Domino's rose from $351.25 on December 2 to $357.70 on December 4, gaining 0.35% on a day when the S&P 500 fell 1.47%, and it is up about 5% over the past month. Investors moved money out of tech and AI stocks on December 4 and into steadier businesses like restaurants and health care. Domino's also kept its 50% off all menu-priced pizzas deal running online from Cyber Monday through December 9, aimed at bringing in more orders. For the money, Domino's earns mostly from franchise fees and selling supplies to its stores, so it needs more pizzas sold at existing stores, and a big discount can lift order counts even if each order brings in less.",
+   "summary": "On December 2 BTIG analyst Peter Saleh wrote that Domino's could add chicken to win budget diners, but the company has not confirmed any plan. CEO Joe Jordan has called pizza a 'mature category' growing only 1% to 2% a year. On December 1 JPMorgan raised its target to $360 from $350, while Bank of America cut its target to $410 from $455. Management sees room for 8,500 US stores and 40,000 stores abroad.",
    "bull": [
-    "BTIG's $425 target is about 21% above the December 1 price, and Baird ($400) and JPMorgan ($360) both raised their views in the past three weeks.",
-    "At about 19.3 times its yearly profit, the stock is cheaper than its five-year middle of about 26.4 times, so expectations are lower than usual.",
-    "Profit per share of $4.60 beat estimates and rose from $4.08 a year earlier, helped by new stores around the world."
+    "Domino's rose 0.35% on December 4 while the S&P 500 fell 1.47%, showing it can hold up when tech stocks drop.",
+    "It has raised its dividend for 14 years in a row and pays out about 42% of its profit, so shareholders get steady cash.",
+    "Management sees room for about 48,500 stores worldwide, more than double today's 22,706, which leaves a long runway to grow."
    ],
    "bear": [
-    "US same-store sales grew just 0.3%, and the finance chief said full-year growth should land toward the low end of the plan.",
-    "Bank of America and StoneX both cut their targets, by $45 and $30, showing some analysts expect less growth than before.",
-    "The stock is still well below its 52-week high of $442.35, and insiders have only sold shares lately."
+    "The CEO says pizza demand grows only 1% to 2% a year, so Domino's has to take customers from rivals to grow faster.",
+    "The stock is still about 15% lower this year and far below its 52-week high of $442.35.",
+    "A half-price deal can bring in orders but lowers what each order earns, and Bank of America cut its target by $45 to $410."
    ],
    "watch": [
     {
-     "date": "Dec 15",
-     "what": "Last day to be on record for the $1.99 per share dividend, a yield of about 2.2% a year."
+     "date": "Dec 9",
+     "what": "The 50% off deal ends; comments on how busy stores were would show whether discounts are bringing in more orders."
     },
     {
-     "date": "Dec 30",
-     "what": "Domino's pays the $1.99 dividend."
+     "date": "Dec 15",
+     "what": "Last day to be on record for the $1.99 per share dividend."
     }
    ],
    "nextEvent": "Dec 15: dividend record date",
    "sources": [
     {
+     "title": "Domino's Eyes Chicken to Win Budget Diners",
+     "url": "https://wisevoter.com/world/us/2026/12/02/dominos-weighs-chicken-budget-diners",
+     "outlet": "Wisevoter",
+     "date": "Dec 2, 2026"
+    },
+    {
+     "title": "Domino's brings back 50% off all pizzas through December 9",
+     "url": "https://www.yahoo.com/lifestyle/food-drink/articles/domino-brings-back-50-off-151000830.html",
+     "outlet": "GEEKSPIN via Yahoo",
+     "date": "Dec 1, 2026"
+    },
+    {
      "title": "DPZ Maintained Overweight by JP Morgan, Price Target Raised to $360",
      "url": "https://www.gurufocus.com/news/9232762/dpz-maintained-overweight-by-jp-morgan-price-target-raised-to-360",
      "outlet": "GuruFocus",
      "date": "Dec 1, 2026"
-    },
-    {
-     "title": "Domino's Pizza (DPZ) Shares Climbed, What Is Driving Attention Today?",
-     "url": "https://simplywall.st/stocks/us/consumer-services/nasdaq-dpz/dominos-pizza/news/dominos-pizza-dpz-shares-climbed-what-is-driving-attention-t",
-     "outlet": "Simply Wall St",
-     "date": "Nov 14, 2026"
-    },
-    {
-     "title": "Domino's Stock Gets Baird Upgrade As Analyst Sees 'Clearer Path' To Improved Sales",
-     "url": "https://stocktwits.com/news-articles/markets/equity/domino-s-stock-gets-baird-upgrade-as-analyst-sees-clearer-path-to-improved-sales/cNbRdEHR9fi",
-     "outlet": "Stocktwits",
-     "date": "Nov 13, 2026"
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "updatedAt": "2026-12-04T11:41:28.732Z"
+   "checkedAt": "2026-12-05T02:56:24.725Z",
+   "updatedAt": "2026-12-05T02:56:24.725Z"
   },
   {
    "ticker": "INTC",
    "symbol": "INTC",
-   "sentiment": "neutral",
-   "headline": "Intel drops 3.26% to $60.50 as chip stocks slide despite Tesla chip talk",
-   "about": "Intel designs and makes computer chips, including the processors inside most Windows laptops and many data center servers. It also runs a 'foundry' business that builds chips designed by other companies.",
+   "sentiment": "bearish",
+   "headline": "Intel drops 7.22% to $58.51 as an OpenAI sales report sinks chip stocks",
+   "about": "Intel designs and makes computer chips for PCs and data center servers. It is also building a foundry business that makes chips for other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$60.50",
-     "note": "-3.26% on Dec 2"
+     "value": "$58.51",
+     "note": "-7.22% on Dec 4"
     },
     {
-     "label": "Below June peak",
-     "value": "about 57%",
-     "note": "peak $140.94, Jun 22"
-    },
-    {
-     "label": "Quarterly sales",
-     "value": "$16.51B",
-     "note": "up 20.9%, Sept quarter"
-    },
-    {
-     "label": "Custom chip pace",
+     "label": "Custom chip business",
      "value": "$5B+ a year",
-     "note": "was $200M before CEO Tan"
+     "note": "up from $200M pace"
+    },
+    {
+     "label": "Data center sales",
+     "value": "$7.3B",
+     "note": "+78%, last quarter"
+    },
+    {
+     "label": "Up this year",
+     "value": "about 41%",
+     "note": "even after the drop"
     }
    ],
-   "whyMoved": "Intel fell 3.26% to $60.50 on December 2, from $62.54 the day before, after three straight gains that had lifted it from $59.20. The drop came as chip stocks sold off together after Nvidia's boss was questioned about AI chips being smuggled into China; Nvidia fell 3.16% the same day. A report from The Information that Tesla talked about having Intel build its AI chips, if Tesla's own Terafab plant falls behind, was not enough to lift the stock. For the money, Intel's biggest hope is its foundry business, which makes chips for other companies, but no deal, chip volume or dollar amount with Tesla has been announced.",
-   "summary": "Intel already licenses its newest 14A chip-making process to Terafab, the SpaceX-Tesla chip venture, which aims for first test chips by mid-2027 and full production in late 2028. At a UBS conference on December 1, Intel said its custom chip business is now running above $5 billion a year, and finance chief Dave Zinsner said capacity for its Granite Rapids server chips will more than double in 2027. Last quarter Intel made $16.51 billion in sales, up 20.9%, but profit fell to $3.32 billion from $4.06 billion. The stock is still about 68% above its one-year low of $36.05 from December 2025.",
+   "whyMoved": "Intel jumped 4.23% to $63.06 on December 3 after reports that Elon Musk's Terafab chip project talked with Intel about making Tesla AI chips, then fell 7.22% to $58.51 on December 4, below the $60.50 it closed at on December 2. The drop came after The Wall Street Journal reported that OpenAI's yearly sales pace was about $50 billion at the end of November, nearly 20% below its own goal, which hit all chip stocks; the main chip index fell 6.40%. For the money, Intel's biggest hope is its foundry business, which still loses money, and neither Intel nor Tesla has confirmed any deal, so the Tesla talk did not change Intel's profit yet.",
+   "summary": "Last quarter Intel's sales rose 21% to $16.5 billion, and its data center and AI sales jumped 78% to $7.3 billion. Intel expects $15 billion to $16 billion in sales this quarter. At Tesla's December 3 shareholder meeting, Musk said Terafab would be 'the largest building on Earth' and early building has started in Texas. Intel says it has more than $50 billion in cash, so it does not need to sell new shares.",
    "bull": [
-    "Custom chips grew from about $200 million a year when CEO Lip-Bu Tan arrived to over $5 billion a year now, showing outside customers are signing up.",
-    "Doubling Granite Rapids server chip capacity in 2027 means Intel expects much more data center demand, its most profitable kind of sale.",
-    "Tesla and SpaceX already use Intel's 14A process through Terafab, and a direct Tesla order would be a big win for Intel's factories."
+    "Intel's custom chip business grew from a $200 million yearly pace to more than $5 billion under CEO Lip-Bu Tan, its finance chief said December 2.",
+    "Data center and AI sales grew 78% last quarter, the fastest in 15 years, showing demand for Intel's server chips.",
+    "CEO Tan said in October that Intel would have 'a couple of customers ready to announce' for its foundry within two quarters, which could land soon."
    ],
    "bear": [
-    "Terafab is behind schedule: a key ASML machine slipped from late 2026 to early 2027 because its test line is not ready.",
-    "AMD's tech chief warned that rising memory costs could cause a double-digit drop in PC shipments in 2027, and PCs are still Intel's core business.",
-    "Profit fell to $3.32 billion last quarter from $4.06 billion even as sales grew, and the stock is about 57% below its June peak."
+    "The OpenAI report sent the chip index down 6.40% on December 4, and Intel fell 7.22%, more than the Nasdaq's 2.37%.",
+    "Intel Foundry still loses money, and outside customers brought in only $411 million of its $6.7 billion in sales last quarter.",
+    "Sales from PC chips fell 5% to $8.1 billion last quarter, and the Tesla talks are still unconfirmed by both companies."
    ],
    "watch": [
     {
-     "date": "Jan 28",
-     "what": "Fourth-quarter results; a signed foundry deal with real volumes, or rising profit, would back the rebound, while another profit drop would hurt."
+     "date": "Jan 2027",
+     "what": "Fourth-quarter results (expected around January 20, not yet confirmed); sales inside $15 billion to $16 billion and a named foundry customer would be good news."
     }
    ],
-   "nextEvent": "Jan 28, 2027: fourth-quarter earnings",
+   "nextEvent": "Fourth-quarter results, expected around Jan 20, 2027",
    "sources": [
     {
-     "title": "Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html",
-     "outlet": "Yahoo Finance (GuruFocus)",
-     "date": "Dec 3, 2026"
+     "title": "Elon Musk's Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI's Revenue Report Hits Chip Stocks",
+     "url": "https://247wallst.com/investing/2026/12/04/elon-musks-terafab-talked-to-intel-about-making-tesla-ai-chips-this-week-today-intel-is-falling-7-as-openais-revenue-report-hits-chip-stocks/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Intel Stock (INTC) Falls 3.3% as Chip Stocks Slide (Dec 2)",
-     "url": "https://www.heygotrade.com/en/news/intel-intc-stock-news-december-3-2026/",
-     "outlet": "Gotrade",
-     "date": "Dec 3, 2026"
+     "title": "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares",
+     "url": "https://beinsure.com/news/intel-stock-falls-as-openai-revenue-concerns-hit-semiconductor-shares/",
+     "outlet": "Beinsure",
+     "date": "Dec 4, 2026"
     },
     {
-     "title": "Intel stock gains to $60.40 as three-session rise faces a wider test",
-     "url": "https://journalarta.com/en/2026/12/01/intel-stock-gains-to-60-40-as-three-session-rise-faces-a-wider-test/",
-     "outlet": "JournalArta",
-     "date": "Dec 1, 2026"
+     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
+     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
+     "outlet": "MarsBit via KuCoin News",
+     "date": "Dec 4, 2026"
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-04T11:41:28.740Z",
-   "updatedAt": "2026-12-04T11:41:28.736Z"
+   "checkedAt": "2026-12-05T02:56:24.728Z",
+   "updatedAt": "2026-12-05T02:56:24.728Z"
   }
  ],
  "market": {
