@@ -1,74 +1,74 @@
 {
- "updated": "2026-12-08T00:42:40Z",
+ "updated": "2026-12-08T22:35:28Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 191.2,
-   "week": 5.0,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 30% above today's price.",
+   "price": 193.62,
+   "week": -1.1,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 29% above today's price.",
    "buy": 30,
    "analysts": 30,
-   "target": 248.61
+   "target": 249.3
   },
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 80.61,
-   "week": -3.8,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 26% above today's price.",
+   "price": 79.44,
+   "week": -4.6,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 29% above today's price.",
    "buy": 24,
    "analysts": 25,
-   "target": 101.86
+   "target": 102.15
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 255.26,
-   "week": -1.3,
-   "why": "59 of 62 Wall Street experts say Buy. Their average price goal is $327, 28% above today's price.",
-   "buy": 59,
-   "analysts": 62,
-   "target": 326.67
+   "price": 259.43,
+   "week": -1.2,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 26% above today's price.",
+   "buy": 60,
+   "analysts": 63,
+   "target": 326.65
   }
  ],
  "movers": [
   {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "price": 64.5,
-   "week": 13.8,
-   "why": "Up 13.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "price": 178.39,
+   "week": 21.5,
+   "why": "Up 21.5% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Roblox shares jump as BofA upgrades stock on AI growth prospects",
-    "url": "https://finance.yahoo.com/technology/ai/articles/roblox-shares-jump-bofa-upgrades-170200500.html",
-    "source": "Proactive",
-    "date": "2026-12-07"
-   }
-  },
-  {
-   "ticker": "CSCO",
-   "name": "Cisco Systems",
-   "price": 110.64,
-   "week": 12.7,
-   "why": "Up 12.7% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Cisco Systems (CSCO) And Its AI Security Push Following The AWS Launch Valuation Question",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-ai-security-201250675.html",
-    "source": "Simply Wall St.",
-    "date": "2026-12-07"
+    "title": "Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 \u201cTypically Just Not a Great Broadband Quarter\u201d",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/charter-soars-13-comcast-7-170511878.html",
+    "source": "TIKR",
+    "date": "2026-12-08"
    }
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
-   "price": 455.14,
-   "week": 12.7,
-   "why": "Up 12.7% in the last 5 market days, with mostly good news this week.",
+   "price": 471.11,
+   "week": 18.5,
+   "why": "Up 18.5% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Wedbush Raises Price Target on Palo Alto Networks to $525 From $400, Keeps Outperform Rating",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/wedbush-raises-price-target-palo-122628784.html",
-    "source": "MT Newswires",
+    "title": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-follows-plan-short-215507567.html",
+    "source": "Stocktwits",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "ticker": "RBLX",
+   "name": "Roblox",
+   "price": 68.43,
+   "week": 17.9,
+   "why": "Up 17.9% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Roblox shares jump as BofA upgrades stock on AI growth prospects",
+    "url": "https://finance.yahoo.com/technology/ai/articles/roblox-shares-jump-bofa-upgrades-170200500.html",
+    "source": "Proactive",
     "date": "2026-12-07"
    }
   }
