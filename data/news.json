@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-08T23:05:14.050Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-08T23:05:14.050Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "The S&P 500 tracks about 500 of the biggest US companies, from Apple and Nvidia to Walmart, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -135,7 +135,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-08T23:05:14.050Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-08T23:05:14.050Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is packed with tech companies like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -177,234 +177,254 @@
   },
   {
    "bear": [
-    "App Store growth slowed from 7% in October to 6% in November, and services are the part of Apple that earns the most profit per dollar.",
-    "At about 38 times its yearly profit, GuruFocus says the stock costs about 15% more than its $300.29 estimate of fair value, so bad news can push it down fast.",
-    "The OpenAI lawsuit shows a fight over talent and secrets with a company that plans to sell its own devices, which could become a new rival."
+    "The AI agent store is only a report; Apple has not confirmed it and has shared no launch date, price or details.",
+    "Siri AI features from other apps won't reach the App Store until spring 2027, so they are unlikely to boost this holiday season's sales.",
+    "With the stock near its record and a market value of about $5.08 trillion, a lot of good news is already in the price, so a letdown could push it down fast."
    ],
    "bull": [
-    "Apple dropped only 0.28% on December 4 while the Nasdaq fell 2.37% and Nvidia fell 7.81%, showing investors see it as steadier than AI chip stocks.",
-    "Last quarter's sales rose 12% to $114.5 billion and profit per share rose 14% to $2.10, so the business is still growing at a good pace.",
-    "App Store sales outside of games grew 21% in November, which shows people are still paying for new kinds of apps."
+    "Apple gained 2.4% in two days while the Nasdaq is still about 13% below its October record, so investors are treating it as a safer tech stock.",
+    "An App Store for AI agents could give Apple a cut of AI app sales, the same way it earns from today's App Store.",
+    "Apple's sales rose nearly 12% to $114.5 billion in the quarter that ended September 26, so the business is still growing at a good pace."
    ],
-   "headline": "Apple slips to $345.87, down 3.5% from its record, as App Store growth slows",
+   "headline": "Apple climbs back to $354.05, within 2% of its record, as Siri AI plans grow",
    "nextEvent": "Apple's holiday-quarter results, expected in late January 2027",
-   "sentiment": "neutral",
+   "sentiment": "bullish",
    "sources": [
     {
-     "title": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
-     "url": "https://www.gurufocus.com/news/9238062/apple-stocks-fall-143-as-november-app-store-growth-slows-to-6",
-     "outlet": "GuruFocus",
-     "date": "Dec 4, 2026"
+     "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction",
+     "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "Apple Alleges 481 Secrets Stolen by OpenAI Are 'Tip' of Iceberg",
-     "url": "https://www.claimsjournal.com/news/national/2026/12/01/341580.htm",
-     "outlet": "Bloomberg via Claims Journal",
-     "date": "Dec 1, 2026"
+     "title": "Apple May Open Its App Store to Third-Party AI Agents With Expanded Siri Integration",
+     "url": "https://www.itechpost.com/articles/237975/20261207/apple-may-open-its-app-store-third-party-ai-agents-expanded-siri-integration.htm",
+     "outlet": "iTech Post",
+     "date": "Dec 7, 2026"
     },
     {
-     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
-     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
-     "outlet": "MarsBit via KuCoin News",
-     "date": "Dec 4, 2026"
+     "title": "Here's when Apple will launch iOS 27.3",
+     "url": "https://www.cultofmac.com/news/ios-27-3-release-date",
+     "outlet": "Cult of Mac",
+     "date": "Dec 8, 2026"
+    },
+    {
+     "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+     "url": "https://www.union-bulletin.com/news/world/technology-stocks-rebound-pushing-the-s-p-500-dow-and-nasdaq-higher/article_9c39f36e-509d-5796-b78d-23d82471e753.html",
+     "outlet": "Associated Press",
+     "date": "Dec 8, 2026"
     }
    ],
-   "summary": "Not counting games, App Store sales grew 21% in November, led by work, social and photo apps, and Evercore kept its positive rating. In a December 1 court filing, Apple said OpenAI took at least 481 of its trade secrets by hiring away Apple workers, and called that number 'the tip of the iceberg.' OpenAI denies it and sued Apple back in federal court in San Jose. The fight matters because OpenAI is now building its own devices, which would compete with Apple.",
+   "summary": "Bloomberg reported over the weekend that Apple has talked about adding an App Store section for AI agents, helper programs that do tasks for you, which could come built into apps; Apple has not confirmed it. Apple's iOS 27.3 update is expected around December 14 and lets Siri do more tasks inside Apple's own apps and other companies' apps. Developers can test these Siri features now, and Apple will start accepting them in the App Store in spring 2027. Apple pays a dividend of $0.27 a share each quarter, a small 0.3% yield, but it has raised it every year since 2012.",
    "ticker": "AAPL",
-   "updatedAt": "2026-12-05T02:56:24.641Z",
+   "updatedAt": "2026-12-09T11:42:29.521Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$345.87",
-     "note": "-0.28% on Dec 4"
+     "value": "$354.05",
+     "note": "+1.31% on Dec 8"
     },
     {
-     "label": "App Store growth",
-     "value": "6%",
-     "note": "Nov vs. a year ago"
+     "label": "Two-day gain",
+     "value": "+2.4%",
+     "note": "from $345.87 on Dec 4"
     },
     {
-     "label": "Services sales",
-     "value": "$31.57B",
-     "note": "record, last quarter"
+     "label": "Yearly sales",
+     "value": "53% iPhone",
+     "note": "share of annual sales"
     },
     {
-     "label": "Price vs. profit",
-     "value": "about 38x",
-     "note": "per GuruFocus, Dec 4"
+     "label": "Cash flow",
+     "value": "$145B+",
+     "note": "latest year"
     }
    ],
-   "whyMoved": "Apple fell four days in a row, from its record close of $358.54 on November 27 to $345.87 on December 4, a drop of about 3.5%. The biggest step down was 1.17% on December 3, after research firm Evercore ISI said App Store sales grew only 6% in November compared with a year earlier, down from 7% in October, mostly because spending on games slowed. On December 4 Apple slipped just 0.28% while the Nasdaq fell 2.37%, so it held up far better than chip and AI stocks. For the money, this matters because services like the App Store brought in a record $31.57 billion last quarter, about 28% of Apple's sales, and they earn much more profit per dollar than iPhones, so slower App Store growth chips at Apple's most profitable business.",
+   "whyMoved": "Apple rose two days in a row, 1.04% to $349.46 on December 7 and 1.31% to $354.05 on December 8, winning back most of its 3.5% drop from the week before. That leaves it less than 2% below its all-time high, even though the Nasdaq is about 13% below its own record from early October. The move came as investors bought big tech companies with steady profits instead of riskier AI chip makers. For the money, the iPhone brings in 53% of Apple's yearly sales, so news that Siri is getting smarter matters because it can give people a reason to upgrade their phones.",
    "watch": [
     {
-     "date": "Early Jan",
-     "what": "December App Store numbers; growth back above 7% would ease worries, while growth below 6% would mean the slowdown is spreading."
+     "date": "Dec 14",
+     "what": "Expected release of iOS 27.3 with the smarter Siri; smooth reviews would help the upgrade story, while bugs or delays would hurt it."
     },
     {
      "date": "Late Jan 2027",
-     "what": "Holiday-quarter results; services growth is the number to watch after the App Store slowdown."
+     "what": "Holiday-quarter results; iPhone sales and services growth are the numbers to watch after November's App Store slowdown."
     }
    ]
   },
   {
    "bear": [
-    "The OpenAI report sent the Nasdaq down 2.37% on December 4, and if AI companies grow slower, they may rent less computing from AWS.",
-    "Trainium 4 systems won't arrive until the second half of 2027, so the newest chip won't help sales for more than a year.",
-    "Adding about 2 million Nvidia chips will cost a huge amount of money before it brings in any profit."
+    "Ad sales growth slowed last quarter, and ads are one of Amazon's most profitable businesses after AWS.",
+    "Expected profit growth slows to about 14% in 2027 from about 34% in 2026, so the fast gains may not last.",
+    "Amazon is spending so much on AI data centers that its free cash flow, the cash left after building costs, is currently negative."
    ],
    "bull": [
-    "Bedrock, AWS's AI service, has more than 300,000 customers, up more than 2.5 times in a year, showing businesses are paying for AI tools.",
-    "Rosenblatt's $360 target is about 41% above the December 4 close, and the firm says Trainium 4 is ahead of schedule.",
-    "Amazon's own chips cost less than Nvidia's for some AI work, which could help AWS keep more profit from each AI customer."
+    "AWS sales grew 39.3% in the third quarter, the sixth quarter in a row of faster growth, because companies are paying to run AI on Amazon's computers.",
+    "Stifel's $325 target is about 25% above Tuesday's close, and TD Cowen's raise to $360 shows more analysts see room to grow.",
+    "Analysts expect profit per share to grow about 34% in 2026, much faster than the 16% sales growth, so each sale is earning more."
    ],
-   "headline": "Amazon falls 1.65% to $254.52 as an OpenAI sales report hits AI stocks",
+   "headline": "Amazon rises 1.63% to $259.43 as Stifel and TD Cowen set higher price targets",
    "nextEvent": "Amazon's holiday-quarter results, expected by early February 2027",
-   "sentiment": "neutral",
+   "sentiment": "bullish",
    "sources": [
     {
-     "title": "Amazon falls 1.65% to $254.52 on Dec 4",
-     "url": "https://www.marketalleys.com/post/amazon-falls-1-65-to-254-52-on-dec-4-2026-12-04",
-     "outlet": "MarketAlleys",
-     "date": "Dec 4, 2026"
+     "title": "AMZN Initiated by Stifel at Buy With $325 Price Target",
+     "url": "https://www.gurufocus.com/news/9244698/amzn-initiated-by-stifel-at-buy-with-325-price-target",
+     "outlet": "GuruFocus",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "Amazon Tests Support as AWS AI Fuels Bullish Targets",
-     "url": "https://www.tradingpedia.com/2026/12/04/amazon-tests-support-as-aws-ai-fuels-bullish-targets/",
-     "outlet": "Tradingpedia",
-     "date": "Dec 4, 2026"
+     "title": "Amazon.com initiated with a Buy at Stifel",
+     "url": "https://www.tipranks.com/news/the-fly/amazon-com-initiated-with-a-buy-at-stifel-thefly-news",
+     "outlet": "The Fly via TipRanks",
+     "date": "Dec 7, 2026"
     },
     {
-     "title": "Amazon falls 2.03% despite unveiling Trainium 4 AI chip",
-     "url": "https://www.el-fondo.com/en/news/amazon-falls-203-despite-unveiling-trainium-4-ai-chip",
-     "outlet": "El Fondo",
-     "date": "Dec 4, 2026"
+     "title": "Prediction: This Will Be Amazon's Stock Price at the End of 2027",
+     "url": "https://fool.com/investing/2026/12/07/prediction-this-will-be-amazon-s-stock-price-at-the-end-of-2027",
+     "outlet": "The Motley Fool",
+     "date": "Dec 7, 2026"
     },
     {
-     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
-     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
-     "outlet": "MarsBit via KuCoin News",
-     "date": "Dec 4, 2026"
+     "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+     "url": "https://www.union-bulletin.com/news/world/technology-stocks-rebound-pushing-the-s-p-500-dow-and-nasdaq-higher/article_9c39f36e-509d-5796-b78d-23d82471e753.html",
+     "outlet": "Associated Press",
+     "date": "Dec 8, 2026"
     }
    ],
-   "summary": "At re:Invent, AWS boss Matt Garman previewed Trainium 4, Amazon's own AI chip, with 10 times the computing power of Trainium 3, but big systems using it won't arrive until the second half of 2027. AWS also plans to add about 2 million more Nvidia chips over the next two years. Amazon released Ergo, an open AI model for writing software. Rosenblatt kept its Buy rating and $360 target, saying Trainium3 gives more than twice the AI output per dollar of Nvidia's GB300.",
+   "summary": "Stifel's Cory Carpenter rates six of the 15 internet companies he covers a Buy, and Amazon is one of them. RBC repeated its positive rating with a $330 target on December 2, while UBS lowered its target to $340 from $352 in mid-November. Analysts expect Amazon's sales to grow about 16% in both 2026 and 2027. Amazon's ad business is still growing by double digits, but it slowed last quarter.",
    "ticker": "AMZN",
-   "updatedAt": "2026-12-05T02:56:24.648Z",
+   "updatedAt": "2026-12-09T11:42:29.527Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "Amazon runs the biggest online store in the US and the Prime membership. It also owns AWS, which rents computing power and AI tools to other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$254.52",
-     "note": "-1.65% on Dec 4"
+     "value": "$259.43",
+     "note": "+1.63% on Dec 8"
     },
     {
-     "label": "Bedrock customers",
-     "value": "300,000+",
-     "note": "up 2.5x in a year"
+     "label": "AWS sales growth",
+     "value": "39.3%",
+     "note": "Q3 2026 vs. a year ago"
     },
     {
-     "label": "Rosenblatt target",
-     "value": "$360",
-     "note": "Buy, after re:Invent"
+     "label": "Stifel target",
+     "value": "$325",
+     "note": "new Buy rating, Dec 7"
     },
     {
-     "label": "Trainium 4 speed",
-     "value": "10x",
-     "note": "vs. Trainium 3, late 2027"
+     "label": "Price vs. profit",
+     "value": "about 24x",
+     "note": "next year's profit"
     }
    ],
-   "whyMoved": "Amazon rose to $262.48 on December 1 during its AWS re:Invent cloud conference, then fell three days in a row to $254.52 on December 4, ending the week about flat from $254.12 on November 27. The biggest drop, 1.65% on December 4, came after The Wall Street Journal reported that OpenAI's yearly sales pace was about $50 billion at the end of November, nearly 20% below its own goal, which made investors worry that AI spending could slow. For the money, AWS earns most of Amazon's profit and is spending heavily on AI data centers and chips, so investors want proof that AI customers will keep paying for all that new computing power.",
+   "whyMoved": "Amazon rose 0.29% to $255.26 on December 7 and 1.63% to $259.43 on December 8, gaining back most of its three-day drop the week before, when it fell from $262.47 on December 2 to $254.52. The lift came as Wall Street firms turned more upbeat: Stifel began covering the stock with a Buy rating and a $325 target, and TD Cowen raised its target to $360 from $340. Software and cloud stocks also bounced on Tuesday as investors moved back into big tech. For the money, AWS is where most of Amazon's profit comes from, and its sales grew 39.3% last quarter, faster for six quarters in a row, mostly from companies renting computing power for AI.",
    "watch": [
     {
+     "date": "Dec 9",
+     "what": "The Fed's interest rate decision; a hike is expected, and hints of more hikes in 2027 could hurt pricey tech stocks like Amazon."
+    },
+    {
      "date": "Early Feb 2027",
-     "what": "Holiday-quarter results; faster AWS growth would show AI spending is paying off, while slower growth would add to the AI worries."
+     "what": "Holiday-quarter results; AWS growth staying near 39% would show AI spending is paying off, while a slowdown would add to AI worries."
     }
    ]
   },
   {
    "bear": [
-    "Employers cut 6,000 jobs in November and added only about 47,000 a month over three months, and a weaker job market can lead to more unpaid loans.",
-    "Higher rates make mortgages, car loans and business loans more expensive, which can mean fewer new loans for JPMorgan to make.",
-    "Last December's Goldman conference brought a cost warning and a 4.66% drop, so investors will listen closely to Barnum on December 9."
+    "The stock is down 6.87% over the past month, about 5 points worse than the S&P 500, so investors have been leaving bank stocks.",
+    "A hacking group already leaked about 16,000 Reserve card customer emails in November, so a second security scare can hurt customer trust.",
+    "Higher rates near 5% on 10-year bonds can push more borrowers to fall behind on loans and credit cards, which would cost the bank money."
    ],
    "bull": [
-    "A Fed hike on December 9 would let banks charge more on loans, and JPMorgan's economists expect two more hikes by March 2027, which could widen its lending profits.",
-    "The unemployment rate fell to 4.0% and hourly pay rose 3% from a year earlier, so many borrowers can still pay their bills.",
-    "JPMorgan fell only 0.95% on December 4 while the S&P 500 dropped 1.47%, holding up better than the overall market."
+    "JPMorgan said within hours that it found no evidence of the claimed leak, and no service outages were reported, so the drop may be based on a rumor.",
+    "Analysts' average price target is about $371, roughly 19% above Tuesday's close, though that is only a guess about the future.",
+    "A Fed rate hike lets banks charge more on loans, and JPMorgan earns much of its profit from the gap between loan rates and savings rates."
    ],
-   "headline": "JPMorgan slips to $317.85 as a weak jobs report lands days before a Fed rate hike",
+   "headline": "JPMorgan falls to $311.53 as unproven data leak claims add to a 4-day slide",
    "nextEvent": "Dec 9: Fed decision and CFO talk at Goldman Sachs conference",
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "sources": [
     {
-     "title": "Fed rate hike seen next week, with two on tap in 2027",
-     "url": "https://www.spokesman.com/stories/2026/dec/04/fed-rate-hike-seen-next-week-with-two-on-tap-in-20/",
-     "outlet": "Reuters via The Spokesman-Review",
-     "date": "Dec 4, 2026"
+     "title": "JPMorgan Says \"No Evidence\" Of Massive Data Breach After Unverified Dark Web Claims Hit Shares",
+     "url": "https://www.zerohedge.com/markets/jpmorgan-says-no-evidence-massive-data-breach-after-unverified-dark-web-claims-hit-shares",
+     "outlet": "ZeroHedge",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
-     "url": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 2, 2026"
+     "title": "JPMorgan says it is aware of data leak claims, found no supporting evidence",
+     "url": "https://www.tradingview.com/news/seekingalpha:7784c5d91094b:0-jpmorgan-says-it-is-aware-of-data-leak-claims-found-no-supporting-evidence/",
+     "outlet": "Seeking Alpha via TradingView",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "JPMorgan Aktie: Der 9. Dezember wird zum Stresstest",
-     "url": "https://aktiencheck.de/artikel/jpmorgan-aktie-goldman-konferenz-9-dezember-barnum-2026-12-02",
-     "outlet": "Aktiencheck",
-     "date": "Dec 2, 2026"
+     "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+     "url": "https://www.union-bulletin.com/news/world/technology-stocks-rebound-pushing-the-s-p-500-dow-and-nasdaq-higher/article_9c39f36e-509d-5796-b78d-23d82471e753.html",
+     "outlet": "Associated Press",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
-     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
-     "outlet": "MarsBit via KuCoin News",
-     "date": "Dec 4, 2026"
+     "title": "JPMorgan Shares Slip Amid Dark-Web Leak Rumors, Technical Weakness Intensifies",
+     "url": "https://api.finexus.net/api/news/earnings/135160/html",
+     "outlet": "Finexus",
+     "date": "Dec 8, 2026"
+    },
+    {
+     "title": "JPMorgan Chase & Co. Form 8-K: Paul Ryan elected director",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm",
+     "outlet": "JPMorgan Chase (SEC filing)",
+     "date": "Dec 7, 2026"
     }
    ],
-   "summary": "J.P. Morgan's own economists expect three quarter-point hikes in a row, in December, January and March, which would lift the Fed's rate range to 4.50%-4.75%. JPMorgan economist Michael Feroli expects all Fed members to vote for the December hike. On December 9 finance chief Jeremy Barnum speaks at the Goldman Sachs Financial Services Conference. At that same event a year ago, the bank warned about higher costs and the stock fell 4.66% in one day.",
+   "summary": "On December 7 JPMorgan added former House Speaker Paul Ryan to its board of directors, where he joins the committee that watches over the bank's risks. In mid-November a hacking group released about 16,000 email addresses it said belonged to customers of JPMorgan's invite-only Reserve credit card, a separate case from this week's claims. The Federal Reserve ends its last meeting of the year on Wednesday, December 9, and is expected to raise interest rates. On Thursday, December 10, a new inflation report is due, with economists expecting prices to be up 3.7% from a year ago.",
    "ticker": "JPM",
-   "updatedAt": "2026-12-05T02:56:24.729Z",
+   "updatedAt": "2026-12-09T11:42:29.528Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank branches and credit cards, makes loans, and helps big companies raise money and trade stocks and bonds.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$317.85",
-     "note": "-0.95% on Dec 4"
+     "value": "$311.53",
+     "note": "-1.03% on Dec 8"
     },
     {
-     "label": "Jobs in November",
-     "value": "-6,000",
-     "note": "90,000 gain was expected"
+     "label": "Since Dec 2",
+     "value": "-4.2%",
+     "note": "from $325.10"
     },
     {
-     "label": "Fed rate now",
-     "value": "3.75%-4%",
-     "note": "hike expected Dec 9"
+     "label": "Below 52-week high",
+     "value": "14.6%",
+     "note": "high was $364.68"
     },
     {
-     "label": "Inflation",
-     "value": "3.8%",
-     "note": "Fed's measure, October"
+     "label": "10-year bond rate",
+     "value": "5.02%",
+     "note": "Dec 8, near 5%"
     }
    ],
-   "whyMoved": "JPMorgan fell two days in a row, from $325.10 on December 2 to $320.91 on December 3 and $317.85 on December 4, a drop of about 2.2%. On December 4 the government said employers cut 6,000 jobs in November when economists expected a gain of about 90,000, a sign the economy is cooling. Even so, traders still expect the Federal Reserve to raise interest rates by a quarter point on December 9, to 4.00%-4.25%, because inflation is running at 3.8%. For the money, JPMorgan earns most of its profit from the gap between what it charges on loans and what it pays on savings, so higher rates can help, but fewer jobs can mean more people who fall behind on their loans and credit cards.",
+   "whyMoved": "JPMorgan fell for a fourth day in a row, from $317.85 on December 4 to $314.78 on December 7 and $311.53 on December 8, and is now down about 4.2% from $325.10 on December 2. On Tuesday, an account on X claimed a hacker was selling a JPMorgan database of 2.7 billion records, and the stock dropped as much as 3% before the bank posted around noon that it had \"found no evidence this is true.\" Wells Fargo analyst Mike Mayo pointed out that a real, serious hack would have to be reported to regulators within four business days, so without that filing the claim stays unproven. For the money, JPMorgan earns most of its profit from loans and from people trusting it with their savings and cards, so even a rumor about stolen data matters, which is why it plans to spend about $19.8 billion on technology in 2026.",
    "watch": [
     {
      "date": "Dec 9",
-     "what": "The Fed decision and Barnum's talk at the same time; a quarter-point hike is expected, and any warning about 2027 costs or bad loans would be bad news."
+     "what": "The Fed decision and finance chief Jeremy Barnum's talk at a Goldman Sachs conference; any warning about 2027 costs or bad loans would be bad news."
+    },
+    {
+     "date": "Dec 10",
+     "what": "November inflation report; a number above the expected 3.7% could mean more rate hikes in 2027 and more pressure on borrowers."
     },
     {
      "date": "Jan 14, 2027",
-     "what": "Fourth-quarter results; the money set aside for bad loans will show whether the weaker job market is hurting borrowers."
+     "what": "Fourth-quarter results; the money set aside for bad loans will show whether borrowers are struggling."
     }
    ]
   },
@@ -459,7 +479,7 @@
    ],
    "updatedAt": "2026-12-05T02:56:29.987Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -499,80 +519,80 @@
    "ticker": "JNJ",
    "symbol": "NYSE:JNJ",
    "sentiment": "neutral",
-   "headline": "J&J rebounds 1.48% to $268.29 as health stocks rise ahead of its Dec 8 review",
-   "summary": "On December 1 the FDA approved J&J's VARIPULSE Pro, a tool that treats an irregular heartbeat called AFib; it delivers energy in 3.8 seconds, about five times faster than before. The same day, J&J's eczema drug JNJ-7528 hit its main goal in a mid-stage study, and J&J plans a final-stage study. On December 8 J&J holds an all-day Enterprise Business Review, where CEO Joaquin Duato and finance chief Joe Wolk will lay out long-term plans for medicines and devices.",
+   "headline": "J&J aims for $100B in drug sales by 2032, but its 2027 profit goal misses estimates",
+   "summary": "J&J set a goal of more than $100 billion a year in medicine sales by 2032. It expects yearly cash left over after costs to climb to about $30 billion by 2029, up from about $20 billion in 2026, which pays for dividends and new research. For 2028, it aims for at least $13.70 a share in profit, close to the $13.85 analysts expect. Its orthopedics unit, DePuy Synthes, which makes hip and knee replacements, is still on track to be split off into its own company in mid-2027.",
    "bull": [
-    "Health care rose 1.57% on December 4 while tech fell 3.84%, and J&J's steady medicine and device sales make it a place investors go when riskier stocks drop.",
-    "The VARIPULSE Pro approval helps J&J compete in heart-rhythm treatment, where a study of 225 patients had 100% success during the procedure.",
-    "A new eczema drug that may need a shot only every 12 weeks gives J&J another possible big seller to replace older drugs."
+    "J&J expects its psoriasis pill Icotyde to reach nearly $5 billion in sales in 2029, about 40% more than analysts guessed, and over $15 billion at its peak.",
+    "Its bladder cancer treatment Inlexzo could bring in about $4.4 billion in 2029, roughly twice what analysts expected, adding a new growth engine.",
+    "Ten of the 17 drugs J&J thinks could each earn $5 billion a year are already sold today, so much of the plan does not rely on unproven science."
    ],
    "bear": [
-    "The 2026 profit goal fell by about $0.90 a share, below the $11.12 analysts expected, and the Ollin deal will also cut 2027 profit by about $0.07 a share.",
-    "J&J did not share any numbers for the eczema results yet, so it is hard to judge how good the drug really is.",
-    "Even after the bounce, the stock ended the week about 2.6% below its November 27 close."
+    "The 2027 profit goal of $10.90 to $11.10 a share is below the $11.55 Wall Street expected, so earnings may look weak next year.",
+    "2027 sales growth of 5% to 6% is slower than the 7% to 9% long-term goal, which means the faster growth is still years away.",
+    "RBC analyst Trung Huynh said the targets are steady but may fall short of the most hopeful investors, which can keep the stock from rising quickly."
    ],
-   "nextEvent": "Dec 8: J&J Enterprise Business Review",
+   "nextEvent": "Full-year 2026 results, expected in January 2027",
    "sources": [
     {
-     "title": "J&J's Eczema Drug Wins Phase II Goal, Gets FDA Nod for AFib Treatment",
-     "url": "https://finance.yahoo.com/healthcare/articles/j-js-eczema-drug-wins-175200286.html",
-     "outlet": "Zacks via Yahoo Finance",
-     "date": "Dec 1, 2026"
+     "title": "J&J says at least 17 of its drugs could each reach $5B a year at their peak — and 10 of them are already on the market",
+     "url": "https://www.aol.com/articles/j-j-says-least-17-171000000.html",
+     "outlet": "Reuters via AOL",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "Johnson & Johnson Lowers 2026 Adjusted Earnings Outlook",
-     "url": "https://marketscreener.com/news/johnson-johnson-lowers-2026-adjusted-earnings-outlook-ce7851dfd081f123",
-     "outlet": "MarketScreener (MT Newswires)",
-     "date": "Dec 1, 2026"
+     "title": "Johnson & Johnson Targets $100 Billion in Drug Sales by 2032, Double-Digit Growth in 2029",
+     "url": "https://www.tradingview.com/news/marketbeat:52a528f63094b:0-johnson-johnson-targets-100-billion-in-drug-sales-by-2032-double-digit-growth-in-2029/",
+     "outlet": "MarketBeat via TradingView",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "Johnson & Johnson to Host Enterprise Business Review",
-     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026",
-     "outlet": "Johnson & Johnson",
-     "date": "Oct 27, 2026"
+     "title": "Johnson & Johnson (JNJ) Targets 7% To 9% Annual Sales Growth Through 2032",
+     "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-jnj/johnson-johnson/news/johnson-johnson-jnj-targets-7-to-9-annual-sales-growth-throu",
+     "outlet": "Simply Wall St",
+     "date": "Dec 8, 2026"
     },
     {
-     "title": "U.S. markets decline amid NVIDIA and AI sector sell-off, nonfarm payrolls drop",
-     "url": "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
-     "outlet": "MarsBit via KuCoin News",
-     "date": "Dec 4, 2026"
+     "title": "140-year-old Dividend King eyes bold update to unlock new growth",
+     "url": "https://www.thestreet.com/investing/stocks/jnj-johnson-amp-johnson-dividend-orthopaedics-separation-enterprise-business-review",
+     "outlet": "TheStreet",
+     "date": "Aug 10, 2026"
     }
    ],
-   "updatedAt": "2026-12-05T02:56:24.728Z",
+   "updatedAt": "2026-12-09T11:42:29.528Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "Johnson & Johnson makes prescription medicines for cancer, immune diseases and brain disorders, and medical devices like heart tools and surgery equipment.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$268.29",
-     "note": "+1.48% on Dec 4"
+     "value": "$267.84",
+     "note": "close, Dec 8"
     },
     {
-     "label": "2026 profit goal",
-     "value": "$10.15-$10.25",
-     "note": "per share, cut from $11.05+"
+     "label": "2027 profit goal",
+     "value": "$10.90-$11.10",
+     "note": "per share; experts: $11.55"
     },
     {
-     "label": "Ollin deal cost",
-     "value": "about $0.90",
-     "note": "per share, 2026 profit"
+     "label": "Sales growth goal",
+     "value": "7%-9% a year",
+     "note": "average through 2032"
     },
     {
-     "label": "Up this year",
-     "value": "about 31%",
-     "note": "per Zacks, Dec 1"
+     "label": "Big drug bets",
+     "value": "17 drugs",
+     "note": "each could hit $5B a year"
     }
    ],
-   "whyMoved": "J&J fell from $275.51 on November 27 to $265.81 on December 1 after it cut its 2026 profit goal to $10.15 to $10.25 a share from $11.05 to $11.15, mostly because of the cost of buying eye-drug maker Ollin Biosciences. It then bounced 1.48% to $268.29 on December 4, when health care was the best part of the market, up 1.57%, as investors sold tech and AI stocks. For the money, the cut is about accounting, not a weaker business: the cost of the deal hits profit right away, while J&J hopes the eye drug earns money for years. Still, the stock ended the week about 2.6% lower.",
+   "whyMoved": "J&J barely moved during its big investor day on Tuesday, December 8, closing at $267.84, almost the same as $268.29 on December 4. Shares fell as much as 3% before the market opened, because J&J's 2027 profit goal of $10.90 to $11.10 a share is below the $11.55 analysts expected, but buyers came back once the long-term plan sank in. The lower 2027 number is mostly bookkeeping: recent company purchases take $1.43 a share off profit and a stronger US dollar takes another 25 cents, since money earned abroad shrinks when turned into dollars. For the money, about two-thirds of J&J's sales come from medicines, and it now says it can grow sales 7% to 9% a year through 2032, reaching double-digit growth in 2029, as new drugs replace Stelara, an old best-seller that now faces cheaper copies.",
    "watch": [
     {
-     "date": "Dec 8",
-     "what": "Enterprise Business Review; clear long-term sales goals for medicines and devices would be good news, while vague plans would disappoint."
+     "date": "Jan 2027",
+     "what": "Full-year 2026 results; profit inside the $10.15 to $10.25 a share range and 2027 goals that match investor day would show no new surprises."
     },
     {
-     "date": "Jan 2027",
-     "what": "Full-year results; profit inside the new $10.15 to $10.25 range would show there were no other surprises."
+     "date": "Mid-2027",
+     "what": "DePuy Synthes becomes its own company; shareholders get its shares, and J&J's profit drops about $0.60 a share a year without it."
     }
    ]
   },
@@ -624,7 +644,7 @@
     }
    ],
    "updatedAt": "2026-12-08T23:05:14.045Z",
-   "checkedAt": "2026-12-08T23:05:14.045Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "Bitcoin is the first and biggest digital currency; it is not run by any bank or government, and its price is set only by what buyers and sellers will pay.",
    "keyNumbers": [
     {
@@ -702,7 +722,7 @@
     }
    ],
    "updatedAt": "2026-12-08T23:05:14.050Z",
-   "checkedAt": "2026-12-08T23:05:14.050Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "about": "Ethereum is a digital network where people run apps and make payments without a bank; ether (ETH) is its coin, used to pay fees on the network, and it is the second-biggest digital currency after bitcoin.",
    "keyNumbers": [
     {
@@ -776,7 +796,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "updatedAt": "2026-12-05T02:56:24.731Z",
    "about": "MGM Resorts runs big casino hotels on the Las Vegas Strip, like the Bellagio and MGM Grand, and owns most of MGM China in Macau. It also co-owns BetMGM, an online sports betting app.",
    "keyNumbers": [
@@ -863,7 +883,7 @@
      "date": "Dec 8, 2026"
     }
    ],
-   "checkedAt": "2026-12-08T23:05:14.049Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "updatedAt": "2026-12-08T23:05:14.049Z",
    "about": "The Dow Jones Industrial Average follows 30 large, well-known US companies such as Apple, Microsoft, JPMorgan and Home Depot; it is based on share prices, so pricier stocks move it more.",
    "keyNumbers": [
@@ -950,7 +970,7 @@
      "date": "Dec 8, 2026"
     }
    ],
-   "checkedAt": "2026-12-08T23:05:14.050Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "updatedAt": "2026-12-08T23:05:14.050Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, such as regional banks, small factories and young health companies, so it shows how smaller businesses are doing compared with the giants.",
    "keyNumbers": [
@@ -1036,7 +1056,7 @@
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "updatedAt": "2026-12-08T11:40:40.703Z",
    "keyNumbers": [
     {
@@ -1144,7 +1164,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "updatedAt": "2026-12-05T02:56:24.725Z"
   },
   {
@@ -1225,7 +1245,7 @@
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-08T11:40:40.704Z",
+   "checkedAt": "2026-12-09T11:42:29.528Z",
    "updatedAt": "2026-12-08T11:40:40.699Z"
   }
  ],
