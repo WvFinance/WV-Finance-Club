@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T22:35:28Z",
+ "updated": "2026-12-10T01:41:54Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 193.62,
+   "price": 195.0,
    "week": -1.1,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 29% above today's price.",
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 28% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.3
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 79.44,
+   "price": 82.14,
    "week": -4.6,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 29% above today's price.",
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 24% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 102.15
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 259.43,
+   "price": 257.55,
    "week": -1.2,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 26% above today's price.",
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 27% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 326.65
@@ -36,40 +36,40 @@
   {
    "ticker": "CHTR",
    "name": "Charter Communications",
-   "price": 178.39,
+   "price": 182.07,
    "week": 21.5,
    "why": "Up 21.5% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 \u201cTypically Just Not a Great Broadband Quarter\u201d",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/charter-soars-13-comcast-7-170511878.html",
-    "source": "TIKR",
-    "date": "2026-12-08"
-   }
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "price": 471.11,
-   "week": 18.5,
-   "why": "Up 18.5% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-follows-plan-short-215507567.html",
-    "source": "Stocktwits",
-    "date": "2026-12-08"
+    "title": "AT&T\u2019s CEO Just Sparked a Rally in Comcast and Charter Stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/t-ceo-just-sparked-rally-195844571.html",
+    "source": "24/7 Wall St.",
+    "date": "2026-12-09"
    }
   },
   {
    "ticker": "RBLX",
    "name": "Roblox",
-   "price": 68.43,
+   "price": 70.04,
    "week": 17.9,
    "why": "Up 17.9% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Roblox shares jump as BofA upgrades stock on AI growth prospects",
-    "url": "https://finance.yahoo.com/technology/ai/articles/roblox-shares-jump-bofa-upgrades-170200500.html",
-    "source": "Proactive",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNl9zSzBMU19DblE2VUg5bkp2TGdGSUFjc1dEdlFJcmVvczEtUlJxVjhELTVCN2lPOUtTWUlnckd5d0dlSVdkQTdOX1pIQml5RFYxY2dWYVR1dUJZRXIxa0JQZXJtZUsxMEE3NnF2RXB0N2FNQV9FVjU4VmpCUW1rTndScXYySkdxLS1DUnlPWGV6WFYzbXd3a3lEQlU4NkE3a0I3SUhXS2c2Qm5mQWdBbklfZEI4LUhFOTlzeHVUNmNFTHFYczZuOG9pSnV3VlQ1?oc=5",
+    "source": "Proactive financial news",
     "date": "2026-12-07"
+   }
+  },
+  {
+   "ticker": "IBM",
+   "name": "International Business Machines",
+   "price": 283.59,
+   "week": 16.1,
+   "why": "Up 16.1% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "IBM Stock Rises as Post-Quantum Security Push Gains Momentum",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGZmVDd4R0Q2bVlSZW5rMHduZVYwdWNxREEwNExDS2lUU3N5WEoyZ1ZTcGtrMmp6akJ0T0Jvd2lKRU5QRjJQUEJwbzhDNnBycFNGYXhVenp4UmsxYnhWbkYyeG8wa3UxbjRfcmMzTGQtV3dEZ080RUVDZFdrZFI2Z284a3hTaTlYWVJKVXdSWTA4NDhiMlU4QzBxdnNYVFdxZVhHMFNpcHRfeUR2MkF5OTFkM25lek1vLW9DdHN3?oc=5",
+    "source": "Benzinga",
+    "date": "2026-12-03"
    }
   }
  ]
