@@ -1,181 +1,167 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "briefs": [
   {
    "bear": [
-    "Nearly half of Fed officials expect three more hikes in 2027, not two, which would raise borrowing costs further.",
-    "Microsoft (-3.98%), Tesla (-4.30%) and Meta (-1.43%) fell, and these giants make up a big slice of the index.",
-    "Home sales at their lowest since 2010 show high rates are already slowing a big part of the economy."
+    "The Fed has signaled two more rate hikes in 2027, which keeps borrowing expensive for shoppers and businesses.",
+    "Nvidia's 5% drop hurts the whole index because it is one of the largest companies in it.",
+    "The stock market fear gauge (the VIX) jumped 26.5% to 26.23, showing investors expect more big swings."
    ],
    "bull": [
-    "Fed Chair Kevin Warsh called the economy strong and the job market broadly in balance, so the hike came with a positive view of growth.",
-    "Chip makers rose 3.29% as a group, so investors still put money into AI suppliers like Micron and AMD (+4.51%).",
-    "The index erased its afternoon drop to finish higher, and it is still up about 6% in 2026."
+    "Prices actually fell 0.1% from October to November, mostly because gasoline got cheaper, so inflation is not speeding up.",
+    "Broadcom expects $26 billion in AI chip sales this quarter, which shows companies are still spending heavily on AI.",
+    "The 10-year bond rate eased to about 4.93% after touching 4.99%, a small relief for loan costs."
    ],
-   "headline": "S&P 500 ends flat after Fed hikes rates and signals two more in 2027",
+   "headline": "S&P 500 drops 2.9%, its worst day in nearly three weeks, as inflation stays high",
    "market": true,
    "name": "S&P 500",
-   "nextEvent": "Dec 10: November consumer price report",
+   "nextEvent": "Jan 27: Fed's next rate decision",
    "order": 1,
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "sources": [
+    {
+     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+     "outlet": "Associated Press",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "Stock Market Today Live, December 10, 2026: Stocks Close Sharply Lower",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+     "outlet": "Stock Titan",
+     "date": "Dec 10, 2026"
+    },
     {
      "title": "How major US stock indexes fared Wednesday 12/9/2026",
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
      "outlet": "Associated Press",
      "date": "Dec 9, 2026"
-    },
-    {
-     "title": "December Fed Meeting: Updates and Commentary",
-     "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-     "outlet": "Kiplinger",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Wall Street Swings on Fed Rate Hike; Micron Jumps 11%",
-     "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent",
-     "outlet": "Seoul Economic Daily",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Stocks Finish Flat After Post-Hike Rally",
-     "url": "https://talkmarkets.com/article/stocks-finish-flat-after-post-hike-rally",
-     "outlet": "Schaeffer's Research",
-     "date": "Dec 9, 2026"
     }
    ],
-   "summary": "The 10-year Treasury bond rate fell to about 4.96%, a small relief because it sets the cost of many loans like mortgages. Sales of existing homes in November fell 14.7% from a year earlier to their lowest level since July 2010. Six of the index's 11 business groups rose, led by industrials and materials, up more than 1%. Broadcom reported quarterly results after the close.",
+   "summary": "The index is now about 9.9% below its all-time high, close to the 10% drop that experts call a correction. Broadcom rose about 2% after its AI chip sales jumped 245% to $22.3 billion last quarter. Housing stocks such as Lennar (down 4.3%) fell because higher rates keep mortgages expensive. Costco reports its results after Thursday's close.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-10T11:42:13.166Z",
+   "updatedAt": "2026-12-11T02:55:29.446Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-10T11:42:13.166Z",
+   "checkedAt": "2026-12-11T02:55:29.446Z",
    "about": "The S&P 500 tracks about 500 of the biggest US companies, from Apple and Nvidia to Walmart, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,258.07",
-     "note": "close, Dec 9"
+     "value": "7,046.57",
+     "note": "close, Dec 10"
     },
     {
-     "label": "Wednesday's move",
-     "value": "+0.01%",
-     "note": "up 0.99 point"
+     "label": "Thursday's move",
+     "value": "-2.91%",
+     "note": "down 211.50 points"
     },
     {
-     "label": "Fed rate",
-     "value": "4.00%-4.25%",
-     "note": "raised a quarter point"
+     "label": "From record high",
+     "value": "-9.9%",
+     "note": "near a 10% drop"
     },
     {
-     "label": "Year to date",
-     "value": "+6%",
-     "note": "up 412.57 points"
+     "label": "Yearly inflation",
+     "value": "3.7%",
+     "note": "November prices"
     }
    ],
-   "whyMoved": "The S&P 500 rose just 0.99 point to 7,258.07 on Wednesday, December 9, after falling sharply during the day once the Fed raised its key rate by a quarter point to 4.00%-4.25% in a 12-0 vote. Fed officials' median forecast now shows rates at 4.6% by the end of 2027, meaning two more hikes, up from no change in their September forecast. Stocks clawed back late as chip makers rallied: Micron jumped 11.11% and Nvidia 2.28%, while Microsoft fell 3.98% and Tesla 4.30%. Higher rates matter for company profits because they make loans costlier for businesses and shoppers, which can slow spending.",
+   "whyMoved": "The S&P 500 fell 211.50 points, or 2.91%, from 7,258.07 on Wednesday to 7,046.57 on Thursday, December 10, and nearly 95% of its companies went down. A government report showed prices in November were still 3.7% higher than a year earlier, and that came one day after the Fed raised its key rate to 4.00%-4.25% and signaled two more hikes in 2027. Traders even bet for a while on three hikes next year, which pushes up the cost of borrowing for families and companies and can shrink profits. Nvidia, one of the index's biggest companies, fell about 5% while its CEO answered lawmakers' questions about AI chips reaching China.",
    "watch": [
     {
-     "date": "Dec 10",
-     "what": "November consumer prices come out at 8:30am Eastern; economists expect prices up 3.7% from a year ago. A higher number would back the Fed's plan for more hikes, a lower one would ease that worry."
-    },
-    {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision (meeting Jan 26-27). Its December projections show two more quarter-point hikes in 2027; a third would be bad news for stocks and crypto."
+     "what": "The Fed's next rate decision. Its December forecasts show two more quarter-point hikes in 2027; signs of a third would be bad news, while a pause would bring relief."
     }
    ]
   },
   {
    "bear": [
-    "Microsoft fell 3.98% one day after a 3.99% gain, so the software bounce did not hold.",
-    "The Fed's forecast of two more hikes in 2027 is a weight on fast-growing tech companies that borrow to expand.",
-    "The Nasdaq is up only 3.5% in 2026, behind the S&P 500's 6% and the Russell 2000's 10.2%."
+    "Nvidia's China chip questions in Congress could bring rules or fines that limit where it can sell its chips.",
+    "Nscale pausing its West Virginia data center for Anthropic hints that some AI building plans may slow.",
+    "The Fed's plan for two more hikes in 2027 makes future tech profits worth less to investors today."
    ],
    "bull": [
-    "Micron's 11.11% jump came with a buyback budget of up to $35.16 billion, money the company can use to buy its own shares.",
-    "Nvidia (+2.28%) and AMD (+4.51%) bounced, showing buyers returning to AI chip makers after November's slump.",
-    "Lower bond rates, with the 10-year near 4.96%, help tech stocks because their future profits look more valuable."
+    "Broadcom's $26 billion AI chip forecast shows big tech companies are still buying chips at a record pace.",
+    "Core prices (without food and energy) rose only 0.2% in November, as expected, so inflation did not surprise to the upside.",
+    "The 10-year bond rate slipped to about 4.93%, which helps tech stocks since their value depends on future profits."
    ],
-   "headline": "Nasdaq edges up as chip stocks rally on Fed day; Microsoft slides 4%",
+   "headline": "Nasdaq falls 3% as Nvidia slides and rate-hike worries return",
    "market": true,
    "name": "Nasdaq",
-   "nextEvent": "Dec 10: November consumer price report",
+   "nextEvent": "Jan 27: Fed's next rate decision",
    "order": 2,
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "sources": [
     {
-     "title": "How major US stock indexes fared Wednesday 12/9/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
-     "outlet": "Associated Press",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Wall Street Swings on Fed Rate Hike; Micron Jumps 11%",
-     "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent",
-     "outlet": "Seoul Economic Daily",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+     "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 9, 2026"
+     "date": "Dec 10, 2026"
     },
     {
-     "title": "US stock futures edge down after recovery; Fed in focus",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-down-105553688.html",
-     "outlet": "Reuters",
-     "date": "Dec 9, 2026"
+     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+     "outlet": "Associated Press",
+     "date": "Dec 10, 2026"
     },
     {
-     "title": "Stocks Finish Flat After Post-Hike Rally",
-     "url": "https://talkmarkets.com/article/stocks-finish-flat-after-post-hike-rally",
-     "outlet": "Schaeffer's Research",
-     "date": "Dec 9, 2026"
+     "title": "Stock Market Today Live, December 10, 2026: Stocks Close Sharply Lower",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+     "outlet": "Stock Titan",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "U.S. stocks fell today, December 10, following the release of inflation data and earnings reports from Nvidia and Broadcom",
+     "url": "https://en.oninvest.com/article/u-s-stocks-fell-following-inflation-data-and-earnings-reports-from-nvidia-and-broadcom",
+     "outlet": "Oninvest",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/12/1591941/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
+     "outlet": "Reuters via New Straits Times",
+     "date": "Dec 4, 2026"
     }
    ],
-   "summary": "Nvidia had until December 9 to file its late quarterly report, which it delayed to review its internal money controls. Meta lost 1.43%, Amazon 0.72% and Alphabet 0.71%. Lululemon fell more than 6% after saying it will stop selling shoes and cutting its yearly sales forecast. The Nasdaq is down 0.5% for the week.",
+   "summary": "Broadcom was a bright spot, up about 2% after AI chip sales rose 245% to $22.3 billion and it forecast $26 billion this quarter. Networking company Ciena dropped 11.6% after a charge for unsold parts cut its profit. Quantum computing stocks fell too: D-Wave about 6% and IonQ about 4%. On December 3, chip makers AMD and Micron had jumped more than 5% each.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-10T11:42:13.165Z",
+   "updatedAt": "2026-12-11T02:55:29.230Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-10T11:42:13.166Z",
+   "checkedAt": "2026-12-11T02:55:29.230Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is packed with tech companies like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "24,063.38",
-     "note": "close, Dec 9"
+     "value": "23,334.34",
+     "note": "close, Dec 10"
     },
     {
-     "label": "Wednesday's move",
-     "value": "+0.16%",
-     "note": "up 37.28 points"
+     "label": "Thursday's move",
+     "value": "-3.03%",
+     "note": "down 729.04 points"
     },
     {
-     "label": "Chip stock index",
-     "value": "+3.29%",
-     "note": "Philadelphia chip index"
+     "label": "Nvidia",
+     "value": "-4.9%",
+     "note": "CEO before Congress"
     },
     {
-     "label": "Year to date",
-     "value": "+3.5%",
-     "note": "up 821.39 points"
+     "label": "Broadcom",
+     "value": "+2%",
+     "note": "AI chip sales +245%"
     }
    ],
-   "whyMoved": "The Nasdaq rose 37.28 points, or 0.16%, to 24,063.38 on Wednesday, December 9, after slipping during the day when the Fed raised rates and signaled two more hikes in 2027. Chip makers saved the day: Micron jumped 11.11% as a rule tied to its government CHIPS Act money that blocked buying back its own shares ran out on December 9, and its board had already raised its buyback limit to $35.16 billion in October. AMD rose 4.51% and Nvidia 2.28%, ending a five-day losing streak. Big software and car names pulled the other way, with Microsoft down 3.98% and Tesla down 4.30%.",
+   "whyMoved": "The Nasdaq fell 729.04 points, or 3.03%, from 24,063.38 on Wednesday to 23,334.34 on Thursday, December 10, wiping out its small gain from the day before. Tech stocks are hit hardest when rates rise, because much of their value comes from profits expected years from now, and November prices were still 3.7% above a year ago right after the Fed's rate hike. Nvidia fell 4.9% as CEO Jensen Huang faced a closed-door House Intelligence Committee hearing about AI chips that reached China, his third time before Congress. Overnight, Nvidia-backed Nscale also paused work on a West Virginia data center, raising doubts about how fast AI spending will grow.",
    "watch": [
     {
-     "date": "Dec 10",
-     "what": "November consumer prices (3.7% yearly rise expected) and Nvidia CEO Jensen Huang's appearance before the House Intelligence Committee. Lower inflation and calm answers would help tech stocks."
-    },
-    {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision (meeting Jan 26-27). Its December projections show two more quarter-point hikes in 2027; a third would be bad news for stocks and crypto."
+     "what": "The Fed's next rate decision. Its December forecasts show two more quarter-point hikes in 2027; signs of a third would be bad news, while a pause would bring relief."
     }
    ]
   },
@@ -681,80 +667,76 @@
    "crypto": true,
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
-   "sentiment": "neutral",
-   "headline": "Ether climbs about 5% toward $1,500 after Fed hike, but traders stay wary",
-   "summary": "Ahead of the Fed, more traders made bets on ether's price while it stayed flat, and the fee those traders pay turned negative, meaning more were betting on a drop. Ether peaked near $5,000 in August 2025. Ethena, a project built on Ethereum, saw its coin rise nearly 15% after Tether said it plans to invest in Ethena Labs. US bitcoin funds took in about $632 million on Monday and Tuesday.",
+   "sentiment": "bearish",
+   "headline": "Ether slips about 3% to near $1,460 as crypto sells off after inflation report",
+   "summary": "US ether funds took in $6.14 million on the latest reported day, but about $1.22 billion left them over the past 30 days. In the last week ether swung between about $1,254 and $1,657, a huge range for one week. On December 4 it fell as much as 6% as fears grew that AI and quantum computers could weaken crypto security. The whole crypto market is worth about $1.8 trillion, down from over $2 trillion in early December.",
    "bull": [
-    "Ether rose about 5% on Wednesday and climbed back near $1,500 as buyers returned alongside bitcoin.",
-    "Ethena's coin jumped nearly 15% on Tether's planned investment, showing money still flows into Ethereum-based projects.",
-    "Bitcoin funds pulled in $632 million in two days, a sign big investors are returning to crypto in general."
+    "Ether fell only about half as much as bitcoin on Thursday, a sign some holders are not selling.",
+    "Ether funds took in $6.14 million on the latest reported day, a small turn after weeks of outflows.",
+    "Ether is well above its weekly low of about $1,254, so buyers stepped in after the early-December crash."
    ],
    "bear": [
-    "Ether is down about 56% from $3,318.52 a year ago, far below its near-$5,000 peak.",
-    "A negative fee rate on ether bets shows more traders are betting the price will fall.",
-    "The Fed signaled two more rate hikes in 2027, which usually hurts risky investments like crypto."
+    "About $1.22 billion left US ether funds over the last 30 days, showing big investors pulling back.",
+    "Ether is about 70% below its record, a bigger drop than bitcoin's, so it is falling out of favor.",
+    "The Fed's plan for two more hikes in 2027 keeps pressure on risky assets like crypto."
    ],
-   "nextEvent": "Dec 10: November consumer price report",
+   "nextEvent": "Jan 27: Fed's next rate decision",
    "sources": [
     {
-     "title": "Current price of Ethereum for Dec. 9, 2026",
-     "url": "https://fortune.com/article/price-of-ethereum-12-09-2026",
-     "outlet": "Fortune",
-     "date": "Dec 9, 2026"
+     "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 10, 2026"
     },
     {
-     "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
-     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+     "title": "US CPI Falls 0.1%, Bitcoin Below $50K, Ethereum Hits $1.47K",
+     "url": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/",
+     "outlet": "The Crypto Times",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "BTC news: Prices drop to $48K ahead of U.S. inflation report",
+     "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
      "outlet": "CoinDesk",
-     "date": "Dec 9, 2026"
+     "date": "Dec 10, 2026"
     },
     {
-     "title": "Crypto markets brace for Fed's 2027 outlook with 25 bps rate hike priced in",
-     "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-     "outlet": "CoinDesk",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Fed hikes rates as Bitcoin tests $50,000, what do the 2027 dots show?",
-     "url": "https://crypto.news/fed-rate-hike-bitcoin-50000-december-2026/",
-     "outlet": "crypto.news",
-     "date": "Dec 9, 2026"
+     "title": "Bitcoin Rout Deepens as AI, Quantum Fears Shake Crypto",
+     "url": "https://news.bgov.com/crypto/bitcoin-rout-deepens-as-ai-quantum-fears-shake-crypto",
+     "outlet": "Bloomberg",
+     "date": "Dec 4, 2026"
     }
    ],
-   "updatedAt": "2026-12-10T11:42:13.081Z",
-   "checkedAt": "2026-12-10T11:42:13.166Z",
+   "updatedAt": "2026-12-11T02:55:29.123Z",
+   "checkedAt": "2026-12-11T02:55:29.123Z",
    "about": "Ethereum is a digital network where people run apps and make payments without a bank; ether (ETH) is its coin, used to pay fees on the network, and it is the second-biggest digital currency after bitcoin.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,500",
-     "note": "late Dec 9"
+     "value": "about $1,460",
+     "note": "late Dec 10"
     },
     {
-     "label": "Morning price",
-     "value": "$1,447.89",
-     "note": "7:30am ET, Dec 9"
+     "label": "One-day move",
+     "value": "about -3%",
+     "note": "Thursday"
     },
     {
-     "label": "One month ago",
-     "value": "$1,647.94",
-     "note": "down about 12%"
+     "label": "From record",
+     "value": "about -70%",
+     "note": "record $4,946"
     },
     {
-     "label": "One year ago",
-     "value": "$3,318.52",
-     "note": "down about 56%"
+     "label": "Past week",
+     "value": "-6.8%",
+     "note": "7-day change"
     }
    ],
-   "whyMoved": "Ether climbed from $1,447.89 on Wednesday morning, December 9, to about $1,500 later in the day, a gain of around 5%, as bitcoin rallied back to $50,000. The Fed raised rates by a quarter point and signaled two more hikes in 2027, which briefly knocked crypto lower before it recovered with stocks. Even after the bounce, ether is down about 12% from $1,647.94 a month ago and about 56% from $3,318.52 a year ago. That matters because ether's price sets how much the coin holders, apps and funds built on Ethereum are worth.",
+   "whyMoved": "Ether fell about 3% on Thursday, December 10, to roughly $1,460, after trading as high as about $1,539 in the past day. It dropped less than bitcoin's 6% fall, but both slid after November prices came in 3.7% higher than a year ago, one day after the Fed raised rates and hinted at two more hikes in 2027. When rates rise, safe savings pay more, so fewer people want risky coins. Ether is down 6.8% over the past week and about 70% below its record of $4,946, so it has been hit even harder than bitcoin this year.",
    "watch": [
     {
-     "date": "Dec 10",
-     "what": "November consumer prices come out at 8:30am Eastern; economists expect prices up 3.7% from a year ago. A higher number would back the Fed's plan for more hikes, a lower one would ease that worry."
-    },
-    {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision (meeting Jan 26-27). Its December projections show two more quarter-point hikes in 2027; a third would be bad news for stocks and crypto."
+     "what": "The Fed's next rate decision. Its December forecasts show two more quarter-point hikes in 2027; signs of a third would be bad news, while a pause would bring relief."
     }
    ]
   },
@@ -843,92 +825,82 @@
    "market": true,
    "order": 3,
    "symbol": "AMEX:DIA",
-   "sentiment": "neutral",
-   "headline": "Dow ends nearly unchanged after 600-point swing on Fed rate hike",
-   "summary": "JPMorgan, the Dow's big bank, said its expenses next year could reach $116 billion to $117 billion, a big jump in costs. Nike gained about 2.5%. The Dow is down 25.62 points, or 0.1%, for the week. November home sales fell to their lowest level since July 2010, a worry for Home Depot and Sherwin-Williams.",
+   "sentiment": "bearish",
+   "headline": "Dow drops 1,586 points to 49,148.59 as inflation report rattles big companies",
+   "summary": "The Dow is now about 9.6% below its record close of 54,349 from August 5. In mid-November it lost 3,250 points in one week, led by UnitedHealth, which fell 18.9% over a proposed Medicare rule. On November 19 it closed at 49,097, its first close under 50,000 since June. Early Thursday the Dow was already down 0.9%, falling faster than the S&P 500 and Nasdaq.",
    "bull": [
-    "Fed Chair Kevin Warsh said the economy is strong and growing, and the Fed raised its 2026 growth forecast to 2.9%, good for the Dow's big industrial firms.",
-    "Factory and materials stocks rose more than 1%, so money moved into the Dow's older-economy companies.",
-    "Nvidia (+2.28%) and Cisco (+3%) rose, so tech members were not all weak."
+    "Prices fell 0.1% from October to November thanks to cheaper gasoline, which helps shoppers who buy from Dow companies like Walmart and Home Depot.",
+    "The Dow's mid-November low of 49,097 is close to today's level, so it has not broken far below where it held last month.",
+    "The 10-year bond rate eased to about 4.93%, below the 5.04% it hit on November 19."
    ],
    "bear": [
-    "Microsoft fell 3.98%, and as a high-priced member it pulls the Dow down more than cheaper stocks.",
-    "JPMorgan's plan to spend up to $117 billion next year could squeeze the bank's profit.",
-    "Home sales at their lowest since 2010 point to trouble for Home Depot and Sherwin-Williams as rates rise."
+    "Thursday's 1,586-point drop was bigger than the Dow's 1,101-point fall on November 19, when 29 of its 30 companies went down.",
+    "Higher rates hurt Dow companies that depend on loans, like Caterpillar's equipment buyers and Home Depot's home shoppers.",
+    "UnitedHealth's 18.9% fall in November shows how one big health stock can drag the whole price-based Dow down."
    ],
-   "nextEvent": "Dec 10: November consumer price report",
+   "nextEvent": "Jan 27: Fed's next rate decision",
    "sources": [
+    {
+     "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+     "outlet": "Associated Press",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "Why Is the Dow Down? UnitedHealth, AI Stocks and 5% Yields Take It Below 50,000",
+     "url": "https://roboforex.com/blog/analysis/why-is-the-dow-down/",
+     "outlet": "RoboForex",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "U.S. stocks fell today, December 10, following the release of inflation data and earnings reports from Nvidia and Broadcom",
+     "url": "https://en.oninvest.com/article/u-s-stocks-fell-following-inflation-data-and-earnings-reports-from-nvidia-and-broadcom",
+     "outlet": "Oninvest",
+     "date": "Dec 10, 2026"
+    },
     {
      "title": "How major US stock indexes fared Wednesday 12/9/2026",
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
      "outlet": "Associated Press",
      "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Wall Street Swings on Fed Rate Hike; Micron Jumps 11%",
-     "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent",
-     "outlet": "Seoul Economic Daily",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "December Fed Meeting: Updates and Commentary",
-     "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-     "outlet": "Kiplinger",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Stocks Finish Flat After Post-Hike Rally",
-     "url": "https://talkmarkets.com/article/stocks-finish-flat-after-post-hike-rally",
-     "outlet": "Schaeffer's Research",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Wall Street closes flat as Fed raises interest rates",
-     "url": "https://www.iux24.com/news/wall-street-closes-flat-as-federal-reserve-raises-interest-rates-and-signals-further-hikes-next-year-20261209/",
-     "outlet": "IUX24",
-     "date": "Dec 9, 2026"
     }
    ],
-   "checkedAt": "2026-12-10T11:42:13.166Z",
-   "updatedAt": "2026-12-10T11:42:13.079Z",
+   "checkedAt": "2026-12-11T02:55:29.015Z",
+   "updatedAt": "2026-12-11T02:55:29.015Z",
    "about": "The Dow Jones Industrial Average follows 30 large, well-known US companies such as Apple, Microsoft, JPMorgan and Home Depot; it is based on share prices, so pricier stocks move it more.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "50,735.17",
-     "note": "close, Dec 9"
+     "value": "49,148.59",
+     "note": "close, Dec 10"
     },
     {
-     "label": "Wednesday's move",
-     "value": "-0.01%",
-     "note": "down 3.63 points"
+     "label": "Thursday's move",
+     "value": "-3.13%",
+     "note": "down 1,586.58 points"
     },
     {
-     "label": "Day's range",
-     "value": "about 600 points",
-     "note": "low to high"
+     "label": "Record close",
+     "value": "54,349",
+     "note": "set Aug 5"
     },
     {
-     "label": "Year to date",
-     "value": "+5.6%",
-     "note": "up 2,671.88 points"
+     "label": "Fed rate",
+     "value": "4.00%-4.25%",
+     "note": "raised Dec 9"
     }
    ],
-   "whyMoved": "The Dow slipped 3.63 points to 50,735.17 on Wednesday, December 9, after swinging across a range of about 600 points as the Fed raised its key rate to 4.00%-4.25% and signaled two more hikes in 2027. Microsoft, one of the Dow's priciest stocks, fell 3.98%, and because the Dow is based on share prices that drop took away more points than most members could add. Nvidia rose 2.28% and Cisco about 3%, while Salesforce fell about 4.7%. Factory and materials stocks rose more than 1% as a group, which helps the Dow since it holds companies like Caterpillar.",
+   "whyMoved": "The Dow fell 1,586.58 points, or 3.13%, from 50,735.17 on Wednesday to 49,148.59 on Thursday, December 10, dropping back below 50,000 and doing worse than the S&P 500 and Nasdaq. The trigger was a report showing November prices still 3.7% higher than a year earlier, one day after the Fed raised its key rate and signaled two more hikes in 2027. The Dow's 30 companies include banks, factories, stores and health insurers, and higher rates make loans costlier for all of their customers, which can slow sales. Nvidia, a Dow member, fell 4.9% while its CEO faced lawmakers about AI chips reaching China.",
    "watch": [
     {
-     "date": "Dec 10",
-     "what": "November consumer prices come out at 8:30am Eastern; economists expect prices up 3.7% from a year ago. A higher number would back the Fed's plan for more hikes, a lower one would ease that worry."
-    },
-    {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision (meeting Jan 26-27). Its December projections show two more quarter-point hikes in 2027; a third would be bad news for stocks and crypto."
+     "what": "The Fed's next rate decision. Its December forecasts show two more quarter-point hikes in 2027; signs of a third would be bad news, while a pause would bring relief."
     }
    ]
   },
@@ -938,21 +910,39 @@
    "market": true,
    "order": 4,
    "symbol": "AMEX:IWM",
-   "sentiment": "neutral",
-   "headline": "Russell 2000 rises 0.7%, ending four-day slide despite Fed rate hike",
-   "summary": "The Fed's officials now see two more hikes in 2027, which would raise borrowing costs for small businesses again. Sales of existing homes in November fell to their lowest level since July 2010, a worry for the many small builders and suppliers in the index. The index list is reshuffled after the close on December 11. Factory and materials stocks rose more than 1% across the market.",
+   "sentiment": "bearish",
+   "headline": "Russell 2000 falls 3% as smaller companies feel the pain of higher rates",
+   "summary": "The index is now back near 2,655, where it closed on November 19 after a 2.18% drop on Fed meeting notes that hinted at a hike. Even after Thursday, it is still up about 7% for 2026, ahead of the S&P 500, Dow and Nasdaq this year. Housing-linked stocks fell on worries about expensive mortgages, since high rates keep home buyers away. Smaller company Daktronics, which makes big video screens, dropped 12.8% after lower sales and higher parts costs.",
    "bull": [
-    "The Russell 2000 is up 10.2% in 2026, ahead of the S&P 500 (6%) and Nasdaq (3.5%).",
-    "The 10-year bond rate fell to about 4.96%, which lowers borrowing costs that hit small firms hardest.",
-    "Fed Chair Kevin Warsh called the economy strong and raised the 2026 growth forecast to 2.9%, good for smaller US businesses that sell mostly at home."
+    "The Russell 2000 is still the best of the four big US indexes in 2026, up about 7% versus about 3% for the S&P 500.",
+    "Prices fell 0.1% in November, the first monthly drop since June, which could ease pressure for even more hikes.",
+    "The 10-year bond rate slipped to about 4.93%, which lowers loan costs that matter a lot to smaller firms."
    ],
    "bear": [
-    "The Fed's median forecast shows rates at 4.6% by the end of 2027, so small firms' loan bills could keep rising.",
-    "November home sales fell to their lowest since 2010, which hurts small builders, lenders and suppliers.",
-    "The index is still down 1.4% this week, so one good day did not erase Monday's 1.72% drop."
+    "Two more Fed hikes planned for 2027 would raise interest bills for small companies that rely on bank loans.",
+    "On November 19 the index fell 2.18% in one day on Fed hike worries, and Thursday's 2.99% drop was even bigger.",
+    "Small companies have fewer AI winners, so they miss out when big AI chip makers like Broadcom rise."
    ],
-   "nextEvent": "Dec 10: November consumer price report",
+   "nextEvent": "Jan 27: Fed's next rate decision",
    "sources": [
+    {
+     "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+     "outlet": "Associated Press",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "title": "Stock Market Today Live, December 10, 2026: Stocks Close Sharply Lower",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+     "outlet": "Stock Titan",
+     "date": "Dec 10, 2026"
+    },
     {
      "title": "How major US stock indexes fared Wednesday 12/9/2026",
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
@@ -960,58 +950,42 @@
      "date": "Dec 9, 2026"
     },
     {
-     "title": "December Fed Meeting: Updates and Commentary",
-     "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-     "outlet": "Kiplinger",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Stocks Finish Flat After Post-Hike Rally",
-     "url": "https://talkmarkets.com/article/stocks-finish-flat-after-post-hike-rally",
-     "outlet": "Schaeffer's Research",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "Wall Street Swings on Fed Rate Hike; Micron Jumps 11%",
-     "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent",
-     "outlet": "Seoul Economic Daily",
-     "date": "Dec 9, 2026"
+     "title": "Russell 2000 index: more losses on Fed hike fears",
+     "url": "https://www.investingcube.com/shares/russell-2000-index-more-losses-on-fed-hike-fears/",
+     "outlet": "InvestingCube",
+     "date": "Nov 20, 2026"
     }
    ],
-   "checkedAt": "2026-12-10T11:42:13.166Z",
-   "updatedAt": "2026-12-10T11:42:13.165Z",
+   "checkedAt": "2026-12-11T02:55:29.337Z",
+   "updatedAt": "2026-12-11T02:55:29.337Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, such as regional banks, small factories and young health companies, so it shows how smaller businesses are doing compared with the giants.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,734.85",
-     "note": "close, Dec 9"
+     "value": "2,653.03",
+     "note": "close, Dec 10"
     },
     {
-     "label": "Wednesday's move",
-     "value": "+0.68%",
-     "note": "up 18.36 points"
-    },
-    {
-     "label": "This week",
-     "value": "-1.4%",
-     "note": "down 38.05 points"
+     "label": "Thursday's move",
+     "value": "-2.99%",
+     "note": "down 81.83 points"
     },
     {
      "label": "Year to date",
-     "value": "+10.2%",
-     "note": "best major US index"
-    }
-   ],
-   "whyMoved": "The Russell 2000 rose 18.36 points, or 0.68%, to 2,734.85 on Wednesday, December 9, ending a four-day losing streak and beating the S&P 500, Dow and Nasdaq. It gained even though the Fed raised its key rate a quarter point to 4.00%-4.25%, because that hike was fully expected and long-term bond rates fell, with the 10-year dipping to about 4.96%. That matters a lot for small firms, since many borrow more than big companies do and pay rates that move with the market, so cheaper loans leave them more profit. Still, the index is down 1.4% this week after Monday's 1.72% drop.",
-   "watch": [
-    {
-     "date": "Dec 10",
-     "what": "November consumer prices come out at 8:30am Eastern; economists expect prices up 3.7% from a year ago. A higher number would back the Fed's plan for more hikes, a lower one would ease that worry."
+     "value": "about +7%",
+     "note": "was +10.2% on Dec 9"
     },
     {
-     "date": "Dec 11",
-     "what": "The Russell 2000 list is reshuffled after the close. Funds that copy the index must buy new members and sell old ones, which can make prices jumpy that day."
+     "label": "Fed rate",
+     "value": "4.00%-4.25%",
+     "note": "raised Dec 9"
+    }
+   ],
+   "whyMoved": "The Russell 2000 fell 81.83 points, or 2.99%, from 2,734.85 on Wednesday to 2,653.03 on Thursday, December 10, wiping out Wednesday's 0.7% gain that had ended a four-day losing streak. Smaller companies usually borrow more and pay higher interest than giants like Apple, so they suffer most when rates rise. November prices were still 3.7% above a year ago, a day after the Fed raised rates to 4.00%-4.25% and signaled two more hikes in 2027, so traders worried rates will stay high. Small companies also lacked a big AI winner like Broadcom to soften the blow.",
+   "watch": [
+    {
+     "date": "Jan 27",
+     "what": "The Fed's next rate decision. Its December forecasts show two more quarter-point hikes in 2027; signs of a third would be bad news, while a pause would bring relief."
     }
    ]
   },
@@ -1256,34 +1230,28 @@
   }
  ],
  "market": {
-  "date": "2026-12-09",
-  "why": "On Wednesday, December 9, the Fed raised its key interest rate a quarter point to 4.00%-4.25% and signaled two more hikes in 2027, so stocks dropped after the news before bouncing back to end about flat. Chip makers led the comeback: Micron jumped 11% and Nvidia 2.3%, while Microsoft fell 4%. Smaller companies in the Russell 2000 rose 0.7%, ending a four-day slide, as the 10-year bond rate dipped to 4.96%.",
+  "date": "2026-12-10",
+  "why": "On Thursday, December 10, stocks had their worst day in nearly three weeks, and nearly 95% of S&P 500 companies fell. A report showed prices in November were still 3.7% higher than a year ago, a day after the Fed raised rates and hinted at two more hikes in 2027, so investors worried borrowing will stay costly. Nvidia sank about 5% as its CEO faced lawmakers over AI chips reaching China, smaller companies in the Russell 2000 fell too, and Broadcom rose 2% after strong AI chip sales.",
   "sources": [
    {
-    "title": "How major US stock indexes fared Wednesday 12/9/2026",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
+    "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
+    "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
     "outlet": "Associated Press",
-    "date": "Dec 9, 2026"
+    "date": "Dec 10, 2026"
    },
    {
-    "title": "December Fed Meeting: Updates and Commentary",
-    "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-    "outlet": "Kiplinger",
-    "date": "Dec 9, 2026"
+    "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+    "outlet": "Yahoo Finance",
+    "date": "Dec 10, 2026"
    },
    {
-    "title": "Wall Street Swings on Fed Rate Hike; Micron Jumps 11%",
-    "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent",
-    "outlet": "Seoul Economic Daily",
-    "date": "Dec 9, 2026"
-   },
-   {
-    "title": "Stocks Finish Flat After Post-Hike Rally",
-    "url": "https://talkmarkets.com/article/stocks-finish-flat-after-post-hike-rally",
-    "outlet": "Schaeffer's Research",
-    "date": "Dec 9, 2026"
+    "title": "Stock Market Today Live, December 10, 2026: Stocks Close Sharply Lower",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+    "outlet": "Stock Titan",
+    "date": "Dec 10, 2026"
    }
   ],
-  "updatedAt": "2026-12-10T11:39:18.773Z"
+  "updatedAt": "2026-12-11T02:55:28.650Z"
  }
 }
