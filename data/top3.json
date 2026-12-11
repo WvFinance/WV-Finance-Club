@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T01:41:54Z",
+ "updated": "2026-12-11T04:38:43Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 195.0,
-   "week": -1.1,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 28% above today's price.",
+   "price": 188.07,
+   "week": -6.5,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 33% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.3
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 82.14,
+   "price": 80.16,
    "week": -4.6,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 24% above today's price.",
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 27% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 102.15
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 257.55,
-   "week": -1.2,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 27% above today's price.",
+   "price": 249.89,
+   "week": -3.4,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 31% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 326.65
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "price": 182.07,
-   "week": 21.5,
-   "why": "Up 21.5% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "AT&T\u2019s CEO Just Sparked a Rally in Comcast and Charter Stock",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/t-ceo-just-sparked-rally-195844571.html",
-    "source": "24/7 Wall St.",
-    "date": "2026-12-09"
-   }
-  },
-  {
    "ticker": "RBLX",
    "name": "Roblox",
-   "price": 70.04,
-   "week": 17.9,
-   "why": "Up 17.9% in the last 5 market days, with mostly good news this week.",
+   "price": 69.66,
+   "week": 22.0,
+   "why": "Up 22.0% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Roblox shares jump as BofA upgrades stock on AI growth prospects",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNl9zSzBMU19DblE2VUg5bkp2TGdGSUFjc1dEdlFJcmVvczEtUlJxVjhELTVCN2lPOUtTWUlnckd5d0dlSVdkQTdOX1pIQml5RFYxY2dWYVR1dUJZRXIxa0JQZXJtZUsxMEE3NnF2RXB0N2FNQV9FVjU4VmpCUW1rTndScXYySkdxLS1DUnlPWGV6WFYzbXd3a3lEQlU4NkE3a0I3SUhXS2c2Qm5mQWdBbklfZEI4LUhFOTlzeHVUNmNFTHFYczZuOG9pSnV3VlQ1?oc=5",
-    "source": "Proactive financial news",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUE5SGZscGoxai1SMENmTGV3ZnVWdVBEaFUtR0ZTc3E5Y0s5eHFMblRURFNUeHd5Z01RZTk3UlhTdWhfdEk1MjBlUzdzRFBqLUlwTDcycUpQZTB1RWQySU1FSlBZNkk4YzkwNzFlZ2xzV2xVUng1TDNfZlkyeVBPLUJEdWh2U0hE?oc=5",
+    "source": "Yahoo! Finance Canada",
     "date": "2026-12-07"
    }
   },
   {
-   "ticker": "IBM",
-   "name": "International Business Machines",
-   "price": 283.59,
-   "week": 16.1,
-   "why": "Up 16.1% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "price": 174.56,
+   "week": 15.6,
+   "why": "Up 15.6% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "IBM Stock Rises as Post-Quantum Security Push Gains Momentum",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGZmVDd4R0Q2bVlSZW5rMHduZVYwdWNxREEwNExDS2lUU3N5WEoyZ1ZTcGtrMmp6akJ0T0Jvd2lKRU5QRjJQUEJwbzhDNnBycFNGYXhVenp4UmsxYnhWbkYyeG8wa3UxbjRfcmMzTGQtV3dEZ080RUVDZFdrZFI2Z284a3hTaTlYWVJKVXdSWTA4NDhiMlU4QzBxdnNYVFdxZVhHMFNpcHRfeUR2MkF5OTFkM25lek1vLW9DdHN3?oc=5",
-    "source": "Benzinga",
-    "date": "2026-12-03"
+    "title": "Charter Communications Stock Short Interest Rises to 36.35%",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2lHVDBZTk1XUjhiRS1Lck5VQ2twTFBud0Z2NHVZZDdWM1JwZGdzXzdUVDFUN0psT3pCVVNSMTVsXzJJMm95RnByV0Jma2gtRmx4bTdZaHFtLUdyYy02bVVOM1U2SVhhZlBBWHRJT2x0aDFYTEtmQ0pCeGJ1aU52NV9ueTRtUE9JZm05TFpzMElUOHI4a2xoQkd3?oc=5",
+    "source": "Quiver Quantitative",
+    "date": "2026-12-10"
+   }
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems",
+   "price": 116.08,
+   "week": 6.4,
+   "why": "Up 6.4% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Cisco Soars 19% in a Week as the NSA Pushes Post-Quantum Encryption: \u201cTime to Accelerate, Not Pause,\u201d Cisco Says",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-19-week-nsa-125855643.html",
+    "source": "TIKR",
+    "date": "2026-12-10"
    }
   }
  ]
