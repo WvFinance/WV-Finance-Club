@@ -53,7 +53,36 @@ function json(body, status, headers) {
   return new Response(JSON.stringify(body), { status, headers: { ...headers, "Content-Type": "application/json" } });
 }
 
+// Closing-price timer. GitHub often starts its scheduled "Update prices" job an hour or more late,
+// so the evening recap missed the site. Cloudflare's timer (wrangler.toml [triggers]) runs on time
+// and asks GitHub to start that job right after the close. Needs the GH_DISPATCH_TOKEN secret
+// (a GitHub key allowed to run Actions on this repo). Only fires between 4:35 and 5:20pm New York time,
+// so the two UTC times in wrangler.toml work in both winter and summer.
+const PRICE_JOB = "https://api.github.com/repos/WvFinance/WV-Finance-Club/actions/workflows/update-prices.yml/dispatches";
+
+function newYorkMinutes(date) {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(date);
+  const get = (t) => Number(parts.find((p) => p.type === t).value);
+  return get("hour") * 60 + get("minute");
+}
+
+async function startPriceJob(env, when) {
+  const m = newYorkMinutes(when);
+  if (m < 16 * 60 + 35 || m > 17 * 60 + 20) return console.log(`Price timer: ${Math.floor(m / 60)}:${m % 60} in New York, not after the close, skipped`);
+  if (!env.GH_DISPATCH_TOKEN) return console.log("Price timer: GH_DISPATCH_TOKEN secret is not set, skipped");
+  const res = await fetch(PRICE_JOB, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "wvfc-brief-server", "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  console.log(`Price timer: GitHub answered ${res.status}${res.ok ? " (price job started)" : ": " + (await res.text()).slice(0, 200)}`);
+}
+
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(startPriceJob(env, new Date(event.scheduledTime)));
+  },
+
   async fetch(request, env) {
     const url = new URL(request.url);
     // On simplestreet.com.co the server sits under /api (simplestreet.com.co/api/brief).
