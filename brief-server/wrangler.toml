@@ -11,8 +11,9 @@ id = "REPLACE_WITH_KV_ID"
 
 # Closing-price timer (see startPriceJob in src/index.js). Times are UTC: 20:40/21:10 in summer
 # and 21:40/22:10 in winter are 4:40pm and 5:10pm New York time; the other two are skipped by the code.
+# Use MON-FRI, not 1-5: on Cloudflare 1 = Sunday, so 1-5 skipped Fridays.
 [triggers]
-crons = ["40 20,21 * * 1-5", "10 21,22 * * 1-5"]
+crons = ["40 20,21 * * MON-FRI", "10 21,22 * * MON-FRI"]
 
 [vars]
 ALLOWED_ORIGIN = "https://wvfinance.github.io,https://simplestreet.com.co,https://www.simplestreet.com.co"
