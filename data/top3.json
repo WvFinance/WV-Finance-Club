@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T04:38:43Z",
+ "updated": "2026-12-12T04:28:18Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 188.07,
-   "week": -6.5,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 33% above today's price.",
+   "price": 189.56,
+   "week": -3.3,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 32% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.3
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 80.16,
-   "week": -4.6,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 27% above today's price.",
+   "price": 85.58,
+   "week": 2.6,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 19% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 102.15
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 249.89,
-   "week": -3.4,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 31% above today's price.",
+   "price": 252.39,
+   "week": -0.8,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 29% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 326.65
@@ -36,22 +36,22 @@
   {
    "ticker": "RBLX",
    "name": "Roblox",
-   "price": 69.66,
-   "week": 22.0,
-   "why": "Up 22.0% in the last 5 market days, with mostly good news this week.",
+   "price": 71.58,
+   "week": 19.8,
+   "why": "Up 19.8% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Roblox shares jump as BofA upgrades stock on AI growth prospects",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUE5SGZscGoxai1SMENmTGV3ZnVWdVBEaFUtR0ZTc3E5Y0s5eHFMblRURFNUeHd5Z01RZTk3UlhTdWhfdEk1MjBlUzdzRFBqLUlwTDcycUpQZTB1RWQySU1FSlBZNkk4YzkwNzFlZ2xzV2xVUng1TDNfZlkyeVBPLUJEdWh2U0hE?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "date": "2026-12-07"
+    "title": "Roblox Shares Rise After Piper Sandler, JPMorgan Upgrades",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-shares-rise-piper-sandler-203525472.html",
+    "source": "MT Newswires",
+    "date": "2026-12-11"
    }
   },
   {
    "ticker": "CHTR",
    "name": "Charter Communications",
-   "price": 174.56,
-   "week": 15.6,
-   "why": "Up 15.6% in the last 5 market days, with mostly good news this week.",
+   "price": 175.76,
+   "week": 16.9,
+   "why": "Up 16.9% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Charter Communications Stock Short Interest Rises to 36.35%",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2lHVDBZTk1XUjhiRS1Lck5VQ2twTFBud0Z2NHVZZDdWM1JwZGdzXzdUVDFUN0psT3pCVVNSMTVsXzJJMm95RnByV0Jma2gtRmx4bTdZaHFtLUdyYy02bVVOM1U2SVhhZlBBWHRJT2x0aDFYTEtmQ0pCeGJ1aU52NV9ueTRtUE9JZm05TFpzMElUOHI4a2xoQkd3?oc=5",
@@ -60,16 +60,16 @@
    }
   },
   {
-   "ticker": "CSCO",
-   "name": "Cisco Systems",
-   "price": 116.08,
-   "week": 6.4,
-   "why": "Up 6.4% in the last 5 market days, with mostly good news this week.",
+   "ticker": "SHOP",
+   "name": "Shopify Subordinate Voting Shares",
+   "price": 161.28,
+   "week": 13.8,
+   "why": "Up 13.8% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Cisco Soars 19% in a Week as the NSA Pushes Post-Quantum Encryption: \u201cTime to Accelerate, Not Pause,\u201d Cisco Says",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-19-week-nsa-125855643.html",
-    "source": "TIKR",
-    "date": "2026-12-10"
+    "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-221342622.html",
+    "source": "Motley Fool",
+    "date": "2026-12-11"
    }
   }
  ]
