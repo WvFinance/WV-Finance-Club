@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "briefs": [
   {
    "bear": [
@@ -54,7 +54,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-14T23:08:30.073Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-14T23:08:30.073Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "The S&P 500 tracks about 500 of the biggest US companies, from Apple and Nvidia to Walmart, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -147,7 +147,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-14T23:08:30.069Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-14T23:08:30.069Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is packed with tech companies like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -190,18 +190,36 @@
   {
    "bear": [
     "The Fed signaled two more rate hikes in 2027, which tends to hurt pricey stocks most, and Apple trades at 37 to 39 times next year's profit.",
-    "Apple missed Friday's tech bounce, falling 0.81% while the Nasdaq rose 1.1%, a sign buyers preferred chip makers.",
+    "Apple has fallen three days in a row as buyers sold big tech names, a sign the mood toward the largest companies has cooled.",
     "The 1.84 billion euro EU fine targets App Store fees, and Services is Apple's most profitable business, so rule changes could cut that profit."
    ],
    "bull": [
+    "iOS 27.3 brings the Siri upgrade Apple promised, and since it only runs on newer iPhones, it gives owners of older phones a reason to buy a new one.",
     "Apple's share of smartphone chips rose to 21% from 17% even though total phone shipments fell 22%, so iPhones are winning a bigger slice of a shrinking market.",
-    "Apple fell less than the 4.16% drop for tech hardware stocks on December 10, and AppleInsider noted it depends less on AI chip spending than many tech companies.",
-    "Apple was still up nearly 26% this year before the December 10 drop, so the week's dip only gave back a small part of its gains."
+    "Apple was up nearly 26% this year before the December 10 drop, so recent losses gave back only part of its gains."
    ],
-   "headline": "Apple slips to $338.65 and loses 2.1% in a week of rate hikes and hot inflation",
+   "headline": "Apple slips 1.8% to $332.67 as tech sells off on the day iOS 27.3 arrives",
    "nextEvent": "Apple's holiday-quarter results, expected in late January 2027",
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "sources": [
+    {
+     "title": "Apple releases iOS 27.3 for iPhone, iPadOS 27.3 for iPad",
+     "url": "https://macdailynews.com/2026/12/14/apple-releases-ios-27-3-for-iphone-ipados-27-3-for-ipad/",
+     "outlet": "MacDailyNews",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "US Stocks Slide as Cyber Fears Hit Banks, Tech",
+     "url": "https://time.news/us-stocks-slide-as-cyber-fears-hit-banks-tech/",
+     "outlet": "Time News",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "title": "Dow Jones falls 494 points as AI stocks and financials extend losses",
+     "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/",
+     "outlet": "Invezz",
+     "date": "Dec 14, 2026"
+    },
     {
      "title": "What's Going On With Apple Stock Friday?",
      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2",
@@ -209,47 +227,29 @@
      "date": "Dec 11, 2026"
     },
     {
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
-     "outlet": "Associated Press",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 11, 2026"
-    },
-    {
      "title": "AAPL closes below $5T as tech stocks shrink post Nvidia scandal",
      "url": "https://appleinsider.com/articles/26/12/10/aapl-closes-below-5t-as-tech-stocks-shrink-post-nvidia-scandal",
      "outlet": "AppleInsider",
      "date": "Dec 10, 2026"
-    },
-    {
-     "title": "Here's when Apple will launch iOS 27.3",
-     "url": "https://www.cultofmac.com/news/ios-27-3-release-date",
-     "outlet": "Cult of Mac",
-     "date": "Dec 8, 2026"
     }
    ],
-   "summary": "Apple opened its first European Developer Center in Berlin this week and committed 2 billion euros ($2.17 billion) to a chip design center in Munich. Counterpoint Research says Apple's share of the world's smartphone chip market rose to 21% in the third quarter from 17% a year earlier, helped by the iPhone 17 and its A20 Pro chip. Apple is fighting a 1.84 billion euro European Union fine over App Store rules that stopped apps from pointing users to cheaper deals. Before Thursday's drop, Apple had gained nearly 26% in 2026.",
+   "summary": "Apple released iOS 27.3 on December 14, letting Siri act on up to 1,000 emails, messages, photos or files in one request and adding a redesigned Health app with AI summaries of sleep, heart and fitness. The new Siri features need an iPhone 15 Pro or newer and are not offered in the EU, so they can push some people to upgrade. Counterpoint Research says Apple's share of the world's smartphone chip market rose to 21% in the third quarter from 17% a year earlier. Apple is fighting a 1.84 billion euro European Union fine over App Store rules.",
    "ticker": "AAPL",
-   "updatedAt": "2026-12-12T02:52:16.640Z",
+   "updatedAt": "2026-12-15T11:42:19.052Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$338.65",
-     "note": "-0.81% on Dec 11"
+     "value": "$332.67",
+     "note": "-1.77% on Dec 14"
     },
     {
-     "label": "Week change",
-     "value": "-2.1%",
-     "note": "from $345.87 on Dec 4"
+     "label": "Since Dec 4",
+     "value": "-3.8%",
+     "note": "from $345.87"
     },
     {
      "label": "Phone chip share",
@@ -262,15 +262,15 @@
      "note": "next year's profit"
     }
    ],
-   "whyMoved": "Apple fell from $345.87 on December 4 to $338.65 on Friday, December 11, a 2.1% drop for the week. Most of it came on Thursday, December 10, when Apple fell 3.08% to $341.43 after a report showed November prices still 3.7% higher than a year ago, the day after the Fed raised interest rates. On Friday Apple slipped another 0.81% even as the Nasdaq rose 1.1%, because the bounce was led by chip makers like Broadcom (up 8.7%), not phone and computer makers. For the money, higher rates make profits expected years from now worth less today, and Apple costs about 37 to 39 times next year's expected profit, so it is sensitive to rate news even when its own business is steady.",
+   "whyMoved": "Apple fell 1.77% to $332.67 on Monday, December 14, its third straight daily drop, leaving it down about 3.8% from $345.87 on December 4. The drop was part of a wide tech sell-off: Microsoft fell about 2.7% and Nvidia about 3.1% as worries came back about how companies will pay for giant AI data centers. The biggest single hit came on December 10, when Apple fell 3.08% to $341.43 after a report showed prices still 3.7% higher than a year ago, the day after the Fed raised interest rates. For the money, Apple's own sales were not the cause; higher rates make profits expected years from now worth less today, and at about 37 to 39 times next year's expected profit, Apple feels rate news strongly.",
    "watch": [
     {
-     "date": "Dec 14",
-     "what": "Expected release of iOS 27.3, which lets Siri do more tasks inside apps; smooth reviews would help the upgrade story, while bugs or delays would hurt it."
+     "date": "Dec 15",
+     "what": "November producer price report at 8:30am ET; a hot number would add to rate-hike fears that have weighed on pricey tech stocks like Apple."
     },
     {
      "date": "Dec 21",
-     "what": "Deadline for claims in Apple's $250 million settlement over delayed Siri AI features; a small cost, but it keeps attention on Apple's slow AI rollout."
+     "what": "Deadline for claims in Apple's $250 million settlement over delayed Siri AI features; a small cost, but it keeps attention on Apple's AI rollout."
     },
     {
      "date": "Late Jan 2027",
@@ -329,7 +329,7 @@
    "updatedAt": "2026-12-12T02:52:16.643Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "Amazon runs the biggest online store in the US and the Prime membership. It also owns AWS, which rents computing power and AI tools to other companies.",
    "keyNumbers": [
     {
@@ -367,81 +367,91 @@
   },
   {
    "bear": [
-    "Costs rose 12% last quarter while sales rose 8%, and the 2027 cost plan is $2 billion to $3 billion higher than hinted, which squeezes profit.",
-    "The Fed expects two more rate hikes in 2027, which raises the risk that more card and car loan borrowers fall behind.",
-    "JPMorgan lost 6.5% in the month to December 8 and is about 17% below its 52-week high of $366.50, so investors have been pulling back from big banks."
+    "Traders see about an 85% chance of another Fed rate hike in January, which raises the risk that card and car loan borrowers fall behind.",
+    "Costs rose 12% last quarter while sales rose 8%, and 2027 costs are planned at $116 billion to $117 billion, $2 billion to $3 billion more than hinted.",
+    "Buybacks fell to $1 billion last quarter from a usual pace of about $7 billion, so the bank is returning less cash to shareholders for now."
    ],
    "bull": [
     "The Fed's new capital rules cut what the biggest banks must hold by 4.1%, which can free money for buybacks, dividends or more loans.",
-    "Analysts expect fourth-quarter profit up 13% to $5.91 a share, and the average analyst target of about $373 is roughly 23% above Friday's close.",
-    "At about 12.5 times next year's expected profit, JPMorgan costs less than many big companies, and it earned $15.3 billion last quarter alone."
+    "Analysts expect fourth-quarter profit of $5.91 a share, up 13%, on sales of $50.91 billion, so the business is still growing even as the stock falls.",
+    "JPMorgan earned $15.3 billion last quarter and pays a $1.65 quarterly dividend, a big cushion if loan losses rise slowly."
    ],
-   "headline": "JPMorgan ends at $302.90, down 4.7% for the week, as the Fed eases bank rules",
+   "headline": "JPMorgan falls 2.9% to $294.09, its lowest close since March, as banks slide",
    "nextEvent": "Jan 14, 2027: fourth-quarter results",
    "sentiment": "bearish",
    "sources": [
     {
-     "title": "Sector Update: Financial Stocks Decline Late Afternoon",
-     "url": "https://www.marketscreener.com/news/sector-update-financial-stocks-decline-late-afternoon-ce7850d9d88bf721",
-     "outlet": "MT Newswires via MarketScreener",
-     "date": "Dec 11, 2026"
+     "title": "JPMorgan Stock Into PPI Today: Can JPM Hold $290.94 After a 2.9% Drop?",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349164-jpmorgan-stock-ppi-today-jpm-290-94-support-trendline-break-bank-selloff-december-15-2026-tradingkey",
+     "outlet": "TradingKey",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "title": "US stocks sink after an early gain quickly evaporates",
+     "url": "https://www.mankatofreepress.com/news/state_national_news/us-stocks-sink-after-an-early-gain-quickly-evaporates/article_abd567ba-32c0-508f-9c71-4bca90d2ecbb.html",
+     "outlet": "Associated Press",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Stock Market Today, December 14, 2026: Stocks Close Lower After Early Gains",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
+     "outlet": "Stock Titan",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Dow Jones falls 494 points as AI stocks and financials extend losses",
+     "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/",
+     "outlet": "Invezz",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "JPMorgan Is Down More Than 10% From Its August High, but $1,000 From Five Years Ago Is Worth More Than $2,000",
+     "url": "https://247wallst.com/investing/2026/12/13/jpmorgan-is-down-more-than-10-from-its-august-high-but-1000-from-five-years-ago-is-worth-more-than-2000/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 13, 2026"
     },
     {
      "title": "Divided Fed board votes 4-3 to ease bank capital rules",
      "url": "https://finance.yahoo.com/economy/policy/articles/divided-fed-board-votes-4-185015624.html",
      "outlet": "AFP via Yahoo Finance",
      "date": "Dec 10, 2026"
-    },
-    {
-     "title": "JPMorgan Chase & Co. (JPM) Falls More Steeply Than Broader Market: What Investors Need to Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-falls-214503042.html",
-     "outlet": "Zacks via Yahoo Finance",
-     "date": "Dec 10, 2026"
-    },
-    {
-     "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "JPMorgan Stock Has Stalled While the Bank Keeps Winning. Buy, Sell or Hold?",
-     "url": "https://247wallst.com/investing/2026/12/08/jpmorgan-stock-has-stalled-while-the-bank-keeps-winning-buy-sell-or-hold/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 8, 2026"
     }
    ],
-   "summary": "On December 10 the Fed voted 4-3 to loosen capital rules, the money banks must keep set aside for bad times; it cuts requirements for the largest banks by 4.1%, and the eight biggest US banks were expected to free about $35 billion. JPMorgan pays a $1.65 quarterly dividend, and the next ex-dividend date is January 6. Analysts expect fourth-quarter profit of $5.91 a share, up 13%, on sales of $50.91 billion. In the third quarter JPMorgan earned $15.3 billion, but its costs rose 12% while sales rose 8%.",
+   "summary": "Worries about cyberattacks on the banking system also weighed on banks Monday; finance chief Jeremy Barnum has called digital defense one of the company's top risks. On December 10 the Fed voted 4-3 to loosen capital rules, the money banks must keep set aside for bad times, cutting requirements for the largest banks by 4.1%. In the third quarter JPMorgan set aside $2.7 billion for bad loans, and CEO Jamie Dimon said the bank is tightening up a little on who gets credit. Over five years the stock is still up about 115%, versus about 62% for the S&P 500.",
    "ticker": "JPM",
-   "updatedAt": "2026-12-12T02:52:16.708Z",
+   "updatedAt": "2026-12-15T11:42:19.107Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank branches and credit cards, makes loans, and helps big companies raise money and trade stocks and bonds.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$302.90",
-     "note": "-0.09% on Dec 11"
+     "value": "$294.09",
+     "note": "-2.91% on Dec 14"
     },
     {
-     "label": "Week change",
-     "value": "-4.7%",
-     "note": "from $317.85 on Dec 4"
+     "label": "Since Dec 4",
+     "value": "-7.5%",
+     "note": "from $317.85"
+    },
+    {
+     "label": "From record",
+     "value": "about -19%",
+     "note": "August high"
     },
     {
      "label": "Q4 profit guess",
      "value": "$5.91/share",
      "note": "up 13%, Jan 14"
-    },
-    {
-     "label": "Price vs. profit",
-     "value": "about 12.5x",
-     "note": "next year's profit"
     }
    ],
-   "whyMoved": "JPMorgan fell from $317.85 on December 4 to $302.90 on Friday, December 11, down about 4.7% for the week and about 6.8% from $325.10 on December 2. The biggest drop was 3.04% on December 10, when a report showed prices still 3.7% higher than a year ago, the day after the Fed raised rates; on Friday it barely moved, down 0.09%, while financial stocks fell 0.7%. Earlier in the week finance chief Jeremy Barnum said 2027 costs should be $116 billion to $117 billion, $2 billion to $3 billion more than he hinted in October. For the money, JPMorgan earns most of its profit from the gap between what it charges on loans and pays on deposits, but higher rates also make it harder for card and car loan borrowers to pay back.",
+   "whyMoved": "JPMorgan fell 2.91% to $294.09 on Monday, December 14, its lowest close since late March, on about 14 million shares, the most in at least three weeks. That leaves it down about 7.5% from $317.85 on December 4 and about 6% since the Fed raised rates to 4.00%-4.25% on December 9. Bank of America (down 2.36%) and Wells Fargo (down 2.21%) fell too, after the S&P 500 bank index dropped into a bear market, meaning 20% below its high, on Friday. Investors fear more rate hikes will slow the economy so more people miss loan payments, and St. Louis Fed President Alberto Musalem said Monday more hikes are needed. For the money, JPMorgan earns most of its profit from the gap between what it charges on loans and pays on deposits, so bad loans are the biggest threat to that profit.",
    "watch": [
+    {
+     "date": "Dec 15",
+     "what": "November producer price report at 8:30am ET; forecasts call for a 0.2% monthly drop. A hotter number would add to rate-hike fears that are hurting banks, while a cooler one would ease them."
+    },
     {
      "date": "Jan 14, 2027",
      "what": "Fourth-quarter results; profit near $5.91 a share and steady loan losses would be good news, while a jump in money set aside for bad loans would be bad."
@@ -455,21 +465,39 @@
   {
    "ticker": "XOM",
    "symbol": "NYSE:XOM",
-   "sentiment": "bearish",
-   "headline": "Exxon sinks 5.3% to $152.54 as oil drops 6% on Iran peace hopes and weak demand",
-   "summary": "Oil is now down about 25% since the end of October, according to the New York Times as cited by GuruFocus. The IEA expects demand to recover by 2.2 million barrels a day in 2027 but stay below 2025 levels. Exxon earned $17.5 billion in the third quarter and plans $20 billion of stock buybacks in 2027. Exxon's 4.5% drop by mid-morning was about four times its normal daily move of 1%.",
+   "sentiment": "neutral",
+   "headline": "Exxon nears approving about $45 billion of gas projects as its stock dips to $151.23",
+   "summary": "Rovuma LNG in Mozambique would cost about $30 billion with partners and make 18.6 million tons a year by 2031, and Papua LNG would cost about $14.5 billion and add 5.6 million tons a year. Exxon's LNG chief Peter Clarke said a final decision is \"weeks away, not months,\" and Exxon raised its 2030 LNG sales goal to 50 million tons a year from 40 million. Iranian strikes in March knocked out just under a fifth of Exxon's gas-cooling capacity in Qatar, which is why gas from outside the Strait of Hormuz may now be worth more to buyers. Exxon is still up about 27% in 2026 and pays $1.07 a share every quarter.",
    "bull": [
-    "Exxon plans to pump about 5 million barrels a day in 2027, about 10% more than in 2026, so it sells more even if prices dip.",
-    "The IEA cut its 2027 supply forecast by 1.3 million barrels a day, and less supply can help prices recover.",
-    "Exxon earned $17.5 billion last quarter and pays $4.28 a share a year in dividends, so it has a big cushion when oil falls."
+    "The two gas projects would add about 24 million tons a year of supply away from the Strait of Hormuz, and buyers may pay more for gas that avoids war risk.",
+    "Exxon has raised its dividend 44 years in a row, and at about 2.8% a year it pays shareholders even when oil falls.",
+    "Exxon earned $17.5 billion in the third quarter and plans $20 billion of stock buybacks in 2027."
    ],
    "bear": [
-    "Oil has fallen about 25% since late October, and Trefis estimated the stock was priced as if oil were near $103, far above today's level.",
-    "The IEA says world demand falls 2.7 million barrels a day this year, and an oil glut usually drags down oil company profits.",
-    "Peace with Iran would ease supply fears; Exxon fell 4.7% on April 8 and 4.1% on June 15 this year on earlier ceasefire news."
+    "Oil had its fifth losing week in six, and Exxon's profit drops when each barrel sells for less.",
+    "Exxon's share of the gas projects is about $20 billion, and Rovuma won't be done until 2031, so the money goes out long before it comes back.",
+    "Militant attacks in Mozambique's Cabo Delgado stalled the project in 2021, and a UN official said in August that attacks there are getting worse."
    ],
    "nextEvent": "Feb 2, 2027: expected fourth-quarter results",
    "sources": [
+    {
+     "title": "Exxon Is Set To Approve Nearly $45 Billion Of LNG Away From Hormuz",
+     "url": "https://forbes.com/sites/guneyyildiz/2026/12/14/exxon-is-set-to-approve-nearly-45-billion-of-lng-away-from-hormuz",
+     "outlet": "Forbes",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "US stocks sink after an early gain quickly evaporates",
+     "url": "https://www.mankatofreepress.com/news/state_national_news/us-stocks-sink-after-an-early-gain-quickly-evaporates/article_abd567ba-32c0-508f-9c71-4bca90d2ecbb.html",
+     "outlet": "Associated Press",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Oil Sinks and Exxon Mobil Falls 5%",
+     "url": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 12, 2026"
+    },
     {
      "title": "Exxon (XOM) Stock Is Down 4.5% Today: Oil Prices Sink",
      "url": "https://www.gurufocus.com/news/9252666/exxon-xom-stock-is-down-45-today-oil-prices-sink",
@@ -477,58 +505,44 @@
      "date": "Dec 11, 2026"
     },
     {
-     "title": "Oil Falls After US House Vote Indicates Potential Iran War De-Escalation — IEA Sees Demand Declining In Q4",
+     "title": "Oil Falls After US House Vote Indicates Potential Iran War De-Escalation",
      "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-125547334.html",
      "outlet": "Stocktwits via Yahoo Finance",
      "date": "Dec 11, 2026"
-    },
-    {
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
-     "outlet": "Associated Press",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "Oil Fell 21%, Exxon Stock 9%. What's Priced In?",
-     "url": "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07",
-     "outlet": "Trefis",
-     "date": "Dec 7, 2026"
     }
    ],
-   "updatedAt": "2026-12-12T02:52:16.713Z",
+   "updatedAt": "2026-12-15T11:42:19.109Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$152.54",
-     "note": "-5.26% on Dec 11"
+     "value": "$151.23",
+     "note": "-0.86% on Dec 14"
     },
     {
      "label": "Brent oil",
-     "value": "$84.77",
-     "note": "-6% on Dec 11"
+     "value": "$84.78",
+     "note": "flat on Dec 14"
     },
     {
-     "label": "Week change",
-     "value": "-6.0%",
-     "note": "from $162.30 on Dec 4"
+     "label": "Since Dec 4",
+     "value": "-6.8%",
+     "note": "from $162.30"
     },
     {
-     "label": "From record",
-     "value": "about -19%",
-     "note": "record $187.25, Oct 30"
+     "label": "Gas projects",
+     "value": "about $45B",
+     "note": "Exxon share ~$20B"
     }
    ],
-   "whyMoved": "Exxon fell 5.26% to $152.54 on Friday, December 11,, ending the week down about 6% from $162.30 on December 4. Brent oil fell 6% to $84.77 and US oil fell to about $77.20, four-month lows, after the US House voted 213-208 to try to end US military action against Iran without Congress's approval, raising hopes the war could end. The International Energy Agency also said world oil demand will fall by 2.7 million barrels a day in 2026. For the money, Exxon's profit rises and falls with oil prices, so cheaper oil means each barrel it pumps earns less; Chevron fell 5.5% and the whole energy group about 4.8%.",
+   "whyMoved": "Exxon slipped 0.86% to $151.23 on Monday, December 14, after a 5.26% drop on December 11 took it to $152.54, its lowest close since August 5; it is now down about 6.8% from $162.30 on December 4. Friday's fall came as Brent oil sank 6% to $84.77 on hopes the fighting with Iran will wind down, and on Monday Brent barely moved, settling at $84.78. The new story is natural gas: Exxon is close to approving two big LNG projects, which cool natural gas into a liquid so ships can carry it, in Mozambique and Papua New Guinea. For the money, Exxon's profit still rises and falls mostly with oil prices, but more gas sold under long contracts can make that profit steadier.",
    "watch": [
+    {
+     "date": "Late Dec",
+     "what": "A final go-ahead on Papua LNG could come soon; approval would lock in Exxon's gas growth plan, while delays would raise doubts."
+    },
     {
      "date": "Feb 2, 2027",
      "what": "Expected fourth-quarter results; output near 5 million barrels a day and steady profit despite lower oil would back the plan, while a big profit drop would hurt."
@@ -539,36 +553,42 @@
    "ticker": "JNJ",
    "symbol": "NYSE:JNJ",
    "sentiment": "neutral",
-   "headline": "J&J edges up to $258.48 after a rough week that followed a soft 2027 profit goal",
-   "summary": "J&J raised its long-term goal to sales growth of 7% to 9% a year from 2026 through 2032, up from 5% to 7%, and aims for more than $100 billion a year in medicine sales by 2032. The FDA approved its Tecvayli on its own for earlier-stage multiple myeloma, a blood cancer, after a trial cut the risk of the cancer worsening or death by 71%. Short interest, bets that the stock will fall, rose 28% to 23.06 million shares by November 30, still only about 1% of shares. J&J has raised its dividend 64 years in a row and pays $5.36 a share a year.",
+   "headline": "J&J edges up to $259.54 even as its blood thinner fails a big stroke study",
+   "summary": "Milvexian did not raise the risk of major bleeding, and a final study in atrial fibrillation, an irregular heartbeat that raises stroke risk, is still running with results due in the first quarter of 2027. At its December 8 investor day, J&J raised its sales growth goal to 7% to 9% a year through 2032, up from 5% to 7%. Its 2027 profit goal of $10.90 to $11.10 a share includes about $1.43 a share of cost from three companies it is buying. The FDA approved its Tecvayli on its own for earlier-stage multiple myeloma, a blood cancer, after a trial cut the risk of the cancer worsening or death by 71%.",
    "bull": [
+    "J&J's stock rose on the day the milvexian study failed, a sign investors already expected little from that drug and still trust J&J's cancer plans.",
     "J&J raised its yearly sales growth goal to 7% to 9% through 2032 and says 17 or more drugs could each reach $5 billion in yearly sales.",
-    "Tecvayli cut the risk of myeloma worsening or death by 71% in its trial, which can make it a standard early treatment.",
-    "J&J has raised its dividend 64 years in a row, now $5.36 a share, a sign of very steady cash."
+    "J&J has raised its dividend 64 years in a row and pays $5.36 a share a year, a sign of very steady cash."
    ],
    "bear": [
-    "Without the cost of three recent deals, 2027 profit grows only about 5.9%, slower than investors hoped, and the payoff from those deals comes later.",
-    "Bets against the stock rose 28% in two weeks, showing more traders expect it to keep falling.",
+    "Milvexian failed its stroke study after a separate heart-attack study was stopped in November 2025, so one of J&J's bigger heart drug hopes now rests on a single trial.",
+    "Without the cost of three recent deals, 2027 profit grows only about 5.9%, slower than investors hoped.",
     "About $3 billion of a proposed $5.5 billion talc settlement is planned to be paid in 2027, money that can't go to research or dividends."
    ],
    "nextEvent": "Full-year 2026 results, expected in January 2027",
    "sources": [
     {
-     "title": "Johnson & Johnson Short Interest Rises As Recent Trend Turns Higher",
-     "url": "https://www.benzinga.com/trading-ideas/short-ideas/26/12/64083778/johnson-johnson-short-interest-rises-as-recent-trend-turns-higher",
-     "outlet": "Benzinga",
-     "date": "Dec 11, 2026"
+     "title": "Bristol Myers Squibb Stocks Plunge 8.21% After Milvexian Misses Its Stroke Endpoint",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-stocks-plunge-174221823.html",
+     "outlet": "GuruFocus via Yahoo Finance",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Bristol Myers drops 8% premarket as milvexian fails to cut repeat strokes in Phase 3 trial",
+     "url": "https://stockanalysis.com/news/bristol-myers-jnj-milvexian-stroke-trial-fails/",
+     "outlet": "StockAnalysis",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "US stocks sink after an early gain quickly evaporates",
+     "url": "https://www.mankatofreepress.com/news/state_national_news/us-stocks-sink-after-an-early-gain-quickly-evaporates/article_abd567ba-32c0-508f-9c71-4bca90d2ecbb.html",
+     "outlet": "Associated Press",
+     "date": "Dec 14, 2026"
     },
     {
      "title": "FDA approves Tecvayli monotherapy for early-line multiple myeloma as J&J eyes $15B trispecific",
      "url": "https://www.fiercepharma.com/pharma/fda-approves-tecvayli-monotherapy-early-line-multiple-myeloma-jj-eyes-15b-trispecific",
      "outlet": "Fierce Pharma",
-     "date": "Dec 10, 2026"
-    },
-    {
-     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
-     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
-     "outlet": "Associated Press",
      "date": "Dec 10, 2026"
     },
     {
@@ -584,20 +604,20 @@
      "date": "Dec 8, 2026"
     }
    ],
-   "updatedAt": "2026-12-12T02:52:16.708Z",
+   "updatedAt": "2026-12-15T11:42:19.107Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "Johnson & Johnson makes prescription medicines for cancer, immune diseases and brain disorders, and medical devices like heart tools and surgery equipment.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$258.48",
-     "note": "+0.50% on Dec 11"
+     "value": "$259.54",
+     "note": "+0.41% on Dec 14"
     },
     {
-     "label": "Week change",
-     "value": "-3.7%",
-     "note": "from $268.29 on Dec 4"
+     "label": "Since Dec 4",
+     "value": "-3.3%",
+     "note": "from $268.29"
     },
     {
      "label": "2027 profit goal",
@@ -610,15 +630,15 @@
      "note": "2026 through 2032"
     }
    ],
-   "whyMoved": "J&J fell from $268.29 on December 4 to $258.48 on Friday, December 11, down about 3.7% for the week, though it rose 0.50% on Friday. Most of the drop came on December 10, a 3.52% fall in a market-wide sell-off after a report showed prices still 3.7% higher than a year ago. Investors were also weighing J&J's December 8 investor day: its 2027 profit goal of $10.90 to $11.10 a share includes about $1.43 a share of cost from three companies it is buying, so profit grows only about 5.9% without those deals. For the money, about two-thirds of J&J's sales come from medicines, so new cancer drugs matter most as Stelara, an old best-seller, loses sales to cheaper copies.",
+   "whyMoved": "J&J rose 0.41% to $259.54 on Monday, December 14, even after it was down 1.3% before the market opened on bad news: milvexian, a blood thinner it develops with Bristol Myers Squibb, failed to cut repeat strokes in a big late-stage study called LIBREXIA Stroke. Bristol Myers took most of the hit, falling about 9.9%, because the drug matters much more to its future than to J&J's. J&J is still down about 3.3% from $268.29 on December 4, mostly from a 3.52% drop in the market-wide sell-off on December 10. For the money, about two-thirds of J&J's sales come from medicines, and its growth plan rests mainly on cancer drugs, not milvexian.",
    "watch": [
     {
      "date": "Jan 2027",
      "what": "Full-year 2026 results; profit inside the $10.15 to $10.25 a share range and early sales of the new myeloma drugs would be good news."
     },
     {
-     "date": "Mid-2027",
-     "what": "Planned split-off of the orthopaedics (bone and joint) business; a smooth separation lets J&J focus on faster-growing medicines."
+     "date": "Early 2027",
+     "what": "Milvexian atrial fibrillation study results, due in the first quarter; a win would save the drug, while another miss would likely end it."
     }
    ]
   },
@@ -664,7 +684,7 @@
     }
    ],
    "updatedAt": "2026-12-14T23:08:30.067Z",
-   "checkedAt": "2026-12-14T23:08:30.067Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "Bitcoin is the first and biggest digital currency; it is not run by any bank or government, and its price is set only by what buyers and sellers will pay.",
    "keyNumbers": [
     {
@@ -748,7 +768,7 @@
     }
    ],
    "updatedAt": "2026-12-14T23:08:30.069Z",
-   "checkedAt": "2026-12-14T23:08:30.069Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "about": "Ethereum is a digital network where people run apps and make payments without a bank; ether (ETH) is its coin, used to pay fees on the network, and it is the second-biggest digital currency after bitcoin.",
    "keyNumbers": [
     {
@@ -834,7 +854,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "updatedAt": "2026-12-12T02:52:16.711Z",
    "about": "MGM Resorts runs big casino hotels on the Las Vegas Strip, like the Bellagio and MGM Grand, and owns most of MGM China in Macau. It also co-owns BetMGM, an online sports betting app.",
    "keyNumbers": [
@@ -917,7 +937,7 @@
      "date": "Dec 14, 2026"
     }
    ],
-   "checkedAt": "2026-12-14T23:08:30.069Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "updatedAt": "2026-12-14T23:08:30.069Z",
    "about": "The Dow Jones Industrial Average follows 30 large, well-known US companies such as Apple, Microsoft, JPMorgan and Home Depot; it is based on share prices, so pricier stocks move it more.",
    "keyNumbers": [
@@ -1010,7 +1030,7 @@
      "date": "Dec 11, 2026"
     }
    ],
-   "checkedAt": "2026-12-14T23:08:30.070Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "updatedAt": "2026-12-14T23:08:30.070Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, such as regional banks, small factories and young health companies, so it shows how smaller businesses are doing compared with the giants.",
    "keyNumbers": [
@@ -1050,22 +1070,40 @@
   {
    "ticker": "MU",
    "symbol": "MU",
-   "sentiment": "bullish",
-   "headline": "Micron jumps 6.6% to $756.75 on a new car memory chip, days before earnings",
+   "sentiment": "neutral",
+   "headline": "Micron gives back a 5.7% morning jump, closing down 2.3% three days before results",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "About 43.2 million shares traded Friday, well above the normal 31.1 million. Citi cut its price target to $1,000 from $1,300 but kept a Buy rating and expects memory prices to stay steady or rise. Deutsche Bank kept a Buy rating but expects prices for regular (non-AI) DRAM to fall 15% in 2028, and cut its 2028 profit estimate 20%. UBS named Micron a top pick, noting the stock costs only about 10 times its past year's profit.",
+   "summary": "Ahead of results, Wedbush cut its price target to $1,200 from $1,400 and Cantor Fitzgerald cut to $1,500 from $2,000, though both still rate it a buy and Cantor calls Micron its top chip pick. Rosenblatt kept its $1,900 target and expects sales to grow from a year earlier for a 13th straight quarter. Options prices suggest traders expect about an 8.7% move after the report; in three of the last eight reports the real move was bigger. Micron said December 11 it is the first company to ship test samples of LPDDR6 memory for cars, with about 80% more speed, to Qualcomm and Mobileye.",
    "bull": [
     "Analysts expect profit of $38.27 a share this quarter, up from $4.78 a year ago, on sales near $61.8 billion, more than 355% higher.",
-    "The $35.16 billion buyback can now be used, and buying back shares spreads profit over fewer shares.",
-    "At about 10 times past profit, UBS sees Micron as cheap for a company growing this fast."
+    "Wedbush expects DRAM and NAND prices to rise by a high-single-digit percent this quarter, and Cantor expects results at the high end of Micron's own forecast.",
+    "The $35.16 billion buyback can now be used, and buying back shares spreads profit over fewer shares."
    ],
    "bear": [
+    "Wedbush and Cantor cut their targets by $200 and $500 in one day, and Citi cut by $300 last week, so experts see less room to rise.",
     "Deutsche Bank expects regular DRAM prices to fall 15% in 2028, and Micron's profit swings hard when memory prices drop.",
-    "The stock is still about 40% below its 52-week high of $1,255, showing how fast memory stocks can fall.",
-    "Citi cut its target by $300, and the car memory samples are only for testing, so they won't bring in real sales soon."
+    "Losing a 5.68% morning gain to close down 2.26% shows how quickly buyers back off chip stocks right now."
    ],
    "nextEvent": "Dec 17: Micron quarterly earnings report",
    "sources": [
+    {
+     "title": "Why Are Micron Technology Analysts Slashing Price Targets Ahead of Q1 Earnings?",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64126550/why-are-micron-technology-analysts-slashing-price-targets-ahead-of-q1-earnings",
+     "outlet": "Benzinga",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Stock Market Today, December 14, 2026: Stocks Close Lower After Early Gains",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
+     "outlet": "Stock Titan",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Stock Market Today Dec. 14: Why Chip Stocks Fell Again",
+     "url": "https://thebayareabrief.com/articles/stock-market-dec-14-2026-sp-500-nasdaq-fall-nvidia-intel-chip-selloff-bitcoin-10-year-yield-explained",
+     "outlet": "The Bay Area Brief",
+     "date": "Dec 14, 2026"
+    },
     {
      "title": "Why Micron Stock Was Up Today",
      "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-was-up-today/",
@@ -1073,21 +1111,9 @@
      "date": "Dec 11, 2026"
     },
     {
-     "title": "Why is Micron stock rallying on Friday?",
-     "url": "https://invezz.com/news/2026/12/11/why-is-micron-stock-rallying-on-friday/",
-     "outlet": "Invezz",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 10: Why Micron Stock Fell 4% Today Despite a Massive $35 Billion Buyback",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/",
-     "outlet": "The Motley Fool",
+     "title": "Micron options signal 8.7% move ahead of Dec. 17 earnings",
+     "url": "https://www.investing.com/news/stock-market-news/micron-options-signal-87-move-ahead-of-dec-17-earnings-93CH-5079850",
+     "outlet": "Investing.com",
      "date": "Dec 10, 2026"
     },
     {
@@ -1098,18 +1124,18 @@
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
-   "updatedAt": "2026-12-12T02:52:16.713Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
+   "updatedAt": "2026-12-15T11:42:19.109Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$756.75",
-     "note": "+6.62% on Dec 11"
+     "value": "$739.65",
+     "note": "-2.26% on Dec 14"
     },
     {
-     "label": "Week change",
-     "value": "+4.1%",
-     "note": "from $727.08 on Dec 4"
+     "label": "Since Dec 4",
+     "value": "+1.7%",
+     "note": "from $727.08"
     },
     {
      "label": "Quarter sales guess",
@@ -1117,16 +1143,16 @@
      "note": "results Dec 17"
     },
     {
-     "label": "Profit per share",
-     "value": "$38.27",
-     "note": "expected, vs $4.78"
+     "label": "Expected swing",
+     "value": "about 8.7%",
+     "note": "after results, options"
     }
    ],
-   "whyMoved": "Micron rose 6.62% to $756.75 on Friday, December 11, ending a wild week up about 4.1% from $727.08 on December 4. It jumped 11% on December 9 when a government rule that blocked its $35.16 billion stock buyback ended, fell 3.97% on December 10 in a market-wide sell-off, then bounced Friday as chip stocks rose about 4.2%. Friday's news: Micron said it is the first company to ship test samples of LPDDR6 memory built for cars, with about 80% more speed than the older version, to Qualcomm and Mobileye. For the money, Micron's profit comes from memory chip prices, which soared this year on AI demand, so its December 17 report will show whether those prices are still rising.",
+   "whyMoved": "Micron closed down 2.26% at $739.65 on Monday, December 14, after being up as much as 5.68% in the first half hour of trading. Tech stocks faded in the afternoon as worries came back about how AI data centers get paid for, and a chip stock fund fell more than 3%. It was a wild week before that: Micron jumped 11% on December 9 when a rule blocking its $35.16 billion buyback ended, fell 3.97% on December 10, and rose 6.62% to $756.75 on December 11. For the money, Micron's profit comes from memory chip prices, which soared this year on AI demand, so Thursday's report will show whether those prices are still rising.",
    "watch": [
     {
      "date": "Dec 17",
-     "what": "Quarterly results after the close; sales near or above $61.8 billion and profit near $38.27 a share, plus comments that memory prices are still rising, would back the bulls."
+     "what": "Quarterly results after the close; sales near or above $61.8 billion and profit near $38.27 a share, plus comments that memory prices are still rising, would back the bulls. A move bigger than about 8.7% either way would surprise traders."
     }
    ]
   },
@@ -1214,25 +1240,25 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
+   "checkedAt": "2026-12-15T11:42:19.110Z",
    "updatedAt": "2026-12-12T02:52:16.704Z"
   },
   {
    "ticker": "INTC",
    "symbol": "INTC",
    "sentiment": "bearish",
-   "headline": "Intel bounces 2.6% to $54.65 but still loses 6.6% in a rough week for chips",
+   "headline": "Intel sinks 5.1% to $51.86 as chip stocks slide again, down 16% in a month",
    "about": "Intel designs and makes computer chips for PCs and data center servers. It is also building a foundry business that makes chips for other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$54.65",
-     "note": "+2.57% on Dec 11"
+     "value": "$51.86",
+     "note": "-5.10% on Dec 14"
     },
     {
-     "label": "Week change",
-     "value": "-6.6%",
-     "note": "from $58.51 on Dec 4"
+     "label": "Since Dec 4",
+     "value": "-11.4%",
+     "note": "from $58.51"
     },
     {
      "label": "Data center sales",
@@ -1245,17 +1271,17 @@
      "note": "set Oct 29"
     }
    ],
-   "whyMoved": "Intel fell from $58.51 on December 4 to $54.65 on Friday, December 11, down about 6.6% for the week. It rose 3.97% to $57.55 on December 9, dropped 7.42% to $53.28 on December 10, its lowest close since November 20, then bounced 2.57% on Friday as chip stocks rose about 4.2%. Thursday's drop came as the whole market sold off on a hot inflation report and worries about how AI data centers get paid for; FinanceFeeds found no Intel announcement that explained it. For the money, Intel's data center and AI chip sales grew 78% to $7.32 billion last quarter, while its PC business, still its biggest, is shrinking.",
-   "summary": "Citi analyst Atif Malik cut his target to $90 from $100 but kept a Buy rating; the average of 48 analysts is about $88.71 with a Hold rating. On December 9 finance chief David Zinsner said PC demand \"fell off a cliff\" in October because pricey memory chips make PCs cost more. Intel expects fourth-quarter sales of $15 billion to $16 billion with a gross margin, the share of sales left after making the chips, of about 38%, down from 44.1% last quarter. Intel Foundry, its factory business, lost $1.85 billion last quarter.",
+   "whyMoved": "Intel fell 5.10% to $51.86 on Monday, December 14, its lowest close in weeks, leaving it down about 11.4% from $58.51 on December 4 and about 16% over the past month. There was no Intel announcement; a chip stock fund fell more than 3% and Qualcomm and Texas Instruments dropped too, as worries returned about AI data center spending and Nvidia faced questions about chips reaching China. Intel had already dropped 7.42% on December 10 in a market-wide sell-off before bouncing 2.57% on December 11. For the money, Intel's data center and AI chip sales grew 78% to $7.32 billion last quarter, while its PC business, still its biggest, is shrinking.",
+   "summary": "A factory shutdown in Israel is expected to cut fourth-quarter sales by about $300 million, and Intel guided to profit of just $0.25 a share this quarter. Executives call 2027 an investment year and don't expect free cash flow, the cash left after paying for factories, to turn positive. Of 48 analysts, 34 rate it Hold and 14 Buy, with an average target near $88.71; Citi cut its target to $90 from $100. Diamond Rapids, a data center chip, is on track for 2027, and the Nova Lake PC chip is running ahead of schedule.",
    "bull": [
-    "Data center and AI sales grew 78% to $7.32 billion last quarter, and Zinsner said server chip demand still beats supply.",
-    "Intel's 2.57% gain Friday beat the tech equipment group, which rose 1.80%, a sign some buyers came back after Thursday's drop.",
-    "Even after the drop, Citi's $90 target is about 65% above Friday's close."
+    "Data center and AI sales grew 78% to $7.32 billion last quarter, and finance chief David Zinsner said server chip demand still beats supply.",
+    "The Nova Lake PC chip is ahead of schedule and Diamond Rapids is on track for 2027, so new products are coming on time.",
+    "Even after the drop, the average analyst target of about $88.71 is roughly 70% above Monday's close."
    ],
    "bear": [
     "Intel expects the PC market to shrink about 12% in 2026 and about 10% in 2027, and PCs are still its biggest business.",
-    "The gross margin is expected to fall to about 38% this quarter from 44.1%, so Intel keeps less from each chip it sells.",
-    "Intel Foundry lost $1.85 billion last quarter, and spending on factories is draining cash while Intel carries more than $43 billion of long-term debt."
+    "The gross margin, the share of sales left after making the chips, is expected to fall to about 38% this quarter from 44.1%.",
+    "Intel Foundry lost $1.85 billion last quarter, and executives don't expect positive free cash flow in 2027."
    ],
    "watch": [
     {
@@ -1270,22 +1296,28 @@
    "nextEvent": "Fourth-quarter results, expected around Jan 21, 2027",
    "sources": [
     {
-     "title": "Intel Stock Falls 7.42% to $53.28 on Dec. 10, 2026",
-     "url": "https://wisevoter.com/world/us/2026/12/11/intel-stock-falls-lowest-close-since-november",
-     "outlet": "Wisevoter",
-     "date": "Dec 11, 2026"
+     "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally",
+     "url": "https://247wallst.com/investing/2026/12/14/intel-is-down-4-today-and-16-over-the-past-month-erasing-part-of-its-big-2026-rally-what-will-it-take-to-get-intc-stock-back-to-60/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 14, 2026"
     },
     {
-     "title": "Intel Corp Stock (INTC) Moved Up by 3.30% on Dec 11: What Signal Does It Send?",
-     "url": "https://www.tradingkey.com/news/market-movers/262346158-market-movers-intc-20261211",
+     "title": "Stock Market Today Dec. 14: Why Chip Stocks Fell Again",
+     "url": "https://thebayareabrief.com/articles/stock-market-dec-14-2026-sp-500-nasdaq-fall-nvidia-intel-chip-selloff-bitcoin-10-year-yield-explained",
+     "outlet": "The Bay Area Brief",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "title": "Intel Corp Stock (INTC) Moved Down by 3.22% on Dec 14: Drivers Behind the Movement",
+     "url": "https://www.tradingkey.com/news/market-movers/262348261-market-movers-intc-20261214",
      "outlet": "TradingKey",
-     "date": "Dec 11, 2026"
+     "date": "Dec 14, 2026"
     },
     {
-     "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 11, 2026"
+     "title": "Dow Jones falls 494 points as AI stocks and financials extend losses",
+     "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/",
+     "outlet": "Invezz",
+     "date": "Dec 14, 2026"
     },
     {
      "title": "Intel (INTC) Shares Slide 7% as Chip Stocks Sell Off Broadly",
@@ -1301,8 +1333,8 @@
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-14T11:40:03.518Z",
-   "updatedAt": "2026-12-12T02:52:22.124Z"
+   "checkedAt": "2026-12-15T11:42:19.110Z",
+   "updatedAt": "2026-12-15T11:42:19.107Z"
   }
  ],
  "market": {
