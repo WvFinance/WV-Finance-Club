@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T04:28:18Z",
+ "updated": "2026-12-15T08:53:51Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 189.56,
-   "week": -3.3,
+   "price": 189.23,
+   "week": -1.0,
    "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 32% above today's price.",
    "buy": 30,
    "analysts": 30,
@@ -14,62 +14,62 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 85.58,
-   "week": 2.6,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 19% above today's price.",
+   "price": 81.72,
+   "week": 1.4,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 25% above today's price.",
    "buy": 24,
    "analysts": 25,
-   "target": 102.15
+   "target": 102.11
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 252.39,
+   "price": 253.28,
    "week": -0.8,
    "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 29% above today's price.",
    "buy": 60,
    "analysts": 63,
-   "target": 326.65
+   "target": 327.2
   }
  ],
  "movers": [
   {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "price": 71.58,
-   "week": 19.8,
-   "why": "Up 19.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "price": 348.12,
+   "week": 12.2,
+   "why": "Up 12.2% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Roblox Shares Rise After Piper Sandler, JPMorgan Upgrades",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-shares-rise-piper-sandler-203525472.html",
-    "source": "MT Newswires",
-    "date": "2026-12-11"
-   }
-  },
-  {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "price": 175.76,
-   "week": 16.9,
-   "why": "Up 16.9% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Charter Communications Stock Short Interest Rises to 36.35%",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2lHVDBZTk1XUjhiRS1Lck5VQ2twTFBud0Z2NHVZZDdWM1JwZGdzXzdUVDFUN0psT3pCVVNSMTVsXzJJMm95RnByV0Jma2gtRmx4bTdZaHFtLUdyYy02bVVOM1U2SVhhZlBBWHRJT2x0aDFYTEtmQ0pCeGJ1aU52NV9ueTRtUE9JZm05TFpzMElUOHI4a2xoQkd3?oc=5",
-    "source": "Quiver Quantitative",
-    "date": "2026-12-10"
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
+    "source": "CNBC",
+    "date": "2026-12-09"
    }
   },
   {
    "ticker": "SHOP",
    "name": "Shopify Subordinate Voting Shares",
-   "price": 161.28,
-   "week": 13.8,
-   "why": "Up 13.8% in the last 5 market days, with mostly good news this week.",
+   "price": 164.23,
+   "week": 11.7,
+   "why": "Up 11.7% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-221342622.html",
-    "source": "Motley Fool",
-    "date": "2026-12-11"
+    "title": "Shopify (SHOP) Stock Looks Overvalued Despite Strong Cash Flow Growth",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stock-looks-overvalued-231435119.html",
+    "source": "Simply Wall St.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "ticker": "RBLX",
+   "name": "Roblox",
+   "price": 70.5,
+   "week": 9.3,
+   "why": "Up 9.3% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Roblox Corp. (RBLX) Gets 20% Boost From a Fresh Bullish Rating",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-corp-rblx-gets-20-030619873.html",
+    "source": "Insider Monkey",
+    "date": "2026-12-14"
    }
   }
  ]
