@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T08:53:51Z",
+ "updated": "2026-12-16T05:12:09Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 189.23,
+   "price": 190.48,
    "week": -1.0,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 32% above today's price.",
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 31% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.3
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 81.72,
+   "price": 80.37,
    "week": 1.4,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 25% above today's price.",
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 27% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 102.11
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 253.28,
+   "price": 250.87,
    "week": -0.8,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 29% above today's price.",
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 30% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -36,7 +36,7 @@
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "price": 348.12,
+   "price": 349.95,
    "week": 12.2,
    "why": "Up 12.2% in the last 5 market days, with mostly good news this week.",
    "headline": {
@@ -49,20 +49,20 @@
   {
    "ticker": "SHOP",
    "name": "Shopify Subordinate Voting Shares",
-   "price": 164.23,
+   "price": 168.52,
    "week": 11.7,
    "why": "Up 11.7% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Shopify (SHOP) Stock Looks Overvalued Despite Strong Cash Flow Growth",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stock-looks-overvalued-231435119.html",
-    "source": "Simply Wall St.",
-    "date": "2026-12-14"
+    "title": "Shopify Stocks Rise 3.66% as Rally Extends on JPMorgan's 2027 Top-Pick Call",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-stocks-rise-3-66-195254091.html",
+    "source": "GuruFocus.com",
+    "date": "2026-12-15"
    }
   },
   {
    "ticker": "RBLX",
    "name": "Roblox",
-   "price": 70.5,
+   "price": 71.65,
    "week": 9.3,
    "why": "Up 9.3% in the last 5 market days, with mostly good news this week.",
    "headline": {
