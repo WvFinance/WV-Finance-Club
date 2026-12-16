@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T05:12:09Z",
+ "updated": "2026-12-16T20:25:41Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 190.48,
-   "week": -1.0,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 31% above today's price.",
+   "price": 205.39,
+   "week": 5.3,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $249, 21% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.3
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 80.37,
-   "week": 1.4,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 27% above today's price.",
+   "price": 79.64,
+   "week": -3.0,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 28% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 102.11
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 250.87,
-   "week": -0.8,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 30% above today's price.",
+   "price": 249.84,
+   "week": -3.0,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 31% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -36,40 +36,40 @@
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "price": 349.95,
-   "week": 12.2,
-   "why": "Up 12.2% in the last 5 market days, with mostly good news this week.",
+   "price": 364.14,
+   "week": 15.1,
+   "why": "Up 15.1% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
-    "source": "CNBC",
-    "date": "2026-12-09"
+    "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEtKczF5Y2ZZY3BPZUZLbk1qRWtnSDRzakJjNzN2ZWZhdkZ6X0Uta0Q4TFF2WUZUQ2RiVGlmbDc5RmFRc3Izdks2MGFpQ1NYSGlySXJyTllJaDViRVg5VE9xYlZfVzllSFZEdmtHMklYWXh5eVlyYjRRRkF6cUVUZllTRVZ0X3FEeS1vSy1uYmZvTEh4MVZMTkZObTJldC1lMEM4RGU1dnUza2JRTy1vV1hDZzJxd180Q29tRjVzeUU?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2026-12-10"
    }
   },
   {
-   "ticker": "SHOP",
-   "name": "Shopify Subordinate Voting Shares",
-   "price": 168.52,
-   "week": 11.7,
-   "why": "Up 11.7% in the last 5 market days, with mostly good news this week.",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "price": 111.71,
+   "week": 12.4,
+   "why": "Up 12.4% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Shopify Stocks Rise 3.66% as Rally Extends on JPMorgan's 2027 Top-Pick Call",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-stocks-rise-3-66-195254091.html",
-    "source": "GuruFocus.com",
+    "title": "Oracle Stock Rallies As Tech Giant's Revenue Jumps 38%",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXA2SzV0NTdEUnROTll0MU5rRzJhcmJ6bDA1MFZIVTZGdF8xNkZlbVVlYkk4b0RlR1ZyaTBsOVhrc0lDRzRRZDkyNmJtUmxfeDdMSVVVNDZBT0pTbnZNY1VxcUJrMlFFazhPRDJHeVBIV2hkV1c5ZWo2RlZ2ejZpMjNPUTUwQjY0cTlJ?oc=5",
+    "source": "Investor's Business Daily",
     "date": "2026-12-15"
    }
   },
   {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "price": 71.65,
-   "week": 9.3,
-   "why": "Up 9.3% in the last 5 market days, with mostly good news this week.",
+   "ticker": "RIVN",
+   "name": "Rivian Automotive",
+   "price": 11.85,
+   "week": 9.6,
+   "why": "Up 9.6% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Roblox Corp. (RBLX) Gets 20% Boost From a Fresh Bullish Rating",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-corp-rblx-gets-20-030619873.html",
-    "source": "Insider Monkey",
-    "date": "2026-12-14"
+    "title": "Rivian Stock Rises as Needham Reaffirms Buy Rating",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlVfZTE0c2V6Wm9naFRIRkxDc3NqWTlsUmtrNVdQQW94VWRLQ2VneWhTQzMtV19MSEhlaXZZSTVNVGNxN2JPX1N6QmNmbHNTZlM3MzJMb2s2WXhrS1Z5MTNEVmhoTzZCVHRoQTM2Y1p0M1NtMWRMLWl5OFk0eHpPc2pKM3FFNmI2THBRbnRjNG9IRmNnRDhhR2xoTC1QUHNWZktORF9uTDZFQ0wyemV6Zg?oc=5",
+    "source": "Benzinga",
+    "date": "2026-12-10"
    }
   }
  ]
