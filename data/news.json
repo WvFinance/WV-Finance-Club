@@ -3,175 +3,187 @@
  "briefs": [
   {
    "bear": [
-    "Traders now see an 82.7% chance of another Fed rate hike in January, up from 74.1% a week ago, and higher rates make borrowing costlier for companies.",
-    "US oil jumped about 3.6% to near $78.80 after drones hit tankers near Iraq's Basra port, and higher fuel costs squeeze many companies' profits.",
-    "Builder confidence hit a 15-year low, showing high mortgage rates are hurting one of the biggest parts of the economy."
+    "The S&P 500 is still 8.0% below its October 6 record of 7,818.93, so one big day has not erased the fall.",
+    "Import prices rose 0.8% instead of falling, a sign prices are still climbing, which could push the Fed to raise rates again.",
+    "Micron slid about 6% after hours despite record results, an early test of whether the chip rally can hold."
    ],
    "bull": [
-    "Chip stocks led with the chip index up 5.99%, and since Nvidia, Broadcom and AMD are huge S&P 500 members, a chip rebound lifts the whole index.",
-    "Apple's $8.5 billion deal with Micron for chips made in Manassas, Virginia shows big companies are still paying for AI and US-made chips.",
-    "Jabil raised its 2027 sales and profit forecasts, a sign the companies that build AI equipment still see strong orders."
+    "Nvidia, Broadcom and AMD are huge members, so the 8.65% jump in the chip index lifted the whole S&P 500 fast.",
+    "Jobless claims fell to 181,000, below the 195,000 expected, which shows companies are still keeping workers and people can keep spending.",
+    "A possible $17 billion Anthropic chip purchase shows AI companies still plan to spend big on Nvidia chips, a key source of tech profits."
    ],
-   "headline": "S&P 500 gains 1.17% as chip stocks bounce back after two down days",
+   "headline": "S&P 500 jumps 3.19%, its second-best day of 2026, as Nvidia soars 11.75%",
    "market": true,
    "name": "S&P 500",
-   "nextEvent": "Dec 17: weekly jobless claims and Micron results",
+   "nextEvent": "Dec 18: quarterly options expiration and Japan rate decision",
    "order": 1,
-   "sentiment": "neutral",
+   "sentiment": "bullish",
    "sources": [
     {
-     "title": "Stocks close higher: chip stocks jump 6% and the S&P 500 wins back 81 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
+     "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
      "outlet": "The Company Chronicle",
-     "date": "Dec 16, 2026"
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+     "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/",
      "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-     "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-     "outlet": "Invezz",
-     "date": "Dec 16, 2026"
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
-     "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
-     "outlet": "Seoul Economic Daily",
+     "title": "How major US stock indexes fared Thursday 12/17/2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+     "outlet": "Associated Press",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock market today, December 17, 2026: Nasdaq jumps almost 4% as chip rally powers Wall Street",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street",
+     "outlet": "Eurasia Business News",
      "date": "Dec 17, 2026"
     }
    ],
-   "summary": "November store sales were flat, as expected, so shoppers did not pull back but did not speed up either. Health care stocks gained while energy and factory stocks trailed. Builder confidence fell to a 15-year low, a sign high rates are hurting home sales. Stellantis, which makes Jeep and Chrysler cars, fell 9.6% on reports it is slow to pay suppliers.",
+   "summary": "All 11 parts of the market rose, and the index is now 4.4% above its December 15 close. Only 181,000 people filed new jobless claims, 14,000 fewer than the week before and below the 195,000 expected. Import prices rose 0.8% in November when a drop was expected, and the 10-year Treasury rate climbed to about 4.97%. After the close, Micron fell about 6% in late trading even though it reported record results.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-16T23:08:34.432Z",
+   "updatedAt": "2026-12-17T23:09:03.079Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "checkedAt": "2026-12-17T23:09:03.079Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "6,974.08",
-     "note": "close, Dec 16"
+     "value": "7,196.60",
+     "note": "close, Dec 17"
     },
     {
-     "label": "Dec 16",
-     "value": "+1.17%",
-     "note": "up 80.62 points"
+     "label": "Dec 17",
+     "value": "+3.19%",
+     "note": "up 222.52 points"
+    },
+    {
+     "label": "Below record",
+     "value": "8.0%",
+     "note": "record 7,818.93, Oct 6"
     },
     {
      "label": "Chip index",
-     "value": "+5.99%",
-     "note": "Dec 16"
-    },
-    {
-     "label": "Jan hike odds",
-     "value": "82.7%",
-     "note": "CME FedWatch, Dec 16"
+     "value": "+8.65%",
+     "note": "Dec 17"
     }
    ],
-   "whyMoved": "The S&P 500 rose 80.62 points, or 1.17%, from 6,893.46 on Tuesday to 6,974.08 on Wednesday, December 16, almost winning back Tuesday's 91-point drop. The tech group rose about 2.5% as chip stocks jumped: AMD gained 9.3% and Micron 7.9% after Apple agreed to an $8.5 billion deal for US-made memory chips. Beijing's account of a Trump-Xi dinner said the US is willing to sell more chips to China, a big market for chip makers, though it named no specific chip or company. Tech companies are about a third of the index's value, so their profits on AI chips drive much of its moves.",
+   "whyMoved": "The S&P 500 rose 222.52 points, or 3.19%, from 6,974.08 on Wednesday to 7,196.60 on Thursday, December 17, its second-best day of 2026 after a 4.73% jump on November 23. Chip stocks led, with the chip index up 8.65%: Nvidia rose 11.75% to $137.77 on reports that AI company Anthropic is in talks to raise $17 billion to buy its chips, and AMD gained 11.6%. Investors also watched a Senate hearing where Commerce Secretary Howard Lutnick answered questions about Nvidia chips being smuggled into China. Tech companies are about a third of the index's value, so when their AI chip profits look safer, the whole index moves a lot.",
    "watch": [
     {
-     "date": "Dec 17",
-     "what": "Weekly jobless claims show how many people newly lost jobs. A jump would add to slowdown worries; a low number would show the job market is holding up."
+     "date": "Dec 18",
+     "what": "A big quarterly options expiration day, when many bets on stock prices end at once, which can make prices jump around."
     },
     {
-     "date": "Dec 17",
-     "what": "Micron reports results after the close; traders expect about an 8% move either way. Strong AI memory sales could keep the chip bounce going; a weak outlook could undo it."
+     "date": "Dec 18",
+     "what": "Japan's central bank decides on rates; economists expect a hike to 1.5%. A bigger surprise could shake markets worldwide."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders see about an 83% chance of another hike; a pause would bring relief, while a hike would make borrowing cost more again."
+     "what": "The Fed's next rate decision, after it raised rates to a 4% to 4.25% range in December. Another hike would make borrowing cost more; a pause would bring relief."
     }
    ]
   },
   {
    "bear": [
-    "Nvidia is still down about 35% in 2026, and as one of the biggest Nasdaq stocks it keeps a lid on the index.",
-    "The 2027 defense bill includes three bills tightening chip sales to China, which could cancel out the hopes from the Trump-Xi dinner.",
-    "Traders see an 82.7% chance of a Fed rate hike in January, and higher rates hurt fast-growing tech stocks whose big profits are years away."
+    "Nvidia is still far below its 52-week high of $243.37, and as one of the biggest Nasdaq stocks it weighs on the index.",
+    "Micron fell about 6% after hours even with record results, a sign investors had already expected a lot.",
+    "The 10-year Treasury rate rose to about 4.97%, and higher rates hurt fast-growing tech stocks whose big profits are years away."
    ],
    "bull": [
-    "The chip index jumped 5.99% and these companies are a big part of the Nasdaq, so a chip rebound lifts the whole index fast.",
-    "Apple's $8.5 billion memory deal with Micron shows the biggest tech buyers are still spending, which supports chip sales into 2028.",
-    "Jabil raised its 2027 sales and profit forecasts, a sign orders for AI equipment are still strong."
+    "Two days of chip gains have lifted the Nasdaq from 23,106.43 on December 15 to 24,420.18, so buyers are coming back to tech.",
+    "A possible $17 billion Anthropic purchase of Nvidia chips shows AI companies still plan big spending, which feeds chip makers' sales.",
+    "Broadcom raised its AI sales forecast for next year the week before, and Micron reported record results, both signs AI demand is strong."
    ],
-   "headline": "Nasdaq jumps 1.48% as AMD, Micron and Nvidia lead a chip rebound",
+   "headline": "Nasdaq soars 4.14% as Nvidia jumps 11.75% and chip stocks rally",
    "market": true,
    "name": "Nasdaq",
-   "nextEvent": "Dec 17: Micron results",
+   "nextEvent": "Dec 21: Anthropic, GM and Hilton join the Nasdaq-100",
    "order": 2,
    "sentiment": "bullish",
    "sources": [
     {
-     "title": "Stocks close higher: chip stocks jump 6% and the S&P 500 wins back 81 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+     "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/",
      "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-     "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-     "outlet": "Invezz",
-     "date": "Dec 16, 2026"
+     "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
-     "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
-     "outlet": "Seoul Economic Daily",
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "How major US stock indexes fared Thursday 12/17/2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+     "outlet": "Associated Press",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock market today, December 17, 2026: Nasdaq jumps almost 4% as chip rally powers Wall Street",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street",
+     "outlet": "Eurasia Business News",
      "date": "Dec 17, 2026"
     }
    ],
-   "summary": "AI data center firms rose too, with CoreWeave up 14.4% and Nebius 9.2%. A defense bill in Congress for 2027 includes three chip bills that would tighten limits on selling chips to China, which pushes the other way. Apple slipped less than 1% despite its Micron deal. Anthropic, GM and Hilton join the Nasdaq-100 list of top Nasdaq stocks on December 21.",
+   "summary": "Nvidia's trading was about 74% above normal, with about 377.7 million shares changing hands. Seagate, Dell and Western Digital, which make data storage and computers, were also top gainers. Robinhood rose about 10% after it applied for a bank charter, a license to act like a bank. After the close Micron fell about 6% in late trading despite record results.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-16T23:08:34.432Z",
+   "updatedAt": "2026-12-17T23:09:03.078Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "checkedAt": "2026-12-17T23:09:03.078Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech giants like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "23,448.50",
-     "note": "close, Dec 16"
+     "value": "24,420.18",
+     "note": "close, Dec 17"
     },
     {
-     "label": "Dec 16",
-     "value": "+1.48%",
-     "note": "up 342.07 points"
-    },
-    {
-     "label": "Micron",
-     "value": "$801.79",
-     "note": "+7.9%, Dec 16"
+     "label": "Dec 17",
+     "value": "+4.14%",
+     "note": "up 971.68 points"
     },
     {
      "label": "Nvidia",
-     "value": "$123.28",
-     "note": "+3.4%, Dec 16"
-    }
-   ],
-   "whyMoved": "The Nasdaq rose 342.07 points, or 1.48%, from 23,106.43 on Tuesday to 23,448.50 on Wednesday, December 16, the best gain of the four big indexes. Chip makers led: AMD rose 9.3%, Qualcomm 7.7%, Micron 7.9% and Intel 4.5%, after Apple signed an $8.5 billion deal for Micron memory chips and reports said the US may sell more chips to China. Nvidia rose 3.4% to $123.28 after swinging up and down, but it is still about half its October high. Chip and AI companies earn a lot from data centers, so hopes for more sales to China and to Apple lift the profits the index depends on.",
-   "watch": [
-    {
-     "date": "Dec 17",
-     "what": "Micron reports results after the close; traders expect about an 8% move either way. Strong AI memory sales could keep the chip bounce going; a weak outlook could undo it."
+     "value": "$137.77",
+     "note": "+11.75%, Dec 17"
     },
     {
-     "date": "Dec 17",
-     "what": "Commerce Secretary Howard Lutnick speaks to senators about Nvidia chips reaching China. Talk of tougher limits could weigh on chip stocks."
+     "label": "AMD",
+     "value": "$507.18",
+     "note": "+11.6%, Dec 17"
+    }
+   ],
+   "whyMoved": "The Nasdaq rose 971.68 points, or 4.14%, from 23,448.50 on Wednesday to 24,420.18 on Thursday, December 17, the biggest gain of the four main indexes. Nvidia jumped 11.75% to $137.77 on reports that Anthropic is in talks to raise $17 billion to buy its chips, while AMD rose 11.6%, Broadcom 7.87% and Micron 7.24% before its results. Commerce Secretary Howard Lutnick spent over three hours answering senators about Nvidia chips being smuggled into China, and outlets named his testimony as a driver. Chip and AI companies earn much of their money selling to data centers, so signs of strong AI spending lift the profits this tech-heavy index depends on.",
+   "watch": [
+    {
+     "date": "Dec 18",
+     "what": "First full day of trading after Micron's results. Holding the chip gains would show the rally has support; a big drop would undo some of it."
     },
     {
      "date": "Dec 21",
      "what": "Anthropic, GM and Hilton join the Nasdaq-100. Funds that copy the list must buy these stocks, which can move their prices."
+    },
+    {
+     "date": "Jan 27",
+     "what": "The Fed's next rate decision, after it raised rates to a 4% to 4.25% range in December. Another hike would make borrowing cost more; a pause would bring relief."
     }
    ]
   },
@@ -659,80 +671,80 @@
    "crypto": true,
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
-   "sentiment": "bearish",
-   "headline": "Bitcoin slides below $43,000 as fund withdrawals reach a fourth day",
-   "summary": "Bitcoin is down about 32% from a month ago and about 50% from a year ago, and far below its record of about $126,200 set in October 2025. A crypto fear and greed gauge read 7 out of 100, which means extreme fear. Some investors also worry future AI or quantum computers could break bitcoin's security. Bitcoin's total value is about $864 billion, about 54% of all crypto.",
+   "sentiment": "neutral",
+   "headline": "Bitcoin bounces back above $45,000 as tech stocks rally, but funds keep selling",
+   "summary": "Bitcoin is down about 29.9% over the past 30 days and about 48.1% so far this year, and far below its record of about $126,000. US bitcoin funds have lost about $7.15 billion since November 3, but still hold $52.62 billion. The Bank of England kept its rate at 4% in a close 5-4 vote, while the European Central Bank raised rates. A crypto fear and greed gauge rose to 8 from 5 on Tuesday, still extreme fear.",
    "bull": [
-    "The fear gauge at 7 out of 100 shows extreme fear; when fear is that deep, many worried sellers may already be out.",
-    "Funds that hold bitcoin took in $571 million the week before, so big investors were buying just days ago and could return.",
-    "Big US bitcoin funds still hold $52.62 billion, so long-term holders are mostly staying put despite the drop."
+    "Bitcoin bounced about 7% from Wednesday's low of $42,450, so buyers stepped in at that level.",
+    "Most coins forced closed were bets on falling prices, which can push prices up quickly as those traders buy back.",
+    "US bitcoin funds still hold $52.62 billion, so most long-term holders are staying put despite the drop."
    ],
    "bear": [
-    "Four straight days of fund withdrawals totaling $777.8 million wiped out almost all of the prior week's inflows.",
-    "Traders see about an 83% chance of another Fed hike in January, and higher rates pull money away from risky bets like crypto.",
-    "Most of the $202 million in forced sales were bets on prices rising, which shows many traders borrowed to buy and are getting squeezed."
+    "Five straight days of fund withdrawals totaling $1.06 billion show big investors are still pulling money out.",
+    "Bitcoin is down about 48.1% this year, so many holders are sitting on losses and may sell into any bounce.",
+    "Central banks are raising rates, with the European Central Bank hiking on Thursday, and higher rates pull money away from coins that pay no interest."
    ],
-   "nextEvent": "Jan 27: Fed's next rate decision",
+   "nextEvent": "Dec 18: Japan rate decision",
    "sources": [
     {
-     "title": "Current price of Bitcoin for Dec. 16, 2026",
-     "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 16, 2026"
+     "title": "Bitcoin rebounds to highest level since Tuesday despite ETF outflows",
+     "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+     "outlet": "Invezz",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Why Bitcoin Is Down Again",
-     "url": "https://www.fool.com/investing/2026/12/16/why-bitcoin-is-down-again/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
+     "title": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out?",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/17/bitcoin-climbs-4-despite-money-leaving-bitcoin-etfs-can-btcs-rebound-last-while-etf-investors-keep-pulling-out/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Bitcoin Price Falls Below $43K as ETFs Shed $251M and Liquidations Top $202M",
-     "url": "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/",
-     "outlet": "The Crypto Times",
-     "date": "Dec 16, 2026"
+     "title": "Bitcoin at $45,540, Ether at $1,444: crypto prices today, December 17, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-     "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-     "outlet": "CoinDesk",
-     "date": "Dec 16, 2026"
+     "title": "Bitcoin Rises 3.42% as Major Tokens Gain Despite Market Cap Dip",
+     "url": "https://www.tokenpost.com/news/investing/77357",
+     "outlet": "TokenPost",
+     "date": "Dec 17, 2026"
     }
    ],
-   "updatedAt": "2026-12-16T23:08:36.962Z",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "updatedAt": "2026-12-17T23:09:03.075Z",
+   "checkedAt": "2026-12-17T23:09:03.075Z",
    "about": "Bitcoin is the first and biggest cryptocurrency, a digital money that is not run by any bank or government and whose total supply is capped at 21 million coins.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $43,000",
-     "note": "Dec 16 afternoon"
+     "value": "about $45,500",
+     "note": "Dec 17"
     },
     {
-     "label": "Past month",
-     "value": "-32%",
-     "note": "from about $64,900"
+     "label": "24-hour move",
+     "value": "about +4%",
+     "note": "Dec 17"
     },
     {
      "label": "ETF outflows",
-     "value": "$777.8M",
-     "note": "4 days through Dec 15"
+     "value": "$1.06B",
+     "note": "5 days, Dec 10 to 16"
     },
     {
      "label": "Fear gauge",
-     "value": "7 of 100",
-     "note": "extreme fear, Dec 16"
+     "value": "8 of 100",
+     "note": "extreme fear, Dec 17"
     }
    ],
-   "whyMoved": "Bitcoin fell from about $45,000 early on Wednesday, December 16, to below $43,000 by the afternoon, about 4.4% lower over 24 hours. US funds that hold bitcoin had $250.8 million taken out on Tuesday, their fourth day of withdrawals in a row, for $777.8 million in total, nearly all the money that came in the week before. About $202 million of borrowed bets were forced closed in 24 hours, mostly bets on prices rising, which added more selling. The Fed raised rates on December 9 and a top Fed official said more hikes are likely, and higher rates make savings that pay interest look better than a coin that pays none.",
+   "whyMoved": "Bitcoin rose about 4% in 24 hours to near $45,500 on Thursday, December 17, after falling to $42,450 on Wednesday evening, its lowest level since early December. No single headline explained the bounce; articles pointed to the big rally in tech stocks and traders who had bet on falling prices buying back, with about $31.4 million of those bets forced closed in 12 hours. Even so, US funds that hold bitcoin had $281.6 million taken out on Wednesday, their fifth day of withdrawals in a row, for $1.06 billion since December 10. Big funds are a main source of steady buying, so as long as they keep selling, rebounds are harder to keep.",
    "watch": [
     {
-     "date": "Dec 17",
-     "what": "Daily bitcoin fund flows. A fifth day of withdrawals would add pressure; money flowing back in would be a sign big investors are buying again."
+     "date": "Dec 18",
+     "what": "Japan's central bank decides on rates; economists expect a hike to 1.5%. A bigger surprise could shake markets worldwide."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders see about an 83% chance of another hike; a pause would bring relief, while a hike would make borrowing cost more again."
+     "what": "The Fed's next rate decision, after it raised rates to a 4% to 4.25% range in December. Another hike would make borrowing cost more; a pause would bring relief."
     }
    ]
   },
@@ -743,82 +755,86 @@
    "crypto": true,
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
-   "sentiment": "bearish",
-   "headline": "Ether slips near $1,350 and falls behind the Tether stablecoin in size",
-   "summary": "Bitcoin fell below $43,000 the same day, dragging most coins lower. About $202 million of borrowed crypto bets were forced closed in 24 hours, and 84% of ether's were bets on prices rising. About 1.47 million ETH was waiting to leave staking, where coins are locked to help run the network, as of December 14. The Glamsterdam upgrade, which aims to cut fees, went live on a practice network on December 15.",
+   "sentiment": "neutral",
+   "headline": "Ether rises about 5% as crypto bounces with tech stocks",
+   "summary": "Ether is still down about 4.4% over the past week. On December 16 the Tether stablecoin passed ether in total value, pushing ether to third place among cryptocurrencies. About $239.8 million of borrowed crypto bets were forced closed in 24 hours on Thursday morning. A crypto fear and greed gauge read 8 out of 100, which means extreme fear.",
    "bull": [
-    "Ether is close to its early December low under $1,300, and buyers stepped in near that level before.",
-    "Glamsterdam went live on a practice network on December 15, a step toward lower fees that could bring more users.",
-    "Stablecoins like Tether passing ether shows people are still using crypto for payments, and many of those coins move on Ethereum."
+    "Ether gained more than bitcoin on Thursday, a sign some buyers see it as the better bounce bet after its big drop.",
+    "Ether funds took in a little money on December 15 while bitcoin funds lost money, so fund selling is lighter for ether.",
+    "Ether tends to swing more than bitcoin in both directions, so a broad crypto recovery could lift it faster."
    ],
    "bear": [
-    "Losing second place to Tether shows how much ether has shrunk; it is down more than 50% over the past year.",
-    "About 1.47 million ETH waiting to leave staking could be sold once unlocked, adding more selling.",
-    "Traders see about an 83% chance of a January Fed hike, and higher rates make risky coins less attractive."
+    "Ether is still down about 4.4% over the past week, so one good day has not undone the slide.",
+    "Losing second place to Tether on December 16 shows how much ether's total value has shrunk.",
+    "Central banks in Europe and the US are raising rates, which makes coins that pay no interest less attractive."
    ],
-   "nextEvent": "Jan 27: Fed's next rate decision",
+   "nextEvent": "Dec 18: Japan rate decision",
    "sources": [
+    {
+     "title": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out?",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/17/bitcoin-climbs-4-despite-money-leaving-bitcoin-etfs-can-btcs-rebound-last-while-etf-investors-keep-pulling-out/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Bitcoin rebounds to highest level since Tuesday despite ETF outflows",
+     "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+     "outlet": "Invezz",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Bitcoin at $45,540, Ether at $1,444: crypto prices today, December 17, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Bitcoin Rises 3.42% as Major Tokens Gain Despite Market Cap Dip",
+     "url": "https://www.tokenpost.com/news/investing/77357",
+     "outlet": "TokenPost",
+     "date": "Dec 17, 2026"
+    },
     {
      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
      "outlet": "CoinDesk",
      "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Current price of Bitcoin for Dec. 16, 2026",
-     "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Bitcoin Price Falls Below $43K as ETFs Shed $251M and Liquidations Top $202M",
-     "url": "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/",
-     "outlet": "The Crypto Times",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Current price of Ethereum for Dec. 15, 2026",
-     "url": "https://fortune.com/article/price-of-ethereum-12-15-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 15, 2026"
-    },
-    {
-     "title": "Ethereum struggles below $1,500 as staking exits and ETF outflows mount",
-     "url": "https://en.coin-turk.com/ethereum-struggles-below-1500-as-staking-exits-and-etf-outflows-mount/",
-     "outlet": "CoinTurk News",
-     "date": "Dec 14, 2026"
     }
    ],
-   "updatedAt": "2026-12-16T23:08:34.431Z",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "updatedAt": "2026-12-17T23:09:03.078Z",
+   "checkedAt": "2026-12-17T23:09:03.078Z",
    "about": "Ether is the coin of Ethereum, a network that runs apps and digital contracts; people pay small fees in ether to use it, and it is the second-oldest major cryptocurrency after bitcoin.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,355",
-     "note": "Dec 16"
+     "value": "about $1,440",
+     "note": "Dec 17"
     },
     {
-     "label": "Total value",
-     "value": "about $167B",
-     "note": "now 3rd in crypto"
+     "label": "24-hour move",
+     "value": "about +5%",
+     "note": "Dec 17"
     },
     {
-     "label": "Tether value",
-     "value": "about $172B",
-     "note": "passed ether, Dec 16"
+     "label": "Past 7 days",
+     "value": "-4.4%",
+     "note": "through Dec 17"
     },
     {
-     "label": "Fear gauge",
-     "value": "7 of 100",
-     "note": "extreme fear, Dec 16"
+     "label": "Share of crypto",
+     "value": "10.3%",
+     "note": "Dec 17"
     }
    ],
-   "whyMoved": "Ether slid from about $1,375 on Wednesday morning, December 16, to about $1,355, near its early December low under $1,300, after giving up a brief climb above $1,400. Its drop pushed its total value to about $167 billion, below the Tether stablecoin's $172 billion, so ether is now the third biggest crypto instead of second. Analysts cited weak buying and a price that looks high compared with how much the network is actually used, plus rising US bond rates. Ether makes money for holders mainly when more people pay fees to use Ethereum, so slower use means less demand for the coin.",
+   "whyMoved": "Ether rose about 5% in 24 hours to near $1,440 on Thursday, December 17, a bit more than bitcoin's roughly 4% gain, after sliding to about $1,355 on Wednesday. The bounce came as tech stocks rallied, which made traders more willing to buy risky things like crypto. One article said ether faced less fund selling than bitcoin, with ether funds taking in a small amount of money on December 15 while bitcoin funds lost money. Ether makes money for holders mainly when more people pay fees to use Ethereum, so price bounces matter less than steady growth in use.",
    "watch": [
     {
+     "date": "Dec 18",
+     "what": "Japan's central bank decides on rates; economists expect a hike to 1.5%. A bigger surprise could shake markets worldwide."
+    },
+    {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders see about an 83% chance of another hike; a pause would bring relief, while a hike would make borrowing cost more again."
+     "what": "The Fed's next rate decision, after it raised rates to a 4% to 4.25% range in December. Another hike would make borrowing cost more; a pause would bring relief."
     }
    ]
   },
@@ -916,85 +932,79 @@
    "order": 3,
    "symbol": "AMEX:DIA",
    "sentiment": "neutral",
-   "headline": "Dow gains 203 points to end a five-day losing streak",
-   "summary": "On Tuesday the Dow had fallen 786 points after hot wholesale price numbers. November store sales were flat on Wednesday, as expected. US oil jumped about 3.6% to near $78.80 after drones hit tankers near Iraq's Basra port. Traders see an 82.7% chance of a Fed rate hike in January, up from 74.1% a week ago.",
+   "headline": "Dow jumps 1,057 points as Nvidia leads a broad rally",
+   "summary": "The Dow climbed back above where it ended 2025, after slipping below that level on Tuesday. Only 181,000 people filed new jobless claims, fewer than the 195,000 expected, but housing starts fell 7.1% in November. A Philadelphia factory survey fell to 2.3 in December from 6.3, a sign factory growth is slowing. US oil rose about 2.94% to near $80.64 after another tanker was lost near the Bab al-Mandab sea route.",
    "bull": [
-    "The Dow broke a five-day losing streak, its first gain since Tuesday, December 8, a sign some buyers stepped back in after a rough week.",
-    "Nvidia's 3.4% gain helped, and since the Dow is based on share prices, big moves in its members add up quickly.",
-    "Store sales held steady in November, so shoppers, who drive Dow members like Walmart, Home Depot and McDonald's, have not cut back."
+    "The Dow gained over 1,000 points in one day and is back above its 2025 closing level, so buyers returned after a rough week.",
+    "Low jobless claims of 181,000 show people are keeping jobs, which helps Dow members like Walmart, Home Depot and McDonald's that need shoppers.",
+    "Every part of the market rose, not just tech, which shows buying was spread across the Dow's banks, factories and health companies."
    ],
    "bear": [
-    "Factory and energy stocks trailed, and these big Dow groups depend on a strong economy that higher rates could slow.",
-    "Builder confidence fell to a 15-year low, bad news for Dow members like Home Depot that sell to home builders and owners.",
-    "An 82.7% chance of a January Fed hike means borrowing could get more expensive again for the Dow's banks and factories."
+    "Housing starts fell 7.1% in November, bad news for Dow members like Home Depot that sell to builders and home owners.",
+    "The Philadelphia factory survey dropped to 2.3 from 6.3, a sign factories, a big part of the Dow, are growing more slowly.",
+    "Oil near $80.64 raises fuel and shipping costs for the Dow's factories and stores, which can squeeze their profits."
    ],
-   "nextEvent": "Dec 17: weekly jobless claims",
+   "nextEvent": "Jan 27: Fed rate decision",
    "sources": [
     {
-     "title": "Stocks close higher: chip stocks jump 6% and the S&P 500 wins back 81 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-     "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-     "outlet": "Invezz",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
-     "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
-     "outlet": "Seoul Economic Daily",
+     "title": "How major US stock indexes fared Thursday 12/17/2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+     "outlet": "Associated Press",
      "date": "Dec 17, 2026"
     },
     {
-     "title": "How major US stock indexes fared Tuesday 12/15/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-     "outlet": "Associated Press",
-     "date": "Dec 15, 2026"
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock market today, December 17, 2026: Nasdaq jumps almost 4% as chip rally powers Wall Street",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street",
+     "outlet": "Eurasia Business News",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 17, 2026"
     }
    ],
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "updatedAt": "2026-12-16T23:08:34.430Z",
+   "checkedAt": "2026-12-17T23:09:03.077Z",
+   "updatedAt": "2026-12-17T23:09:03.077Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, JPMorgan, Nvidia, Boeing and Walmart, and it is based on share prices, so higher-priced stocks move it more.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "47,916.42",
-     "note": "close, Dec 16"
+     "value": "48,973.79",
+     "note": "close, Dec 17"
     },
     {
-     "label": "Dec 16",
-     "value": "+0.43%",
-     "note": "up 202.91 points"
+     "label": "Dec 17",
+     "value": "+2.21%",
+     "note": "up 1,057.37 points"
     },
     {
-     "label": "Dec 15",
-     "value": "-1.62%",
-     "note": "5th loss in a row"
+     "label": "Jobless claims",
+     "value": "181,000",
+     "note": "week to Dec 12"
     },
     {
      "label": "Nvidia",
-     "value": "+3.4%",
-     "note": "to $123.28, Dec 16"
+     "value": "+11.75%",
+     "note": "to $137.77, Dec 17"
     }
    ],
-   "whyMoved": "The Dow rose 202.91 points, or 0.43%, from 47,713.51 on Tuesday to 47,916.42 on Wednesday, December 16, ending a five-day losing streak. It gained less than the S&P 500 (up 1.17%) and Nasdaq (up 1.48%) because the day's rally was led by chip stocks, and the Dow holds only a few of them. Nvidia, a Dow member, rose 3.4%, while Apple slipped less than 1% even after its $8.5 billion memory chip deal with Micron. Factory and energy stocks, a big part of the Dow, trailed the market, which kept its gain small.",
+   "whyMoved": "The Dow rose 1,057.37 points, or 2.21%, from 47,916.42 on Wednesday to 48,973.79 on Thursday, December 17, its second gain in a row after a five-day losing streak. It rose less than the S&P 500 (up 3.19%) and Nasdaq (up 4.14%) because the rally was led by chip stocks, and the Dow holds only a few of them. Nvidia, a Dow member, jumped 11.75% on reports that Anthropic is in talks to raise $17 billion to buy its chips, while Apple rose less than 1%. All 11 parts of the market gained, which helped the Dow's banks, factories and shops too.",
    "watch": [
     {
-     "date": "Dec 17",
-     "what": "Weekly jobless claims show how many people newly lost jobs. A jump would add to slowdown worries; a low number would show the job market is holding up."
+     "date": "Dec 18",
+     "what": "Japan's central bank decides on rates; economists expect a hike to 1.5%. A bigger surprise could shake markets worldwide."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders see about an 83% chance of another hike; a pause would bring relief, while a hike would make borrowing cost more again."
+     "what": "The Fed's next rate decision, after it raised rates to a 4% to 4.25% range in December. Another hike would make borrowing cost more; a pause would bring relief."
     }
    ]
   },
@@ -1005,79 +1015,79 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "neutral",
-   "headline": "Russell 2000 rises 0.82% but lags as big chip stocks lead the bounce",
-   "summary": "November store sales were flat, as expected, so shoppers held steady. Builder confidence fell to a 15-year low, which hurts the many small building and home supply firms in the index. US oil jumped about 3.6% to near $78.80 after drones hit tankers near Iraq's Basra port, which helps small oil firms but raises fuel costs for others.",
+   "headline": "Russell 2000 gains 2.34% as smaller companies join the big rally",
+   "summary": "Housing starts fell 7.1% in November to a yearly pace of 1.191 million homes, bad for the many small building firms in the index. The 2-year Treasury rate rose to 4.80%, a sign traders expect rates to stay high. Import prices rose 0.8% in November when a drop was expected. Small chip maker Wolfspeed rose nearly 30%.",
    "bull": [
-    "The Russell 2000 bounced 0.82%, so buyers stepped back in after a 1.34% drop on Tuesday.",
-    "Flat store sales in November show shoppers are not pulling back, which matters for small shops and restaurants that sell mostly in the US.",
-    "Oil's 3.6% jump to near $78.80 helps the small oil and gas producers in the index earn more on each barrel."
+    "Jobless claims of 181,000 show the US job market is holding up, and small companies depend on US shoppers more than the giants do.",
+    "The index rose two days in a row, from 2,585.55 on December 15, so buyers are returning to smaller stocks.",
+    "Every part of the market rose on Thursday, which shows buying spread beyond the few biggest tech companies."
    ],
    "bear": [
-    "An 82.7% chance of a January rate hike means higher loan costs for small companies that rely on bank loans.",
-    "Builder confidence at a 15-year low is bad for small builders and building supply firms, a big group in the index.",
-    "Small companies earn most of their money inside the US, so flat November store sales mean little growth in their main market."
+    "Housing starts fell 7.1%, bad for the small builders and building supply firms that are a big group in the index.",
+    "The 2-year Treasury rate rose to 4.80%, and small companies that borrow at changing rates face higher loan costs.",
+    "Import prices rose 0.8% instead of falling, a sign prices are still climbing, which could lead the Fed to raise rates again."
    ],
-   "nextEvent": "Dec 17: weekly jobless claims",
+   "nextEvent": "Jan 27: Fed rate decision",
    "sources": [
     {
-     "title": "Stocks close higher: chip stocks jump 6% and the S&P 500 wins back 81 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
+     "title": "How major US stock indexes fared Thursday 12/17/2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+     "outlet": "Associated Press",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock market today, December 17, 2026: Nasdaq jumps almost 4% as chip rally powers Wall Street",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street",
+     "outlet": "Eurasia Business News",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
      "outlet": "The Company Chronicle",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-     "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-     "outlet": "Invezz",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
-     "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
-     "outlet": "Seoul Economic Daily",
      "date": "Dec 17, 2026"
     }
    ],
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "updatedAt": "2026-12-16T23:08:34.432Z",
+   "checkedAt": "2026-12-17T23:09:03.079Z",
+   "updatedAt": "2026-12-17T23:09:03.079Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, such as regional banks, small factories and young health companies, so it shows how smaller businesses are doing compared with the giants.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,606.77",
-     "note": "close, Dec 16"
+     "value": "2,667.86",
+     "note": "close, Dec 17"
     },
     {
-     "label": "Dec 16",
-     "value": "+0.82%",
-     "note": "up 21.22 points"
+     "label": "Dec 17",
+     "value": "+2.34%",
+     "note": "up 61.09 points"
     },
     {
-     "label": "Dec 15",
-     "value": "-1.34%",
-     "note": "down 35.03 points"
+     "label": "Housing starts",
+     "value": "-7.1%",
+     "note": "November"
     },
     {
-     "label": "Jan hike odds",
-     "value": "82.7%",
-     "note": "CME FedWatch, Dec 16"
+     "label": "2-year rate",
+     "value": "4.80%",
+     "note": "up 0.08 points, Dec 17"
     }
    ],
-   "whyMoved": "The Russell 2000 rose 21.22 points, or 0.82%, from 2,585.55 on Tuesday to 2,606.77 on Wednesday, December 16, winning back more than half of Tuesday's 35-point drop. It gained less than the Nasdaq (up 1.48%) because the rally was led by big chip makers like AMD and Micron, which are not small companies. Smaller firms often borrow at rates that change with the Fed, and traders now see an 82.7% chance of another rate hike in January, up from 74.1% a week ago. That keeps pressure on the small banks, builders and factories that make up much of the index.",
+   "whyMoved": "The Russell 2000 rose 61.09 points, or 2.34%, from 2,606.77 on Wednesday to 2,667.86 on Thursday, December 17, its second gain in a row after it fell to 2,585.55 on Tuesday. It gained more than the Dow (up 2.21%) but less than the Nasdaq (up 4.14%), because the day's biggest winners were giant chip makers like Nvidia, which are not small companies. Small firms did get help from a strong jobs report: only 181,000 people filed new jobless claims, fewer than the 195,000 expected. Smaller companies sell mostly inside the US and often borrow at rates that follow the Fed, so a steady job market helps them, while rising rates hurt.",
    "watch": [
     {
-     "date": "Dec 17",
-     "what": "Weekly jobless claims show how many people newly lost jobs. A jump would add to slowdown worries; a low number would show the job market is holding up."
+     "date": "Dec 18",
+     "what": "Japan's central bank decides on rates; economists expect a hike to 1.5%. A bigger surprise could shake markets worldwide."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders see about an 83% chance of another hike; a pause would bring relief, while a hike would make borrowing cost more again."
+     "what": "The Fed's next rate decision, after it raised rates to a 4% to 4.25% range in December. Another hike would make borrowing cost more; a pause would bring relief."
     }
    ]
   },
@@ -1368,34 +1378,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-16",
-  "why": "On Wednesday, December 16, all four indexes rose as chip stocks bounced back after two down days, with a group of chip companies jumping about 6% and the tech-heavy Nasdaq gaining the most. Micron rose 7.9% after an $8.5 billion deal to make memory chips for Apple, and AMD gained 9.3% on reports the US may let more chips be sold to China. Smaller companies in the Russell 2000 gained less, and November store sales were flat, as expected.",
+  "date": "2026-12-17",
+  "why": "On Thursday, December 17, stocks jumped and the S&P 500 had its second-best day of 2026 as chip stocks soared. Nvidia rose 11.75% on reports that AI company Anthropic is in talks to raise $17 billion to buy its chips, while investors watched a Senate hearing on chip sales to China. The Dow gained 1,057 points, smaller companies in the Russell 2000 rose too, and only 181,000 people filed new jobless claims, fewer than expected.",
   "sources": [
    {
-    "title": "Stocks close higher: chip stocks jump 6% and the S&P 500 wins back 81 points",
-    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
-    "outlet": "The Company Chronicle",
-    "date": "Dec 16, 2026"
-   },
-   {
-    "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+    "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/",
     "outlet": "The Motley Fool",
-    "date": "Dec 16, 2026"
+    "date": "Dec 17, 2026"
    },
    {
-    "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-    "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-    "outlet": "Invezz",
-    "date": "Dec 16, 2026"
+    "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+    "outlet": "Yahoo Finance",
+    "date": "Dec 17, 2026"
    },
    {
-    "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
-    "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
-    "outlet": "Seoul Economic Daily",
+    "title": "How major US stock indexes fared Thursday 12/17/2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+    "outlet": "Associated Press",
+    "date": "Dec 17, 2026"
+   },
+   {
+    "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+    "outlet": "The Company Chronicle",
     "date": "Dec 17, 2026"
    }
   ],
-  "updatedAt": "2026-12-16T23:08:34.373Z"
+  "updatedAt": "2026-12-17T23:09:03.008Z"
  }
 }
