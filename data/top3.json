@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T17:19:43Z",
+ "updated": "2026-12-18T16:54:43Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 215.03,
-   "week": 14.3,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 16% above today's price.",
+   "price": 225.99,
+   "week": 19.2,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 10% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 79.45,
-   "week": -0.9,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 29% above today's price.",
+   "price": 81.73,
+   "week": -4.5,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 25% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 102.11
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 258.77,
-   "week": 3.6,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 26% above today's price.",
+   "price": 266.0,
+   "week": 5.4,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 23% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
-   "ticker": "ARM",
-   "name": "Arm",
-   "price": 190.43,
-   "week": 25.2,
-   "why": "Up 25.2% in the last 5 market days, with mostly good news this week.",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "price": 120.95,
+   "week": 24.5,
+   "why": "Up 24.5% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Why Is Arm Stock Up Today? Shares Jump 9% to $170.74 as U.S.-China Chip Thaw Lifts Semiconductors",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWtydTlkOGVwRks3ZW5pZllhVEU3cTJXcmtmRnhpT3dXRVRFMlFFdm9pc1Y0cmdhUjhNOGRwNHR0cHFRUy1wQjJQRGJibkxOTG1lXzJqU1NpOG1OVEhlbjZ6MjNaYS1JODQweTE2R3FOQ1poQk1SdVE0aktSOTdRSU16Z3JVRlFNbzdLREhpM1Exa25wVWpmdDI3T2tPM3lQSzVGbTJ2OWlmSTNEd0pUZUhjVQ?oc=5",
-    "source": "Around Prague",
-    "date": "2026-12-16"
+    "title": "Oracle\u2019s shares jump after earnings beat and new cloud deals",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXkwNjQtZXVnUUJ5TnBKZ1puUmFLWWF6UDFEeUl2d2ZyanBWdHhadXNPQ0hsblVhN2Nmd0tBQWdyZVh1QjhpVGlOcXdmbTNOeVRFTXpuaG1YdUlqbUVvdWd4bmNBc0FicjF6MU5qSVlyczRWU0JIY1d6cVk4YVZCV2UxYnZGNGFPRVNKUVFsekUteHc5RmQ4Z2kxbU0tMUZ4TUVwag?oc=5",
+    "source": "MarketWatch",
+    "date": "2026-12-14"
    }
   },
   {
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "price": 118.82,
-   "week": 22.8,
-   "why": "Up 22.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "ARM",
+   "name": "Arm",
+   "price": 193.34,
+   "week": 23.2,
+   "why": "Up 23.2% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval",
-    "url": "https://finance.yahoo.com/energy/articles/gas-pipe-oracle-openai-mexico-155812814.html",
-    "source": "Bloomberg",
+    "title": "Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan",
+    "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-jump-10-175617683.html",
+    "source": "GuruFocus.com",
     "date": "2026-12-17"
    }
   },
   {
    "ticker": "AMD",
    "name": "Advanced Micro Devices",
-   "price": 493.44,
+   "price": 509.14,
    "week": 21.1,
    "why": "Up 21.1% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html",
-    "source": "GuruFocus.com",
-    "date": "2026-12-17"
+    "title": "AMD Stock Jumped 22% Right After Lisa Su\u2019s Planned Sale",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-jumped-22-lisa-133332132.html",
+    "source": "24/7 Wall St.",
+    "date": "2026-12-18"
    }
   }
  ]
