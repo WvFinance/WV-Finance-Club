@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "briefs": [
   {
    "bear": [
@@ -54,7 +54,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-17T23:09:03.079Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-17T23:09:03.079Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -147,7 +147,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-17T23:09:03.078Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-17T23:09:03.078Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech giants like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -256,7 +256,7 @@
    "updatedAt": "2026-12-17T11:41:52.335Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -294,84 +294,84 @@
   },
   {
    "bear": [
-    "The roughly $220 billion spending plan for 2026 has turned free cash flow, the cash left after paying for new buildings, negative by more than $42 billion over the past year.",
-    "A New York City delivery law could add up to $5 per order in costs there, and other cities could copy it.",
-    "The Fed raised rates on December 9 and signaled two more hikes next year, which makes Amazon's new borrowing for data centers cost more."
+    "If the New York law is signed, Amazon says each delivery there would cost $5 more, and other cities could copy the rule.",
+    "Insiders sold about $450 million of stock over the past 12 months with no purchases, according to GuruFocus.",
+    "Leo is far behind Starlink, which already has about 13.6 million customers, and catching up will cost billions more."
    ],
    "bull": [
-    "AWS earns about 38.6 cents of profit on each $1 of sales, versus 7.8 cents for the North American store, so cloud growth adds a lot of profit.",
-    "North American store profit jumped 82% last quarter to $8.7 billion, showing the shopping side is earning much more than before.",
-    "Amazon is up 8.3% this year, beating the S&P 500 fund's 4.0%, even after this week's drop."
+    "Bedrock spending by Fortune 500 companies grew nearly 7-fold and token volume, a measure of how much AI work customers run, grew about 17-fold, signs AWS's AI tools are catching on.",
+    "Amazon booked 120 more Blue Origin launches for over 5,000 newer Leo satellites from 2029, which could add a satellite internet business beside AWS.",
+    "GuruFocus puts the stock at about 21 times its past year of profit, versus a five-year middle point near 45, so it costs less per dollar of profit than usual."
    ],
-   "headline": "Amazon bounces 1% to $252.39 Friday as New York weighs a delivery law",
+   "headline": "Amazon jumps 3.7% to $259.43 as CEO talks of a $1 trillion AWS, NYC passes delivery law",
    "nextEvent": "Amazon's holiday-quarter results, expected by early February 2027",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "Is Amazon Stock Down On AI Or New York?",
-     "url": "https://www.trefis.com/stock/amzn/articles/634205/is-amazon-stock-down-on-ai-or-new-york/2026-12-11",
-     "outlet": "Trefis",
-     "date": "Dec 11, 2026"
+     "title": "NYC Council passes Amazon delivery driver bill, 41-8",
+     "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/",
+     "outlet": "ABC7 New York",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
-     "outlet": "Associated Press",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
-     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
-     "outlet": "Associated Press",
-     "date": "Dec 10, 2026"
-    },
-    {
-     "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
-     "url": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 10, 2026"
-    },
-    {
-     "title": "AMZN Initiated by Stifel at Buy With $325 Price Target",
-     "url": "https://www.gurufocus.com/news/9244698/amzn-initiated-by-stifel-at-buy-with-325-price-target",
+     "title": "Amazon (AMZN) Stock Rises as CEO Sees AWS Reaching $1 Trillion in Revenue",
+     "url": "https://www.gurufocus.com/news/9261875/amazon-amzn-stock-rises-as-ceo-sees-aws-reaching-1-trillion-in-revenue",
      "outlet": "GuruFocus",
-     "date": "Dec 8, 2026"
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Amazon Is Building Its Own AI Models. Is It Too Late for the Tech Giant to Catch Up?",
+     "url": "https://www.fool.com/investing/2026/12/17/amazon-is-building-its-own-ai-models-is-it-too-late-for-the-tech-giant-to-catch-up/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?",
+     "url": "https://www.fool.com/investing/2026/12/17/amazon-leo-could-be-its-next-big-bet-but-is-it-worth-the-risk/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
     }
    ],
-   "summary": "New York City's mayor and council agreed on a bill aimed at Amazon's delivery business, with a final council vote expected next week; earlier reports said it could add up to $5 per order in costs. Amazon's North American store earned $8.7 billion in operating profit last quarter, up 82% from $4.8 billion a year earlier. Amazon plans to spend about $220 billion in 2026, mostly on AI data centers. Stifel started covering the stock on December 7 with a Buy rating and a $325 target.",
+   "summary": "New York City's council passed the Delivery Protection Act 41-8 on December 17, which makes Amazon either hire its delivery drivers directly or let outside delivery companies set their own rules; Mayor Zohran Mamdani is expected to sign it. Amazon says it would have to add a $5 charge to each delivery and that over 40 small delivery companies and 5,000 jobs are at risk. Amazon launched Ergo, its own AI model for writing software, this month, and Fortune 500 companies spent nearly 7 times more on its Bedrock AI service in the third quarter than a year earlier. Amazon has more than 400 Leo internet satellites in space, versus about 11,100 for SpaceX's Starlink, and Delta plans Leo Wi-Fi on 500 planes starting in 2028.",
    "ticker": "AMZN",
-   "updatedAt": "2026-12-12T02:52:16.643Z",
+   "updatedAt": "2026-12-18T11:45:17.264Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "about": "Amazon runs the biggest online store in the US and the Prime membership. It also owns AWS, which rents computing power and AI tools to other companies.",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
+   "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells Prime memberships, ads and devices like Echo and Kindle.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$252.39",
-     "note": "+1.00% on Dec 11"
+     "value": "$259.43",
+     "note": "+3.65% on Dec 17"
     },
     {
-     "label": "Week change",
-     "value": "-0.8%",
-     "note": "from $254.52 on Dec 4"
+     "label": "AWS AI sales pace",
+     "value": "over $25B",
+     "note": "per year, in ~3 years"
     },
     {
-     "label": "AWS profit share",
-     "value": "61%",
-     "note": "of profit, first 9 months"
+     "label": "NYC packages",
+     "value": "about 500,000",
+     "note": "delivered per day"
     },
     {
      "label": "From 1-year high",
-     "value": "about -11%",
+     "value": "about -8.7%",
      "note": "high $284.02, Aug 3"
     }
    ],
-   "whyMoved": "Amazon fell 0.72% to $257.55 on December 9 and 2.97% to $249.89 on December 10, then bounced 1.00% to $252.39 on Friday, December 11, ending the week down about 0.8% from $254.52. The big drop on Thursday came as the whole market sold off on a hot inflation report a day after the Fed raised rates, and Trefis notes a New York City delivery bill aimed at Amazon was reported right after the close on December 9. Amazon still did better than the Nasdaq-100 fund, which lost 3.33% from December 4 to December 10. For the money, AWS made $48.6 billion of Amazon's $79.4 billion operating profit in the first nine months of 2026, about 61%, so AWS growth matters far more than any single city's delivery rules.",
+   "whyMoved": "Amazon slipped from $253.28 on December 14 to $250.29 on December 16, then jumped 3.65% to $259.43 on Thursday, December 17, as the whole market rallied and the S&P 500 rose 3.19%. GuruFocus reported that CEO Andy Jassy said AWS could one day bring in more than $1 trillion a year, and that AWS's AI business has already reached a pace of over $25 billion a year in about three years. These are long-term hopes, not a company forecast. For the money, AWS has been making about 61% of Amazon's operating profit, so investors care far more about cloud and AI growth than about the online store's day-to-day news.",
    "watch": [
     {
-     "date": "Next week",
-     "what": "New York City Council's final vote on the delivery bill; a passed bill would raise costs in one of Amazon's biggest cities."
+     "date": "Soon",
+     "what": "Mayor Mamdani's signature on the delivery law and any start date; a long delay or court challenge would ease the cost worry."
     },
     {
      "date": "Early Feb 2027",
@@ -381,87 +381,79 @@
   },
   {
    "bear": [
-    "The Fed signaled two more rate hikes in 2027, which raises the risk that card and car loan borrowers fall behind on payments.",
-    "JPMorgan's costs rose 12% last quarter to $27.3 billion while sales grew only 8%, so profit grows slower than sales.",
-    "The AI building boom has been a big source of lending and deal fees for banks, and signs it is slowing could cut that income."
+    "Business prices are up 4.9% from a year ago, and if inflation keeps running hot the Fed's two planned hikes for 2027 could squeeze borrowers.",
+    "JPMorgan's own strategists say they can't rule out a small drop in company profits in 2028, which would hurt bank lending and deal fees.",
+    "Company insiders sold about $124.8 million of stock over the past year and bought none, according to GuruFocus."
    ],
    "bull": [
-    "The KBW Bank Index now trades at 9.7 times expected profit versus a 10-year average of about 12, so banks are cheaper than usual compared with what they earn.",
-    "Bespoke Investment Group found bank bear markets have lasted a median of 55 trading days, about a third as long as for the whole market.",
-    "On December 10 regulators approved rules cutting what the biggest banks must set aside by about 4.1%, starting in 2028, which can free money for loans, dividends or buybacks."
+    "Jobless claims at 181,000, the lowest since 1969, suggest borrowers are still earning paychecks, which keeps loan losses low.",
+    "At about 11.8 times next year's expected profit, the stock costs about the same as its five-year average, even though the bank is far bigger than five years ago.",
+    "JPMorgan is still up 24.7% over three years, so the recent slide has only erased part of a long climb."
    ],
-   "headline": "JPMorgan slides to $290.41 as bank stocks stay more than 20% below their highs",
+   "headline": "JPMorgan bounces 3% back to $300.90 as record-low job losses lift bank stocks",
    "nextEvent": "Jan 14, 2027: fourth-quarter results",
-   "sentiment": "bearish",
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "Hackers, higher rates and an AI hangover sink bank stocks to lows",
-     "url": "https://za.investing.com/news/stock-market-news/hackers-higher-rates-and-an-ai-hangover-sink-bank-stocks-to-lows-4629726",
-     "outlet": "Investing.com",
-     "date": "Dec 15, 2026"
+     "title": "JPMorgan Chase (JPM) Up 3.0% and Still Undervalued",
+     "url": "https://www.gurufocus.com/news/9262652/jpmorgan-chase-jpm-up-30-and-still-undervalued",
+     "outlet": "GuruFocus",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Stocks close lower: Dow drops 786 points, and the Dow and Nasdaq are now down for 2026",
-     "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 15, 2026"
+     "title": "Why MGM Resorts (NYSE:MGM) Rose on the S&P 500 Even as Wells Fargo Held Its Equal Weight Rating",
+     "url": "https://kalkine.com/news/travel/why-mgm-resorts-nysemgm-rose-on-the-sp-500-even-as-wells-fargo-held-its-equal-weight-rating",
+     "outlet": "Kalkine Media",
+     "date": "Dec 18, 2026"
     },
     {
-     "title": "US bank stocks fall 2.3% as two funds suffer record losing streaks",
-     "url": "https://antigua.news/2026/12/15/us-bank-stocks-bear-market-jpmorgan-bank-etfs-losing-streak",
-     "outlet": "Antigua News",
-     "date": "Dec 15, 2026"
+     "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "JPMorgan Stock Into PPI Today: Can JPM Hold $290.94 After a 2.9% Drop?",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349164-jpmorgan-stock-ppi-today-jpm-290-94-support-trendline-break-bank-selloff-december-15-2026-tradingkey",
-     "outlet": "TradingKey",
-     "date": "Dec 15, 2026"
-    },
-    {
-     "title": "How major US stock indexes fared Tuesday 12/15/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-     "outlet": "Associated Press",
-     "date": "Dec 15, 2026"
-    },
-    {
-     "title": "Divided Fed board votes 4-3 to ease bank capital rules",
-     "url": "https://finance.yahoo.com/economy/policy/articles/divided-fed-board-votes-4-185015624.html",
-     "outlet": "AFP via Yahoo Finance",
-     "date": "Dec 10, 2026"
+     "title": "The Dow Plunged 3,000 Points in 4 Days. JPMorgan Warns the Fed Could Make It Worse. Here's What to Do Now.",
+     "url": "https://www.fool.com/investing/2026/12/16/the-dow-plunged-3-000-points-in-4-days-jpmorgan-warns-the-fed-could-make-it-worse-here-s-what-to-do-now/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 16, 2026"
     }
    ],
-   "summary": "The KBW Bank Index closed Friday 22.1% below its August 14 record, and 8 of the 10 biggest US banks are down at least 20% from their highs. A State Street bank stock fund fell for an 11th straight day on Monday, its longest losing streak on record. JPMorgan spends close to $600 million a year defending against hackers, and CEO Jamie Dimon said in October that cyber risk \"went up 10-fold\" after an AI model was shown finding software flaws. A November 16 JPMorgan outage, which Dimon blamed on a botched upgrade, disrupted Zelle payments.",
+   "summary": "The Fed raised its main rate to 4% to 4.25% on December 9 and signaled two more increases in 2027. A November report showed prices businesses pay, without food, energy and trade, rose 0.4%, the second rise in a row, and are up 4.9% from a year ago, which keeps more hikes on the table. JPMorgan's own stock strategists cut their target for the S&P 500 at the end of 2027 to 7,700 from 8,200, the lowest among big Wall Street firms. GuruFocus estimates JPMorgan's fair value at about $334.88, about 11% above Thursday's price.",
    "ticker": "JPM",
-   "updatedAt": "2026-12-16T18:08:04.897Z",
+   "updatedAt": "2026-12-18T11:45:17.309Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "about": "JPMorgan Chase is the biggest bank in the US. It runs Chase bank branches and credit cards, makes loans, and helps big companies raise money and trade stocks and bonds.",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
+   "about": "JPMorgan Chase is the biggest bank in the US. It holds people's checking and savings accounts, makes loans and credit cards through Chase, and helps big companies raise money and trade.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$290.41",
-     "note": "-1.25% on Dec 15"
+     "value": "$300.90",
+     "note": "+3.04% on Dec 17"
     },
     {
-     "label": "Since Dec 4",
-     "value": "-8.6%",
-     "note": "from $317.85"
+     "label": "Two-day gain",
+     "value": "+3.6%",
+     "note": "from $290.41 on Dec 15"
     },
     {
-     "label": "Bank index drop",
-     "value": "22.1%",
-     "note": "below Aug 14 record"
+     "label": "Price vs profit",
+     "value": "12.6x",
+     "note": "5-year middle: 11.8x"
     },
     {
-     "label": "Cyber spending",
-     "value": "about $600M",
-     "note": "per year"
+     "label": "From 1-year high",
+     "value": "about -17.9%",
+     "note": "high $366.50"
     }
    ],
-   "whyMoved": "JPMorgan fell 1.25% to $290.41 on Tuesday, December 15, after a 2.91% drop to $294.09 on Monday, its lowest close since late March. That leaves it down about 8.6% from $317.85 on December 4, and down about 6% from before the Fed raised rates to 4.00%-4.25% on December 9. On Tuesday a report showed prices businesses pay, without food and energy, rose 0.4% in November, double what was expected, so more rate hikes look likely, and bank stocks as a group fell 1.6%. For the money, JPMorgan earns most of its profit from the gap between what it charges on loans and pays on deposits, so the real fear is that higher rates slow the economy and more borrowers stop paying.",
+   "whyMoved": "JPMorgan rose 0.55% to $292.01 on Wednesday, December 16, then jumped 3.04% to $300.90 on Thursday, December 17, as every part of the S&P 500 rose and the Dow gained 1,057 points. The same day, weekly claims for unemployment fell to 181,000, the lowest since 1969, which is good news for a bank because people with jobs keep paying their loans and credit cards. Even after the bounce, the stock is still down about 4.8% this year and about 17.9% below its one-year high of $366.50. For the money, JPMorgan earns most of its profit from the gap between what it charges on loans and pays on deposits, so the big worry is not higher rates themselves but higher rates slowing the economy until borrowers stop paying.",
    "watch": [
+    {
+     "date": "Dec 23",
+     "what": "November PCE inflation data, the Fed's favorite price measure; a cooler number would ease fears of more rate hikes."
+    },
     {
      "date": "Jan 14, 2027",
      "what": "Fourth-quarter results; steady money set aside for bad loans would be good news, while a big jump in it would show borrowers are struggling."
@@ -535,7 +527,7 @@
    ],
    "updatedAt": "2026-12-17T11:41:52.383Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -575,25 +567,31 @@
    "ticker": "JNJ",
    "symbol": "NYSE:JNJ",
    "sentiment": "neutral",
-   "headline": "J&J edges up to $259.54 even as its blood thinner fails a big stroke study",
-   "summary": "Milvexian did not raise the risk of major bleeding, and a final study in atrial fibrillation, an irregular heartbeat that raises stroke risk, is still running with results due in the first quarter of 2027. At its December 8 investor day, J&J raised its sales growth goal to 7% to 9% a year through 2032, up from 5% to 7%. Its 2027 profit goal of $10.90 to $11.10 a share includes about $1.43 a share of cost from three companies it is buying. The FDA approved its Tecvayli on its own for earlier-stage multiple myeloma, a blood cancer, after a trial cut the risk of the cancer worsening or death by 71%.",
+   "headline": "J&J slips to $252.92 even as a new two-drug myeloma combo posts striking results",
+   "summary": "At a big blood cancer meeting, J&J showed that combining its two drugs Talvey and Tecvayli cut the risk of multiple myeloma, a blood cancer, getting worse or the patient dying by 89% versus standard treatment, and 88.6% of patients were alive without the cancer worsening after a year versus 30.4%. The combo also cut the risk of death by 62%, and J&J asked European regulators on August 25 to approve it. On December 17 partner Nanobiotix said J&J's big late-stage head and neck cancer study of JNJ-1900, a radiation-boosting treatment, will not finish until late 2028, while a lung cancer study is set to report in the first half of 2027. J&J had $25.4 billion in sales last quarter.",
    "bull": [
-    "J&J's stock rose on the day the milvexian study failed, a sign investors already expected little from that drug and still trust J&J's cancer plans.",
-    "J&J raised its yearly sales growth goal to 7% to 9% through 2032 and says 17 or more drugs could each reach $5 billion in yearly sales.",
-    "J&J has raised its dividend 64 years in a row and pays $5.36 a share a year, a sign of very steady cash."
+    "Talvey plus Tecvayli helped 65.1% of patients reach a complete response, meaning no cancer could be found, versus 4.3% on standard treatment, which could make it a new first choice once the cancer returns.",
+    "Only 5.9% of patients on the combo stopped because of side effects, close to the 3.8% on standard drugs, so doctors may be willing to use it widely.",
+    "The 120th Congress starts January 3, 2027 with Democrats in control, and the Motley Fool notes they have signaled repealing tariff hikes, which could cut J&J's costs."
    ],
    "bear": [
-    "Milvexian failed its stroke study after a separate heart-attack study was stopped in November 2025, so one of J&J's bigger heart drug hopes now rests on a single trial.",
-    "Without the cost of three recent deals, 2027 profit grows only about 5.9%, slower than investors hoped.",
-    "About $3 billion of a proposed $5.5 billion talc settlement is planned to be paid in 2027, money that can't go to research or dividends."
+    "The combo had serious side effects: 65.3% of patients got cytokine release syndrome, an immune overreaction, 76% had taste changes and 40.6% lost weight.",
+    "Milvexian's future now rests on one atrial fibrillation study due in the first quarter of 2027, so a second miss would likely end the drug.",
+    "J&J fell on a day the S&P 500 jumped 3.19%, and it is about 12.9% below its one-year high of $290.25."
    ],
    "nextEvent": "Full-year 2026 results, expected in January 2027",
    "sources": [
     {
-     "title": "Bristol Myers Squibb Stocks Plunge 8.21% After Milvexian Misses Its Stroke Endpoint",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-stocks-plunge-174221823.html",
-     "outlet": "GuruFocus via Yahoo Finance",
-     "date": "Dec 14, 2026"
+     "title": "Nanobiotix Provides Operational Update and Next Steps for the JNJ-1900 (NBTXR3) Development Program",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html",
+     "outlet": "Nanobiotix press release",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
     },
     {
      "title": "Bristol Myers drops 8% premarket as milvexian fails to cut repeat strokes in Phase 3 trial",
@@ -602,61 +600,49 @@
      "date": "Dec 14, 2026"
     },
     {
-     "title": "US stocks sink after an early gain quickly evaporates",
-     "url": "https://www.mankatofreepress.com/news/state_national_news/us-stocks-sink-after-an-early-gain-quickly-evaporates/article_abd567ba-32c0-508f-9c71-4bca90d2ecbb.html",
-     "outlet": "Associated Press",
+     "title": "Democrats Retake Congress in January. Here's What It Could Mean for Healthcare Stocks.",
+     "url": "https://www.fool.com/investing/2026/12/14/democrats-retake-congress-in-january-heres-what-it-could-mean-for-healthcare-stocks/",
+     "outlet": "The Motley Fool",
      "date": "Dec 14, 2026"
     },
     {
-     "title": "FDA approves Tecvayli monotherapy for early-line multiple myeloma as J&J eyes $15B trispecific",
-     "url": "https://www.fiercepharma.com/pharma/fda-approves-tecvayli-monotherapy-early-line-multiple-myeloma-jj-eyes-15b-trispecific",
-     "outlet": "Fierce Pharma",
-     "date": "Dec 10, 2026"
-    },
-    {
-     "title": "Johnson & Johnson Just Raised Its Growth Target Through 2032",
-     "url": "https://247wallst.com/investing/2026/12/09/johnson-johnson-just-raised-its-growth-target-through-2032/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 9, 2026"
-    },
-    {
-     "title": "J&J says at least 17 of its drugs could each reach $5B a year at their peak",
-     "url": "https://www.aol.com/articles/j-j-says-least-17-171000000.html",
-     "outlet": "Reuters via AOL",
-     "date": "Dec 8, 2026"
+     "title": "Johnson & Johnson reports unprecedented 89% progression-free survival and 91% overall survival benefit at one year with TALVEY plus TECVAYLI versus standard of care",
+     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420299/0/en/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-talvey-talquetamab-plus-teclistamab-versus-standard-of-care.html",
+     "outlet": "Johnson & Johnson press release",
+     "date": "Dec 12, 2026"
     }
    ],
-   "updatedAt": "2026-12-15T11:42:19.107Z",
+   "updatedAt": "2026-12-18T11:45:17.309Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "about": "Johnson & Johnson makes prescription medicines for cancer, immune diseases and brain disorders, and medical devices like heart tools and surgery equipment.",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
+   "about": "Johnson & Johnson makes prescription medicines, like cancer and immune system drugs, and medical devices used in surgery and heart care. It is one of the biggest health care companies in the world.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$259.54",
-     "note": "+0.41% on Dec 14"
+     "value": "$252.92",
+     "note": "-0.23% on Dec 17"
     },
     {
-     "label": "Since Dec 4",
-     "value": "-3.3%",
-     "note": "from $268.29"
+     "label": "Since Dec 14",
+     "value": "-2.6%",
+     "note": "from $259.54"
     },
     {
-     "label": "2027 profit goal",
-     "value": "$10.90-$11.10",
-     "note": "per share"
+     "label": "Tal-Tec risk cut",
+     "value": "89%",
+     "note": "cancer worsening or death"
     },
     {
-     "label": "Sales growth goal",
-     "value": "7%-9% a year",
-     "note": "2026 through 2032"
+     "label": "From 1-year high",
+     "value": "about -12.9%",
+     "note": "high $290.25"
     }
    ],
-   "whyMoved": "J&J rose 0.41% to $259.54 on Monday, December 14, even after it was down 1.3% before the market opened on bad news: milvexian, a blood thinner it develops with Bristol Myers Squibb, failed to cut repeat strokes in a big late-stage study called LIBREXIA Stroke. Bristol Myers took most of the hit, falling about 9.9%, because the drug matters much more to its future than to J&J's. J&J is still down about 3.3% from $268.29 on December 4, mostly from a 3.52% drop in the market-wide sell-off on December 10. For the money, about two-thirds of J&J's sales come from medicines, and its growth plan rests mainly on cancer drugs, not milvexian.",
+   "whyMoved": "J&J fell three days in a row, from $259.54 on Monday, December 14 to $252.92 on Thursday, December 17, about 2.6%, and it even slipped 0.23% on Thursday while the S&P 500 jumped 3.19% in a broad tech rally. The slide followed the December 14 news that milvexian, a blood thinner J&J develops with Bristol Myers Squibb, failed its big stroke study, though it did not raise bleeding. For the money, about two-thirds of J&J's sales come from medicines, and its growth plan leans mainly on cancer drugs, which is why the new myeloma results matter more to it than milvexian does.",
    "watch": [
     {
      "date": "Jan 2027",
-     "what": "Full-year 2026 results; profit inside the $10.15 to $10.25 a share range and early sales of the new myeloma drugs would be good news."
+     "what": "Full-year 2026 results; profit inside the $10.15 to $10.25 a share range and strong early sales of the myeloma drugs would be good news."
     },
     {
      "date": "Early 2027",
@@ -712,7 +698,7 @@
     }
    ],
    "updatedAt": "2026-12-17T23:09:03.075Z",
-   "checkedAt": "2026-12-17T23:09:03.075Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "about": "Bitcoin is the first and biggest cryptocurrency, a digital money that is not run by any bank or government and whose total supply is capped at 21 million coins.",
    "keyNumbers": [
     {
@@ -802,7 +788,7 @@
     }
    ],
    "updatedAt": "2026-12-17T23:09:03.078Z",
-   "checkedAt": "2026-12-17T23:09:03.078Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "about": "Ether is the coin of Ethereum, a network that runs apps and digital contracts; people pay small fees in ether to use it, and it is the second-oldest major cryptocurrency after bitcoin.",
    "keyNumbers": [
     {
@@ -842,82 +828,80 @@
    "ticker": "MGM",
    "symbol": "MGM",
    "sentiment": "neutral",
-   "headline": "MGM steadies at $33.26 as Las Vegas visits rise but Macau starts December weak",
-   "summary": "Citi still expects Macau's December gambling to fall only 2% to about $2.54 billion, but that needs much busier days for the rest of the month. Jefferies said record visitor numbers in Macau are not turning into more gambling. Las Vegas hotels were 84.2% full in October, but airport passengers fell 5.03%, so more visitors are driving in or coming for conventions. MGM China is paying a special dividend around December 18, and MGM's share is about $200 million.",
+   "headline": "MGM jumps 4.7% to $34.10 with the market, as Macau's December stays weak",
+   "summary": "Macau casinos took in about MOP 8.2 billion (Macau's currency) in December's first 13 days, about 7% less per day than last December, according to Citi and UBS. Citi cut its December forecast to MOP 20 billion, a 4% drop, and UBS warned results could miss the flat month most experts expect. Barclays cut its MGM price target to $33 from $34 on December 17 and kept a neutral rating, and Wells Fargo also kept a neutral rating. Morgan Stanley, Wells Fargo, Stifel, Truist and Argus already trimmed their targets between late October and late November.",
    "bull": [
-    "Las Vegas convention attendance rose 11.5% in October and is up 9.9% this year, and convention guests fill rooms on weekdays.",
-    "Room rates rose 2.1% to $208.11 and room revenue per available room rose 2.7%, so MGM's hotels are earning more per night.",
-    "The roughly $200 million special dividend from MGM China arrives around December 18 and can help pay for buybacks."
+    "Weekly jobless claims of 181,000 are the lowest since 1969, and people with steady jobs are more likely to spend on Las Vegas trips.",
+    "UBS found that regular, non-VIP Macau gamblers bet up to 2% more per day in early December than in November, the part of the market that matters most now.",
+    "Macau casino stocks trade near their average value since 2024 by UBS's measure, so a lot of the bad news may already be in the price."
    ],
    "bear": [
-    "Macau gambling fell 6% in December's first six days after an 11% drop in November, the sixth monthly decline in a row.",
-    "Las Vegas airport passengers fell 5.03% in October and are down 7.05% this year, so fewer people are flying in.",
-    "China's new rules on gambling trips and moving money for gambling start January 1, 2027, which could keep big gamblers away from Macau."
+    "Macau would need about MOP 705 million a day for the rest of December to match last year, well above the pace so far, so another down month looks likely.",
+    "Big-spending VIP betting in Macau fell 7% to 10% from November, and Citi says a real recovery in gamblers' mood is still too early to call.",
+    "After Thursday's jump the stock sits above Barclays' new $33 target, so that analyst sees no room to rise from here."
    ],
    "nextEvent": "Feb 2027: MGM fourth-quarter results",
    "sources": [
     {
-     "title": "Macau casinos face weak December start as GGR drops 6% year on year",
-     "url": "https://focusgn.com/asia-pacific/macau-casinos-face-weak-december-start-as-ggr-drops-6-year-on-year",
-     "outlet": "Focus Gaming News",
-     "date": "Dec 8, 2026"
+     "title": "Why MGM Resorts (NYSE:MGM) Rose on the S&P 500 Even as Wells Fargo Held Its Equal Weight Rating",
+     "url": "https://kalkine.com/news/travel/why-mgm-resorts-nysemgm-rose-on-the-sp-500-even-as-wells-fargo-held-its-equal-weight-rating",
+     "outlet": "Kalkine Media",
+     "date": "Dec 18, 2026"
     },
     {
-     "title": "Citi: Maintains Forecast for Macau's December Gaming Revenue to Decline 2% Year-on-Year",
-     "url": "https://longbridge.com/en/news/308035776",
-     "outlet": "Zhitong via Longbridge",
-     "date": "Dec 8, 2026"
+     "title": "MGM Maintained by Barclays at Equal-Weight, PT Lowered to $33",
+     "url": "https://www.gurufocus.com/news/9262458/mgm-maintained-by-barclays-at-equalweight-pt-lowered-to-33",
+     "outlet": "GuruFocus",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Las Vegas tourism rebounds in October as convention attendance climbs 11.5%",
-     "url": "https://www.yogonet.com/international/news/2026/12/02/127574-las-vegas-tourism-rebounds-in-october-as-convention-attendance-climbs-115-",
-     "outlet": "Yogonet",
-     "date": "Dec 2, 2026"
+     "title": "Investment Banks Cut Macau's Gaming Revenue Forecast for December",
+     "url": "https://www.allinmedia.com.hk/2026/12/17/investment-banks-cut-macaus-gaming-revenue-forecast-for-december/",
+     "outlet": "Allin News",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high",
-     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
-     "outlet": "Associated Press",
-     "date": "Dec 10, 2026"
-    },
-    {
-     "title": "Macau Casino Revenue Falls 11% in November",
-     "url": "https://wisevoter.com/world/2026/12/01/macau-casino-revenue-falls-november-2026",
-     "outlet": "Wisevoter",
-     "date": "Dec 1, 2026"
+     "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
     }
    ],
-   "name": "MGM Resorts",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "updatedAt": "2026-12-12T02:52:16.711Z",
-   "about": "MGM Resorts runs big casino hotels on the Las Vegas Strip, like the Bellagio and MGM Grand, and owns most of MGM China in Macau. It also co-owns BetMGM, an online sports betting app.",
+   "name": "MGM Resorts International",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
+   "updatedAt": "2026-12-18T11:45:17.312Z",
+   "about": "MGM Resorts runs casino hotels such as the Bellagio and MGM Grand in Las Vegas, owns most of MGM China in Macau, and runs the BetMGM online betting app with a partner.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$33.26",
-     "note": "+0.91% on Dec 11"
+     "value": "$34.10",
+     "note": "+4.73% on Dec 17"
     },
     {
-     "label": "Week change",
-     "value": "+1.5%",
-     "note": "from $32.77 on Dec 4"
+     "label": "Macau, Dec 1-13",
+     "value": "about -7%",
+     "note": "daily gambling vs 2025"
     },
     {
-     "label": "Macau, Dec 1-6",
-     "value": "-6%",
-     "note": "gambling vs. a year ago"
+     "label": "Barclays target",
+     "value": "$33",
+     "note": "cut from $34, Dec 17"
     },
     {
-     "label": "Vegas visitors",
-     "value": "3.45M",
-     "note": "October, +1.3%"
+     "label": "Jobless claims",
+     "value": "181,000",
+     "note": "lowest since 1969"
     }
    ],
-   "whyMoved": "MGM rose from $32.77 on December 4 to $33.26 on Friday, December 11, up about 1.5%, after falling about 7% the week before. It held up on December 10, slipping only 1.02% while the S&P 500 fell 2.9%, and gained 0.91% on Friday. Las Vegas news was good: about 3.45 million people visited in October, up 1.3%, convention crowds jumped 11.5%, and room rates rose 2.1% to $208.11. For the money, MGM owns 56% of MGM China, and Macau gambling fell 6% from a year earlier in December's first six days after an 11% drop in November, so its Macau cash is still under pressure.",
+   "whyMoved": "MGM drifted down from $33.26 on December 11 to $32.56 on December 16, then jumped 4.73% to $34.10 on Thursday, December 17, as every part of the S&P 500 rose and the index gained 3.19%. Kalkine said the rise came from the broad rally, not MGM news, and weekly claims for unemployment fell to 181,000, the lowest since 1969, a sign people still have jobs and money for trips. For the money, MGM earns from two places: Las Vegas hotels and casinos, which depend on US travelers, and MGM China, which depends on Macau gambling, so a strong US job market helps one half while Macau keeps dragging on the other.",
    "watch": [
     {
+     "date": "Dec 23",
+     "what": "November inflation data; a cooler number would ease rate-hike fears and help travel stocks."
+    },
+    {
      "date": "Jan 1, 2027",
-     "what": "Macau's December gambling total; a drop near Citi's 2% guess would be a relief, while a bigger fall would show the slowdown deepening."
+     "what": "Macau's December gambling total; a drop near Citi's 4% guess is expected, a bigger fall would show the slowdown deepening."
     },
     {
      "date": "Feb 2027",
@@ -971,7 +955,7 @@
      "date": "Dec 17, 2026"
     }
    ],
-   "checkedAt": "2026-12-17T23:09:03.077Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "updatedAt": "2026-12-17T23:09:03.077Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, JPMorgan, Nvidia, Boeing and Walmart, and it is based on share prices, so higher-priced stocks move it more.",
    "keyNumbers": [
@@ -1054,7 +1038,7 @@
      "date": "Dec 17, 2026"
     }
    ],
-   "checkedAt": "2026-12-17T23:09:03.079Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "updatedAt": "2026-12-17T23:09:03.079Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, such as regional banks, small factories and young health companies, so it shows how smaller businesses are doing compared with the giants.",
    "keyNumbers": [
@@ -1095,104 +1079,86 @@
    "ticker": "MU",
    "symbol": "MU",
    "sentiment": "bullish",
-   "headline": "Micron jumps 7.9% to $801.79 on an $8.5 billion Apple deal, a day before results",
+   "headline": "Micron's sales jump 366% to a record $63.6 billion, but shares slip after hours",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "Under the Apple deal, Micron will make LPDDR5X, a low-power memory, for Apple's own phone modems, the first time that kind of memory is made in the US, and will spend more than $1 billion to expand Manassas, bringing its Virginia spending to over $3.5 billion. In September Micron told investors to expect about $61.5 billion in sales this quarter, give or take $1.5 billion, and to keep about 86 cents of every sales dollar after the cost of making the chips. Micron said December 11 it is the first company to ship test samples of LPDDR6 memory for cars, with about 80% more speed, to Qualcomm and Mobileye. On December 9 a rule ended that had blocked Micron's $35.16 billion share buyback, and the stock jumped 11.11% that day.",
+   "summary": "Memory for data centers is now about two-thirds of sales, with two data center units bringing in about $20.9 billion each. Micron said all of its 2027 high-bandwidth memory, the stacked chips that sit next to AI processors, is already sold with prices and amounts set. It also plans a $25 billion chip packaging plant in New York and will pay a 15-cent dividend on January 13, 2027. CEO Sanjay Mehrotra said supply should stay tight through 2028, but noted export rules and weak consumer markets have hurt demand.",
    "bull": [
-    "Analysts expect profit of about $38.28 a share for the quarter, up from $4.78 a year ago, which shows how much AI demand has changed the business.",
-    "Apple joining as a long-term US customer adds a buyer outside AI data centers, so Micron leans a bit less on one hot market.",
-    "Wedbush expects memory chip prices to rise by a high-single-digit percent this quarter, and higher prices go almost straight to Micron's profit."
+    "Micron made about $36.5 billion in free cash, the money left after paying for factories, in one quarter, which pays for the new $36 billion buyback without borrowing.",
+    "Because 2027 high-bandwidth memory is already sold out with prices locked in, a big part of next year's sales is close to guaranteed.",
+    "Micron bought back about $19 billion of its own stock since a CHIPS Act rule blocking buybacks ended December 9, and fewer shares means each one owns more of the profit."
    ],
    "bear": [
-    "Options traders expect a move of about 8.2% either way after Thursday's results, and after a 7.88% jump the bar to impress is higher.",
-    "Wedbush and Cantor cut their price targets by $200 and $500 on December 14, so some experts see less room to rise from here.",
-    "Deutsche Bank expects regular DRAM prices to fall 15% in 2028, the year Apple orders start, and Micron's profit swings hard when memory prices drop."
+    "Profit margins stayed flat at about 87% instead of rising, which some analysts read as a sign memory prices may have peaked.",
+    "Rising material, pay and new-factory costs are starting to eat into the gains from higher prices, the CEO said.",
+    "Even after Thursday's jump the stock was still about 31% below its June 25 high, a reminder of how fast memory stocks can fall."
    ],
-   "nextEvent": "Dec 17: Micron quarterly earnings report",
+   "nextEvent": "Late March 2027: next quarterly results",
    "sources": [
     {
-     "title": "Micron and Apple Expand Partnership with American-made Memory",
-     "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-     "outlet": "Micron press release",
-     "date": "Dec 16, 2026"
+     "title": "Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+     "outlet": "StockAnalysis",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+     "title": "Micron posts record revenue, topping its own guidance on AI memory demand",
+     "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726",
+     "outlet": "Quartz",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Micron Is Down on Earnings. Should You Buy the Dip?",
+     "url": "https://www.fool.com/investing/2026/12/17/micron-is-down-on-earnings-should-you-buy-the-dip/",
      "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Micron to make Apple 5G modem memory in Virginia",
-     "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
-     "outlet": "9to5Mac",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Micron Jumps on Apple Deal as S&P 500 Fights to Stay Green for 2026",
-     "url": "https://benzinga.com/markets/market-summary/26/12/64219449/micron-jumps-on-apple-deal-as-sp-500-fights-to-stay-green-for-2026",
-     "outlet": "Benzinga",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Micron Earnings 17 December 2026: $61.5bn Guidance Test",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/micron-earnings-17-december-2026",
-     "outlet": "Admirals",
-     "date": "Dec 14, 2026"
-    },
-    {
-     "title": "Why Are Micron Technology Analysts Slashing Price Targets Ahead of Q1 Earnings?",
-     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64126550/why-are-micron-technology-analysts-slashing-price-targets-ahead-of-q1-earnings",
-     "outlet": "Benzinga",
-     "date": "Dec 14, 2026"
-    },
-    {
-     "title": "Why Micron Stock Was Up Today",
-     "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-was-up-today/",
+     "title": "Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway.",
+     "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/",
      "outlet": "The Motley Fool",
-     "date": "Dec 11, 2026"
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/",
+     "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
      "outlet": "The Motley Fool",
-     "date": "Dec 9, 2026"
+     "date": "Dec 17, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "updatedAt": "2026-12-17T11:41:52.382Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
+   "updatedAt": "2026-12-18T11:45:17.313Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$801.79",
-     "note": "+7.88% on Dec 16"
+     "value": "$859.81",
+     "note": "+7.24% on Dec 17"
     },
     {
-     "label": "Apple deal",
-     "value": "$8.5 billion",
-     "note": "memory buys, 2028+"
+     "label": "Quarter sales",
+     "value": "$63.6B",
+     "note": "+366% vs a year ago"
     },
     {
-     "label": "Quarter sales guess",
-     "value": "about $61.5B",
-     "note": "Micron's own, results Dec 17"
+     "label": "Next quarter goal",
+     "value": "about $68B",
+     "note": "give or take $1.5B"
     },
     {
-     "label": "Expected swing",
-     "value": "about 8.2%",
-     "note": "after results, options"
+     "label": "Buyback added",
+     "value": "$36B",
+     "note": "about $52B left to use"
     }
    ],
-   "whyMoved": "Micron jumped 7.88% to $801.79 on Wednesday, December 16, up from $743.26 on Tuesday and from $678.12 on December 7. The jump came after Apple agreed to buy about $8.5 billion of memory from Micron's plant in Manassas, Virginia, and chip stocks also rallied on reports that the US is willing to sell more chips to China. For the money, Micron's profit comes from selling memory at high prices while AI data centers keep buying it, and a multi-year order from Apple, starting in 2028 and running past 2030, locks in a big buyer for years even if prices later cool. Thursday's results will show how fast memory prices and profit are still rising right now.",
+   "whyMoved": "Micron rose 7.24% to $859.81 on Thursday, December 17, after a 7.88% jump to $801.79 the day before on its $8.5 billion Apple deal, as chip stocks rallied with Nvidia. After the close it reported sales of $63.6 billion for the quarter that ended December 3, up from $13.6 billion a year earlier and above the $62.2 billion analysts expected, and profit of $39.93 a share versus about $38.40 expected. Even so, the stock slipped in after-hours trading, because the new goal of about $68 billion next quarter is less than 10% above this one, a much smaller step up than recent quarters. For the money, Micron keeps about 87 cents of every sales dollar after the cost of making the chips, so almost all of the gain from higher memory prices turns into profit, and the risk is that prices are close to their peak.",
    "watch": [
     {
-     "date": "Dec 17",
-     "what": "Quarterly results after the close, call at 4:30pm ET; sales near or above $62 billion and profit near $38.28 a share would back the bulls, while sales below $60 billion would be a bad sign."
+     "date": "Dec 28",
+     "what": "Record date for the 15-cent dividend, paid January 13, 2027; owners on this date get it."
     },
     {
-     "date": "Dec 18",
-     "what": "First trading day after results; a move bigger than about 8.2% either way would surprise traders."
+     "date": "Late Mar 2027",
+     "what": "Next quarterly results: sales above $68 billion and margins near 87% would show prices are still holding; a miss would back up the peak worries."
     }
    ]
   },
@@ -1280,101 +1246,101 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
+   "checkedAt": "2026-12-18T11:45:17.313Z",
    "updatedAt": "2026-12-12T02:52:16.704Z"
   },
   {
    "ticker": "INTC",
    "symbol": "INTC",
    "sentiment": "neutral",
-   "headline": "Intel bounces 4.5% to $53.65 as chip stocks rally, even as Cantor cuts its target",
+   "headline": "Intel jumps 9.2% to $58.59 on a chip rally, even as Nvidia trims its Intel stake",
    "about": "Intel designs and makes computer chips for PCs and data center servers. It is also building a foundry business that makes chips for other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$53.65",
-     "note": "+4.54% on Dec 16"
+     "value": "$58.59",
+     "note": "+9.21% on Dec 17"
     },
     {
-     "label": "Since Dec 4",
-     "value": "-8.3%",
-     "note": "from $58.51"
+     "label": "Two-day gain",
+     "value": "+14.2%",
+     "note": "from $51.32 on Dec 15"
     },
     {
-     "label": "Data center sales",
-     "value": "+78%",
-     "note": "Q3 2026, vs a year ago"
+     "label": "From 2026 high",
+     "value": "about -59%",
+     "note": "high was in June"
     },
     {
-     "label": "Q4 sales goal",
-     "value": "$15B-$16B",
-     "note": "set Oct 29"
+     "label": "Nvidia shares sold",
+     "value": "53.7 million",
+     "note": "about 25% of its stake"
     }
    ],
-   "whyMoved": "Intel rose 4.54% to $53.65 on Wednesday, December 16, after falling 1.04% to $51.32 on Tuesday, when Bank of America cut its price target to $60 from $80. Chip stocks rallied together after China's news agency Xinhua said Presidents Trump and Xi agreed to cooperate on chips at a dinner after the G20 summit, and an $8.5 billion Apple deal with Micron lifted the group; a big chip stock index rose more than 3.5%. GuruFocus points out the China news changes little for Intel, because most of its China sales are regular processors that already ship without special permission, and AMD rose more. Even after the bounce Intel is down about 8.3% from $58.51 on December 4 and roughly 60% below its June high of $142.35. For the money, Intel's growth comes from data center chips, where server chip prices rose 44%, while PC chips, about half of sales, are shrinking.",
-   "summary": "Cantor Fitzgerald cut its price target to $60 from $90 on December 16 but sees a choppy start to 2027 and a strong recovery by spring. GF Securities analysts said Meta added over 1 million 2027 orders for server processors, mainly on Intel chips. A factory shutdown in Israel is expected to cut fourth-quarter sales by about $300 million, and Intel guided to profit of just $0.25 a share this quarter. Diamond Rapids, a data center chip, is on track for 2027, and the Nova Lake PC chip is running ahead of schedule.",
+   "whyMoved": "Intel rose 9.21% to $58.59 on Thursday, December 17, its second straight gain, after closing at $51.32 on Monday, December 15. Chip stocks rallied as Nvidia jumped nearly 12%, helped by China's news agency saying Presidents Trump and Xi agreed to cooperate on chips, and a Nikkei Asia report said Intel is working with Toray Engineering on special machines for advanced chip packaging, the step that joins chips into one part. Packaging matters for the money because Microsoft, MediaTek, Cisco and Marvell have already confirmed packaging work with Intel, and it is a way to earn from other companies' chips without building whole new factories. Even after the jump, Intel is still about 59% below its June high, so Thursday's gain only wins back a small part of the fall.",
+   "summary": "Nvidia's latest holdings report shows it sold about 53.7 million Intel shares, roughly a quarter of its stake, during July to September, and the Motley Fool valued what was left at around $9 billion on September 30. Intel recently announced a $2.7 billion expansion of its chip packaging site in Penang, Malaysia. An investor lawsuit claims Intel played down weak PC demand before its stock fell 28.6% on October 30, and people have until January 12, 2027 to ask to lead it. The stock's forward price-to-earnings, its price compared with next year's expected profit per share, has fallen from about 70 in late September to about 30.",
    "bull": [
-    "Data center and AI sales grew 78% last quarter, and finance chief David Zinsner said server chip demand still beats supply.",
-    "Meta's reported extra 1 million 2027 server chip orders, mostly for Intel, would add sales in Intel's fastest-growing business.",
-    "Even after cuts, the average analyst target of about $88 is well above Wednesday's close, so many experts still see room to recover."
+    "Toray is supplying only limited numbers of the packaging machines, and Intel decides who gets them, which gives it leverage in a market experts see growing from about $947 million in 2025 to over $3.4 billion by 2028.",
+    "Cloudflare CEO Thomas Seifert said at a Barclays conference that AI 'agents' could reach hundreds of millions, and Bank of America sees the market for regular server chips, Intel's core product, growing to over $170 billion.",
+    "Paying about 30 times next year's expected profit instead of 70 means buyers are now paying much less for each dollar Intel is expected to earn."
    ],
    "bear": [
-    "Two big banks cut their targets to $60 in three days, close to today's price, so some experts see little upside next year.",
-    "Intel expects the PC market to shrink about 12% in 2026 and about 10% in 2027, and PC chips are still about half of its sales.",
-    "Intel lost about $12 billion over the past 12 months and executives don't expect positive free cash flow, the cash left after paying for factories, in 2027."
+    "Nvidia, Intel's most famous new investor, sold about a quarter of its shares, which some read as less faith in Intel's turnaround.",
+    "Intel has moved 7% or more in a single day 40 times in 2026, so big jumps like Thursday's have often been followed by big drops.",
+    "The Motley Fool calls Intel's foundry business, the part that makes chips for others, 'a bit shaky', and it is the main bet behind Intel's recovery."
    ],
    "watch": [
     {
      "date": "Jan 12, 2027",
-     "what": "Deadline to lead an investor lawsuit claiming Intel misled people about PC demand; more lawsuits would add costs."
+     "what": "Deadline to lead the investor lawsuit over PC demand; more lawsuits would add costs and distraction."
     },
     {
      "date": "Jan 21, 2027",
-     "what": "Expected fourth-quarter results (not yet confirmed); sales inside $15 billion to $16 billion and a gross margin near 38% would match the plan."
+     "what": "Expected fourth-quarter results (not yet confirmed); sales inside the $15 billion to $16 billion goal would match the plan."
     }
    ],
    "nextEvent": "Fourth-quarter results, expected around Jan 21, 2027",
    "sources": [
     {
-     "title": "Why are Intel and AMD stocks rising on Wednesday?",
-     "url": "https://invezz.com/in/news/2026/12/16/why-are-intel-and-amd-stocks-rising-on-wednesday/",
-     "outlet": "Invezz",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Why Is Intel Stock Up Today? Chipmaker Climbs As Semiconductor Rally Follows China's Trump-Xi Chip Readout",
-     "url": "https://www.ibtimes.com.au/intel-shares-rise-us-chip-exports-china-1880679",
-     "outlet": "International Business Times",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
-     "url": "https://www.gurufocus.com/news/9259791/intel-stocks-climb-352-with-chip-rally-though-export-readout-changes-little-for-it",
-     "outlet": "GuruFocus",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+     "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here's Which One I'd Buy.",
+     "url": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/",
      "outlet": "The Motley Fool",
-     "date": "Dec 16, 2026"
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally",
-     "url": "https://247wallst.com/investing/2026/12/14/intel-is-down-4-today-and-16-over-the-past-month-erasing-part-of-its-big-2026-rally-what-will-it-take-to-get-intc-stock-back-to-60/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 14, 2026"
+     "title": "Intel stock surged 6% today: here's why",
+     "url": "https://invezz.com/news/2026/12/17/intel-stock-surged-6-today-heres-why/",
+     "outlet": "Invezz",
+     "date": "Dec 17, 2026"
     },
     {
-     "title": "Intel at Barclays tech conference: supply, AI demand drive outlook",
-     "url": "https://www.investing.com/news/transcripts/intel-at-barclays-tech-conference-supply-ai-demand-drive-outlook-93CH-5077543",
-     "outlet": "Investing.com",
-     "date": "Dec 9, 2026"
+     "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+     "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "title": "Intel Corporation (NASDAQ: INTC) Investors: Bronstein, Gewirtz & Grossman Files Class Action Lawsuit",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421991/9788/en/intel-corporation-nasdaq-intc-investors-bronstein-gewirtz-grossman-files-class-action-lawsuit-lead-plaintiff-deadline-january-12-2027.html",
+     "outlet": "GlobeNewswire",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+     "url": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 12, 2026"
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-17T11:41:52.383Z",
-   "updatedAt": "2026-12-17T11:41:52.380Z"
+   "checkedAt": "2026-12-18T11:45:17.313Z",
+   "updatedAt": "2026-12-18T11:45:17.309Z"
   }
  ],
  "market": {
