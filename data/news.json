@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-18T23:08:41.590Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-18T23:08:41.590Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -131,7 +131,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-18T23:08:41.590Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-18T23:08:41.590Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, and it is packed with tech companies like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -224,7 +224,7 @@
    "updatedAt": "2026-12-19T02:55:30.089Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-19T02:55:30.089Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -299,7 +299,7 @@
    "updatedAt": "2026-12-19T02:55:24.720Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-19T02:55:24.720Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells Prime memberships, ads and devices like Echo and Kindle.",
    "keyNumbers": [
     {
@@ -392,7 +392,7 @@
    "updatedAt": "2026-12-19T02:55:24.776Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-19T02:55:24.776Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It holds people's checking and savings accounts, makes loans and credit cards through Chase, and helps big companies raise money and trade.",
    "keyNumbers": [
     {
@@ -467,7 +467,7 @@
    ],
    "updatedAt": "2026-12-19T02:55:30.092Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-19T02:55:30.092Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -548,7 +548,7 @@
    ],
    "updatedAt": "2026-12-19T02:55:24.776Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-19T02:55:24.776Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "Johnson & Johnson makes prescription medicines, like cancer and immune system drugs, and medical devices used in surgery and heart care. It is one of the biggest health care companies in the world.",
    "keyNumbers": [
     {
@@ -638,7 +638,7 @@
     }
    ],
    "updatedAt": "2026-12-18T23:08:41.586Z",
-   "checkedAt": "2026-12-18T23:08:41.586Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
@@ -728,7 +728,7 @@
     }
    ],
    "updatedAt": "2026-12-18T23:08:41.590Z",
-   "checkedAt": "2026-12-18T23:08:41.590Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "about": "Ether is the coin of Ethereum, a network where people run apps and make digital agreements; users pay small fees in ether to use it. It is the second-biggest cryptocurrency.",
    "keyNumbers": [
     {
@@ -808,7 +808,7 @@
     }
    ],
    "name": "MGM Resorts International",
-   "checkedAt": "2026-12-19T02:55:24.778Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "updatedAt": "2026-12-19T02:55:24.778Z",
    "about": "MGM Resorts runs casino hotels such as the Bellagio and MGM Grand in Las Vegas, owns most of MGM China in Macau, and runs the BetMGM online betting app with a partner.",
    "keyNumbers": [
@@ -891,7 +891,7 @@
      "date": "Dec 18, 2026"
     }
    ],
-   "checkedAt": "2026-12-18T23:08:41.590Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "updatedAt": "2026-12-18T23:08:41.590Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
@@ -970,7 +970,7 @@
      "date": "Dec 17, 2026"
     }
    ],
-   "checkedAt": "2026-12-18T23:08:41.590Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "updatedAt": "2026-12-18T23:08:41.590Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
@@ -1048,7 +1048,7 @@
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-19T02:55:24.780Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "updatedAt": "2026-12-19T02:55:24.780Z",
    "keyNumbers": [
     {
@@ -1148,7 +1148,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-19T02:55:24.772Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "updatedAt": "2026-12-19T02:55:24.772Z"
   },
   {
@@ -1219,7 +1219,7 @@
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-19T02:55:24.775Z",
+   "checkedAt": "2026-12-21T11:39:47.582Z",
    "updatedAt": "2026-12-19T02:55:24.775Z"
   }
  ],
