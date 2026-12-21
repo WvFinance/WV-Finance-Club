@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T16:54:43Z",
+ "updated": "2026-12-21T20:25:24Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 225.99,
-   "week": 19.2,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 10% above today's price.",
+   "price": 231.4,
+   "week": 22.3,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 8% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,19 +14,19 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 81.73,
-   "week": -4.5,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 25% above today's price.",
+   "price": 81.83,
+   "week": 0.1,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 24% above today's price.",
    "buy": 24,
    "analysts": 25,
-   "target": 102.11
+   "target": 101.78
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 266.0,
-   "week": 5.4,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 23% above today's price.",
+   "price": 269.43,
+   "week": 6.4,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 21% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
+   "ticker": "ARM",
+   "name": "Arm",
+   "price": 194.79,
+   "week": 28.2,
+   "why": "Up 28.2% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
+    "source": "Startup Fortune",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Super Micro Computer",
+   "price": 26.43,
+   "week": 24.7,
+   "why": "Up 24.7% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Super Micro Computer (NASDAQ:SMCI) Is a Cheap Value Stock Backed by Strong Growth",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRENOcW11dWxCMkQtdVlLZExsd21leC1fV3RsbEJGZERfWjFHTG5CZnN5LWdfM1JSb3RPdzh4RFlaandhNUJvS2tQOENPN05Db0k5ZklKWkdFdm5DTUR3akU0c2NhWk9ZckFsSmVaZFR0cTkzeWFlM3p3M0xjaENoUTBXSWg4cWxpd0hmRWIwZFlkeE4xemNETGRjcTVTOXRwbUl1NExLbXhVSm9hVkpNYmdmR1lWZmZvLXBRYUtVZTZ2blBlT1ltdjlB?oc=5",
+    "source": "ChartMill",
+    "date": "2026-12-19"
+   }
+  },
+  {
    "ticker": "ORCL",
    "name": "Oracle",
-   "price": 120.95,
-   "week": 24.5,
-   "why": "Up 24.5% in the last 5 market days, with mostly good news this week.",
+   "price": 121.05,
+   "week": 22.8,
+   "why": "Up 22.8% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Oracle\u2019s shares jump after earnings beat and new cloud deals",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXkwNjQtZXVnUUJ5TnBKZ1puUmFLWWF6UDFEeUl2d2ZyanBWdHhadXNPQ0hsblVhN2Nmd0tBQWdyZVh1QjhpVGlOcXdmbTNOeVRFTXpuaG1YdUlqbUVvdWd4bmNBc0FicjF6MU5qSVlyczRWU0JIY1d6cVk4YVZCV2UxYnZGNGFPRVNKUVFsekUteHc5RmQ4Z2kxbU0tMUZ4TUVwag?oc=5",
     "source": "MarketWatch",
     "date": "2026-12-14"
-   }
-  },
-  {
-   "ticker": "ARM",
-   "name": "Arm",
-   "price": 193.34,
-   "week": 23.2,
-   "why": "Up 23.2% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan",
-    "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-jump-10-175617683.html",
-    "source": "GuruFocus.com",
-    "date": "2026-12-17"
-   }
-  },
-  {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices",
-   "price": 509.14,
-   "week": 21.1,
-   "why": "Up 21.1% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "AMD Stock Jumped 22% Right After Lisa Su\u2019s Planned Sale",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-jumped-22-lisa-133332132.html",
-    "source": "24/7 Wall St.",
-    "date": "2026-12-18"
    }
   }
  ]
