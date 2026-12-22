@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T20:25:24Z",
+ "updated": "2026-12-22T18:10:24Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 231.4,
-   "week": 22.3,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 8% above today's price.",
+   "price": 224.91,
+   "week": 18.1,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 11% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,18 +14,18 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 81.83,
-   "week": 0.1,
+   "price": 81.95,
+   "week": 2.0,
    "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 24% above today's price.",
    "buy": 24,
    "analysts": 25,
-   "target": 101.78
+   "target": 101.9
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 269.43,
-   "week": 6.4,
+   "price": 271.07,
+   "week": 8.1,
    "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 21% above today's price.",
    "buy": 60,
    "analysts": 63,
@@ -34,24 +34,11 @@
  ],
  "movers": [
   {
-   "ticker": "ARM",
-   "name": "Arm",
-   "price": 194.79,
-   "week": 28.2,
-   "why": "Up 28.2% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
-    "source": "Startup Fortune",
-    "date": "2026-12-19"
-   }
-  },
-  {
    "ticker": "SMCI",
    "name": "Super Micro Computer",
-   "price": 26.43,
-   "week": 24.7,
-   "why": "Up 24.7% in the last 5 market days, with mostly good news this week.",
+   "price": 25.8,
+   "week": 22.4,
+   "why": "Up 22.4% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Super Micro Computer (NASDAQ:SMCI) Is a Cheap Value Stock Backed by Strong Growth",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRENOcW11dWxCMkQtdVlLZExsd21leC1fV3RsbEJGZERfWjFHTG5CZnN5LWdfM1JSb3RPdzh4RFlaandhNUJvS2tQOENPN05Db0k5ZklKWkdFdm5DTUR3akU0c2NhWk9ZckFsSmVaZFR0cTkzeWFlM3p3M0xjaENoUTBXSWg4cWxpd0hmRWIwZFlkeE4xemNETGRjcTVTOXRwbUl1NExLbXhVSm9hVkpNYmdmR1lWZmZvLXBRYUtVZTZ2blBlT1ltdjlB?oc=5",
@@ -60,16 +47,29 @@
    }
   },
   {
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "price": 121.05,
-   "week": 22.8,
-   "why": "Up 22.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "ARM",
+   "name": "Arm",
+   "price": 186.82,
+   "week": 19.4,
+   "why": "Up 19.4% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Oracle\u2019s shares jump after earnings beat and new cloud deals",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXkwNjQtZXVnUUJ5TnBKZ1puUmFLWWF6UDFEeUl2d2ZyanBWdHhadXNPQ0hsblVhN2Nmd0tBQWdyZVh1QjhpVGlOcXdmbTNOeVRFTXpuaG1YdUlqbUVvdWd4bmNBc0FicjF6MU5qSVlyczRWU0JIY1d6cVk4YVZCV2UxYnZGNGFPRVNKUVFsekUteHc5RmQ4Z2kxbU0tMUZ4TUVwag?oc=5",
-    "source": "MarketWatch",
-    "date": "2026-12-14"
+    "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
+    "source": "Startup Fortune",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "price": 343.3,
+   "week": 15.1,
+   "why": "Up 15.1% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Dell Technologies (DELL) is an Incredible Growth Stock: 3 Reasons Why",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-incredible-growth-164503830.html",
+    "source": "Zacks",
+    "date": "2026-12-22"
    }
   }
  ]
