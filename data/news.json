@@ -3,173 +3,173 @@
  "briefs": [
   {
    "bear": [
-    "The 10-year Treasury rate rose to 5.01% from 4.98%, which makes loans for homes, cars and companies more expensive.",
-    "Many Fed officials expect at least two more rate hikes next year because inflation is still well above the 2% goal.",
-    "The Senate's AI chip bill could shrink sales for US chipmakers, which are some of the index's biggest companies."
+    "The China chip bill could slow sales growth for US chip makers, and Beijing warned it may strike back, possibly over rare earth metals.",
+    "The 10-year Treasury rate is still about 5.01%, and Fed officials reportedly expect at least two more rate hikes next year.",
+    "Oil up about $10 in a week raises costs for shoppers and companies, and weaker consumer confidence can mean less spending."
    ],
    "bull": [
-    "Four straight gains lifted the index about 6.6% in four days, cutting its distance from the record to about 6%.",
-    "Broadcom's 2.4% gain shows buyers coming back to AI chip makers after last week's sharp drop.",
-    "Deals like Capital One's $993 million purchase of Cars.com show companies still have money to grow."
+    "Even after Tuesday's drop, the index is still up 6.9% this year and 0.2% for the week, thanks to Monday's longest streak since October.",
+    "Energy stocks rose 1.5% as oil climbed, showing money moving into other parts of the index instead of leaving stocks.",
+    "Gilead's 3.8% jump on an FDA approval shows health companies can still grow sales from new medicines."
    ],
-   "headline": "S&P 500 rises 0.66% for its longest winning streak since October",
+   "headline": "S&P 500 slips 0.4% as a China chip bill ends its four-day winning streak",
    "market": true,
    "name": "S&P 500",
    "nextEvent": "Dec 23: November PCE inflation report",
    "order": 1,
-   "sentiment": "bullish",
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-     "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+     "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "How major US stock indexes fared Monday 12/21/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+     "title": "How major US stock indexes fared Tuesday 12/22/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
+     "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
+     "title": "Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 22, 2026"
     }
    ],
-   "summary": "The Senate unanimously passed a bill to limit advanced AI chip sales to rival countries, which could cut US chipmakers' sales. Car-shopping site Cars.com jumped 32% after Capital One agreed to buy it for $17 a share, about $993 million. Power company Vistra rose 6.5% on a plan to study nuclear power at its Shippingport, Pennsylvania plant. Brent oil rose 0.7% to $90.61 a barrel as fighting in the Middle East grew.",
+   "summary": "S&P Global Ratings cut Nvidia's credit rating to AA- on December 22, citing worries about its controls and possible export rule breaks. Gilead Sciences rose 3.8% after the FDA gave fast approval to its new blood cancer treatment. Brent oil jumped 3.6% to $93.90 a barrel, about $10 higher than last week, and energy stocks rose 1.5%. A report showed consumer confidence fell more than economists expected, partly because of higher interest rates.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-21T23:08:46.798Z",
+   "updatedAt": "2026-12-22T23:08:39.455Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-22T11:39:29.347Z",
+   "checkedAt": "2026-12-22T23:08:39.455Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,349.16",
-     "note": "close, Dec 21"
+     "value": "7,318.07",
+     "note": "close, Dec 22"
     },
     {
-     "label": "Dec 21",
-     "value": "+0.66%",
-     "note": "up 47.83 points"
+     "label": "Dec 22",
+     "value": "-0.42%",
+     "note": "down 31.09 points"
     },
     {
-     "label": "Since Dec 15",
-     "value": "+6.6%",
-     "note": "4 straight gains"
+     "label": "Chip stocks",
+     "value": "-4.57%",
+     "note": "chip index, Dec 22"
     },
     {
      "label": "This year",
-     "value": "+7.4%",
-     "note": "through Dec 21"
+     "value": "+6.9%",
+     "note": "through Dec 22"
     }
    ],
-   "whyMoved": "The S&P 500 rose 47.83 points, or 0.66%, from 7,301.33 on Friday to 7,349.16 on Monday, December 21, its fourth gain in a row and longest winning streak since early October. Since its December 15 close of 6,893.46 it has climbed about 6.6%, and it is now within about 6% of its record after sitting nearly 12% below it the week before. Some AI chip stocks bounced, with Broadcom up 2.4%, while General Motors jumped 7.4% to lead the index. Most of the index's profit comes from giant tech companies, so money flowing back into AI stocks lifts the whole index, while rising rates are a weight on it.",
+   "whyMoved": "The S&P 500 fell 31.09 points, or 0.42%, from 7,349.16 on Monday to 7,318.07 on Tuesday, December 22, its first loss in five days. Congress sent the President a bill to keep the most advanced US chips and chipmaking tools out of China, and a chip stock index fell 4.57%, led by Nvidia (down 4.6%), AMD (down 5.8%) and Broadcom (down 2.7%). A version of the index that gives every company equal weight fell only 0.1%, so the drop came mostly from a few giant tech companies. Those giants make up a big share of the index's value and profits, so a law that limits their sales to China can move the whole index even on a day many stocks rise.",
    "watch": [
     {
      "date": "Dec 23",
-     "what": "November PCE prices, the Fed's favorite inflation measure, plus the final third-quarter GDP number. Cooler inflation would ease fears of more rate hikes; hotter inflation would add to them."
+     "what": "November PCE prices, the Fed's favorite inflation measure, plus final third-quarter GDP. One forecast sees core prices up about 3.3% from a year ago; lower would ease fears of more rate hikes, higher would add to them."
     },
     {
      "date": "Dec 24",
-     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light this week."
+     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light."
     }
    ]
   },
   {
    "bear": [
-    "The Senate passed a bill to limit advanced AI chip sales to rival countries, which could cut sales for Nvidia, AMD and others.",
-    "Anthropic's 4.2% fall fits a pattern: Benzinga found four of six giant companies fell on their first day in a major index.",
-    "The 10-year Treasury rate rose to 5.01%, and higher rates hurt fast-growing tech stocks whose biggest profits are years away."
+    "The chip bill could cut US chip makers' sales growth, and China warned it may strike back, possibly over rare earth metals needed for electronics.",
+    "Nvidia, one of the biggest Nasdaq companies, fell 4.6% and had its credit rating cut, a double hit in one day.",
+    "The 10-year Treasury rate near 5% makes future tech profits look less valuable today, which often weighs on fast-growing tech stocks."
    ],
    "bull": [
-    "Four straight gains added about 8.3%, and the Nasdaq is up 7.6% for the year, more than the S&P 500's 7.4%.",
-    "Anthropic is still up about 66% from its $83 first-day price a month ago, showing strong demand for AI companies.",
-    "Broadcom's 2.4% gain shows buyers returning to AI chip makers after last week's drop."
+    "The Nasdaq is still up 6.5% this year, so one bad day has not erased its 2026 gains.",
+    "Amazon (up 1.2%) and Meta (up 1.3%) rose on Tuesday, showing the selling was mostly in chip companies.",
+    "Monday's close of 25,017.28 capped four straight gains, so buyers had been coming back before the chip bill news."
    ],
-   "headline": "Nasdaq tops 25,000 as Anthropic slips 4.2% in its Nasdaq-100 debut",
+   "headline": "Nasdaq drops 1.1% as chip stocks tumble on a new China export bill",
    "market": true,
    "name": "Nasdaq",
    "nextEvent": "Dec 23: November PCE inflation report",
    "order": 2,
-   "sentiment": "bullish",
+   "sentiment": "bearish",
    "sources": [
     {
-     "title": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-     "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
-     "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "How major US stock indexes fared Monday 12/21/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+     "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
+    },
+    {
+     "title": "How major US stock indexes fared Tuesday 12/22/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+     "outlet": "Associated Press",
+     "date": "Dec 22, 2026"
+    },
+    {
+     "title": "Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 22, 2026"
     },
     {
      "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
      "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
      "outlet": "Yahoo Finance",
      "date": "Dec 21, 2026"
-    },
-    {
-     "title": "Anthropic Joins Nasdaq 100: What It Means for ANT Stock Now",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64335594/anthropic-nasdaq-100-inclusion-index-funds-history-qqq",
-     "outlet": "Benzinga",
-     "date": "Dec 21, 2026"
-    },
-    {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
     }
    ],
-   "summary": "Anthropic fell 4.24% to $148.50 on its first day in the Nasdaq-100, after jumping about 13% on Friday when index funds bought it, so much of that buying was already in the price. JPMorgan estimated about $12.8 billion of index-fund buying from the move. General Motors, which also joined the Nasdaq-100, rose 7.4%. Nvidia faces questions from Congress over whether its advanced chips reached China.",
+   "summary": "S&P Global Ratings cut Nvidia's credit rating to AA- with a negative outlook, citing its controls and possible export rule breaks. Synopsys, another chip design software company, fell 10.7%. Amazon rose 1.2% and Meta rose 1.3%, so not every big tech stock fell. On December 21 Anthropic fell 4.2% on its first day in the Nasdaq-100, the index's 100 biggest companies.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-21T23:08:46.797Z",
+   "updatedAt": "2026-12-22T23:08:39.454Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-22T11:39:29.347Z",
-   "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, and it is packed with tech companies like Apple, Microsoft, Nvidia and Amazon, so it shows how tech stocks are doing.",
+   "checkedAt": "2026-12-22T23:08:39.454Z",
+   "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "25,017.28",
-     "note": "close, Dec 21"
+     "value": "24,745.98",
+     "note": "close, Dec 22"
     },
     {
-     "label": "Dec 21",
-     "value": "+0.52%",
-     "note": "up 129.10 points"
+     "label": "Dec 22",
+     "value": "-1.08%",
+     "note": "down 271.30 points"
     },
     {
-     "label": "Since Dec 15",
-     "value": "+8.3%",
-     "note": "4 straight gains"
+     "label": "Nvidia",
+     "value": "-4.6%",
+     "note": "to $134.93, Dec 22"
     },
     {
-     "label": "Anthropic",
-     "value": "-4.24%",
-     "note": "$148.50, first day in list"
+     "label": "This year",
+     "value": "+6.5%",
+     "note": "through Dec 22"
     }
    ],
-   "whyMoved": "The Nasdaq rose 129.10 points, or 0.52%, from 24,888.18 on Friday to 25,017.28 on Monday, December 21, its fourth gain in a row. Since its December 15 close of 23,106.43 it has jumped about 8.3%, the most of the main indexes. Broadcom rose 2.4%, but AMD fell 1.5%, Micron 0.8%, and Nvidia ended up only 0.2% after swinging between a 3.3% gain and a small loss. Tech companies make up most of the Nasdaq's value, so how fast AI spending grows decides most of its moves.",
+   "whyMoved": "The Nasdaq fell 271.30 points, or 1.08%, from 25,017.28 on Monday to 24,745.98 on Tuesday, December 22, the worst of the main indexes, and it is now down 0.6% for the week. The House passed a bill, already approved by the Senate, to block the most advanced US AI chips and chipmaking tools from China, and it now goes to the President. Nvidia fell 4.6% to $134.93, AMD fell 5.8% and chip design software maker Cadence dropped 13.9%. Chip and software makers earn a big part of their growth from selling AI hardware around the world, so limits on China sales hit the Nasdaq harder than other indexes.",
    "watch": [
     {
      "date": "Dec 23",
-     "what": "November PCE prices, the Fed's favorite inflation measure, plus the final third-quarter GDP number. Cooler inflation would ease fears of more rate hikes; hotter inflation would add to them."
+     "what": "November PCE prices, the Fed's favorite inflation measure, plus final third-quarter GDP. One forecast sees core prices up about 3.3% from a year ago; lower would ease fears of more rate hikes, higher would add to them."
     },
     {
      "date": "Dec 24",
-     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light this week."
+     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light."
     }
    ]
   },
@@ -597,72 +597,78 @@
    "crypto": true,
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
-   "sentiment": "bearish",
-   "headline": "Bitcoin slips back to about $45,000 after a weekend bounce fades",
-   "summary": "Strategy, the biggest company holder, bought 1,500 bitcoin for $68.3 million between December 14 and 20, triple its buys of the two weeks before, and now owns 855,000 coins. Those coins cost about $75,340 each on average, so they are worth about $25.9 billion less than Strategy paid. The whole crypto market fell 5.3% in a day to about $1.73 trillion. Bitcoin funds did take in $12.55 million on Friday, ending six days of withdrawals.",
+   "sentiment": "neutral",
+   "headline": "Bitcoin jumps to about $48,600 after Anthropic posts notes on a Bitcoin upgrade",
+   "summary": "US bitcoin funds lost $216.6 million on Monday, December 21, and about $1.9 billion so far in December. Strategy, the biggest company holder, bought 1,500 bitcoin for $68.3 million last week and owns 855,000 coins. Strategy's stock rose 6.1% on Tuesday, while bitcoin mining stocks like IREN fell 8.6%. Even after the jump, bitcoin is about 18% below its December 1 close of $59,627.",
    "bull": [
-    "Strategy tripled its weekly buying to 1,500 bitcoin, showing one big buyer is still adding at lower prices.",
-    "Bitcoin funds took in $12.55 million on Friday, ending a six-day run of withdrawals.",
-    "Bitcoin bounced from near $42,500 last week to a weekend high of $47,437, so buyers have stepped in at lower levels."
+    "Bitcoin rose 6.2% in under two hours, its first trip back above $48,000 since December 13.",
+    "Odds on Polymarket of a quantum-resistant Bitcoin upgrade by the end of 2027 hit a record 60%, per Bitwise, which eases a big long-term worry.",
+    "Strategy keeps buying, adding 1,500 coins last week, so one big buyer is still adding at lower prices."
    ],
    "bear": [
-    "US bitcoin funds lost $902 million last week and about $1.71 billion so far in December.",
-    "Nearly 78% of the $263 million in bets forced closed were bets on rising prices, a sign hopeful traders keep getting hurt.",
-    "The Fed raised rates to 4% to 4.25% on December 9, and higher rates pull money away from coins that pay no interest."
+    "US bitcoin funds lost $216.6 million on Monday and about $1.9 billion in December, so big investors are still pulling money out.",
+    "The Fed raised rates to 4% to 4.25% on December 9, and higher rates pull money away from coins that pay no interest.",
+    "Bitcoin is still about 61% below its record near $126,000, set in October 2025."
    ],
    "nextEvent": "Dec 23: November PCE inflation report",
    "sources": [
     {
-     "title": "Bitcoin slips from weekend high as Strategy triples weekly buy",
-     "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/",
-     "outlet": "Invezz",
-     "date": "Dec 21, 2026"
+     "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic's Claude Notes on Quantum Defenses",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+     "outlet": "Bitcoin Magazine",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Crypto Market Falls 5.3% to $1.732T as Bitcoin Drops 2% and Ether Sheds 3%",
-     "url": "https://www.cryptotimes.io/2026/12/21/crypto-market-falls-5-3-to-1-732t-as-bitcoin-drops-2-and-ether-sheds-3/",
-     "outlet": "The Crypto Times",
-     "date": "Dec 21, 2026"
+     "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude's crypto notes on quantum threat",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+     "outlet": "CoinDesk",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/",
-     "outlet": "Bitcoin.com News",
-     "date": "Dec 21, 2026"
+     "title": "Bitcoin jumps 8% to $48,800 after Anthropic posts Claude's notes on a quantum-era upgrade",
+     "url": "https://thecompanychronicle.com/story/bitcoin-jumps-48800-anthropic-claude-crypto-notes-quantum-upgrade-december-22-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
+     "title": "Bitcoin Price Today, 22 Dec 2026: BTC Dips Below $45K",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026",
+     "outlet": "Admirals",
+     "date": "Dec 22, 2026"
+    },
+    {
+     "title": "Bitcoin Holds $45K as ETFs Lose $216.6M Before Inflation Data",
+     "url": "https://www.altcoinbuzz.io/bitcoin-holds-45k-etf-outflows-pce-data",
+     "outlet": "Altcoin Buzz",
+     "date": "Dec 22, 2026"
     }
    ],
-   "updatedAt": "2026-12-21T23:08:46.795Z",
-   "checkedAt": "2026-12-22T11:39:29.347Z",
+   "updatedAt": "2026-12-22T23:08:39.452Z",
+   "checkedAt": "2026-12-22T23:08:39.452Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $45,100",
-     "note": "Dec 21 afternoon"
+     "value": "about $48,600",
+     "note": "evening, Dec 22"
     },
     {
-     "label": "Weekend high",
-     "value": "$47,437",
-     "note": "Saturday, Dec 19"
+     "label": "Afternoon jump",
+     "value": "+6.2%",
+     "note": "3:24 to 5:05pm ET"
     },
     {
      "label": "ETF outflows",
-     "value": "$902M",
-     "note": "week of Dec 14 to 18"
+     "value": "$216.6M",
+     "note": "Monday, Dec 21"
     },
     {
-     "label": "Strategy owns",
-     "value": "855,000 BTC",
-     "note": "after buying 1,500"
+     "label": "Below record",
+     "value": "about 61%",
+     "note": "record near $126,000"
     }
    ],
-   "whyMoved": "Bitcoin fell to about $45,100 on Monday afternoon, December 21, down about 3% in a day and about 4.9% below its weekend high of $47,437 on Saturday. It had bounced from a low near $42,500 last week, but US bitcoin funds lost $902 million in the week of December 14 to 18, ending the week after a $571 million inflow the week before. About $263 million of borrowed crypto bets were forced closed in 24 hours, nearly 78% of them bets on rising prices. Big funds have been the main steady buyers, so when they pull money out, bounces are hard to hold.",
+   "whyMoved": "Bitcoin started Tuesday, December 22 near $45,000 after closing Monday around $45,000, then rose 6.2% in under two hours, from $45,502 at 3:24pm ET to $48,337 at 5:05pm, and later traded near $48,600. Traders linked the jump to Anthropic posting 222 cryptography notes written by its AI Claude, including a review of a proposed Bitcoin upgrade that adds a backup signature meant to resist future quantum computers. About $22.3 million of bets on falling prices were forced closed on one exchange during the rise, which pushed the price up faster. Fears that quantum computers could one day break Bitcoin's security have weighed on it, so signs of a working fix can bring buyers back.",
    "watch": [
     {
      "date": "Dec 23",
@@ -670,7 +676,7 @@
     },
     {
      "date": "Dec 25",
-     "what": "About $9.8 billion of bitcoin options contracts end on the Deribit exchange, which can cause big price swings around that day."
+     "what": "About $9.5 billion of bitcoin options contracts end, which can cause big price swings around that day."
     }
    ]
   },
@@ -682,75 +688,75 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "neutral",
-   "headline": "Ether funds end an 11-week losing streak, but the price slips 6% from Saturday",
-   "summary": "BlackRock's ether fund took in $100.4 million last week while the other ether funds lost about $52.6 million combined. Ether funds now hold about $7.5 billion, about 4% of all ether. About $60 million of borrowed ether bets were forced closed in 24 hours. Ether is still down about 12.2% over 30 days.",
+   "headline": "Ether climbs to about $1,560 in a late crypto rally after Bitmine stops buying",
+   "summary": "Bitmine holds 6,115,953 ether that cost about $3,303 each, so at Tuesday morning's price they were worth about $11.2 billion less than it paid. About 85% of Bitmine's ether is staked, meaning locked up to help run the network in return for a 2.59% yearly reward. US ether funds are still down $181.2 million for December after about $3.4 billion left over 11 weeks. Ether is about 68% below its record near $4,950 from August 2025.",
    "bull": [
-    "Ether funds took in $47.8 million last week, ending 11 straight weeks of withdrawals, while bitcoin funds lost $902 million.",
-    "Ether rose 4.3% over the week of fund buying, from $1,437 to $1,499, showing fund money can lift the price.",
-    "Ether is still well above its December 5 low of about $1,243, so it has held part of its bounce."
+    "US ether funds took in $118.9 million over three trading days, ending a long run of withdrawals.",
+    "Ether rose about 5% late Tuesday in a broad crypto rally, recovering most of its morning drop.",
+    "Ether has gained about 6% over the past week and has done better than bitcoin since December 15."
    ],
    "bear": [
-    "Ether is down about 12.2% in 30 days, so the bounce has not undone the slide.",
-    "Ether fell more than bitcoin on Monday, down about 3.5% versus about 3%, so it is swinging harder in drops.",
-    "Funds still had about $207.8 million in net withdrawals for December through December 18."
+    "Bitmine, the biggest company buyer, stopped buying, which removes steady demand from the market.",
+    "Ether funds are still down $181.2 million for December after about $3.4 billion left over 11 weeks.",
+    "Ether is about 68% below its August 2025 record near $4,950, and higher interest rates make coins that pay little less attractive."
    ],
    "nextEvent": "Dec 23: November PCE inflation report",
    "sources": [
     {
-     "title": "Ethereum ETFs post $47.8M weekly inflow, but ETH slips 6% from Saturday's high",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-etfs-post-47-8m-161057673.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
+     "title": "Ether falls 6.2% as Bitmine ends 76-week buying run",
+     "url": "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying/",
+     "outlet": "Cryptonews",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/",
-     "outlet": "Bitcoin.com News",
-     "date": "Dec 21, 2026"
-    },
-    {
-     "title": "Crypto Market Falls 5.3% to $1.732T as Bitcoin Drops 2% and Ether Sheds 3%",
-     "url": "https://www.cryptotimes.io/2026/12/21/crypto-market-falls-5-3-to-1-732t-as-bitcoin-drops-2-and-ether-sheds-3/",
+     "title": "Ethereum Price Today: ETH Holds Near $1,460 as Selling Pressure Persists",
+     "url": "https://www.cryptotimes.io/2026/12/22/ethereum-price-today-eth-holds-near-1460-as-selling-pressure-persists/",
      "outlet": "The Crypto Times",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Why Ethereum's latest recovery could turn into another painful sell-off",
-     "url": "https://invezz.com/news/2026/12/21/why-ethereums-latest-recovery-could-turn-into-another-painful-sell-off/",
-     "outlet": "Invezz",
-     "date": "Dec 21, 2026"
+     "title": "Bitcoin $45,207, Ether $1,464 as Ether ETFs outdraw Bitcoin: crypto prices today, December 22, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 22, 2026"
+    },
+    {
+     "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude's crypto notes on quantum threat",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+     "outlet": "CoinDesk",
+     "date": "Dec 22, 2026"
     }
    ],
-   "updatedAt": "2026-12-21T23:08:46.796Z",
-   "checkedAt": "2026-12-22T11:39:29.347Z",
-   "about": "Ether is the coin of Ethereum, a network where people run apps and make digital agreements; users pay small fees in ether to use it. It is the second-biggest cryptocurrency.",
+   "updatedAt": "2026-12-22T23:08:39.454Z",
+   "checkedAt": "2026-12-22T23:08:39.454Z",
+   "about": "Ethereum is the second-largest cryptocurrency. Its network runs apps and digital contracts, and ether (ETH) is the coin used to pay for them.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,477",
-     "note": "Dec 21 afternoon"
+     "value": "about $1,560",
+     "note": "evening, Dec 22"
     },
     {
-     "label": "Two-week high",
-     "value": "$1,575",
-     "note": "Saturday, Dec 20"
+     "label": "Day's low",
+     "value": "$1,452",
+     "note": "early Dec 22"
     },
     {
-     "label": "Fund inflow",
-     "value": "$47.8M",
-     "note": "week of Dec 14 to 18"
+     "label": "Bitmine owns",
+     "value": "6.1M ETH",
+     "note": "5% of all ether"
     },
     {
-     "label": "Past 30 days",
-     "value": "-12.2%",
-     "note": "as of Dec 21"
+     "label": "ETF inflows",
+     "value": "$118.9M",
+     "note": "last 3 trading days"
     }
    ],
-   "whyMoved": "Ether fell to about $1,477 on Monday afternoon, December 21, down about 3.5% in a day and about 6.2% below its two-week high of $1,575 reached on Saturday. The drop came as the whole crypto market fell 5.3% in a day and bitcoin slid about 3%. Still, US ether funds took in $47.8 million in the week of December 14 to 18, ending an 11-week streak of withdrawals that pulled out about $3.4 billion. Ether gains value for holders when more people and funds want to use or hold it, so the return of fund money matters more than a one-day dip.",
+   "whyMoved": "Ether fell to $1,452 early on Tuesday, December 22, about 7.8% below its $1,575 weekend high, after Bitmine, the biggest company holder, said it reached 5% of all ether and stopped its 76-week buying run. In the late afternoon a wider crypto rally, led by bitcoin's jump past $48,000, lifted ether about 5% to around $1,560. Bitmine had been one of the steadiest buyers, so losing it removes regular demand, while US ether funds took in $118.9 million over three trading days through December 21. Ether's price depends a lot on whether big funds and companies keep buying, so these money flows matter more than daily news.",
    "watch": [
     {
      "date": "Dec 23",
-     "what": "November PCE inflation and third-quarter GDP. Cooler inflation could ease rate-hike fears and help crypto; hotter inflation could push ether lower."
+     "what": "November PCE inflation and third-quarter GDP. Cooler inflation could help crypto by easing rate-hike fears; hotter inflation could push ether lower."
     }
    ]
   },
@@ -841,38 +847,38 @@
    "market": true,
    "order": 3,
    "symbol": "AMEX:DIA",
-   "sentiment": "bullish",
-   "headline": "Dow adds 225 points for a fourth straight gain, closing near 49,800",
-   "summary": "The 10-year Treasury rate rose to 5.01%, above 5% for the first time in two weeks, which raises borrowing costs for the Dow's banks, factories and stores. Oil rose as Iran stepped up attacks in the Middle East and Houthi rebels targeted a Saudi port, which helps oil companies but raises costs for airlines and shippers. Berkshire Hathaway now owns about 10.6% of Delta, which edged higher. Many Fed officials expect at least two more rate hikes next year.",
+   "sentiment": "neutral",
+   "headline": "Dow dips just 18.60 points as Nvidia falls but many big companies hold up",
+   "summary": "Brent oil rose 3.6% to $93.90 a barrel, which helps the Dow's oil company Chevron but raises fuel costs for others. Consumer confidence fell more than expected in a December 22 report, and the Conference Board's Fergus McCormick linked part of the drop to higher interest rates. Industrial stocks fell 1.31%, while utility stocks rose 0.55%. Since its December 15 close of 47,713.51, the Dow is still up about 4.3%.",
    "bull": [
-    "Four straight gains lifted the Dow about 4.4% from its December 15 close, so buyers came back after a rough first half of December.",
-    "Dow member Nvidia held a small gain even with questions from Congress, showing steady demand for AI chip makers.",
-    "Berkshire Hathaway's roughly 10.6% stake in Delta shows big investors still putting money into US companies."
+    "The Dow is up 206.60 points this week even after Tuesday's dip, so the rebound since December 15 is mostly holding.",
+    "Apple fell just 0.1% and Microsoft was flat, showing the Dow's biggest names were calm while chip stocks sank.",
+    "Higher oil prices lift profits at the Dow's energy company, which helps balance losses elsewhere."
    ],
    "bear": [
-    "The Dow is up only 3.6% this year, about half the Nasdaq's 7.6%, so its older, slower-growing companies are lagging.",
-    "The 10-year rate at 5.01% makes loans costlier for the Dow's factories, stores and home-related businesses.",
-    "Inflation is still well above the Fed's 2% goal, and many Fed officials expect at least two more hikes next year."
+    "Dow member Nvidia lost 4.6% and had its credit rating cut, and the chip bill could slow its sales to China.",
+    "Weaker consumer confidence matters for Dow stores and brands like Walmart, Home Depot and Nike, which depend on shoppers.",
+    "The Dow is up only 3.6% this year, about half the Nasdaq's 6.5%, so its older companies are lagging."
    ],
    "nextEvent": "Dec 23: November PCE inflation report",
    "sources": [
     {
-     "title": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-     "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+     "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "How major US stock indexes fared Monday 12/21/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+     "title": "How major US stock indexes fared Tuesday 12/22/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
+     "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 22, 2026"
     },
     {
      "title": "Stocks close higher for third day but Micron weighs on chip rally",
@@ -881,24 +887,24 @@
      "date": "Dec 18, 2026"
     }
    ],
-   "checkedAt": "2026-12-22T11:39:29.347Z",
-   "updatedAt": "2026-12-21T23:08:46.796Z",
+   "checkedAt": "2026-12-22T23:08:39.453Z",
+   "updatedAt": "2026-12-22T23:08:39.453Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "49,799.83",
-     "note": "close, Dec 21"
+     "value": "49,781.23",
+     "note": "close, Dec 22"
     },
     {
-     "label": "Dec 21",
-     "value": "+0.45%",
-     "note": "up 225.20 points"
+     "label": "Dec 22",
+     "value": "-0.04%",
+     "note": "down 18.60 points"
     },
     {
-     "label": "Since Dec 15",
-     "value": "+4.4%",
-     "note": "4 straight gains"
+     "label": "This week",
+     "value": "+0.4%",
+     "note": "up 206.60 points"
     },
     {
      "label": "This year",
@@ -906,15 +912,15 @@
      "note": "least of the 4 indexes"
     }
    ],
-   "whyMoved": "The Dow rose 225.20 points, or 0.45%, from 49,574.63 on Friday to 49,799.83 on Monday, December 21, its fourth gain in a row. Since its December 15 close of 47,713.51, it has climbed about 4.4%, including a 1,057-point jump on December 17. Dow member Nvidia ended up only 0.2% after swinging between a 3.3% gain and a small loss, as Congress looks at whether its chips reached China. The Dow is weighted by share price, not company size, so it gained less than the tech-heavy Nasdaq, and it is up just 3.6% this year versus 7.6% for the Nasdaq.",
+   "whyMoved": "The Dow slipped 18.60 points, or 0.04%, from 49,799.83 on Monday to 49,781.23 on Tuesday, December 22, the smallest drop of the main indexes, ending a four-day winning streak. Dow member Nvidia fell 4.6% to $134.93 after Congress passed a bill limiting advanced chip sales to China and S&P Global cut its credit rating. Other Dow members held steady, with Apple down just 0.1% and Microsoft flat. The Dow has only 30 companies and fewer chip makers than the Nasdaq, so a chip selloff hurts it less, but that same mix is why it has gained only 3.6% this year.",
    "watch": [
     {
      "date": "Dec 23",
-     "what": "November PCE prices, the Fed's favorite inflation measure, plus the final third-quarter GDP number. Cooler inflation would ease fears of more rate hikes; hotter inflation would add to them."
+     "what": "November PCE prices, the Fed's favorite inflation measure, plus final third-quarter GDP. One forecast sees core prices up about 3.3% from a year ago; lower would ease fears of more rate hikes, higher would add to them."
     },
     {
      "date": "Dec 24",
-     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light this week."
+     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light."
     }
    ]
   },
@@ -925,79 +931,79 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "neutral",
-   "headline": "Russell 2000 inches up 0.32% as smaller companies trail the big indexes",
-   "summary": "Car-shopping site Cars.com, a smaller company, jumped 32% after Capital One agreed to buy it for $17 a share in cash, about $993 million. AST SpaceMobile rose as much as 20% during the day on a deal with a joint venture of AT&T, Verizon and T-Mobile. Many Fed officials expect at least two more rate hikes next year. New home sales for November come out on December 23.",
+   "headline": "Russell 2000 falls 0.7% as smaller companies slip with the market",
+   "summary": "Flowers Foods, the maker of Nature's Own bread, jumped 16.9% after an investor group called Hestia Capital pushed for changes to its board and plans. Brent oil rose 3.6% to $93.90 a barrel, which raises costs for small trucking and shipping firms. Fed officials reportedly expect at least two more rate hikes next year. Even after Tuesday, the index is up 7.9% this year, the most of the four main indexes.",
    "bull": [
-    "The index is up 8.6% this year, ahead of the S&P 500's 7.4%, so smaller companies have done well over the full year.",
-    "Capital One's $993 million deal for Cars.com shows big companies paying high prices for smaller ones, which can lift similar stocks.",
-    "Four straight gains added about 4.3% since December 15, so buyers are still coming back to smaller stocks."
+    "The index is up 7.9% this year, more than the S&P 500's 6.9%, so smaller companies have done well over the full year.",
+    "Flowers Foods' 16.9% jump shows outside investors pushing for changes can lift smaller companies' stock prices.",
+    "Since its December 15 close of 2,585.55 the index is still up about 3.5%, so most of last week's rebound is intact."
    ],
    "bear": [
-    "The index rose only 0.32%, about half of the S&P 500's 0.66%, so money is still favoring the biggest companies.",
-    "The 10-year rate at 5.01% raises costs for small firms that borrow at changing rates.",
-    "Many Fed officials expect at least two more rate hikes next year, which would squeeze small companies' profits further."
+    "Weaker consumer confidence hurts small companies more, because most of their sales come from US shoppers.",
+    "The 10-year rate near 5% and expected Fed hikes raise borrowing costs for small firms with loans that change rates.",
+    "Oil up about $10 in a week adds fuel and shipping costs that small companies often can't pass on to customers."
    ],
    "nextEvent": "Dec 23: November PCE inflation report",
    "sources": [
     {
-     "title": "How major US stock indexes fared Monday 12/21/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+     "title": "How major US stock indexes fared Tuesday 12/22/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-     "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+     "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
      "outlet": "Associated Press",
-     "date": "Dec 21, 2026"
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 21, 2026"
+     "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 22, 2026"
     },
     {
-     "title": "Stocks close higher for third day but Micron weighs on chip rally",
-     "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
-     "outlet": "Reuters",
-     "date": "Dec 18, 2026"
+     "title": "Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 22, 2026"
     }
    ],
-   "checkedAt": "2026-12-22T11:39:29.347Z",
-   "updatedAt": "2026-12-21T23:08:46.798Z",
+   "checkedAt": "2026-12-22T23:08:39.454Z",
+   "updatedAt": "2026-12-22T23:08:39.454Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,695.66",
-     "note": "close, Dec 21"
+     "value": "2,676.87",
+     "note": "close, Dec 22"
     },
     {
-     "label": "Dec 21",
-     "value": "+0.32%",
-     "note": "up 8.49 points"
+     "label": "Dec 22",
+     "value": "-0.70%",
+     "note": "down 18.79 points"
     },
     {
-     "label": "Since Dec 15",
-     "value": "+4.3%",
-     "note": "from 2,585.55"
+     "label": "This week",
+     "value": "-0.4%",
+     "note": "down 10.30 points"
     },
     {
      "label": "This year",
-     "value": "+8.6%",
+     "value": "+7.9%",
      "note": "best of the 4 indexes"
     }
    ],
-   "whyMoved": "The Russell 2000 rose 8.49 points, or 0.32%, from 2,687.17 on Friday to 2,695.66 on Monday, December 21, its fourth gain in a row but the smallest gain of the main indexes. Since its December 15 close of 2,585.55, it is up about 4.3%, less than the S&P 500's 6.6%. The 10-year Treasury rate rose to 5.01% from 4.98%, and smaller companies often borrow at rates that change, so higher rates eat into their profits faster than at giant companies with lots of cash. Even so, the index is up 8.6% this year, the most of the four main indexes.",
+   "whyMoved": "The Russell 2000 fell 18.79 points, or 0.70%, from 2,695.66 on Monday to 2,676.87 on Tuesday, December 22, a bigger drop than the S&P 500's 0.42%. It is now down 0.4% for the week, while the S&P 500 is still up 0.2%. A report showed consumer confidence fell more than expected, partly because of higher interest rates, and smaller companies depend more on US shoppers than giants that sell around the world. Many small firms also borrow at rates that change, so with the 10-year Treasury rate near 5%, their loan costs eat into profits faster.",
    "watch": [
     {
      "date": "Dec 23",
-     "what": "November PCE inflation, final third-quarter GDP and November new home sales. Cooler inflation and steady home sales would help small builders and banks; hot inflation would raise rate fears."
+     "what": "November PCE inflation, final third-quarter GDP and November new home sales. Cooler inflation and steady home sales would help small builders and banks; hot inflation would raise rate-hike fears."
     },
     {
      "date": "Dec 24",
-     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light this week."
+     "what": "Markets close early on Christmas Eve and are shut on Christmas Day, so trading is usually light."
     }
    ]
   },
@@ -1222,34 +1228,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-21",
-  "why": "On Monday, December 21, stocks rose for a fourth day in a row, the S&P 500's longest winning streak since October, as some AI chip stocks like Broadcom (up 2.4%) bounced back. General Motors jumped 7.4%, the best in the S&P 500, while Anthropic fell 4.2% on its first day in the Nasdaq-100. Smaller companies in the Russell 2000 gained less, and the 10-year Treasury rate rose to 5.01%, which makes borrowing cost more.",
+  "date": "2026-12-22",
+  "why": "On Tuesday, December 22, stocks ended a four-day winning streak after Congress passed a bill to keep the most advanced U.S. computer chips out of China, which could shrink chip makers' sales. Nvidia fell 4.6% and AMD 5.8%, so the tech-heavy Nasdaq dropped the most, while the Dow barely moved. Smaller companies in the Russell 2000 slipped too, and a report showed shoppers felt less confident than expected.",
   "sources": [
    {
-    "title": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-    "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+    "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+    "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
     "outlet": "Associated Press",
-    "date": "Dec 21, 2026"
+    "date": "Dec 22, 2026"
    },
    {
-    "title": "How major US stock indexes fared Monday 12/21/2026",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+    "title": "How major US stock indexes fared Tuesday 12/22/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
     "outlet": "Associated Press",
-    "date": "Dec 21, 2026"
+    "date": "Dec 22, 2026"
    },
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-    "outlet": "Yahoo Finance",
-    "date": "Dec 21, 2026"
+    "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+    "outlet": "The Motley Fool",
+    "date": "Dec 22, 2026"
    },
    {
-    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-    "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
-    "outlet": "Yahoo Finance",
-    "date": "Dec 21, 2026"
+    "title": "Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+    "outlet": "The Company Chronicle",
+    "date": "Dec 22, 2026"
    }
   ],
-  "updatedAt": "2026-12-21T23:08:46.735Z"
+  "updatedAt": "2026-12-22T23:08:39.401Z"
  }
 }
