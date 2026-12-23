@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T18:10:24Z",
+ "updated": "2026-12-23T18:06:43Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 224.91,
-   "week": 18.1,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 11% above today's price.",
+   "price": 230.1,
+   "week": 20.8,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 8% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 81.95,
-   "week": 2.0,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 24% above today's price.",
+   "price": 82.97,
+   "week": 3.2,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 23% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.9
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 271.07,
-   "week": 8.1,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 21% above today's price.",
+   "price": 271.58,
+   "week": 8.3,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 20% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -36,40 +36,40 @@
   {
    "ticker": "SMCI",
    "name": "Super Micro Computer",
-   "price": 25.8,
-   "week": 22.4,
-   "why": "Up 22.4% in the last 5 market days, with mostly good news this week.",
+   "price": 27.14,
+   "week": 28.7,
+   "why": "Up 28.7% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Super Micro Computer (NASDAQ:SMCI) Is a Cheap Value Stock Backed by Strong Growth",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRENOcW11dWxCMkQtdVlLZExsd21leC1fV3RsbEJGZERfWjFHTG5CZnN5LWdfM1JSb3RPdzh4RFlaandhNUJvS2tQOENPN05Db0k5ZklKWkdFdm5DTUR3akU0c2NhWk9ZckFsSmVaZFR0cTkzeWFlM3p3M0xjaENoUTBXSWg4cWxpd0hmRWIwZFlkeE4xemNETGRjcTVTOXRwbUl1NExLbXhVSm9hVkpNYmdmR1lWZmZvLXBRYUtVZTZ2blBlT1ltdjlB?oc=5",
-    "source": "ChartMill",
-    "date": "2026-12-19"
-   }
-  },
-  {
-   "ticker": "ARM",
-   "name": "Arm",
-   "price": 186.82,
-   "week": 19.4,
-   "why": "Up 19.4% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
-    "source": "Startup Fortune",
-    "date": "2026-12-19"
+    "title": "Super Micro Computer climbs 7% amid broader tech rally (SMCI)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlVLZDU0ajBxMUc3RG15VU5tTnBXd0xQNkJid2c0a2R3TDB2YkN1blNmLWt0ZG1va0wzeUFBYzAwR2tLNzFNUXIxSkEyaW5tSFY4ZHJxMEwwSFdya3NVc3RnR09pYTg2d0FEWmFCZTlVbDcyUE8xU3VkNE9Ma3BTRnB5dUU1NjQ3VVUwQmx5VFFqeG1lWXc?oc=5",
+    "source": "Seeking Alpha",
+    "date": "2026-12-16"
    }
   },
   {
    "ticker": "DELL",
    "name": "Dell Technologies",
-   "price": 343.3,
-   "week": 15.1,
-   "why": "Up 15.1% in the last 5 market days, with mostly good news this week.",
+   "price": 356.85,
+   "week": 19.6,
+   "why": "Up 19.6% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Dell Technologies (DELL) is an Incredible Growth Stock: 3 Reasons Why",
     "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-incredible-growth-164503830.html",
     "source": "Zacks",
     "date": "2026-12-22"
+   }
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "price": 477.42,
+   "week": 14.8,
+   "why": "Up 14.8% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-175012806.html",
+    "source": "24/7 Wall St.",
+    "date": "2026-12-23"
    }
   }
  ]
