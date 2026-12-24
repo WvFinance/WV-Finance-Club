@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T18:06:43Z",
+ "updated": "2026-12-24T17:54:59Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 230.1,
-   "week": 20.8,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 8% above today's price.",
+   "price": 234.8,
+   "week": 6.9,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 6% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 82.97,
-   "week": 3.2,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 23% above today's price.",
+   "price": 84.28,
+   "week": 5.2,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 21% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.9
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 271.58,
-   "week": 8.3,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 20% above today's price.",
+   "price": 274.18,
+   "week": 5.7,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 19% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
-   "ticker": "SMCI",
-   "name": "Super Micro Computer",
-   "price": 27.14,
-   "week": 28.7,
-   "why": "Up 28.7% in the last 5 market days, with mostly good news this week.",
+   "ticker": "RIVN",
+   "name": "Rivian Automotive",
+   "price": 13.05,
+   "week": 10.4,
+   "why": "Up 10.4% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Super Micro Computer climbs 7% amid broader tech rally (SMCI)",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlVLZDU0ajBxMUc3RG15VU5tTnBXd0xQNkJid2c0a2R3TDB2YkN1blNmLWt0ZG1va0wzeUFBYzAwR2tLNzFNUXIxSkEyaW5tSFY4ZHJxMEwwSFdya3NVc3RnR09pYTg2d0FEWmFCZTlVbDcyUE8xU3VkNE9Ma3BTRnB5dUU1NjQ3VVUwQmx5VFFqeG1lWXc?oc=5",
-    "source": "Seeking Alpha",
-    "date": "2026-12-16"
+    "title": "Rivian Stock Surges After Strong Profit Forecast",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlltUFRnR0d5YVk3S3NTZUhSR2xXR0R3OWZhZ3B0QVpGeUh3eVV5LTRRcjdZVV9hNWJDcnNBNDd2RzlrUkJvV3dmZUxINVRCaHRoRXJVMU5Ma09uUDh3bGNmbGhFd003LU56QUJoUC1Fb21ib3lRdmZhcVlPVmdhbkpLTDg0a2pEWTBhQ3BvT3BiUUVvWF9EakJpR1dvdFdOZjliVEJaaXlETlpoM2c?oc=5",
+    "source": "Benzinga",
+    "date": "2026-12-21"
    }
   },
   {
-   "ticker": "DELL",
-   "name": "Dell Technologies",
-   "price": 356.85,
-   "week": 19.6,
-   "why": "Up 19.6% in the last 5 market days, with mostly good news this week.",
+   "ticker": "GM",
+   "name": "General Motors",
+   "price": 91.64,
+   "week": 9.9,
+   "why": "Up 9.9% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Dell Technologies (DELL) is an Incredible Growth Stock: 3 Reasons Why",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-incredible-growth-164503830.html",
-    "source": "Zacks",
-    "date": "2026-12-22"
+    "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHB6RUlfb1pudGpYWGxOSDh2OEZqeGdXSUwwa1dSeFZGSjdyNlFRd1VpZGhrVVVDTWYtbXMza0I2SFBWZTRXbGxGZ0Y4cUNYM3lPLW4yWXpDeVA2NDd0RVh1RFFUWUNzaXNuVEZocE1WdHNRdGFOVmNyNjg5SnZEcTR2YTJGbFlLZ3pZRmVhazdfLUlxZUFvZ2xYLVdvWl8zODJjQ1F0UnE4UFVX?oc=5",
+    "source": "TIKR.com",
+    "date": "2026-12-21"
    }
   },
   {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices",
-   "price": 477.42,
-   "week": 14.8,
-   "why": "Up 14.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "F",
+   "name": "Ford Motor",
+   "price": 12.72,
+   "week": 9.6,
+   "why": "Up 9.6% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-175012806.html",
-    "source": "24/7 Wall St.",
-    "date": "2026-12-23"
+    "title": "Ford Motor (F) Rises But Trails Market: What Investors Should Know",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXQ1QTQ5bDdrYUZBVjkwV3JJNFR2a21EckhZaGZndHB6YloxNHl5c01iVWZzNE9qZTFyZjgySkxLbUMzcm9XLWM3cW1JVW43TThZdHZibFM0bDJhV0E4TE9DekI4bGJmd3RYdFhuLU1nblRRUTRyM1Q5dVpnVGY5N1ctdkl6V3l5SG9tWUhJSV9sTkRL?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2026-12-17"
    }
   }
  ]
