@@ -3,16 +3,16 @@
  "briefs": [
   {
    "bear": [
-    "Inflation at 3.8% is far above the Fed's 2% goal, and traders now see about an 85% chance of another rate hike on January 27.",
-    "The 10-year Treasury rate stayed near 5.02%; higher rates make future company profits worth less today, which can weigh on stock prices.",
-    "New home sales fell 11.1% and long-lasting goods orders fell 1.6% in November, early signs that high rates are slowing parts of the economy."
+    "The 10-year Treasury rate is about 5.03%; high rates make future profits worth less today and make borrowing costly.",
+    "Traders see about an 83% chance the Fed raises rates again in January, after a hike on December 9 to 4.00%-4.25%.",
+    "China may answer a new US law limiting its access to AI chips, which could hurt big tech companies that sell there."
    ],
    "bull": [
-    "The trade truce now lasts to July 10 instead of January 10, giving companies that buy from or sell to China six more months of calmer rules.",
-    "Nvidia won back most of Tuesday's 4.6% loss in one day, a sign buyers still want AI chip stocks after a scare.",
-    "Industrial and technology stock funds each rose about 1.3%, so the gains were spread wider than a few chip names."
+    "438 of 500 stocks rose on Thursday, so the rally was broad, not driven only by a few big tech names.",
+    "The trade truce now lasts to July 10 instead of January 10, giving companies that trade with China six more months of steadier rules.",
+    "Weekly jobless claims stayed at 181,000, and the 4-week average of 184,500 is the lowest since 1969, so very few people are losing jobs."
    ],
-   "headline": "S&P 500 gains 0.8% as Nvidia bounces back and the U.S.-China truce is extended",
+   "headline": "S&P 500 rises 0.7% on Christmas Eve and gains 1.8% for the week",
    "market": true,
    "name": "S&P 500",
    "nextEvent": "Jan 27: Fed interest rate decision",
@@ -20,82 +20,92 @@
    "sentiment": "bullish",
    "sources": [
     {
-     "title": "US stocks rise in their last full day of trading for the week",
-     "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "Associated Press",
-     "date": "Dec 23, 2026"
+     "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+     "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+     "outlet": "N Global News",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000",
-     "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 23, 2026"
+     "title": "Did Large Caps Beat Small Caps in the Holiday-Shortened Week, 1.79% Versus 1.12%?",
+     "url": "https://kalkine.com/news/general-news/did-large-caps-beat-small-caps-in-the-holiday-shortened-week-179-versus-112",
+     "outlet": "Kalkine Media",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "investingLive Americas FX news wrap 23 Dec: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
-     "outlet": "investingLive",
-     "date": "Dec 23, 2026"
+     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Markets today: U.S. stocks rise in week's last full day of trading",
-     "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "BNN Bloomberg",
+     "title": "Dow Jones closes at 50,539 on Christmas Eve, market shut Friday",
+     "url": "https://el-balad.com/17079010",
+     "outlet": "El Balad",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "US jobless claims hold at 181,000 as four-week average falls to lowest since 1969",
+     "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+     "outlet": "Stock Analysis",
      "date": "Dec 23, 2026"
     }
    ],
-   "summary": "November PCE prices, the Fed's favorite inflation measure, rose 3.8% from a year earlier, a bit above the 3.7% forecast, and 3.4% without food and energy. Third-quarter growth was confirmed at a strong 4.3% yearly pace, but November new home sales fell 11.1% to 562,000 and factory orders for long-lasting goods dropped 1.6%. U.S. oil fell about 3.6% to near $81 a barrel after Trump said there were no plans for more military action against Iran. Southwest Airlines rose 3.8% and United 2.2% because fuel is one of their biggest costs.",
+   "summary": "Trading was light, with about 10.42 billion shares changing hands versus a normal 18.6 billion, so moves can be bigger than the buying behind them. The VIX, a measure of how nervous traders are, fell 5.4% to 14.83, its lowest close since September 22. Gold rose 0.78% to $3,646.70 and Brent oil eased 0.3% to $88.22 a barrel. US markets are closed on Christmas Day and reopen Monday, December 28.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-23T23:08:36.583Z",
+   "updatedAt": "2026-12-24T23:09:05.006Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-24T11:41:16.643Z",
+   "checkedAt": "2026-12-24T23:09:05.006Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,378.44",
-     "note": "close, Dec 23"
+     "value": "7,430.93",
+     "note": "close, Dec 24"
     },
     {
      "label": "1-day move",
-     "value": "+0.82%",
-     "note": "up 60.37 points, Dec 23"
+     "value": "+0.71%",
+     "note": "up 52.48 points, Dec 24"
     },
     {
-     "label": "Inflation (PCE)",
-     "value": "3.8%",
-     "note": "Nov, vs a year ago"
+     "label": "This week",
+     "value": "+1.78%",
+     "note": "2nd weekly gain in a row"
     },
     {
      "label": "This year",
-     "value": "+7.8%",
-     "note": "through Dec 23"
+     "value": "+8.6%",
+     "note": "through Dec 24"
     }
    ],
-   "whyMoved": "The S&P 500 rose 60.37 points, or 0.82%, to 7,378.44 on Wednesday, December 23, winning back more than Tuesday's 0.42% drop. Chip stocks led: Nvidia gained 4.4% after a 4.6% fall the day before, Broadcom rose 2.8% and AMD 2.5%, as President Trump showed doubts about signing the bill that limits chip sales to China. Gains grew late in the day when Treasury Secretary Scott Bessent said the U.S. and China agreed to extend their trade truce six months, to July 10. A handful of giant tech companies make up a big share of the index's value, so news that protects their China sales lifts the whole index.",
+   "whyMoved": "The S&P 500 rose 52.48 points, or 0.71%, to 7,430.93 on Thursday, December 24, in a short session that ended at 1 p.m. It has climbed 7.8% in seven trading days from 6,893.46 on December 15, helped by Wednesday's deal to extend the U.S.-China trade truce by six months, to July 10. Communication companies like Meta and Alphabet led with a 1.2% gain, and 438 of the 500 stocks rose while only 60 fell. When gains are spread across most companies, not just a few giants, it shows buyers are confident in the whole market, not one hot group.",
    "watch": [
     {
-     "date": "Dec 24",
-     "what": "Markets close early at 1pm ET on Christmas Eve and are shut on Christmas Day, so trading is usually light and moves can be small or jumpy."
+     "date": "Dec 28",
+     "what": "Markets reopen after Christmas, and the government sells $69 billion of 2-year and $70 billion of 5-year notes; weak demand could push interest rates above 5% higher."
+    },
+    {
+     "date": "Dec 30",
+     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 85%; a pause would be a pleasant surprise for stocks, a hike is mostly expected."
+     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 83%; a pause would be a pleasant surprise, a hike is mostly expected."
     }
    ]
   },
   {
    "bear": [
-    "The chip bill is still waiting for the President, and China may answer with limits on rare earth metals that tech companies need.",
-    "Cadence and Synopsys won back almost none of their 10%-plus drops, so worry about China sales for chip software lingers.",
-    "Inflation at 3.8% keeps rate-hike odds near 85% for January 27, and higher rates usually hurt fast-growing tech stocks most."
+    "The Nasdaq is still 8.7% below its October 6 record, so it has not fully recovered from the fall's selloff.",
+    "Marvell fell 2.4% and AMD 1.3%, showing chip stocks still worry about the US law limiting sales to China.",
+    "With the 10-year Treasury rate near 5.03%, fast-growing tech companies look less attractive, since their big profits are far in the future."
    ],
    "bull": [
-    "Nvidia won back most of Tuesday's 4.6% loss in one day, showing buyers still want AI chip stocks.",
-    "The trade truce now runs to July 10 instead of January 10, lowering the chance of new tariffs on tech goods soon.",
-    "The Nasdaq is up 7.7% this year, and Wednesday's gain put it back above 25,000."
+    "Meta and Alphabet led a 1.2% gain in communication stocks, a sign big ad-selling tech companies are back in favor.",
+    "The Nasdaq is up 1.2% this week and has won back much of its slide from the October 6 record.",
+    "The longer trade truce, now to July 10, lowers the chance of new tariffs on phones, chips and computers soon."
    ],
-   "headline": "Nasdaq jumps 1.1% as chip stocks bounce back from Tuesday's China bill selloff",
+   "headline": "Nasdaq gains 0.6% to 25,187 as Meta and Alphabet climb on Christmas Eve",
    "market": true,
    "name": "Nasdaq",
    "nextEvent": "Jan 27: Fed interest rate decision",
@@ -103,67 +113,71 @@
    "sentiment": "bullish",
    "sources": [
     {
-     "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000",
-     "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 23, 2026"
+     "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+     "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+     "outlet": "N Global News",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "US stocks rise in their last full day of trading for the week",
-     "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "Associated Press",
-     "date": "Dec 23, 2026"
+     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "investingLive Americas FX news wrap 23 Dec: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
-     "outlet": "investingLive",
-     "date": "Dec 23, 2026"
+     "title": "Did Large Caps Beat Small Caps in the Holiday-Shortened Week, 1.79% Versus 1.12%?",
+     "url": "https://kalkine.com/news/general-news/did-large-caps-beat-small-caps-in-the-holiday-shortened-week-179-versus-112",
+     "outlet": "Kalkine Media",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Markets today: U.S. stocks rise in week's last full day of trading",
-     "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "BNN Bloomberg",
-     "date": "Dec 23, 2026"
+     "title": "Dow Jones closes at 50,539 on Christmas Eve, market shut Friday",
+     "url": "https://el-balad.com/17079010",
+     "outlet": "El Balad",
+     "date": "Dec 24, 2026"
     }
    ],
-   "summary": "Chip design software makers barely recovered: Cadence rose 0.4% after a 13.9% drop Tuesday, and Synopsys rose 0.1% after falling 10.7%. China is weighing new limits on rare earth metal exports, which are needed for electronics, in response to the chip bill. The Nasdaq-100, its 100 biggest companies, rose 1.22% to 27,865.04. A report said OpenAI may owe at least $90 billion for computing power in 2027, a reminder of how much AI costs to build.",
+   "summary": "The Nasdaq gained 1.2% this week but is still about 8.7% below its October 6 record close of 27,599.79. Dell rose 2.48%, while WhiteFiber, which rents computers for AI, fell 11.23% after warning about its sales. China is weighing a response to a new US law that limits its access to advanced AI chips. Trading volume was only about 10.42 billion shares, well under the normal 18.6 billion.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-23T23:08:36.583Z",
+   "updatedAt": "2026-12-24T23:09:05.006Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-24T11:41:16.643Z",
+   "checkedAt": "2026-12-24T23:09:05.006Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "25,028.96",
-     "note": "close, Dec 23"
+     "value": "25,187.15",
+     "note": "close, Dec 24"
     },
     {
      "label": "1-day move",
-     "value": "+1.14%",
-     "note": "up 282.98 points, Dec 23"
+     "value": "+0.63%",
+     "note": "up 158.19 points, Dec 24"
     },
     {
-     "label": "Chip index",
-     "value": "+1.7%",
-     "note": "Philadelphia Semis, Dec 23"
+     "label": "This week",
+     "value": "+1.2%",
+     "note": "through Dec 24"
     },
     {
-     "label": "This year",
-     "value": "+7.7%",
-     "note": "through Dec 23"
+     "label": "Below record",
+     "value": "8.7%",
+     "note": "record 27,599.79, Oct 6"
     }
    ],
-   "whyMoved": "The Nasdaq rose 282.98 points, or 1.14%, to 25,028.96 on Wednesday, December 23, the best of the main indexes, after falling 1.08% on Tuesday. Nvidia rose 4.4% to $140.81, Broadcom 2.8% and AMD 2.5%, and a chip stock index gained 1.7%, after reports that President Trump has doubts about signing the bill that limits advanced chip sales to China. Late in the day the U.S. said its trade truce with China will last six more months, to July 10. Chip makers earn a big part of their growth selling AI hardware worldwide, so calmer China news helps the Nasdaq more than other indexes.",
+   "whyMoved": "The Nasdaq rose 158.19 points, or 0.63%, to 25,187.15 on Thursday, December 24, in a session that closed early at 1 p.m. Meta and Alphabet helped communication companies gain 1.2%, the best group in the S&P 500, while chip stocks were mixed: Nvidia rose 0.7%, but Marvell fell 2.4% and AMD 1.3%. Anthropic shares closed 2.7% higher. Meta and Alphabet earn most of their money from ads, so their rise shows investors expect ad spending to stay strong into 2027.",
    "watch": [
     {
-     "date": "Dec 24",
-     "what": "Markets close early at 1pm ET on Christmas Eve and are shut on Christmas Day, so trading is usually light and moves can be small or jumpy."
+     "date": "Dec 28",
+     "what": "Markets reopen after Christmas, and the government sells $69 billion of 2-year and $70 billion of 5-year notes; weak demand could push interest rates above 5% higher."
+    },
+    {
+     "date": "Dec 30",
+     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 85%; a pause would be a pleasant surprise for stocks, a hike is mostly expected."
+     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 83%; a pause would be a pleasant surprise, a hike is mostly expected."
     }
    ]
   },
@@ -608,85 +622,83 @@
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
    "sentiment": "neutral",
-   "headline": "Bitcoin holds near $47,000 as hotter inflation raises rate-hike bets",
-   "summary": "US bitcoin funds lost $77.4 million on December 22, bringing December's withdrawals to about $2 billion. More than $611 million of borrowed crypto bets were forced closed in 24 hours, about $336 million of them in bitcoin. China proposed widening its bitcoin mining ban to cover mining machines and repairs, with public comments open until January 21, 2027. Bitcoin is about 21% below its December 1 close of $59,627.",
+   "headline": "Bitcoin climbs back above $48,000 in thin Christmas Eve trading",
+   "summary": "Bitcoin has swung between about $42,000 and $49,500 in recent weeks, and traders watch $49,500 as the top of that range. US bitcoin funds had about $217 million of outflows earlier this week, so big investors are still cautious. On Wednesday it dipped near $46,073 after November inflation came in at 3.8%, above forecasts. Holiday trading is thin, so smaller orders can move the price more than usual.",
    "bull": [
-    "Bitcoin gained about 7.5% over the past week after the quantum-security notes calmed a long-term worry about its safety.",
-    "Most of the $611 million in forced-closed bets were bets on falling prices, which pushed the price up quickly.",
-    "Third-quarter US growth was confirmed at a strong 4.3% pace, and a strong economy has often helped bitcoin."
+    "Bitcoin reached its highest level since December 13 and briefly topped $49,000 on Thursday.",
+    "About $71 million of bets on falling prices were forced closed in an hour, which pushed the price up quickly.",
+    "The quantum-security notes eased a worry that future computers could crack Bitcoin, a fear that had weighed on it in December."
    ],
    "bear": [
-    "US bitcoin funds have lost about $2 billion in December, so big investors are still pulling money out.",
-    "November inflation of 3.8% raised the odds of another rate hike to about 85%, which tends to hurt coins that pay no interest.",
-    "Bitcoin is down about 46% from a year ago, when it was near $87,400."
+    "US bitcoin funds lost about $217 million earlier this week, so big investors have not come back yet.",
+    "November inflation of 3.8% keeps a Fed rate hike in January likely, which tends to hurt assets that pay no interest.",
+    "Bitcoin is still stuck below $49,500, the top of its range, and thin holiday trading can reverse gains quickly."
    ],
-   "nextEvent": "Dec 25: about $9 billion of bitcoin options expire",
+   "nextEvent": "Jan 27: Fed interest rate decision",
    "sources": [
     {
-     "title": "Bitcoin Nears $47,000 as US Inflation Boosts Rate-Hike Bets",
-     "url": "https://www.gncrypto.news/news/bitcoin-nears-47000-as-us-inflation-boosts-rate-hike-bets/",
-     "outlet": "GNcrypto",
-     "date": "Dec 23, 2026"
+     "title": "Bitcoin clears $48,000 as AI cryptography notes clash with hot inflation data",
+     "url": "https://www.fxleaders.com/news/2026/12/24/bitcoin-clears-48000-as-ai-cryptography-notes-clash-with-hot-inflation-data/",
+     "outlet": "FX Leaders",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Bitcoin at $47,270, Ether at $1,523: crypto prices today, December 23, 2026",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 23, 2026"
+     "title": "Bitcoin Reclaims $49,000 on Christmas Eve as Oil Drops and Quantum Fears Ease",
+     "url": "https://tilt.now/news/story/2026-12-24-bitcoin-reclaims-49-000-on-christmas-eve-as-oil-drops-and-1g9sup858dwpugnmxcm3psi6h",
+     "outlet": "Tilt",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Current price of Bitcoin for Dec. 23, 2026",
-     "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 23, 2026"
+     "title": "Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve",
+     "url": "https://cryptonews.net/news/bitcoin/33945136/",
+     "outlet": "Crypto Briefing",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Crypto Market Stays Cautious as US PCE Inflation Soars to 3.8% in November",
-     "url": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/",
-     "outlet": "The Coin Republic",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Bitcoin Price Rebounded 5.5% After Last PCE Data. Will It Repeat?",
-     "url": "https://www.cryptotimes.io/2026/12/23/bitcoin-price-rebounded-5-5-after-last-pce-data-will-it-repeat/",
-     "outlet": "The Crypto Times",
-     "date": "Dec 23, 2026"
+     "title": "Bitcoin and Ether Rally on Christmas Eve: What Traders Should Watch Next",
+     "url": "https://blog.e8markets.com/article/bitcoin-and-ether-rally-on-christmas-eve-what-traders-should-watch-next",
+     "outlet": "E8 Markets",
+     "date": "Dec 24, 2026"
     }
    ],
-   "updatedAt": "2026-12-23T23:08:36.580Z",
-   "checkedAt": "2026-12-24T11:41:16.643Z",
+   "updatedAt": "2026-12-24T23:09:05.004Z",
+   "checkedAt": "2026-12-24T23:09:05.004Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $46,900",
-     "note": "afternoon, Dec 23"
+     "value": "about $48,700",
+     "note": "evening, Dec 24"
     },
     {
-     "label": "24-hour change",
-     "value": "about +4.4%",
-     "note": "morning, Dec 23"
+     "label": "1-day move",
+     "value": "about +3.6%",
+     "note": "vs about $47,000, Dec 23"
+    },
+    {
+     "label": "Recent range",
+     "value": "$42K-$49.5K",
+     "note": "choppy December"
     },
     {
      "label": "ETF outflows",
-     "value": "$77.4M",
-     "note": "Dec 22; ~$2B in Dec"
-    },
-    {
-     "label": "Past year",
-     "value": "-46%",
-     "note": "vs about $87,400"
+     "value": "about $217M",
+     "note": "earlier this week"
     }
    ],
-   "whyMoved": "Bitcoin traded near $46,900 on Wednesday afternoon, December 23, up about 4.4% from a day earlier, after a jump on Tuesday that briefly took it above $49,000. That rally followed Anthropic posting research notes that reviewed a proposed Bitcoin upgrade meant to resist future quantum computers, though the notes change nothing on the network itself. On Wednesday it slipped toward $46,000 after November inflation came in at 3.8%, above the 3.7% forecast, which raised the odds of a Fed rate hike on January 27 to about 85%. Higher rates pull money toward savings that pay interest and away from coins that pay none, so inflation news moves bitcoin a lot.",
+   "whyMoved": "Bitcoin traded near $48,700 on Thursday evening, December 24, up about 3.6% from Wednesday, after briefly passing $49,000 during the day. It reached about $48,300 early Thursday, its highest since December 13, as traders who had bet on falling prices were forced to buy back, with about $71 million of those bets closed in one hour. Traders linked the jump to Anthropic's 222 research notes on protecting Bitcoin from future quantum computers, which eased a long-term safety worry, though the notes do not change Bitcoin's code. Bitcoin has no profits, so its price depends on how many people want to hold it, and big swings in worry or excitement move it a lot.",
    "watch": [
     {
      "date": "Dec 25",
-     "what": "More than $9 billion of bitcoin options contracts end on the Deribit exchange, which can cause big price swings around that day."
+     "what": "About $10 billion of bitcoin options bets on Deribit are clustered near $45,000 and $50,000 around the holiday expiry, which can cause sharp swings."
+    },
+    {
+     "date": "Dec 30",
+     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. A hike is about 85% expected; a pause could help bitcoin, a hike plus talk of more could push it lower."
+     "what": "The Fed's next rate decision. A hike is mostly expected; a pause could help bitcoin, a hike plus talk of more could push it lower."
     }
    ]
   },
@@ -698,75 +710,79 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "neutral",
-   "headline": "Ether holds above $1,500 after an 11% weekly gain, despite fund outflows",
-   "summary": "Ether slipped about 0.9% in an hour after the November inflation report came out at 3.8%. Traders on Kalshi put the odds of a Fed rate hike on January 27 at 84%. More than $611 million of borrowed crypto bets were forced closed in 24 hours across the market. Other big coins also rose, with Solana and XRP each up about 3% in a day.",
+   "headline": "Ether rises back above $1,550 as crypto rallies on Christmas Eve",
+   "summary": "US ether funds lost $32.5 million on December 22, all from BlackRock's fund, ending three days of inflows worth about $118.8 million. Companies now hold about 8.16 million ether, about 6.7% of all coins, and Bitmine alone owns about 6.1 million. A fear-and-greed gauge for crypto read 10, or 'Extreme Fear,' on December 23. Ether is still about 69% below its record of $4,946.",
    "bull": [
-    "Ether rose about 11% in a week, more than bitcoin's 7.5%, so buyers are coming back to it faster.",
-    "Ether funds took in nearly $119 million over three days before Monday's outflow, a change from weeks of withdrawals.",
-    "Ether climbed as high as $1,583 in the past day, showing buyers were willing to pay more during the rally."
+    "Ether climbed as high as about $1,602 on Thursday, its best level of the week, showing buyers stepped in during the rally.",
+    "Companies hold about 8.16 million ether, 6.7% of the supply, which takes coins off the market.",
+    "Ether funds took in about $118.8 million over three days before Monday's outflow, a change from weeks of withdrawals."
    ],
    "bear": [
     "BlackRock's ether fund lost $32.5 million on December 22, ending the short streak of fund inflows.",
-    "Higher inflation keeps a rate hike about 84% likely in January, which tends to hurt coins that pay little.",
-    "Over $611 million of borrowed crypto bets were forced closed in one day, a sign of wild swings that can quickly reverse gains."
+    "Ether gave back part of Thursday's jump, falling from about $1,602 to near $1,550, a sign the rally is shaky.",
+    "Ether is about 69% below its record of $4,946, and a crypto fear gauge sat at 10, 'Extreme Fear,' on December 23."
    ],
    "nextEvent": "Jan 27: Fed interest rate decision",
    "sources": [
     {
-     "title": "Crypto Market Stays Cautious as US PCE Inflation Soars to 3.8% in November",
-     "url": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/",
-     "outlet": "The Coin Republic",
+     "title": "Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window",
+     "url": "https://aroundprague.cz/en/news/us/why-is-ethereum-up-today-ether-reclaims-1-500-while-wall-street-opens-its-santa",
+     "outlet": "Around Prague",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "Bitcoin and Ether Rally on Christmas Eve: What Traders Should Watch Next",
+     "url": "https://blog.e8markets.com/article/bitcoin-and-ether-rally-on-christmas-eve-what-traders-should-watch-next",
+     "outlet": "E8 Markets",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "Ethereum Price Reclaims $1,500 After Claude Quantum Notes, PCE Data Next",
+     "url": "https://www.cryptotimes.io/2026/12/23/ethereum-price-reclaims-1500-after-claude-quantum-notes-pce-data-next/",
+     "outlet": "The Crypto Times",
      "date": "Dec 23, 2026"
     },
     {
-     "title": "Bitcoin at $47,270, Ether at $1,523: crypto prices today, December 23, 2026",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Current price of Bitcoin for Dec. 23, 2026",
-     "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
-     "outlet": "Fortune",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Bitcoin Nears $47,000 as US Inflation Boosts Rate-Hike Bets",
-     "url": "https://www.gncrypto.news/news/bitcoin-nears-47000-as-us-inflation-boosts-rate-hike-bets/",
-     "outlet": "GNcrypto",
+     "title": "Ether holds near $1,500 after ETF outflows",
+     "url": "https://adalytica.com/news/ether-etf-outflows-1500-59b34632",
+     "outlet": "Adalytica",
      "date": "Dec 23, 2026"
     }
    ],
-   "updatedAt": "2026-12-23T23:08:36.583Z",
-   "checkedAt": "2026-12-24T11:41:16.643Z",
+   "updatedAt": "2026-12-24T23:09:05.006Z",
+   "checkedAt": "2026-12-24T23:09:05.006Z",
    "about": "Ethereum is the second-largest cryptocurrency. Its network runs apps and digital contracts, and ether (ETH) is the coin used to pay for them.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,515",
-     "note": "Dec 23"
+     "value": "about $1,550",
+     "note": "evening, Dec 24"
     },
     {
-     "label": "Past week",
-     "value": "about +11%",
-     "note": "through Dec 23"
+     "label": "Day's high",
+     "value": "about $1,602",
+     "note": "Coinbase, Dec 24 morning"
     },
     {
      "label": "ETF outflows",
      "value": "$32.5M",
-     "note": "Dec 22"
+     "note": "Dec 22, all BlackRock"
     },
     {
-     "label": "24-hour high",
-     "value": "$1,583",
-     "note": "Coinbase, to Dec 23 morning"
+     "label": "Below record",
+     "value": "about 69%",
+     "note": "record $4,946"
     }
    ],
-   "whyMoved": "Ether traded near $1,515 on Wednesday, December 23, up about 3.7% in a day and about 11% over the past week, the strongest weekly gain among the biggest coins. It rose with bitcoin after Anthropic posted research notes on protecting crypto from future quantum computers, then held steady as November inflation came in at 3.8%, a bit above forecasts. US ether funds lost $32.5 million on December 22, all of it from BlackRock's fund, ending three days of inflows worth nearly $119 million. Ether's price depends a lot on whether big funds keep buying, so these money flows matter more than most daily news.",
+   "whyMoved": "Ether traded near $1,550 on Thursday evening, December 24, after jumping as high as about $1,602 in the morning, up from about $1,499 a day earlier. It rose with bitcoin and the stock market's holiday rally, with traders buying back bets on falling prices in thin trading. The sources named no ether-specific news behind the move; Anthropic's crypto research notes earlier in the week covered Bitcoin and Zcash, not Ethereum. Ether's price depends heavily on whether big funds and companies keep buying, so their flows matter more than most daily news.",
    "watch": [
     {
      "date": "Dec 25",
-     "what": "Large crypto options contracts end on Christmas Day, which can cause sharp price swings across coins, including ether."
+     "what": "Large crypto options contracts end around Christmas, which can cause sharp price swings across coins, including ether."
+    },
+    {
+     "date": "Dec 30",
+     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
     },
     {
      "date": "Jan 27",
@@ -862,79 +878,89 @@
    "order": 3,
    "symbol": "AMEX:DIA",
    "sentiment": "bullish",
-   "headline": "Dow climbs 325 points and closes back above 50,000 for the first time since Dec 9",
-   "summary": "Industrial stocks, a big part of the Dow, rose about 1.3% as a group. November PCE inflation came in at 3.8% from a year earlier, slightly above the 3.7% forecast, while weekly jobless claims fell to a low 181,000. Orders for long-lasting factory goods fell 1.6% in November, worse than the 0.6% drop expected, which matters for the Dow's machine and plane makers. U.S. oil fell about 3.6% to near $81 a barrel, which cuts costs for many companies but trims oil producers' profits.",
+   "headline": "Dow jumps 433 points to 50,539, the best of the big indexes on Christmas Eve",
+   "summary": "Weekly jobless claims held at 181,000, below the 190,000 expected, and the 4-week average of 184,500 is the lowest since 1969. Dow member Nvidia rose 0.7% on Thursday after jumping 4.4% on Wednesday. The 10-year Treasury rate held near 5.03%, and Brent oil eased 0.3% to $88.22 a barrel. Trading was light, with about 10.42 billion shares traded versus a normal 18.6 billion.",
    "bull": [
-    "The Dow is back above 50,000 and up 1.1% this week, so it has more than made up Tuesday's small dip.",
-    "A longer trade truce, now to July 10, helps Dow companies that sell abroad, like Apple, Boeing and Caterpillar.",
-    "Jobless claims of 181,000 show few people are losing jobs, which supports spending at Dow stores and banks."
+    "The Dow gained 1.95% this week, the most of the four main indexes, and closed above 50,000 two days in a row.",
+    "Jobless claims of 181,000 show very few layoffs, which supports spending at Dow companies like Walmart, Home Depot and big banks.",
+    "Bank of America rose 1.2% and lifted bank stocks; banks like JPMorgan and Goldman Sachs are big parts of the Dow."
    ],
    "bear": [
-    "Orders for long-lasting goods fell 1.6%, and companies' orders for equipment dropped 1.5%, a warning for Dow industrial companies.",
-    "Traders see about an 85% chance the Fed raises rates again on January 27, which makes borrowing costlier for businesses and shoppers.",
-    "The Dow is up only 4.3% this year, about half as much as the Russell 2000's 8.3%."
+    "Traders see about an 83% chance of another Fed rate hike in January, which makes loans costlier for businesses and shoppers.",
+    "Trading volume was little more than half of normal, so a quiet holiday rally may not show what most investors really think.",
+    "China may strike back at a new US law limiting its access to AI chips, a risk for Dow companies that sell a lot there."
    ],
    "nextEvent": "Jan 27: Fed interest rate decision",
    "sources": [
     {
-     "title": "US stocks rise in their last full day of trading for the week",
-     "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "Associated Press",
+     "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+     "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+     "outlet": "N Global News",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "Dow Jones closes at 50,539 on Christmas Eve, market shut Friday",
+     "url": "https://el-balad.com/17079010",
+     "outlet": "El Balad",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "Did Large Caps Beat Small Caps in the Holiday-Shortened Week, 1.79% Versus 1.12%?",
+     "url": "https://kalkine.com/news/general-news/did-large-caps-beat-small-caps-in-the-holiday-shortened-week-179-versus-112",
+     "outlet": "Kalkine Media",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "US jobless claims hold at 181,000 as four-week average falls to lowest since 1969",
+     "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+     "outlet": "Stock Analysis",
      "date": "Dec 23, 2026"
     },
     {
-     "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000",
-     "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "investingLive Americas FX news wrap 23 Dec: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
-     "outlet": "investingLive",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Markets today: U.S. stocks rise in week's last full day of trading",
-     "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "BNN Bloomberg",
-     "date": "Dec 23, 2026"
+     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 24, 2026"
     }
    ],
-   "checkedAt": "2026-12-24T11:41:16.643Z",
-   "updatedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T23:09:05.005Z",
+   "updatedAt": "2026-12-24T23:09:05.005Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "50,106.46",
-     "note": "close, Dec 23"
+     "value": "50,539.15",
+     "note": "close, Dec 24"
     },
     {
      "label": "1-day move",
-     "value": "+0.65%",
-     "note": "up 325.23 points, Dec 23"
+     "value": "+0.86%",
+     "note": "up 432.69 points, Dec 24"
     },
     {
      "label": "This week",
-     "value": "+1.1%",
-     "note": "through Dec 23"
+     "value": "+1.95%",
+     "note": "best of the 4 indexes"
     },
     {
-     "label": "This year",
-     "value": "+4.3%",
-     "note": "least of the 4 indexes"
+     "label": "Jobless claims",
+     "value": "181,000",
+     "note": "week to Dec 19"
     }
    ],
-   "whyMoved": "The Dow rose 325.23 points, or 0.65%, from 49,781.23 on Tuesday to 50,106.46 on Wednesday, December 23, its first close above 50,000 since December 9. Dow member Nvidia jumped 4.4% to $140.81, winning back most of Tuesday's 4.6% drop, after reports that President Trump has doubts about signing the China chip bill. Gains grew late in the day after the U.S. and China agreed to extend their trade truce to July 10. The Dow is set by share price, not company size, so a big move in a high-priced member counts for more, and many Dow companies like Apple, Caterpillar and Boeing sell a lot to China.",
+   "whyMoved": "The Dow rose 432.69 points, or 0.86%, from 50,106.46 to 50,539.15 on Thursday, December 24, its second straight close above 50,000, in a session that ended at 1 p.m. It gained 1.95% for the week, more than the S&P 500, Nasdaq or Russell 2000. Investors were still cheering Wednesday's deal that extends the U.S.-China trade truce six months, to July 10, and bank stocks rose, with Bank of America up 1.2%. Many Dow companies, like Apple, Caterpillar and Boeing, sell a lot to China, and banks earn more when the economy keeps growing, so both news items lift this index.",
    "watch": [
     {
-     "date": "Dec 24",
-     "what": "Markets close early at 1pm ET on Christmas Eve and are shut on Christmas Day, so trading is usually light and moves can be small or jumpy."
+     "date": "Dec 28",
+     "what": "Markets reopen after Christmas, and the government sells $69 billion of 2-year and $70 billion of 5-year notes; weak demand could push interest rates above 5% higher."
+    },
+    {
+     "date": "Dec 30",
+     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 85%; a pause would be a pleasant surprise for stocks, a hike is mostly expected."
+     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 83%; a pause would be a pleasant surprise, a hike is mostly expected."
     }
    ]
   },
@@ -945,73 +971,83 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "neutral",
-   "headline": "Russell 2000 rises 0.45% but trails big stocks on a chip-led rebound day",
-   "summary": "November new home sales fell 11.1% to 562,000, far below the 650,000 expected, which matters for the many home builders and building suppliers in this index. Weekly jobless claims fell to 181,000, a sign few people are losing jobs. U.S. oil fell about 3.6% to near $81 a barrel, which lowers costs for small trucking and airline companies. The 10-year Treasury rate held near 5.02%.",
+   "headline": "Russell 2000 edges up 0.47% but trails big stocks for an eighth straight day",
+   "summary": "Even after a slow week, the Russell 2000 is up 8.8% in 2026, slightly ahead of the S&P 500's 8.6%. Weekly jobless claims held at 181,000, a sign few people are losing jobs, which matters because small companies sell mostly to US customers. Resources Connection, a small consulting firm, jumped 42.08% after announcing a $74 million sale of part of its business. The 2-year Treasury rate, which follows Fed moves closely, was about 4.86%.",
    "bull": [
-    "The index is up 8.3% this year, the most of the four main indexes, so smaller companies have had a good 2026.",
-    "Cheaper oil, down about 3.6% on Wednesday, cuts fuel bills for small transport and travel companies.",
-    "Jobless claims of 181,000 show workers are still getting paid, and smaller firms rely mostly on US shoppers."
+    "The index is up 8.8% this year, a bit more than the S&P 500's 8.6%, so smaller companies have had a solid 2026.",
+    "Jobless claims of 181,000 and a 4-week average at the lowest since 1969 mean US shoppers, small firms' main customers, still have paychecks.",
+    "The index rose for the day and closed above 2,700, so it still joined the holiday rally."
    ],
    "bear": [
-    "New home sales fell 11.1% in November, bad news for small home builders and suppliers.",
-    "Traders see about an 85% chance of a Fed rate hike on January 27, and small firms feel higher borrowing costs first.",
-    "The index gained only 0.1% this week while the S&P 500 rose 1.1%, so money is favoring big companies right now."
+    "Small companies have trailed the S&P 500 for eight trading days in a row, showing investors prefer big companies right now.",
+    "Traders see about an 83% chance of a Fed rate hike in January, and small firms feel higher borrowing costs first.",
+    "The index gained only 0.5% this week, less than a third of the S&P 500's 1.78% gain."
    ],
    "nextEvent": "Jan 27: Fed interest rate decision",
    "sources": [
     {
-     "title": "investingLive Americas FX news wrap 23 Dec: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
-     "outlet": "investingLive",
-     "date": "Dec 23, 2026"
+     "title": "Did Large Caps Beat Small Caps in the Holiday-Shortened Week, 1.79% Versus 1.12%?",
+     "url": "https://kalkine.com/news/general-news/did-large-caps-beat-small-caps-in-the-holiday-shortened-week-179-versus-112",
+     "outlet": "Kalkine Media",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000",
-     "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 23, 2026"
+     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 24, 2026"
     },
     {
-     "title": "US stocks rise in their last full day of trading for the week",
-     "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-     "outlet": "Associated Press",
+     "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+     "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+     "outlet": "N Global News",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "US jobless claims hold at 181,000 as four-week average falls to lowest since 1969",
+     "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+     "outlet": "Stock Analysis",
      "date": "Dec 23, 2026"
     }
    ],
-   "checkedAt": "2026-12-24T11:41:16.643Z",
-   "updatedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T23:09:05.006Z",
+   "updatedAt": "2026-12-24T23:09:05.006Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,688.78",
-     "note": "close, Dec 23"
+     "value": "2,701.40",
+     "note": "close, Dec 24"
     },
     {
      "label": "1-day move",
-     "value": "+0.45%",
-     "note": "up 11.91 points, Dec 23"
+     "value": "+0.47%",
+     "note": "up 12.62 points, Dec 24"
     },
     {
-     "label": "New home sales",
-     "value": "562,000",
-     "note": "Nov, down 11.1%"
+     "label": "This week",
+     "value": "+0.5%",
+     "note": "vs S&P 500 +1.78%"
     },
     {
      "label": "This year",
-     "value": "+8.3%",
-     "note": "best of the 4 indexes"
+     "value": "+8.8%",
+     "note": "through Dec 24"
     }
    ],
-   "whyMoved": "The Russell 2000 rose 11.91 points, or 0.45%, from 2,676.87 on Tuesday to 2,688.78 on Wednesday, December 23, less than the S&P 500's 0.82% gain. The day's rally was led by giant chip makers like Nvidia, which are not in this index, so smaller companies got less of a lift. For the week it is up only 0.1%, while the S&P 500 is up 1.1%. Many small firms borrow at rates that change, so with inflation at 3.8% and traders betting on another Fed rate hike, their loan costs can rise faster than big companies'.",
+   "whyMoved": "The Russell 2000 rose 12.62 points, or 0.47%, from 2,688.78 to 2,701.40 on Thursday, December 24, closing above 2,700 in a short session that ended at 1 p.m. It lagged the S&P 500's 0.71% gain, the eighth trading day in a row that smaller companies did worse than big ones. For the week it rose only 0.5%, while the S&P 500 gained 1.78%, as Thursday's gains were led by giants like Meta and Alphabet that are not in this index. Smaller firms often borrow at rates that change, so with the 10-year Treasury rate near 5.03% and another Fed hike likely, their interest bills can climb faster than big companies'.",
    "watch": [
     {
-     "date": "Dec 24",
-     "what": "Markets close early at 1pm ET on Christmas Eve and are shut on Christmas Day, so trading is usually light and moves can be small or jumpy."
+     "date": "Dec 28",
+     "what": "Markets reopen after Christmas, and the government sells $69 billion of 2-year and $70 billion of 5-year notes; weak demand could push interest rates above 5% higher."
+    },
+    {
+     "date": "Dec 30",
+     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 85%; a pause would be a pleasant surprise for stocks, a hike is mostly expected."
+     "what": "The Fed's next rate decision. Traders put the odds of another quarter-point hike near 83%; a pause would be a pleasant surprise, a hike is mostly expected."
     }
    ]
   },
@@ -1274,34 +1310,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-23",
-  "why": "On Wednesday, December 23, stocks bounced back as chip makers recovered from Tuesday's drop: Nvidia rose 4.4%, so the tech-heavy Nasdaq gained the most, and the Dow closed above 50,000 for the first time since December 9. Gains grew late in the day after the U.S. said it and China agreed to extend their trade truce to July 10. Cheaper oil lifted airline stocks, and smaller companies in the Russell 2000 rose too, but less.",
+  "date": "2026-12-24",
+  "why": "On Thursday, December 24, stocks rose in a short Christmas Eve session that ended at 1 p.m., still cheered by Wednesday's deal to extend the U.S.-China trade truce six months, to July 10. Meta and Alphabet led a 1.2% gain for communication companies, and the Dow added 432 points to 50,539. Smaller companies in the Russell 2000 rose less, trailing the S&P 500 for an eighth day in a row, while trading was much lighter than usual.",
   "sources": [
    {
-    "title": "US stocks rise in their last full day of trading for the week",
-    "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-    "outlet": "Associated Press",
-    "date": "Dec 23, 2026"
+    "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+    "outlet": "The Motley Fool",
+    "date": "Dec 24, 2026"
    },
    {
-    "title": "Markets today: U.S. stocks rise in week's last full day of trading",
-    "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-    "outlet": "BNN Bloomberg",
-    "date": "Dec 23, 2026"
+    "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+    "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+    "outlet": "N Global News",
+    "date": "Dec 24, 2026"
    },
    {
-    "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
-    "outlet": "The Company Chronicle",
-    "date": "Dec 23, 2026"
+    "title": "Did Large Caps Beat Small Caps in the Holiday-Shortened Week, 1.79% Versus 1.12%?",
+    "url": "https://kalkine.com/news/general-news/did-large-caps-beat-small-caps-in-the-holiday-shortened-week-179-versus-112",
+    "outlet": "Kalkine Media",
+    "date": "Dec 24, 2026"
    },
    {
-    "title": "investingLive Americas FX news wrap 23 Dec: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
-    "outlet": "investingLive",
-    "date": "Dec 23, 2026"
+    "title": "Dow Jones closes at 50,539 on Christmas Eve, market shut Friday",
+    "url": "https://el-balad.com/17079010",
+    "outlet": "El Balad",
+    "date": "Dec 24, 2026"
    }
   ],
-  "updatedAt": "2026-12-23T23:08:29.549Z"
+  "updatedAt": "2026-12-24T23:09:04.952Z"
  }
 }
