@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-23T23:08:36.583Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -131,7 +131,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-23T23:08:36.583Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
@@ -224,7 +224,7 @@
    "updatedAt": "2026-12-19T02:55:30.089Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -311,7 +311,7 @@
    "updatedAt": "2026-12-23T11:44:10.886Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells Prime memberships, ads and devices like Echo and Kindle.",
    "keyNumbers": [
     {
@@ -394,7 +394,7 @@
    "updatedAt": "2026-12-23T11:44:10.953Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It holds people's checking and savings accounts, makes loans and credit cards through Chase, and helps big companies raise money and trade.",
    "keyNumbers": [
     {
@@ -429,37 +429,43 @@
   {
    "ticker": "XOM",
    "symbol": "NYSE:XOM",
-   "sentiment": "bullish",
-   "headline": "Exxon rises to $158.67 as Brent oil jumps 3.6% on new Gulf tanker attacks",
-   "summary": "On December 18 Mizuho raised Exxon to Outperform, meaning it expects the stock to beat the market, and lifted its target to $192 from $187. Iraq's cabinet approved early terms on December 19 for Exxon to develop the Majnoon oil field, with profit tied to oil prices, though the deal is not final. On December 17 Exxon and partners gave the final go-ahead to Papua LNG in Papua New Guinea, which partners put at about $14 billion and which should start around 2031. Analysts expect fourth-quarter profit of $3.97 a share, up from $1.71 a year earlier.",
+   "sentiment": "neutral",
+   "headline": "Exxon holds at $159.18 even as oil drops 3.5% on Trump's Iran comments",
+   "summary": "The government's weekly report showed U.S. crude stockpiles rose 828,000 barrels to 423.3 million in the week to December 18, when analysts expected a drop of 764,000, a sign of more supply than hoped. On December 18 Mizuho raised Exxon to Outperform, meaning it expects the stock to beat the market, with a $192 target. Iraq's cabinet approved early terms on December 19 for Exxon to develop the Majnoon oil field, though the deal is not final. On December 17 Exxon and partners gave the final go-ahead to Papua LNG in Papua New Guinea, a project of about $14 billion due around 2031.",
    "bull": [
-    "Brent oil is up about $10 a barrel from its four-month low last week, and higher oil prices go straight into Exxon's profit.",
-    "Iraq's Majnoon and West Qurna 2 fields together aim for almost 1.8 million barrels a day, more than double today, which could give Exxon a big new source of oil.",
-    "Mizuho's $192 target and Scotiabank's $188 target are both well above the $158.67 close, so several big firms see more room to grow."
+    "Even after Wednesday's drop, oil is on track for its biggest yearly rise since 2021, and higher oil prices go straight into Exxon's profit.",
+    "Iraq's Majnoon and West Qurna 2 fields together aim for almost 1.8 million barrels a day, which could give Exxon a big new source of oil.",
+    "Mizuho's $192 target and the $177.86 average analyst target are both well above the $159.18 close, so many big firms see room to grow."
    ],
    "bear": [
-    "On December 15 JPMorgan cut its target to $174, a sign not every analyst is raising hopes.",
-    "If the Gulf attacks stop, oil could drop quickly, as it did on December 11 when Exxon fell 5.26% on hopes the fighting would end.",
-    "Iraq's oil companies want protection from OPEC output cuts, and without it, Exxon's new Iraqi oil could be forced to pump less than planned."
+    "Trump ruling out quick action against Iran 'calmed immediate supply panic', one trader told Reuters, and calmer news could keep pulling oil lower.",
+    "U.S. drilling rigs rose to 614, the most since April 2024, and experts expect a global oil surplus in 2027, which would push prices down.",
+    "On December 11 Exxon fell 5.26% in one day on hopes the fighting would end, showing how fast the stock can drop if peace talk returns."
    ],
    "nextEvent": "Jan 29, 2027: expected fourth-quarter results",
    "sources": [
     {
+     "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+     "url": "https://www.asiaone.com/money/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran",
+     "outlet": "Reuters via AsiaOne",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "title": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise",
+     "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/",
+     "outlet": "EnergyNow",
+     "date": "Dec 23, 2026"
+    },
+    {
+     "title": "US stocks rise in their last full day of trading for the week",
+     "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
+     "outlet": "Associated Press",
+     "date": "Dec 23, 2026"
+    },
+    {
      "title": "What's Going On With ExxonMobil Stock Tuesday?",
      "url": "https://benzinga.com/trading-ideas/movers/26/12/64379167/whats-going-on-with-exxonmobil-stock-tuesday-2",
      "outlet": "Benzinga",
-     "date": "Dec 22, 2026"
-    },
-    {
-     "title": "Oil prices jump more than 3% on escalating Middle East attacks",
-     "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
-     "outlet": "Reuters via Investing.com",
-     "date": "Dec 22, 2026"
-    },
-    {
-     "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
-     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
-     "outlet": "Associated Press",
      "date": "Dec 22, 2026"
     },
     {
@@ -475,25 +481,25 @@
      "date": "Dec 17, 2026"
     }
    ],
-   "updatedAt": "2026-12-23T11:44:16.049Z",
+   "updatedAt": "2026-12-24T11:41:16.643Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
-     "label": "Dec 22 close",
-     "value": "$158.67",
-     "note": "+1.78% on the day"
+     "label": "Stock price",
+     "value": "$159.18",
+     "note": "+0.32% on Dec 23"
     },
     {
      "label": "Since Dec 15 low",
-     "value": "+8.2%",
+     "value": "+8.6%",
      "note": "from $146.63"
     },
     {
      "label": "Brent oil",
-     "value": "$93.90",
-     "note": "a barrel, up 3.6% Dec 22"
+     "value": "$90.65",
+     "note": "a barrel, -3.46% Dec 23"
     },
     {
      "label": "Analyst target avg",
@@ -501,15 +507,15 @@
      "note": "Benzinga, Dec 22"
     }
    ],
-   "whyMoved": "Exxon rose 1.03% to $155.90 on Monday, December 21, and 1.78% to $158.67 on Tuesday, December 22, about 8.2% above its December 15 low of $146.63. Reuters reported Brent oil settled at $93.90 a barrel on Tuesday, up 3.6%, its highest in nearly three weeks, after a Panama-flagged tanker was hit at Iraq's Basra port and Yemen's Houthis said they attacked Saudi energy sites. Energy was the best of 11 stock market groups on Tuesday while tech fell the most, as investors moved money out of chip stocks. For the money, Exxon's profit rises and falls mostly with oil and gas prices, so each attack that threatens Gulf supply adds to what it earns per barrel, but the stock is still about 16% below its October 30 high of $188.50 because investors doubt war-driven prices will last.",
+   "whyMoved": "Exxon rose 1.78% to $158.67 on Tuesday, December 22, and edged up another 0.32% to $159.18 on Wednesday, December 23, about 8.6% above its December 15 low of $146.63. Wednesday's small gain came even though Brent oil fell $3.25, or 3.46%, to $90.65 a barrel, wiping out Tuesday's jump, after President Trump said the U.S. had no \"immediate plan\" for new action against Iran. Oil did not fall further because three more tankers were hit by drones near Basra, Iraq, and Yemen's Houthis said they attacked Saudi energy sites. For the money, Exxon's profit rises and falls mostly with oil and gas prices, so the stock holding up on a down day for oil suggests investors expect prices to stay higher than before the Iran war, when Brent was about $72.",
    "watch": [
     {
-     "date": "Dec 23",
-     "what": "US government oil stockpile report at 10:30am Eastern; analysts expect a drop of about 800,000 barrels, and a bigger drop would support oil prices."
+     "date": "Dec 30",
+     "what": "Next weekly U.S. oil stockpile report; a drop in stockpiles would support prices, while another rise would add pressure."
     },
     {
      "date": "Jan 29, 2027",
-     "what": "Expected fourth-quarter results; profit near the $3.97 a share estimate would show higher oil is reaching the bottom line."
+     "what": "Expected fourth-quarter results; profit near the $3.97 a share estimate, up from $1.71 a year earlier, would show higher oil is reaching the bottom line."
     }
    ]
   },
@@ -558,7 +564,7 @@
    ],
    "updatedAt": "2026-12-19T02:55:24.776Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "Johnson & Johnson makes prescription medicines, like cancer and immune system drugs, and medical devices used in surgery and heart care. It is one of the biggest health care companies in the world.",
    "keyNumbers": [
     {
@@ -648,7 +654,7 @@
     }
    ],
    "updatedAt": "2026-12-23T23:08:36.580Z",
-   "checkedAt": "2026-12-23T23:08:36.580Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
@@ -732,7 +738,7 @@
     }
    ],
    "updatedAt": "2026-12-23T23:08:36.583Z",
-   "checkedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "about": "Ethereum is the second-largest cryptocurrency. Its network runs apps and digital contracts, and ether (ETH) is the coin used to pay for them.",
    "keyNumbers": [
     {
@@ -812,7 +818,7 @@
     }
    ],
    "name": "MGM Resorts International",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "updatedAt": "2026-12-19T02:55:24.778Z",
    "about": "MGM Resorts runs casino hotels such as the Bellagio and MGM Grand in Las Vegas, owns most of MGM China in Macau, and runs the BetMGM online betting app with a partner.",
    "keyNumbers": [
@@ -895,7 +901,7 @@
      "date": "Dec 23, 2026"
     }
    ],
-   "checkedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "updatedAt": "2026-12-23T23:08:36.583Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
@@ -972,7 +978,7 @@
      "date": "Dec 23, 2026"
     }
    ],
-   "checkedAt": "2026-12-23T23:08:36.583Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "updatedAt": "2026-12-23T23:08:36.583Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
@@ -1066,7 +1072,7 @@
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "updatedAt": "2026-12-23T11:44:10.958Z",
    "keyNumbers": [
     {
@@ -1170,20 +1176,20 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
+   "checkedAt": "2026-12-24T11:41:16.643Z",
    "updatedAt": "2026-12-19T02:55:24.772Z"
   },
   {
    "ticker": "INTC",
    "symbol": "INTC",
-   "sentiment": "bearish",
-   "headline": "Intel falls 3.9% to $56.87 as a China chip bill heads to Trump",
+   "sentiment": "neutral",
+   "headline": "Intel bounces 2% to $58.00 as Trump says \"we'll see\" on the China chip bill",
    "about": "Intel designs and makes computer chips for PCs and data center servers. It is also building a foundry business that makes chips for other companies.",
    "keyNumbers": [
     {
-     "label": "Dec 22 close",
-     "value": "$56.87",
-     "note": "-3.94% on the day"
+     "label": "Stock price",
+     "value": "$58.00",
+     "note": "+1.99% on Dec 23"
     },
     {
      "label": "China share",
@@ -1201,64 +1207,70 @@
      "note": "sales, Oct-Dec"
     }
    ],
-   "whyMoved": "Intel edged up 0.68% to $59.20 on Monday, December 21, then fell 3.94% to $56.87 on Tuesday, December 22, after dropping as much as 6% during the day. The House passed the Export Controls Modernization Act 331-0 on December 21, after the Senate passed it unanimously, and it now goes to President Trump; it tightens limits on selling advanced chips to China and makes companies track chip shipments. The whole chip group fell, with the Philadelphia chip index down 6.2%, its worst day since December 4, while AMD fell about 8% during the day. For the money, China brought in about $12.7 billion, or 24%, of Intel's 2025 sales, down from 29% in 2024, so any rule that makes selling there harder hits a big piece of its business at a time when its PC chip sales are already shrinking.",
-   "summary": "Reuters reported that ByteDance, Alibaba and Tencent backed commitments for more than 2 million of Intel's new Crescent Island AI chips, possibly worth $16 billion to $22 billion, but these are not firm orders and mass production is planned for April to June 2027. Benzinga noted that Nvidia reportedly paused shipments of four AI chip products to China, which could leave Intel less competition there. Intel expects fourth-quarter sales of $15 billion to $16 billion and has said PC chip sales will fall more than 20% from the prior quarter. Intel also faces a lawsuit from shareholders who say it hid weak PC demand and extra customer inventory.",
+   "whyMoved": "Intel rose 1.99% to $58.00 on Wednesday, December 23, winning back about half of Tuesday's 3.94% drop to $56.87. The bounce came after President Trump said only \"We'll see, I'm looking at it now\" when asked if he will sign the Export Controls Modernization Act, and told the Wall Street Journal the bill could drive chip stocks down \"very substantially\". Late Wednesday the U.S. and China also agreed to stretch their trade truce six months, to July 10, and Nvidia jumped 4.4%. For the money, China brought in about $12.7 billion, or 24%, of Intel's 2025 sales, so whether this bill becomes law decides how much of that business, and its new China AI chip hopes, Intel can keep.",
+   "summary": "Congress passed the chip bill without a single vote against: the Senate on December 21 and the House on December 22, so lawmakers could override a veto. The bill sorts AI chips into two groups, banning sales of the most powerful ones to China and letting the government approve the next tier with 15 days' notice to Congress. Reports say ByteDance, Alibaba and Tencent want more than 2 million of Intel's new Crescent Island AI chips at about $8,000 to $11,000 each, but no contracts are signed and mass production is planned for April to June 2027. Intel's data center and AI sales grew 78% to $7.32 billion last quarter, while its foundry lost $1.85 billion.",
    "bull": [
-    "The Crescent Island commitments from ByteDance, Alibaba and Tencent could be worth up to $22 billion, more than a full quarter of Intel's sales, if they turn into real orders.",
-    "The US became Intel's biggest market in 2025, with $15.8 billion in sales, up 21.3%, so it depends less on China than it did a year earlier.",
-    "CEO Lip-Bu Tan bought 150,000 shares at about $64.73 on November 2, about $9.7 million of his own money, above today's price."
+    "If the Crescent Island plans turn into real orders, they could be worth up to $22 billion, more than a full quarter of Intel's sales.",
+    "The trade truce now lasts to July 10 instead of January 10, giving Intel six more months of calmer trade rules with its second-biggest market.",
+    "Data center and AI sales grew 78% last quarter, the fastest in 15 years according to finance chief David Zinsner, so Intel is less tied to the shrinking PC market."
    ],
    "bear": [
-    "Fines for breaking chip export rules would rise to $1.2 million per violation from $300,000 under the bill, raising the cost of any mistake selling to China.",
-    "Three analysts cut targets in three days last week, including Wells Fargo to $50, below today's price, pointing to weak PC demand.",
-    "The $56.87 close is well below its 50-day average of $67.49, a sign the slide since its June high has not turned around yet."
+    "A bill passed with no votes against could become law even if Trump vetoes it, and China may answer with its own limits.",
+    "Cantor Fitzgerald cut its target to $60 from $90 and Wells Fargo to $50, pointing to weak PC demand that Intel says lasts at least through mid-2027.",
+    "At $58.00 the stock is still well below its 50-day average of about $67, a sign the slide since its June high has not turned around."
    ],
    "watch": [
     {
      "date": "Soon",
-     "what": "President Trump signs or rejects the chip export bill; watch whether China's big tech companies keep their Crescent Island chip plans if it becomes law."
+     "what": "President Trump signs or vetoes the chip bill; a veto would likely help chip stocks short term, while a signing would test whether China keeps its Crescent Island plans."
     },
     {
      "date": "Late Jan 2027",
-     "what": "Fourth-quarter results (date not set yet); sales inside the $15 billion to $16 billion goal and a steady first-quarter outlook would be good news."
+     "what": "Fourth-quarter results (date not set yet); sales inside the $15 billion to $16 billion goal and a steady outlook would be good news."
     }
    ],
    "nextEvent": "Fourth-quarter results, expected in late January 2027",
    "sources": [
     {
+     "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "outlet": "ABC News",
+     "date": "Dec 22, 2026"
+    },
+    {
+     "title": "US stocks rise in their last full day of trading for the week",
+     "url": "https://www.wptf.com/2026/12/23/the-closing-bell-us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
+     "outlet": "Associated Press",
+     "date": "Dec 23, 2026"
+    },
+    {
+     "title": "Final 2026 Daily: Trump hesitant to sign chip export bill",
+     "url": "https://chipbriefing.substack.com/p/final-2026-daily-trump-hesitant-to",
+     "outlet": "Chip Briefing",
+     "date": "Dec 23, 2026"
+    },
+    {
+     "title": "Intel Slides 4% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
+     "url": "https://247wallst.com/investing/2026/12/22/intel-slides-4-as-congress-sends-sweeping-china-chip-curbs-to-trump-cooling-a-rally-that-has-lifted-the-stock-54-this-year/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 22, 2026"
+    },
+    {
+     "title": "Could Reported Chinese Demand for Its AI Chips Lift Intel Despite an Export Bill?",
+     "url": "https://kalkine.ca/news/technology/could-reported-chinese-demand-for-its-ai-chips-lift-intel-nasdaqintc-despite-an-export-bill",
+     "outlet": "Kalkine",
+     "date": "Dec 22, 2026"
+    },
+    {
      "title": "Why Is Intel Stock Falling Tuesday?",
      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64375435/why-is-intel-stock-falling-tuesday-4",
      "outlet": "Benzinga",
      "date": "Dec 22, 2026"
-    },
-    {
-     "title": "Intel (INTC) Stock Drops 6% as Chip Export Bill Arrives Alongside $20B China Hopes",
-     "url": "https://parameter.io/intel-intc-stock-drops-6-as-chip-export-bill-arrives-alongside-20b-china-hopes/",
-     "outlet": "Parameter",
-     "date": "Dec 22, 2026"
-    },
-    {
-     "title": "Intel stock falls as China share of sales drops to 24%",
-     "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-22/intel-intc-china-24-percent-sales-export-bill-us-top",
-     "outlet": "Trend and Ticker",
-     "date": "Dec 22, 2026"
-    },
-    {
-     "title": "Why Is Intel Stock Down Today? Shares Slide 6% as Congress Sends China Chip Curbs to Trump",
-     "url": "https://aroundprague.cz/en/news/us/why-is-intel-stock-down-today-shares-slide-6-as-congress-sends-china-chip-curbs",
-     "outlet": "Around Prague",
-     "date": "Dec 22, 2026"
-    },
-    {
-     "title": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness",
-     "url": "https://www.gurufocus.com/news/9264445/intel-stocks-fall-431-as-gf-securities-cuts-target-on-pc-weakness",
-     "outlet": "GuruFocus",
-     "date": "Dec 18, 2026"
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-23T11:44:16.050Z",
-   "updatedAt": "2026-12-23T11:44:10.953Z"
+   "checkedAt": "2026-12-24T11:41:16.643Z",
+   "updatedAt": "2026-12-24T11:41:16.639Z"
   }
  ],
  "market": {
