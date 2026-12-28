@@ -3,199 +3,175 @@
  "briefs": [
   {
    "bear": [
-    "Nvidia, Micron and Intel fell 2.7% to 3.4% before the open; big tech is a large share of the index, so chip fears weigh on the whole market.",
-    "China's commerce ministry threatened payback for the chip law, which could hurt US companies that sell a lot in China.",
-    "Money markets expect at least two more Fed rate hikes next year, and higher rates make borrowing costly for companies and shoppers."
+    "The new chip law blocks sales of Nvidia's top AI chips to China, and China could strike back at US tech companies.",
+    "Weak demand at Monday's 2-year and 5-year note sales could push interest rates higher, which makes borrowing costly for companies.",
+    "The U.S. strike on Cuba adds a new risk; Cuba cut its remaining diplomatic ties with the U.S."
    ],
    "bull": [
-    "Futures fell only about 0.45%, and two US officials said the Cuba strike was limited, so investors so far see it as a one-time event, not a war.",
-    "Oil fell 0.6% to about $90.75 instead of jumping, so the Cuba strike is not raising fuel costs for companies and shoppers.",
-    "Even after Monday's expected dip, the index is up about 8.6% in 2026 and rose 1.78% in Christmas week, its second weekly gain in a row."
+    "The index held above its 50-day average of about 7,399, a level traders use to judge if the trend is still up.",
+    "The S&P 500 is up 8.4% this year through Monday, even after a bumpy fall.",
+    "Goldman Sachs expects AI spending to rise another $500 billion next year, which could boost sales at big chip and cloud companies in the index."
    ],
-   "headline": "S&P 500 futures slip 0.45% after the US strikes Cuba and the chip law moves ahead",
+   "headline": "S&P 500 slips 0.16% after US strike on Cuba and a new chip law",
    "market": true,
    "name": "S&P 500",
-   "nextEvent": "Dec 30: Fed meeting notes",
+   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
    "order": 1,
-   "sentiment": "bearish",
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
+     "title": "Stock Market Today: December 28, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+     "outlet": "TheStreet",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "GLOBAL MARKETS-Stocks falter on chip worries; US attack on Cuba lifts dollar",
-     "url": "https://www.lse.co.uk/news/global-markets-stocks-falter-on-chip-worries-us-attack-on-cuba-lifts-dollar-7opzuw5xojlrk5r.html",
-     "outlet": "Reuters via LSE.co.uk",
+     "title": "How major US stock indexes fared Monday 12/28/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "outlet": "Associated Press (Yahoo Finance)",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal as Final Trading Week Begins",
-     "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
-     "outlet": "TipRanks",
+     "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
+     "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
+     "outlet": "Associated Press (WPTF)",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "US launches strike against Cuba, Trump says",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-     "outlet": "Al Jazeera",
+     "title": "U.S. Strikes Cuba, Stocks Fall, Led by Tech",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+     "outlet": "Charles Schwab",
      "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Trump says he won't sign chip export control bill but will let it become law",
-     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
-     "outlet": "ABC News",
-     "date": "Dec 27, 2026"
-    },
-    {
-     "title": "U.S. Stocks Enter Final Week of 2026 With Fed Minutes Due Dec. 30 and January Hike in Focus",
-     "url": "https://gsmglobalnews.com/article/d20261227-sub15513-fedminutes1.html",
-     "outlet": "GSM Global News",
-     "date": "Dec 27, 2026"
     }
    ],
-   "summary": "The bill bans sales of Nvidia's most powerful AI chips to companies in China, and China's commerce ministry has threatened to strike back, possibly with limits on rare earth metals. The US dollar rose 0.2% as investors looked for safety, while Brent oil eased 0.6% to about $90.75 a barrel, so the Cuba strike did not set off an oil scare. This is the last week of 2026, with only four trading days left; the S&P 500 is on track for a gain of about 8.5% this year.",
+   "summary": "Only 4 of the 11 business groups rose: energy did best at +0.5% and communication companies did worst at -1%. Cruise lines and airlines fell on the Cuba news, with Norwegian Cruise Line down 3.6%, while Dollar Tree jumped 4.3%. The government's sale of $69 billion of 2-year and $70 billion of 5-year notes drew weak demand, and the 10-year Treasury rate stayed near 5.03%. The US also bought far more from other countries than it sold in November, a record $162.7 billion gap, mostly from AI equipment imports.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-28T11:42:38.051Z",
+   "updatedAt": "2026-12-28T23:09:25.538Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-28T23:09:25.538Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,430.93",
-     "note": "close, Dec 24"
+     "value": "7,418.97",
+     "note": "close, Dec 28"
     },
     {
-     "label": "Early futures",
-     "value": "-0.45%",
-     "note": "5:22am ET, Dec 28"
+     "label": "1-day move",
+     "value": "-0.16%",
+     "note": "down 11.96 points, Dec 28"
     },
     {
      "label": "This year",
-     "value": "+8.6%",
-     "note": "through Dec 24"
+     "value": "+8.4%",
+     "note": "through Dec 28"
     },
     {
-     "label": "Fed rate",
-     "value": "4.00%-4.25%",
-     "note": "raised Dec 9"
+     "label": "Fear gauge (VIX)",
+     "value": "15.44",
+     "note": "up from 14.83"
     }
    ],
-   "whyMoved": "The S&P 500 ended Christmas week at 7,430.93 on December 24, up 1.78% for the week, but futures, which are bets on where stocks open, were down about 0.45% at 5:22 a.m. ET Monday, December 28. Two weekend events caused it: early Monday, December 28, President Trump said US F-35 jets hit a military site and a naval shipyard in Havana, Cuba, which he said were used to build attack drones; two officials called it a limited strike with no more planned. On Sunday, December 27, Trump reversed his Christmas Eve promise and said he will not sign the chip export bill but will let it become law without his signature, expected on January 1. Chip stocks like Nvidia (down 2.7%), Micron (down 3.4%) and Intel (down 2.8%) fell before the open, and tech giants make up a big part of the S&P 500, so their drop pulls the whole index down even if most other companies hold steady.",
+   "whyMoved": "The S&P 500 fell 11.96 points, or 0.16%, from 7,430.93 to 7,418.97 on Monday, December 28, after being down 0.5% during the day. Investors reacted to a weekend U.S. strike on Cuba's drone and missile program and to President Trump letting a law that limits AI chip sales to China become law without his signature. Big tech led the drop, with Alphabet and Meta down about 1%, Tesla down 2% and Apple and Microsoft down 0.6%. Because a handful of giant tech companies make up a big share of the index, small moves in them can pull the whole S&P 500 down even when most other stocks are flat.",
    "watch": [
     {
+     "date": "Dec 29",
+     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
+    },
+    {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
+     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
     },
     {
      "date": "Dec 31",
-     "what": "Last trading day of 2026; the close sets the year's final number, and markets are closed on January 1."
-    },
-    {
-     "date": "Jan 27",
-     "what": "The Fed's next rate decision after it raised rates to 4.00%-4.25% on December 9; a pause would help, a hike plus talk of more would hurt."
+     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
     }
    ]
   },
   {
    "bear": [
-    "Nvidia, Intel and Micron fell 2.7% to 3.4% before Monday's open, and chip stocks are the Nasdaq's biggest driver.",
-    "China is reportedly weighing limits on rare earth metals, which chip and phone makers need, as payback for the law.",
-    "The Nasdaq is still about 8.7% below its October 6 record close of 27,599.79, so the slide since fall has not been made up."
+    "The chip law blocks sales of Nvidia's top Blackwell AI chips to China, cutting off a big market for US chipmakers.",
+    "With the 10-year Treasury rate near 5.03%, fast-growing tech companies look less attractive, since their big profits are far in the future.",
+    "Weak demand at Monday's government note sales hints interest rates could rise further, which tends to hurt tech stocks most."
    ],
    "bull": [
-    "Congress passed the bill 331-0 in the House and with no votes against in the Senate, so the rules are now clear instead of a guessing game.",
-    "The law still lets older chips like Nvidia's H200 be sold to China with notice to Congress, so not all China sales are lost.",
-    "Even after the drop, the Nasdaq rose 1.20% in Christmas week, and only four trading days are left in the year, which are often quiet."
+    "The chip index turned a 1.7% early loss into a 0.8% gain, showing buyers stepped in quickly.",
+    "ASML rose 4.3% and Lam Research 3.8%, so chip-equipment makers were seen as less hurt by the China law.",
+    "Goldman Sachs expects AI spending to grow another $500 billion next year, which would mean more sales for Nasdaq tech giants."
    ],
-   "headline": "Nasdaq futures drop about 0.9% as chip stocks slide on the new China chip law",
+   "headline": "Nasdaq falls 0.38% as the China chip law weighs on big tech",
    "market": true,
    "name": "Nasdaq",
-   "nextEvent": "Dec 30: Fed meeting notes",
+   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
    "order": 2,
    "sentiment": "bearish",
    "sources": [
     {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
+     "title": "Stock Market Today: December 28, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+     "outlet": "TheStreet",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal as Final Trading Week Begins",
-     "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
-     "outlet": "TipRanks",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+     "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "outlet": "Yahoo Finance",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Trump says he won't sign chip export control bill but will let it become law",
-     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
-     "outlet": "ABC News",
-     "date": "Dec 27, 2026"
-    },
-    {
-     "title": "Trump Won't Sign AI Chip Export Bill Over Concerns About China Ties but Will Let It Become Law on January 1",
-     "url": "https://trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1",
-     "outlet": "TrendForce",
+     "title": "How major US stock indexes fared Monday 12/28/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "outlet": "Associated Press (Yahoo Finance)",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Trump's Move to Let Chip Bill Become Law Unsigned Draws Fire",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64443360/trump-lets-chip-export-bill-become-law-unsigned-lawmakers-analysts-react",
-     "outlet": "Benzinga",
-     "date": "Dec 27, 2026"
-    },
-    {
-     "title": "Stocks Enter 2026's Last Four Sessions Up 8.6%. Futures Point to a Weak Start After the Chip Law and the Cuba Strike",
-     "url": "https://www.financialmarkets.com/article/stocks-enter-2026s-last-four-sessions-up-86-futures-point-to-a-weak-start-after",
-     "outlet": "FinancialMarkets.com",
+     "title": "U.S. Strikes Cuba, Stocks Fall, Led by Tech",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+     "outlet": "Charles Schwab",
      "date": "Dec 28, 2026"
     }
    ],
-   "summary": "The law bans licenses to sell Nvidia's top Blackwell chips, like the B200 and B300, to companies in China, and allows older chips like the H200 only with 15 days' notice to Congress. Trump called the bill 'bad and dangerous' for national security, and China's commerce ministry threatened payback. Early Monday, December 28, President Trump said US F-35 jets hit a military site and a naval shipyard in Havana, Cuba, which he said were used to build attack drones; two officials called it a limited strike with no more planned. Hong Kong's Hang Seng fell 1.38% and South Korea's Kospi, full of chip makers, fell 2.05%.",
+   "summary": "Chip stocks bounced later: the chip index (SOX) opened down 1.7% but closed up 0.8%, led by ASML up 4.3% and Lam Research up 3.8%, while Micron fell 1.8%. The QQQ fund, which follows the 100 biggest Nasdaq stocks, had its worst day-after-Christmas open since it started in 1999. Coinbase fell about 4% early after it said hackers took a small amount of company cash. Moderna dropped 6.4% but is still up nearly 700% in 2026.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-28T11:42:38.050Z",
+   "updatedAt": "2026-12-28T23:09:25.536Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
-   "about": "The Nasdaq Composite tracks more than 3,000 companies listed on the Nasdaq exchange, mostly tech companies like Apple, Microsoft, Nvidia, Amazon and Meta.",
+   "checkedAt": "2026-12-28T23:09:25.536Z",
+   "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "25,187.15",
-     "note": "close, Dec 24"
+     "value": "25,090.63",
+     "note": "close, Dec 28"
     },
     {
-     "label": "Nasdaq-100 futures",
-     "value": "-0.91%",
-     "note": "5:22am ET, Dec 28"
+     "label": "1-day move",
+     "value": "-0.38%",
+     "note": "down 96.52 points, Dec 28"
     },
     {
-     "label": "Nvidia early",
-     "value": "-2.7%",
-     "note": "before the open, Dec 28"
+     "label": "This year",
+     "value": "+8%",
+     "note": "through Dec 28"
     },
     {
-     "label": "Below record",
-     "value": "8.7%",
-     "note": "record 27,599.79, Oct 6"
+     "label": "Chip index (SOX)",
+     "value": "+0.8%",
+     "note": "after opening down 1.7%"
     }
    ],
-   "whyMoved": "The Nasdaq closed Christmas week at 25,187.15 on December 24, up 1.20% for the week, but Nasdaq-100 futures, bets on where the biggest Nasdaq stocks open, were down 258 points, or 0.91%, at 5:22 a.m. ET Monday, December 28. On Sunday, December 27, Trump reversed his Christmas Eve promise and said he will not sign the chip export bill but will let it become law without his signature, expected on January 1. Before the open Nvidia fell 2.7%, Intel 2.8%, Micron 3.4%, Alphabet 1.6% and Meta 1.2%. Chip and AI companies are the biggest part of the Nasdaq, and many sell to China, so a law that blocks some of those sales hits this index harder than the Dow or the S&P 500.",
+   "whyMoved": "The Nasdaq fell 96.52 points, or 0.38%, from 25,187.15 to 25,090.63 on Monday, December 28, after being down 0.8% during the day. President Trump said he would let a law limiting AI chip sales to China take effect without signing it, and Nvidia lost about $75 billion in value at the open. Alphabet and Meta fell about 1% and Tesla 2%, and Alphabet also said it would add safeguards so its Gemini AI can't be used to break encryption. Chip and AI companies have driven much of the Nasdaq's profit growth, so any limit on where they can sell hits this index harder than the others.",
    "watch": [
     {
+     "date": "Dec 29",
+     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
+    },
+    {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
+     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
     },
     {
-     "date": "Jan 1, 2027",
-     "what": "The chip law is expected to take effect; watch for China's answer, such as rare earth limits, which would hurt chip makers."
-    },
-    {
-     "date": "Jan 27",
-     "what": "The Fed's next rate decision after it raised rates to 4.00%-4.25% on December 9; a pause would help, a hike plus talk of more would hurt."
+     "date": "Dec 31",
+     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
     }
    ]
   },
@@ -646,36 +622,30 @@
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
    "sentiment": "bearish",
-   "headline": "Bitcoin falls about 3% to near $48,000 after the US strike on Cuba",
-   "summary": "Gold, another asset people buy when they are scared, also fell about 1% to near $3,600 an ounce, so investors sold both instead of hiding in them. About $315 million of crypto bets were forced closed in 24 hours, most of them bets on rising prices, with $142 million in bitcoin. A crypto fear-and-greed gauge read 13, or 'extreme fear,' on Monday. US stock futures also fell after Trump said he will let a China chip law take effect without his signature.",
+   "headline": "Bitcoin slips below $48,000 after US strike on Cuba, then steadies",
+   "summary": "Bitcoin is down about 45% this year and about 62% below its record of $126,080. Mt. Gox, a crypto exchange that collapsed years ago, moved $1.6 billion of bitcoin, its first move in six months, which some traders fear could mean selling. A crypto fear gauge read 13, or extreme fear, on Monday. Coinbase shares fell about 4% early after it said hackers took a small amount of company cash.",
    "bull": [
-    "Bitcoin came close to $50,000 over the Christmas weekend, near the top of its December range, showing buyers are still around.",
-    "It bounced from about $47,700 to near $48,200 within hours of the Cuba news, so sellers did not take full control.",
-    "Two US officials said the Cuba strike was limited with no more strikes planned, which could calm fears if it holds."
+    "US bitcoin funds took in about $282 million on December 24, their biggest day since $418 million on December 8.",
+    "Bitcoin had gained about 8% in the week before Monday's drop, showing buyers are still active.",
+    "Standard Chartered expects $60,000 by year-end and Bank of America $65,000 in 2027, both above today's price."
    ],
    "bear": [
-    "Mt. Gox wallets moved about $1.66 billion of bitcoin on Monday, their first moves since early summer, and a sale would add a lot of supply.",
-    "About $315 million of crypto bets were forced closed in a day, mostly bets on rising prices, which can push prices down further.",
-    "Money markets expect at least two more Fed rate hikes next year, which tends to hurt assets that pay no interest, like bitcoin."
+    "Bitcoin is down about 45% this year and on track for a second losing year in a row.",
+    "Traders lost $142 million on bitcoin bets that were wiped out in 24 hours, a sign of forced selling.",
+    "Coinbase said hackers stole a small amount of company cash, a reminder of the security risks in crypto."
    ],
-   "nextEvent": "Dec 30: Fed meeting notes",
+   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
    "sources": [
     {
-     "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-     "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+     "title": "U.S. attacks Cuba. Bitcoin (BTC) and gold drop",
+     "url": "https://coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
      "outlet": "CoinDesk",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
-     "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
-     "outlet": "Bitcoin.com News",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Bitcoin price drop began before Cuba strike, fell under $48K",
-     "url": "https://en.cryptonomist.ch/2026/12/28/bitcoin-price-drop-4/",
-     "outlet": "The Cryptonomist",
+     "title": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency's Price Lower Today",
+     "url": "https://247wallst.com/investing/2026/12/28/bitcoin-btc-usd-today-cuba-strike-drives-the-cryptocurrencys-price-lower-today/",
+     "outlet": "24/7 Wall St.",
      "date": "Dec 28, 2026"
     },
     {
@@ -685,46 +655,46 @@
      "date": "Dec 28, 2026"
     },
     {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+     "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "outlet": "Yahoo Finance",
      "date": "Dec 28, 2026"
     }
    ],
-   "updatedAt": "2026-12-28T11:42:37.992Z",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "updatedAt": "2026-12-28T23:09:25.534Z",
+   "checkedAt": "2026-12-28T23:09:25.534Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $48,200",
-     "note": "Monday morning, Dec 28"
+     "value": "about $48,700",
+     "note": "evening, Dec 28"
     },
     {
-     "label": "24-hour move",
-     "value": "about -3%",
-     "note": "low about $47,700"
+     "label": "Day's low",
+     "value": "about $47,700",
+     "note": "morning, Dec 28"
     },
     {
-     "label": "Holiday high",
-     "value": "near $50,000",
-     "note": "over Christmas weekend"
+     "label": "This year",
+     "value": "about -45%",
+     "note": "through Dec 28"
     },
     {
-     "label": "Mt. Gox coins moved",
-     "value": "34,358 BTC",
-     "note": "about $1.66 billion"
+     "label": "ETF inflow",
+     "value": "$282M",
+     "note": "Dec 24"
     }
    ],
-   "whyMoved": "Bitcoin neared $50,000 over the Christmas weekend and was about $49,600 on Sunday, December 27, but fell to about $47,700 early Monday, December 28, down about 3% in 24 hours, before bouncing to near $48,200. The slide started before, then sped up after, President Trump said US jets struck a military site and a naval shipyard in Havana, Cuba. At the same time, wallets linked to Mt. Gox, a crypto exchange that collapsed years ago, moved about 34,358 bitcoin worth about $1.66 billion, and traders worry those coins could be sold. Bitcoin has no profits, so its price depends on how many people want to hold it, and fear or big possible sellers can push it down fast.",
+   "whyMoved": "Bitcoin fell about 3% overnight to about $47,700 early Monday, December 28, after being near $50,000 over Christmas, then climbed back to about $48,700 by the evening. The drop came after the U.S. strike on Cuba sent investors toward the US dollar, and gold fell about 1% too. Worries about the new US law limiting AI chip sales to China also weighed on riskier investments. Bitcoin's price mostly depends on how much money big funds and traders put in, so fear in other markets quickly shows up in its price.",
    "watch": [
     {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
+     "what": "Notes from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for bitcoin, hints of a pause would help."
     },
     {
-     "date": "Jan 27",
-     "what": "The Fed's next rate decision after it raised rates to 4.00%-4.25% on December 9; a pause would help, a hike plus talk of more would hurt."
+     "date": "Dec 31",
+     "what": "The last day of the year, when selling to lower taxes ends; steady fund inflows in early January would show that pressure has passed."
     }
    ]
   },
@@ -736,19 +706,19 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "bearish",
-   "headline": "Ether slides 4% to about $1,532 after holding near $1,600 over the weekend",
-   "summary": "US ether funds took in $36.41 million on December 24, after outflows of $32.50 million on December 22 and $13.73 million on December 23, ending the week up about $16.8 million. Over the past 30 days, though, the funds lost about $321.76 million. A crypto fear-and-greed gauge read 13, or 'extreme fear,' on Monday. Ether fell below $1,370 on December 15 and below $1,500 on December 21 before climbing back above it on December 23.",
+   "headline": "Ether dips to $1,524 after US strike on Cuba, then climbs back near $1,550",
+   "summary": "US ether funds took in about $16.8 million the week of December 21-24, but $321.76 million left over the past 30 days. Lido, a big service that lets people earn rewards on ether, moved about $400 million of ether after a contractor breach cut those rewards. BitMine owns about 6.116 million ether, 5% of all coins, and its chairman said it will stop buying at 5%. Weekly fees paid on the network fell from $1.74 million to $1.17 million, a sign of less use.",
    "bull": [
-    "US ether funds took in $36.41 million on December 24 and about $16.8 million for the week, a small change from weeks of withdrawals.",
-    "Ether held near $1,600 through the Christmas weekend, well above its December 15 low below $1,370.",
-    "Many bets on rising prices have already been forced closed, about $55 million on Monday, which removes some selling pressure."
+    "Ether funds took in $36.41 million on December 24, helping make the week positive at about $16.8 million.",
+    "Ether is still above $1,500 and well up from its December 15 drop below $1,370.",
+    "BitMine has more than 5.2 million ether locked up earning rewards, which keeps those coins off the market."
    ],
    "bear": [
-    "Ether fell 4.0% in a day, more than bitcoin's about 3%, which shows buyers are weaker for ether right now.",
-    "Ether funds still lost about $321.76 million over 30 days, so big investors have not come back.",
-    "Ether is about 69% below its record of $4,946, and the crypto fear gauge read 13, 'extreme fear.'"
+    "A crypto fear gauge read 13, or extreme fear, on Monday.",
+    "More than 1.51 million ether were waiting to leave the network's reward system as of December 18, coins that could be sold.",
+    "BitMine, a huge buyer, said it will stop buying ether once it owns 5% of all coins, a level it has now reached."
    ],
-   "nextEvent": "Dec 30: Fed meeting notes",
+   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
    "sources": [
     {
      "title": "Why Is Ethereum Price Down? Trump's China Chip Law Drags ETH to $1,532",
@@ -757,58 +727,54 @@
      "date": "Dec 28, 2026"
     },
     {
-     "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-     "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+     "title": "U.S. attacks Cuba. Bitcoin (BTC) and gold drop",
+     "url": "https://coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
      "outlet": "CoinDesk",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
-     "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
-     "outlet": "Bitcoin.com News",
-     "date": "Dec 28, 2026"
+     "title": "Ethereum price gains nearly 8% but stalls below $1,600",
+     "url": "https://crypto.news/ethereum-price-weekly-rebound-1600-resistance/",
+     "outlet": "crypto.news",
+     "date": "Dec 23, 2026"
     },
     {
-     "title": "Bitcoin price drop began before Cuba strike, fell under $48K",
-     "url": "https://en.cryptonomist.ch/2026/12/28/bitcoin-price-drop-4/",
-     "outlet": "The Cryptonomist",
-     "date": "Dec 28, 2026"
+     "title": "Ethereum Fights to Hold $1,500 as ETH Year-End Rally Stalls",
+     "url": "https://www.fxleaders.com/news/2026/12/26/ethereum-fights-to-hold-1500-as-eth-year-end-rally-stalls/",
+     "outlet": "FX Leaders",
+     "date": "Dec 26, 2026"
     }
    ],
-   "updatedAt": "2026-12-28T11:42:37.995Z",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "updatedAt": "2026-12-28T23:09:25.536Z",
+   "checkedAt": "2026-12-28T23:09:25.536Z",
    "about": "Ethereum is the second-largest cryptocurrency. Its network runs apps and digital contracts, and ether (ETH) is the coin used to pay for them.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,532",
-     "note": "Monday morning, Dec 28"
+     "value": "about $1,550",
+     "note": "evening, Dec 28"
     },
     {
-     "label": "24-hour move",
-     "value": "-4.0%",
-     "note": "high $1,610.66"
+     "label": "Day's low",
+     "value": "$1,523.65",
+     "note": "morning, Dec 28"
     },
     {
-     "label": "ETF flows",
-     "value": "+$36.41M",
-     "note": "Dec 24"
+     "label": "ETF flows, week",
+     "value": "+$16.8M",
+     "note": "Dec 21-24"
     },
     {
      "label": "Below record",
      "value": "about 69%",
-     "note": "record $4,946"
+     "note": "record $4,946.05"
     }
    ],
-   "whyMoved": "Ether held close to $1,600 late on Sunday, December 27, then slid to about $1,532 on Monday morning, December 28, down 4.0% in 24 hours, with a low near $1,523. It fell more than bitcoin after the US strike on Cuba and Trump's decision to let a China chip law take effect, which made investors less willing to take risks. About $70 million of ether bets were forced closed, and 78% of them were bets on rising prices, so their forced selling pushed the price lower. Ether's price depends heavily on whether big funds and companies keep buying, so fund flows matter more than most daily news.",
+   "whyMoved": "Ether fell about 4% to $1,532 Monday morning, December 28, with a low of $1,523.65, after trading near $1,600 late Sunday, then climbed back to about $1,550 by evening. It dropped with bitcoin after the U.S. strike on Cuba and President Trump's move to let a law limiting AI chip sales to China take effect. Traders who had borrowed to bet on higher prices were forced out of $70.17 million of ether bets in 24 hours. Ether's price depends heavily on whether big funds and companies keep buying, so these forced sales can swing it quickly.",
    "watch": [
     {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
-    },
-    {
-     "date": "Jan 27",
-     "what": "The Fed's next rate decision after it raised rates to 4.00%-4.25% on December 9; a pause would help, a hike plus talk of more would hurt."
+     "what": "Notes from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for ether, hints of a pause would help."
     }
    ]
   },
@@ -906,89 +872,83 @@
    "order": 3,
    "symbol": "AMEX:DIA",
    "sentiment": "neutral",
-   "headline": "Dow futures dip only 0.28% after the US strike on Cuba, less than tech-heavy indexes",
-   "summary": "Trump said Cuba's leaders 'knew it was coming' and were 'ready to talk,' while Cuba called the attack illegal and said it would respond. The US dollar rose 0.2% and gold fell about 1%, and Brent oil eased 0.6% to about $90.75 a barrel. Weekly jobless claims held at 181,000, a sign that very few people are losing jobs.",
+   "headline": "Dow dips just 57 points to 50,481, the smallest drop of the big indexes",
+   "summary": "Thursday's close of 50,539.15 was the Dow's highest since December 9, and Monday kept it above 50,000. The index is up 5% for 2026, less than the S&P 500's 8.4%, and still 7.8% below its 52-week high of 54,744.33. Airlines like American and Delta fell after the FAA closed Cuban airspace to US planes. Goldman Sachs, a Dow member, predicts AI spending will climb another $500 billion next year.",
    "bull": [
-    "Dow futures fell only 0.28%, about a third as much as Nasdaq futures, because most Dow companies are not chip makers.",
-    "Jobless claims of 181,000 show very few layoffs, which supports spending at Dow companies like Walmart, Home Depot and big banks.",
-    "The Dow gained 1.95% in Christmas week and closed above 50,000 for the second day in a row on December 24."
+    "The Dow held above 50,000 for a third straight day and had the smallest loss of the four main indexes.",
+    "Energy, which includes Dow member Chevron, was the best group Monday, up 0.5%.",
+    "Goldman Sachs expects $500 billion more AI spending next year, good news for Dow members like Microsoft, Nvidia and Amazon."
    ],
    "bear": [
-    "Dow member Nvidia fell 2.7% before the open on the chip law, and big price swings in a few large stocks move this index.",
-    "Cuba said it would 'take steps and measures' to respond, so the conflict could grow even though officials called the strike limited.",
-    "Money markets expect at least two more Fed rate hikes next year, which makes loans costlier for businesses and shoppers."
+    "The Dow is up only 5% this year, trailing the S&P 500 and the Russell 2000.",
+    "China could answer the chip law by hurting US companies, a risk for Dow members like Apple, Nvidia and Boeing that sell a lot there.",
+    "Weak demand at Monday's 2-year and 5-year note sales could push interest rates up, making loans costlier for businesses and shoppers."
    ],
-   "nextEvent": "Dec 30: Fed meeting notes",
+   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
    "sources": [
     {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
+     "title": "How major US stock indexes fared Monday 12/28/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "outlet": "Associated Press (Yahoo Finance)",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "GLOBAL MARKETS-Stocks falter on chip worries; US attack on Cuba lifts dollar",
-     "url": "https://www.lse.co.uk/news/global-markets-stocks-falter-on-chip-worries-us-attack-on-cuba-lifts-dollar-7opzuw5xojlrk5r.html",
-     "outlet": "Reuters via LSE.co.uk",
+     "title": "Dow Jones Industrial Average (DJIA) Slips as US Strike on Cuba Rattles Wall Street",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/28/dow-jones-industrial-average-djia-slips-as-us-strike-on-cuba-rattles-wall-street/",
+     "outlet": "Foreign Policy Journal",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "US launches strike against Cuba, Trump says",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-     "outlet": "Al Jazeera",
+     "title": "Stock Market Today: December 28, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+     "outlet": "TheStreet",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba",
-     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
-     "outlet": "Fox News",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+     "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "outlet": "Yahoo Finance",
      "date": "Dec 28, 2026"
-    },
-    {
-     "title": "U.S. Stocks Enter Final Week of 2026 With Fed Minutes Due Dec. 30 and January Hike in Focus",
-     "url": "https://gsmglobalnews.com/article/d20261227-sub15513-fedminutes1.html",
-     "outlet": "GSM Global News",
-     "date": "Dec 27, 2026"
     }
    ],
-   "checkedAt": "2026-12-28T11:42:38.051Z",
-   "updatedAt": "2026-12-28T11:42:37.995Z",
+   "checkedAt": "2026-12-28T23:09:25.535Z",
+   "updatedAt": "2026-12-28T23:09:25.535Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "50,539.15",
-     "note": "close, Dec 24"
+     "value": "50,481.92",
+     "note": "close, Dec 28"
     },
     {
-     "label": "Early futures",
-     "value": "-0.28%",
-     "note": "down 141 points, Dec 28"
+     "label": "1-day move",
+     "value": "-0.11%",
+     "note": "down 57.23 points, Dec 28"
     },
     {
-     "label": "Christmas week",
-     "value": "+1.95%",
-     "note": "best of the big indexes"
+     "label": "This year",
+     "value": "+5%",
+     "note": "up 2,418.63 points"
     },
     {
-     "label": "Jobless claims",
-     "value": "181,000",
-     "note": "week to Dec 19"
+     "label": "Below 52-wk high",
+     "value": "7.8%",
+     "note": "high 54,744.33"
     }
    ],
-   "whyMoved": "The Dow closed at 50,539.15 on December 24, up 1.95% for Christmas week, and Dow futures were down 141 points, or 0.28%, at 5:22 a.m. ET Monday, December 28. Early Monday, December 28, President Trump said US F-35 jets hit a military site and a naval shipyard in Havana, Cuba, which he said were used to build attack drones; two officials called it a limited strike with no more planned. On Sunday, December 27, Trump reversed his Christmas Eve promise and said he will not sign the chip export bill but will let it become law without his signature, expected on January 1. The Dow fell less than the Nasdaq because only a few of its 30 companies, like Nvidia, are chip makers; most are banks, stores, drug makers and factories that the chip law does not touch directly.",
+   "whyMoved": "The Dow fell 57.23 points, or 0.11%, from 50,539.15 to 50,481.92 on Monday, December 28, after being down about 0.3% during the day. It fell less than the S&P 500, Nasdaq or Russell 2000 because only a few of its 30 companies are tech giants hurt by the new law limiting AI chip sales to China. Dow members Apple and Microsoft fell 0.6%, and Nvidia lost ground on worries China could strike back, while energy companies like Chevron were in the best-performing group. The Dow counts each company by its share price, not its size, so steady, older companies matter more here than in the Nasdaq.",
    "watch": [
     {
+     "date": "Dec 29",
+     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
+    },
+    {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
+     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
     },
     {
      "date": "Dec 31",
-     "what": "Last trading day of 2026; the close sets the year's final number, and markets are closed on January 1."
-    },
-    {
-     "date": "Jan 27",
-     "what": "The Fed's next rate decision after it raised rates to 4.00%-4.25% on December 9; a pause would help, a hike plus talk of more would hurt."
+     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
     }
    ]
   },
@@ -999,83 +959,83 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "neutral",
-   "headline": "Small-company stocks face a shaky start as the US strikes Cuba and futures fall",
-   "summary": "Money markets expect at least two more Fed rate hikes in 2027, after the December 9 hike to 4.00%-4.25%, and the 10-year Treasury rate is about 5.01%. The US dollar rose 0.2% Monday as investors looked for safety. Only four trading days are left in 2026, and markets are closed on January 1.",
+   "headline": "Russell 2000 slips 0.34% but small companies still lead 2026",
+   "summary": "Some smaller companies jumped: rare-earth miners Critical Metals rose 19% and USA Rare Earth 13% on Monday. The 10-year Treasury rate is near 5.03%, after rising about 0.18 points in the week before Monday. The Fed raised its key rate to 4%-4.25% on December 9 and signaled more hikes in 2027. The equal-weighted S&P 500, which counts every company the same, was about flat, a sign most stocks held up.",
    "bull": [
-    "Few Russell 2000 companies sell chips to China, so the new chip law, which pulled Nvidia down 2.7% before the open, mostly misses them.",
-    "Two US officials called the Cuba strike limited with no more strikes planned, and oil eased 0.6%, so fuel costs for small firms did not jump.",
-    "The index is up 8.8% in 2026, slightly ahead of the S&P 500's 8.6%, even after a slow Christmas week."
+    "The Russell 2000 is up 8.5% this year, a little more than the S&P 500's 8.4%.",
+    "Rare-earth companies Critical Metals (+19%) and USA Rare Earth (+13%) jumped on Monday.",
+    "Most companies held up Monday: the equal-weighted S&P 500 was about flat, so the selling was mostly in tech giants."
    ],
    "bear": [
-    "Money markets expect at least two more Fed rate hikes, and small firms often have loans whose rates rise with the Fed's.",
-    "The 10-year Treasury rate is about 5.01%, which keeps borrowing costly for smaller companies that need loans to grow.",
-    "Cuba said it would respond to the strike, and fear tends to hit smaller, riskier stocks harder than big ones."
+    "Weak demand for 2-year and 5-year notes could push rates up, and small firms feel higher borrowing costs first.",
+    "The Fed signaled more rate hikes in 2027 after raising rates on December 9.",
+    "The index slipped back below 2,700 after closing above it on Christmas Eve."
    ],
-   "nextEvent": "Dec 30: Fed meeting notes",
+   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
    "sources": [
     {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
+     "title": "How major US stock indexes fared Monday 12/28/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "outlet": "Associated Press (Yahoo Finance)",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "Stocks Enter 2026's Last Four Sessions Up 8.6%. Futures Point to a Weak Start After the Chip Law and the Cuba Strike",
-     "url": "https://www.financialmarkets.com/article/stocks-enter-2026s-last-four-sessions-up-86-futures-point-to-a-weak-start-after",
-     "outlet": "FinancialMarkets.com",
+     "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell",
+     "url": "https://247wallst.com/investing/2026/12/28/russell-2000-today-what-small-cap-investors-need-to-know-at-the-opening-bell/",
+     "outlet": "24/7 Wall St.",
      "date": "Dec 28, 2026"
     },
     {
-     "title": "U.S. Stocks Enter Final Week of 2026 With Fed Minutes Due Dec. 30 and January Hike in Focus",
-     "url": "https://gsmglobalnews.com/article/d20261227-sub15513-fedminutes1.html",
-     "outlet": "GSM Global News",
-     "date": "Dec 27, 2026"
+     "title": "Stock Market Today: December 28, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+     "outlet": "TheStreet",
+     "date": "Dec 28, 2026"
     },
     {
-     "title": "US launches strike against Cuba, Trump says",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-     "outlet": "Al Jazeera",
+     "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
+     "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
+     "outlet": "Associated Press (WPTF)",
      "date": "Dec 28, 2026"
     }
    ],
-   "checkedAt": "2026-12-28T11:42:38.051Z",
-   "updatedAt": "2026-12-28T11:42:38.051Z",
-   "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, local stores and young tech firms, so it shows how smaller businesses are doing.",
+   "checkedAt": "2026-12-28T23:09:25.538Z",
+   "updatedAt": "2026-12-28T23:09:25.538Z",
+   "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,701.40",
-     "note": "close, Dec 24"
+     "value": "2,692.19",
+     "note": "close, Dec 28"
     },
     {
-     "label": "S&P futures",
-     "value": "-0.45%",
-     "note": "5:22am ET, Dec 28"
+     "label": "1-day move",
+     "value": "-0.34%",
+     "note": "down 9.20 points, Dec 28"
     },
     {
      "label": "This year",
-     "value": "+8.8%",
-     "note": "through Dec 24"
+     "value": "+8.5%",
+     "note": "vs S&P 500 +8.4%"
     },
     {
-     "label": "Fed rate",
-     "value": "4.00%-4.25%",
-     "note": "raised Dec 9"
+     "label": "10-year rate",
+     "value": "5.03%",
+     "note": "Dec 28"
     }
    ],
-   "whyMoved": "The Russell 2000 closed at 2,701.40 on December 24, and early Monday, December 28, futures for the big US indexes were lower, with S&P 500 futures down 0.45% and Dow futures down 0.28%. Early Monday, December 28, President Trump said US F-35 jets hit a military site and a naval shipyard in Havana, Cuba, which he said were used to build attack drones; two officials called it a limited strike with no more planned. On Sunday, December 27, Trump reversed his Christmas Eve promise and said he will not sign the chip export bill but will let it become law without his signature, expected on January 1. Most Russell 2000 companies sell mainly inside the US and few are big chip makers, so the China chip law hits them less than tech giants; their bigger worry is interest rates, because many small firms borrow at rates that rise when the Fed hikes.",
+   "whyMoved": "The Russell 2000 fell 9.20 points, or 0.34%, from 2,701.40 to 2,692.19 on Monday, December 28, slipping back below 2,700. Stocks dipped after the U.S. strike on Cuba and a new law limiting AI chip sales to China, and the government's sale of 2-year and 5-year notes drew weak demand. That matters more for small companies, because they rely more on bank loans and debt whose interest rates change, so higher rates raise their bills faster than big companies'. Even so, the index is up 8.5% this year, slightly ahead of the S&P 500's 8.4%.",
    "watch": [
     {
+     "date": "Dec 29",
+     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
+    },
+    {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December 9 meeting come out at 2pm ET; hints of more rate hikes would be bad for stocks, hints of a pause good."
+     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
     },
     {
      "date": "Dec 31",
-     "what": "Last trading day of 2026; the close sets the year's final number, and markets are closed on January 1."
-    },
-    {
-     "date": "Jan 27",
-     "what": "The Fed's next rate decision after it raised rates to 4.00%-4.25% on December 9; a pause would help, a hike plus talk of more would hurt."
+     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
     }
    ]
   },
@@ -1344,34 +1304,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-24",
-  "why": "On Thursday, December 24, stocks rose in a short Christmas Eve session that ended at 1 p.m., still cheered by Wednesday's deal to extend the U.S.-China trade truce six months, to July 10. Meta and Alphabet led a 1.2% gain for communication companies, and the Dow added 432 points to 50,539. Smaller companies in the Russell 2000 rose less, trailing the S&P 500 for an eighth day in a row, while trading was much lighter than usual.",
+  "date": "2026-12-28",
+  "why": "On Monday, December 28, stocks slipped after the U.S. struck military targets in Cuba over the weekend and President Trump let a law limiting AI chip sales to China move ahead. Big tech led the drop, with Alphabet and Meta down about 1% and Tesla 2%, while cruise lines and airlines fell on the Cuba news. The S&P 500 lost 12 points to 7,418.97, and smaller companies in the Russell 2000 slipped 0.3%.",
   "sources": [
    {
-    "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-    "outlet": "The Motley Fool",
-    "date": "Dec 24, 2026"
+    "title": "How major US stock indexes fared Monday 12/28/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+    "outlet": "Associated Press (Yahoo Finance)",
+    "date": "Dec 28, 2026"
    },
    {
-    "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
-    "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
-    "outlet": "N Global News",
-    "date": "Dec 24, 2026"
+    "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
+    "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
+    "outlet": "Associated Press (WPTF)",
+    "date": "Dec 28, 2026"
    },
    {
-    "title": "Did Large Caps Beat Small Caps in the Holiday-Shortened Week, 1.79% Versus 1.12%?",
-    "url": "https://kalkine.com/news/general-news/did-large-caps-beat-small-caps-in-the-holiday-shortened-week-179-versus-112",
-    "outlet": "Kalkine Media",
-    "date": "Dec 24, 2026"
+    "title": "Stock Market Today: December 28, 2026",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+    "outlet": "TheStreet",
+    "date": "Dec 28, 2026"
    },
    {
-    "title": "Dow Jones closes at 50,539 on Christmas Eve, market shut Friday",
-    "url": "https://el-balad.com/17079010",
-    "outlet": "El Balad",
-    "date": "Dec 24, 2026"
+    "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+    "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+    "outlet": "Yahoo Finance",
+    "date": "Dec 28, 2026"
    }
   ],
-  "updatedAt": "2026-12-24T23:09:04.952Z"
+  "updatedAt": "2026-12-28T23:09:25.471Z"
  }
 }
