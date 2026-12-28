@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T17:55:47Z",
+ "updated": "2026-12-28T21:41:32Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 234.54,
-   "week": 6.8,
+   "price": 234.69,
+   "week": 3.8,
    "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 6% above today's price.",
    "buy": 30,
    "analysts": 30,
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 84.25,
-   "week": 5.2,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 21% above today's price.",
+   "price": 83.58,
+   "week": 2.4,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 22% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.9
@@ -24,8 +24,8 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 274.21,
-   "week": 5.7,
+   "price": 274.04,
+   "week": 3.7,
    "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 19% above today's price.",
    "buy": 60,
    "analysts": 63,
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
-   "ticker": "RIVN",
-   "name": "Rivian Automotive",
-   "price": 13.15,
-   "week": 11.3,
-   "why": "Up 11.3% in the last 5 market days, with mostly good news this week.",
+   "ticker": "HSY",
+   "name": "The Hershey",
+   "price": 180.25,
+   "week": 6.8,
+   "why": "Up 6.8% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Rivian Stock Surges After Strong Profit Forecast",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlltUFRnR0d5YVk3S3NTZUhSR2xXR0R3OWZhZ3B0QVpGeUh3eVV5LTRRcjdZVV9hNWJDcnNBNDd2RzlrUkJvV3dmZUxINVRCaHRoRXJVMU5Ma09uUDh3bGNmbGhFd003LU56QUJoUC1Fb21ib3lRdmZhcVlPVmdhbkpLTDg0a2pEWTBhQ3BvT3BiUUVvWF9EakJpR1dvdFdOZjliVEJaaXlETlpoM2c?oc=5",
-    "source": "Benzinga",
-    "date": "2026-12-21"
-   }
-  },
-  {
-   "ticker": "TMUS",
-   "name": "T-Mobile US",
-   "price": 172.89,
-   "week": 10.5,
-   "why": "Up 10.5% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "T-Mobile US Stock Rides A 6-Day Winning Streak To A 12% Gain",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVlJKMzRiRTVidVBXTXpMTnhUc1NJRXFxcTJfRFJyZF80X05UcUNZTEZha2hwakN0UXN3Z0VzR0paNnBnTWsxVGdPNHhSZUg5LU1hWWpHOE5KYy1QOUIzUlVxRnhFb3ZTR2R3T0dqTV94SnZxVy1zTmdIYkJsSG0zZk1tcnpDUGR4d2t2WXVkLTVhQklMY0Q1cTM0a3NJQ3VGRTg0dnNaY1VXLS1KSVcxQ2NqVzZhUzh6RExScQ?oc=5",
-    "source": "Trefis",
-    "date": "2026-12-25"
+    "title": "Hershey: Exchanging Growth For Margins Is Not Great For Capital Appreciation (NYSE:HSY)",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmNVRnJQQWRfRHhra0VvTk0xeWN5WG94ZEMxYTVEUG9oeVh4clRkTVpudUNBd19iU0JFVGplSXpKd1BPbzNuSkVVdFB4QVlVOTBoN1pJTk9iSDJsVnZhSHk1a2tkY0Z1Tnd5ZV9uWDVuVGJ6NzQwUkRnck80QVJiclRibnVldEI2NHp4Qnp3RmR1Y25TR0otZW9PaUUwMk11X0V0b3FxN0dFUVBLQThqM2t3QXp5Q0k?oc=5",
+    "source": "Seeking Alpha",
+    "date": "2026-12-22"
    }
   },
   {
    "ticker": "GM",
    "name": "General Motors",
-   "price": 91.67,
-   "week": 10.0,
-   "why": "Up 10.0% in the last 5 market days, with mostly good news this week.",
+   "price": 90.83,
+   "week": 6.7,
+   "why": "Up 6.7% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHB6RUlfb1pudGpYWGxOSDh2OEZqeGdXSUwwa1dSeFZGSjdyNlFRd1VpZGhrVVVDTWYtbXMza0I2SFBWZTRXbGxGZ0Y4cUNYM3lPLW4yWXpDeVA2NDd0RVh1RFFUWUNzaXNuVEZocE1WdHNRdGFOVmNyNjg5SnZEcTR2YTJGbFlLZ3pZRmVhazdfLUlxZUFvZ2xYLVdvWl8zODJjQ1F0UnE4UFVX?oc=5",
-    "source": "TIKR.com",
-    "date": "2026-12-21"
+    "title": "Wolfe Research Highlights 10 Companies With Strong Buyback Potential \u2013 GM, CROX, DIS Find Place In The List",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wolfe-research-highlights-10-companies-173336390.html",
+    "source": "Stocktwits",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron",
+   "price": 213.21,
+   "week": 6.3,
+   "why": "Up 6.3% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+    "url": "https://finance.yahoo.com/energy/articles/chevron-stock-other-oil-giants-120650733.html",
+    "source": "Simply Wall St.",
+    "date": "2026-12-28"
    }
   }
  ]
