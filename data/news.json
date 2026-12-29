@@ -3,175 +3,167 @@
  "briefs": [
   {
    "bear": [
-    "The new chip law blocks sales of Nvidia's top AI chips to China, and China could strike back at US tech companies.",
-    "Weak demand at Monday's 2-year and 5-year note sales could push interest rates higher, which makes borrowing costly for companies.",
-    "The U.S. strike on Cuba adds a new risk; Cuba cut its remaining diplomatic ties with the U.S."
+    "Chip stocks fell 1.9% as a group on Tuesday, hurting the AI companies that drove much of this year's gains.",
+    "The 7-year note sale drew the weakest demand since December 2021, and higher borrowing costs can slow company profits.",
+    "The \"death cross\" in the S&P 500's averages hints the uptrend may be fading."
    ],
    "bull": [
-    "The index held above its 50-day average of about 7,399, a level traders use to judge if the trend is still up.",
-    "The S&P 500 is up 8.4% this year through Monday, even after a bumpy fall.",
-    "Goldman Sachs expects AI spending to rise another $500 billion next year, which could boost sales at big chip and cloud companies in the index."
+    "The S&P 500 is still up 8% for 2026 with two trading days left, a solid year even after recent dips.",
+    "Energy stocks rose 1.3% and cybersecurity names like Okta (+5%) and Akamai (+4%) gained, so money moved around rather than leaving stocks.",
+    "The fear gauge (VIX) was only about 15.6, low for a market near year end, so investors are not panicking."
    ],
-   "headline": "S&P 500 slips 0.16% after US strike on Cuba and a new chip law",
+   "headline": "S&P 500 dips 0.34% to 7,393 as chip stocks and Alphabet fall",
    "market": true,
    "name": "S&P 500",
-   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
+   "nextEvent": "Dec 30: Fed meeting minutes",
    "order": 1,
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "Stock Market Today: December 28, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+     "title": "Stock Market Today: December 29, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
      "outlet": "TheStreet",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "How major US stock indexes fared Monday 12/28/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
      "outlet": "Associated Press (Yahoo Finance)",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
-     "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
-     "outlet": "Associated Press (WPTF)",
-     "date": "Dec 28, 2026"
+     "title": "THE CLOSING BELL: Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+     "url": "https://www.947qdr.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "outlet": "Associated Press (94.7 QDR)",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "U.S. Strikes Cuba, Stocks Fall, Led by Tech",
-     "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-     "outlet": "Charles Schwab",
-     "date": "Dec 28, 2026"
+     "title": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 29, 2026"
     }
    ],
-   "summary": "Only 4 of the 11 business groups rose: energy did best at +0.5% and communication companies did worst at -1%. Cruise lines and airlines fell on the Cuba news, with Norwegian Cruise Line down 3.6%, while Dollar Tree jumped 4.3%. The government's sale of $69 billion of 2-year and $70 billion of 5-year notes drew weak demand, and the 10-year Treasury rate stayed near 5.03%. The US also bought far more from other countries than it sold in November, a record $162.7 billion gap, mostly from AI equipment imports.",
+   "summary": "Energy was the only strong group, up 1.3% as oil refiners Valero, Phillips 66 and Marathon Petroleum each rose about 3%. Moderna jumped about 7%, the best gain in the S&P 500, and cybersecurity company Okta rose about 5% after the Alphabet hack news. The index's 50-day average (7,394) slipped just below its 200-day average (7,399), a signal traders call a \"death cross\" that can mean the trend is weakening. The S&P 500 lost 0.5% for the week so far.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-28T23:09:25.538Z",
+   "updatedAt": "2026-12-29T23:08:12.230Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-29T23:08:12.230Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,418.97",
-     "note": "close, Dec 28"
+     "value": "7,393.40",
+     "note": "close, Dec 29"
     },
     {
      "label": "1-day move",
-     "value": "-0.16%",
-     "note": "down 11.96 points, Dec 28"
+     "value": "-0.34%",
+     "note": "down 25.57 points, Dec 29"
     },
     {
      "label": "This year",
-     "value": "+8.4%",
-     "note": "through Dec 28"
+     "value": "+8%",
+     "note": "up 547.90 points"
     },
     {
-     "label": "Fear gauge (VIX)",
-     "value": "15.44",
-     "note": "up from 14.83"
+     "label": "10-year rate",
+     "value": "5.06%",
+     "note": "up from 5.03%, Dec 29"
     }
    ],
-   "whyMoved": "The S&P 500 fell 11.96 points, or 0.16%, from 7,430.93 to 7,418.97 on Monday, December 28, after being down 0.5% during the day. Investors reacted to a weekend U.S. strike on Cuba's drone and missile program and to President Trump letting a law that limits AI chip sales to China become law without his signature. Big tech led the drop, with Alphabet and Meta down about 1%, Tesla down 2% and Apple and Microsoft down 0.6%. Because a handful of giant tech companies make up a big share of the index, small moves in them can pull the whole S&P 500 down even when most other stocks are flat.",
+   "whyMoved": "The S&P 500 fell 25.57 points, or 0.34%, from 7,418.97 to 7,393.40 on Tuesday, December 29, its second drop in a row after falling 0.16% on Monday. Chip makers led the slide, with Micron down 4.5% and Nvidia 1.2%, and Alphabet lost 1.6% after saying a hacker copied code from two of its Gemini AI models. A weak government sale of $44 billion of 7-year notes kept the 10-year Treasury rate above 5%, and higher rates make far-off tech profits worth less today. Because a few giant tech companies make up a big share of the index, their drops pulled it down even though only about 58% of its stocks fell.",
    "watch": [
     {
-     "date": "Dec 29",
-     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
-    },
-    {
      "date": "Dec 30",
-     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
+     "what": "Notes (minutes) from the Fed's Dec 8-9 meeting come out in the afternoon; talk of more rate hikes would hurt stocks, hints of a pause would help."
     },
     {
-     "date": "Dec 31",
-     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
+     "date": "Jan 1",
+     "what": "Markets are closed for New Year's Day, so Thursday, Dec 31 is the last trading day of 2026 and sets the final yearly gains."
     }
    ]
   },
   {
    "bear": [
-    "The chip law blocks sales of Nvidia's top Blackwell AI chips to China, cutting off a big market for US chipmakers.",
-    "With the 10-year Treasury rate near 5.03%, fast-growing tech companies look less attractive, since their big profits are far in the future.",
-    "Weak demand at Monday's government note sales hints interest rates could rise further, which tends to hurt tech stocks most."
+    "The chip index fell 1.9% Tuesday, and chip makers are some of the Nasdaq's largest companies.",
+    "Alphabet's hack shows the AI models it spends billions on can be stolen, a new worry for AI makers.",
+    "Nvidia is down about 24% this year, and a new US law limits sales of its top AI chips to China."
    ],
    "bull": [
-    "The chip index turned a 1.7% early loss into a 0.8% gain, showing buyers stepped in quickly.",
-    "ASML rose 4.3% and Lam Research 3.8%, so chip-equipment makers were seen as less hurt by the China law.",
-    "Goldman Sachs expects AI spending to grow another $500 billion next year, which would mean more sales for Nasdaq tech giants."
+    "IonQ's 8.4% jump shows buyers still pay up for fast-growing tech; its sales rose 336% in its last quarter.",
+    "Cybersecurity stocks Okta (+5%) and Fortinet (+2.6%) rose on the Alphabet hack news, as companies may spend more on protection.",
+    "The Nasdaq is still up 7.3% for 2026 with two trading days left."
    ],
-   "headline": "Nasdaq falls 0.38% as the China chip law weighs on big tech",
+   "headline": "Nasdaq falls 0.61% to 24,936 as chip makers and Alphabet slide",
    "market": true,
    "name": "Nasdaq",
-   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
+   "nextEvent": "Dec 30: Fed meeting minutes",
    "order": 2,
    "sentiment": "bearish",
    "sources": [
     {
-     "title": "Stock Market Today: December 28, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-     "outlet": "TheStreet",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-     "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "How major US stock indexes fared Monday 12/28/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
      "outlet": "Associated Press (Yahoo Finance)",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "U.S. Strikes Cuba, Stocks Fall, Led by Tech",
-     "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-     "outlet": "Charles Schwab",
-     "date": "Dec 28, 2026"
+     "title": "Stock Market Today: December 29, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+     "outlet": "TheStreet",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+     "url": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 29, 2026"
     }
    ],
-   "summary": "Chip stocks bounced later: the chip index (SOX) opened down 1.7% but closed up 0.8%, led by ASML up 4.3% and Lam Research up 3.8%, while Micron fell 1.8%. The QQQ fund, which follows the 100 biggest Nasdaq stocks, had its worst day-after-Christmas open since it started in 1999. Coinbase fell about 4% early after it said hackers took a small amount of company cash. Moderna dropped 6.4% but is still up nearly 700% in 2026.",
+   "summary": "Quantum computing company IonQ jumped 8.4% to $32.05 after being picked to join the S&P MidCap 400 index on January 4, since funds that copy that index will need to buy it. Other quantum stocks rose too, with Rigetti up 3.2% and D-Wave up 3.1%. Reddit fell 3.9%. Nvidia has fallen about 24% this year to roughly $140, a big reason the Nasdaq trails the S&P 500 in 2026.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-28T23:09:25.536Z",
+   "updatedAt": "2026-12-29T23:08:12.230Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
-   "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
+   "checkedAt": "2026-12-29T23:08:12.230Z",
+   "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, led by big tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "25,090.63",
-     "note": "close, Dec 28"
+     "value": "24,936.33",
+     "note": "close, Dec 29"
     },
     {
      "label": "1-day move",
-     "value": "-0.38%",
-     "note": "down 96.52 points, Dec 28"
+     "value": "-0.61%",
+     "note": "down 154.30 points, Dec 29"
     },
     {
      "label": "This year",
-     "value": "+8%",
-     "note": "through Dec 28"
+     "value": "+7.3%",
+     "note": "up 1,694.34 points"
     },
     {
-     "label": "Chip index (SOX)",
-     "value": "+0.8%",
-     "note": "after opening down 1.7%"
+     "label": "Chip stocks",
+     "value": "-1.9%",
+     "note": "chip index, Dec 29"
     }
    ],
-   "whyMoved": "The Nasdaq fell 96.52 points, or 0.38%, from 25,187.15 to 25,090.63 on Monday, December 28, after being down 0.8% during the day. President Trump said he would let a law limiting AI chip sales to China take effect without signing it, and Nvidia lost about $75 billion in value at the open. Alphabet and Meta fell about 1% and Tesla 2%, and Alphabet also said it would add safeguards so its Gemini AI can't be used to break encryption. Chip and AI companies have driven much of the Nasdaq's profit growth, so any limit on where they can sell hits this index harder than the others.",
+   "whyMoved": "The Nasdaq fell 154.30 points, or 0.61%, from 25,090.63 to 24,936.33 on Tuesday, December 29, the biggest drop of the four main indexes. Chip makers dragged it down, with Micron off 4.5%, Teradyne 3.4%, Broadcom 1.5% and Nvidia 1.2%, while Alphabet fell 1.6% after saying a hacker copied code from two of its Gemini AI models. The 10-year Treasury rate stayed above 5%, and high rates hit tech stocks hardest because their prices depend on profits expected years from now. The Nasdaq is now down about 1% this week.",
    "watch": [
     {
-     "date": "Dec 29",
-     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
-    },
-    {
      "date": "Dec 30",
-     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
+     "what": "Notes (minutes) from the Fed's Dec 8-9 meeting come out in the afternoon; talk of more rate hikes would hurt stocks, hints of a pause would help."
     },
     {
-     "date": "Dec 31",
-     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
+     "date": "Jan 1",
+     "what": "Markets are closed for New Year's Day, so Thursday, Dec 31 is the last trading day of 2026 and sets the final yearly gains."
     }
    ]
   },
@@ -626,79 +618,75 @@
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
    "sentiment": "bearish",
-   "headline": "Bitcoin slips below $48,000 after US strike on Cuba, then steadies",
-   "summary": "Bitcoin is down about 45% this year and about 62% below its record of $126,080. Mt. Gox, a crypto exchange that collapsed years ago, moved $1.6 billion of bitcoin, its first move in six months, which some traders fear could mean selling. A crypto fear gauge read 13, or extreme fear, on Monday. Coinbase shares fell about 4% early after it said hackers took a small amount of company cash.",
+   "headline": "Bitcoin slips to near $48,150 as fear grips crypto traders",
+   "summary": "US bitcoin funds (ETFs) took in $147.9 million on Monday, December 28, and $449.4 million over three trading days, but have lost about $7.4 billion in 2026, on track for their first full year of money leaving. Those funds now hold $56.1 billion, down from $107 billion at the end of January. Wallets tied to Mt. Gox, a crypto exchange that collapsed years ago, moved about 34,358 bitcoin worth roughly $1.66 billion on Monday, their first big move since June. Strategy, the company that owns 855,000 bitcoin, bought none last week.",
    "bull": [
-    "US bitcoin funds took in about $282 million on December 24, their biggest day since $418 million on December 8.",
-    "Bitcoin had gained about 8% in the week before Monday's drop, showing buyers are still active.",
-    "Standard Chartered expects $60,000 by year-end and Bank of America $65,000 in 2027, both above today's price."
+    "US bitcoin funds took in $449.4 million over three days through December 28, a sign big buyers are returning.",
+    "Bitcoin gained about 8% in the week before Monday's dip, after falling below $48,000 earlier in December.",
+    "No sale of the Mt. Gox bitcoin has been confirmed, and its repayment deadline runs to October 31, 2027, so coins may not hit the market soon."
    ],
    "bear": [
-    "Bitcoin is down about 45% this year and on track for a second losing year in a row.",
-    "Traders lost $142 million on bitcoin bets that were wiped out in 24 hours, a sign of forced selling.",
-    "Coinbase said hackers stole a small amount of company cash, a reminder of the security risks in crypto."
+    "A crypto fear gauge read 18, \"extreme fear,\" on Tuesday.",
+    "Bitcoin funds have lost about $1.55 billion in December and a record $6.2 billion in November, so big money is still mostly leaving.",
+    "Strategy, the biggest company buyer of bitcoin, paused its purchases last week."
    ],
-   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
+   "nextEvent": "Dec 30: Fed meeting minutes",
    "sources": [
     {
-     "title": "U.S. attacks Cuba. Bitcoin (BTC) and gold drop",
-     "url": "https://coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-     "outlet": "CoinDesk",
-     "date": "Dec 28, 2026"
+     "title": "Current price of Bitcoin for Dec. 29, 2026",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+     "outlet": "Fortune",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency's Price Lower Today",
-     "url": "https://247wallst.com/investing/2026/12/28/bitcoin-btc-usd-today-cuba-strike-drives-the-cryptocurrencys-price-lower-today/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Why Is Ethereum Price Down? Trump's China Chip Law Drags ETH to $1,532",
-     "url": "https://www.cryptotimes.io/2026/12/28/why-is-ethereum-price-down-trumps-china-chip-law-drags-eth-to-1532/",
+     "title": "Crypto Market Today: BTC Reclaims $49K, ETF Inflows Return, ZEC Leads Gains",
+     "url": "https://cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains",
      "outlet": "The Crypto Times",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-     "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 28, 2026"
+     "title": "Bitcoin's $50,000 comeback falters as three major risks emerge",
+     "url": "https://invezz.com/news/2026/12/29/bitcoins-50000-comeback-falters-as-three-major-risks-emerge/",
+     "outlet": "Invezz",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Bitcoin ETF inflows reach $449.4 million over three straight sessions",
+     "url": "https://en.cryptonomist.ch/2026/12/29/bitcoin-etf-inflows-4/",
+     "outlet": "The Cryptonomist",
+     "date": "Dec 29, 2026"
     }
    ],
-   "updatedAt": "2026-12-28T23:09:25.534Z",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "updatedAt": "2026-12-29T23:09:08.959Z",
+   "checkedAt": "2026-12-29T23:09:08.959Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $48,700",
-     "note": "evening, Dec 28"
+     "value": "about $48,150",
+     "note": "Dec 29"
     },
     {
-     "label": "Day's low",
-     "value": "about $47,700",
-     "note": "morning, Dec 28"
+     "label": "1-month change",
+     "value": "-18.6%",
+     "note": "from $59,193"
     },
     {
-     "label": "This year",
-     "value": "about -45%",
-     "note": "through Dec 28"
+     "label": "1-year change",
+     "value": "-44.7%",
+     "note": "from $87,178"
     },
     {
      "label": "ETF inflow",
-     "value": "$282M",
-     "note": "Dec 24"
+     "value": "$148M",
+     "note": "Dec 28"
     }
    ],
-   "whyMoved": "Bitcoin fell about 3% overnight to about $47,700 early Monday, December 28, after being near $50,000 over Christmas, then climbed back to about $48,700 by the evening. The drop came after the U.S. strike on Cuba sent investors toward the US dollar, and gold fell about 1% too. Worries about the new US law limiting AI chip sales to China also weighed on riskier investments. Bitcoin's price mostly depends on how much money big funds and traders put in, so fear in other markets quickly shows up in its price.",
+   "whyMoved": "Bitcoin was about $49,200 early Tuesday, December 29, then slid to end the day near $48,150, down about 1.7%. It had dipped to about $47,700 on Monday after the U.S. strike on Cuba rattled markets, then bounced. Traders stayed nervous because Mt. Gox wallets moved $1.66 billion of bitcoin and Strategy, a big buyer, paused its purchases. Bitcoin's price mostly depends on how much money big funds and traders put in, so worries like these quickly show up in its price.",
    "watch": [
     {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for bitcoin, hints of a pause would help."
-    },
-    {
-     "date": "Dec 31",
-     "what": "The last day of the year, when selling to lower taxes ends; steady fund inflows in early January would show that pressure has passed."
+     "what": "Notes (minutes) from the Fed's December meeting come out; talk of more rate hikes would be bad for bitcoin, hints of a pause would help."
     }
    ]
   },
@@ -710,75 +698,73 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "bearish",
-   "headline": "Ether dips to $1,524 after US strike on Cuba, then climbs back near $1,550",
-   "summary": "US ether funds took in about $16.8 million the week of December 21-24, but $321.76 million left over the past 30 days. Lido, a big service that lets people earn rewards on ether, moved about $400 million of ether after a contractor breach cut those rewards. BitMine owns about 6.116 million ether, 5% of all coins, and its chairman said it will stop buying at 5%. Weekly fees paid on the network fell from $1.74 million to $1.17 million, a sign of less use.",
+   "headline": "Ether slips about 2% to near $1,537 as crypto fear stays high",
+   "summary": "The Ethereum Foundation said that from January 7, 2027, the network will pause one kind of penalty (\"slashing\") for computers that break its rules, while it moves to new security that can resist future quantum computers. About 1.15 million ether is waiting to leave staking, where owners lock up coins to help run the network and earn about 2.4% a year. US ether funds (ETFs) lost $9.7 million on Monday, December 28, all from Grayscale's ETHE. All the ether in the world is worth about $233 billion.",
    "bull": [
-    "Ether funds took in $36.41 million on December 24, helping make the week positive at about $16.8 million.",
-    "Ether is still above $1,500 and well up from its December 15 drop below $1,370.",
-    "BitMine has more than 5.2 million ether locked up earning rewards, which keeps those coins off the market."
+    "Ether fell just under 8% over 30 days while bitcoin fell about 20%, so it held up better.",
+    "About 44.5 million ether, roughly 36% of all coins, is locked up in staking, so it is not for sale right now.",
+    "Ether is still up about 4% over the past 7 days despite Tuesday's drop."
    ],
    "bear": [
-    "A crypto fear gauge read 13, or extreme fear, on Monday.",
-    "More than 1.51 million ether were waiting to leave the network's reward system as of December 18, coins that could be sold.",
-    "BitMine, a huge buyer, said it will stop buying ether once it owns 5% of all coins, a level it has now reached."
+    "About 1.15 million ether is waiting to leave staking over 21 days, and some of it could be sold.",
+    "US ether funds lost $9.7 million on December 28, a sign of weak demand from US investors.",
+    "Ether is below $1,670, its average price over the last 50 days, which shows the recent trend is still down."
    ],
-   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
+   "nextEvent": "Dec 30: Fed meeting minutes",
    "sources": [
     {
-     "title": "Why Is Ethereum Price Down? Trump's China Chip Law Drags ETH to $1,532",
-     "url": "https://www.cryptotimes.io/2026/12/28/why-is-ethereum-price-down-trumps-china-chip-law-drags-eth-to-1532/",
+     "title": "Ethereum slashing pause from January 7: what stakers must do",
+     "url": "https://cryptoticker.io/en/ethereum-slashing-pause-january-7-eth-price-daily-low/",
+     "outlet": "CryptoTicker",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Crypto Market Today: BTC Reclaims $49K, ETF Inflows Return, ZEC Leads Gains",
+     "url": "https://cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains",
      "outlet": "The Crypto Times",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "U.S. attacks Cuba. Bitcoin (BTC) and gold drop",
-     "url": "https://coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-     "outlet": "CoinDesk",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Ethereum price gains nearly 8% but stalls below $1,600",
-     "url": "https://crypto.news/ethereum-price-weekly-rebound-1600-resistance/",
-     "outlet": "crypto.news",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Ethereum Fights to Hold $1,500 as ETH Year-End Rally Stalls",
-     "url": "https://www.fxleaders.com/news/2026/12/26/ethereum-fights-to-hold-1500-as-eth-year-end-rally-stalls/",
-     "outlet": "FX Leaders",
-     "date": "Dec 26, 2026"
+     "title": "Current price of Bitcoin for Dec. 29, 2026",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+     "outlet": "Fortune",
+     "date": "Dec 29, 2026"
     }
    ],
-   "updatedAt": "2026-12-28T23:09:25.536Z",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
-   "about": "Ethereum is the second-largest cryptocurrency. Its network runs apps and digital contracts, and ether (ETH) is the coin used to pay for them.",
+   "updatedAt": "2026-12-29T23:09:02.818Z",
+   "checkedAt": "2026-12-29T23:09:02.818Z",
+   "about": "Ethereum is the second-largest cryptocurrency. Its coin, ether, pays for apps and digital tokens that run on the Ethereum network, which works like a shared world computer.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,550",
-     "note": "evening, Dec 28"
+     "value": "about $1,537",
+     "note": "evening, Dec 29"
     },
     {
-     "label": "Day's low",
-     "value": "$1,523.65",
-     "note": "morning, Dec 28"
+     "label": "30-day change",
+     "value": "about -8%",
+     "note": "bitcoin about -20%"
     },
     {
-     "label": "ETF flows, week",
-     "value": "+$16.8M",
-     "note": "Dec 21-24"
+     "label": "ETF flow",
+     "value": "-$9.7M",
+     "note": "Dec 28"
     },
     {
-     "label": "Below record",
-     "value": "about 69%",
-     "note": "record $4,946.05"
+     "label": "Ether staked",
+     "value": "44.5M ETH",
+     "note": "about 36% of all ether"
     }
    ],
-   "whyMoved": "Ether fell about 4% to $1,532 Monday morning, December 28, with a low of $1,523.65, after trading near $1,600 late Sunday, then climbed back to about $1,550 by evening. It dropped with bitcoin after the U.S. strike on Cuba and President Trump's move to let a law limiting AI chip sales to China take effect. Traders who had borrowed to bet on higher prices were forced out of $70.17 million of ether bets in 24 hours. Ether's price depends heavily on whether big funds and companies keep buying, so these forced sales can swing it quickly.",
+   "whyMoved": "Ether was about $1,580 early Tuesday, December 29, then slid about 2% to near $1,537 by evening, its low for the day, as stocks slipped and crypto traders stayed nervous. Bitcoin fell about 1.7% too, and ether usually moves with it. A crypto fear gauge read 18, which means \"extreme fear,\" so traders sell quickly on bad days. Ether's price depends on demand for the Ethereum network and on how much money funds and traders put in.",
    "watch": [
     {
      "date": "Dec 30",
-     "what": "Notes from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for ether, hints of a pause would help."
+     "what": "Notes (minutes) from the Fed's December meeting come out; talk of more rate hikes would be bad for crypto, hints of a pause would help."
+    },
+    {
+     "date": "Jan 7",
+     "what": "The slashing pause starts; a smooth switch would ease worries, while any network problems could hurt ether."
     }
    ]
   },
@@ -876,83 +862,79 @@
    "order": 3,
    "symbol": "AMEX:DIA",
    "sentiment": "neutral",
-   "headline": "Dow dips just 57 points to 50,481, the smallest drop of the big indexes",
-   "summary": "Thursday's close of 50,539.15 was the Dow's highest since December 9, and Monday kept it above 50,000. The index is up 5% for 2026, less than the S&P 500's 8.4%, and still 7.8% below its 52-week high of 54,744.33. Airlines like American and Delta fell after the FAA closed Cuban airspace to US planes. Goldman Sachs, a Dow member, predicts AI spending will climb another $500 billion next year.",
+   "headline": "Dow slips just 26 points to 50,456, holding above 50,000",
+   "summary": "On Monday, December 28, 19 of the Dow's 30 companies closed lower as it fell 57 points to 50,481.92. The Dow is up 5% for 2026, less than the S&P 500's 8% and the Russell 2000's 8.2%. Trading is thin this holiday week, and markets close Friday for New Year's Day. Investors are also weighing a U.S. strike on Cuba and a new law limiting AI chip sales to China.",
    "bull": [
-    "The Dow held above 50,000 for a third straight day and had the smallest loss of the four main indexes.",
-    "Energy, which includes Dow member Chevron, was the best group Monday, up 0.5%.",
-    "Goldman Sachs expects $500 billion more AI spending next year, good news for Dow members like Microsoft, Nvidia and Amazon."
+    "The Dow stayed above 50,000 and lost only 0.05%, showing its older, steadier companies held up while tech fell.",
+    "Energy, the group that includes Dow member Chevron, was Tuesday's best at +1.3%.",
+    "The Dow is still up 2,392.65 points, or 5%, for 2026."
    ],
    "bear": [
-    "The Dow is up only 5% this year, trailing the S&P 500 and the Russell 2000.",
-    "China could answer the chip law by hurting US companies, a risk for Dow members like Apple, Nvidia and Boeing that sell a lot there.",
-    "Weak demand at Monday's 2-year and 5-year note sales could push interest rates up, making loans costlier for businesses and shoppers."
+    "The Dow is up only 5% this year, behind the S&P 500 and the Russell 2000.",
+    "The 10-year Treasury rate touched about 5.09%, and higher rates make loans costlier for companies and shoppers.",
+    "Dow member Nvidia is down about 24% this year, and a new law limits its top AI chip sales to China."
    ],
-   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
+   "nextEvent": "Dec 30: Fed meeting minutes",
    "sources": [
     {
-     "title": "How major US stock indexes fared Monday 12/28/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
      "outlet": "Associated Press (Yahoo Finance)",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Dow Jones Industrial Average (DJIA) Slips as US Strike on Cuba Rattles Wall Street",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/28/dow-jones-industrial-average-djia-slips-as-us-strike-on-cuba-rattles-wall-street/",
-     "outlet": "Foreign Policy Journal",
-     "date": "Dec 28, 2026"
+     "title": "U.S. Stocks Edge Lower in Dec. 29 Morning Trade as Rising Treasury Yields Sap Risk Appetite",
+     "url": "https://gsmglobalnews.com/article/d20261229-sub16175-stocks1229am1.html",
+     "outlet": "GSM Global News",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Stock Market Today: December 28, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-     "outlet": "TheStreet",
-     "date": "Dec 28, 2026"
+     "title": "Stock Market News for Dec 29, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html",
+     "outlet": "Zacks (Yahoo Finance)",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-     "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 28, 2026"
+     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+     "url": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/",
+     "outlet": "24/7 Wall St.",
+     "date": "Dec 29, 2026"
     }
    ],
-   "checkedAt": "2026-12-29T11:40:56.159Z",
-   "updatedAt": "2026-12-28T23:09:25.535Z",
+   "checkedAt": "2026-12-29T23:08:12.229Z",
+   "updatedAt": "2026-12-29T23:08:12.229Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "50,481.92",
-     "note": "close, Dec 28"
+     "value": "50,455.94",
+     "note": "close, Dec 29"
     },
     {
      "label": "1-day move",
-     "value": "-0.11%",
-     "note": "down 57.23 points, Dec 28"
+     "value": "-0.05%",
+     "note": "down 25.98 points, Dec 29"
     },
     {
      "label": "This year",
      "value": "+5%",
-     "note": "up 2,418.63 points"
+     "note": "up 2,392.65 points"
     },
     {
-     "label": "Below 52-wk high",
-     "value": "7.8%",
-     "note": "high 54,744.33"
+     "label": "This week",
+     "value": "-0.2%",
+     "note": "down 83.21 points"
     }
    ],
-   "whyMoved": "The Dow fell 57.23 points, or 0.11%, from 50,539.15 to 50,481.92 on Monday, December 28, after being down about 0.3% during the day. It fell less than the S&P 500, Nasdaq or Russell 2000 because only a few of its 30 companies are tech giants hurt by the new law limiting AI chip sales to China. Dow members Apple and Microsoft fell 0.6%, and Nvidia lost ground on worries China could strike back, while energy companies like Chevron were in the best-performing group. The Dow counts each company by its share price, not its size, so steady, older companies matter more here than in the Nasdaq.",
+   "whyMoved": "The Dow fell 25.98 points, or 0.05%, from 50,481.92 to 50,455.94 on Tuesday, December 29, its smallest loss of the four main indexes for a second day. Only a few of its 30 companies are the chip and AI giants that fell most; Dow member Nvidia lost 1.2% while energy, the group that includes Dow member Chevron, rose 1.3%. The Dow counts each company by its share price, not its size, so steady, older companies matter more here than in the Nasdaq. Rising interest rates were the main worry, with the 10-year Treasury rate touching about 5.09% in the morning.",
    "watch": [
     {
-     "date": "Dec 29",
-     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
-    },
-    {
      "date": "Dec 30",
-     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
+     "what": "Notes (minutes) from the Fed's Dec 8-9 meeting come out in the afternoon; talk of more rate hikes would hurt stocks, hints of a pause would help."
     },
     {
-     "date": "Dec 31",
-     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
+     "date": "Jan 1",
+     "what": "Markets are closed for New Year's Day, so Thursday, Dec 31 is the last trading day of 2026 and sets the final yearly gains."
     }
    ]
   },
@@ -963,83 +945,79 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "neutral",
-   "headline": "Russell 2000 slips 0.34% but small companies still lead 2026",
-   "summary": "Some smaller companies jumped: rare-earth miners Critical Metals rose 19% and USA Rare Earth 13% on Monday. The 10-year Treasury rate is near 5.03%, after rising about 0.18 points in the week before Monday. The Fed raised its key rate to 4%-4.25% on December 9 and signaled more hikes in 2027. The equal-weighted S&P 500, which counts every company the same, was about flat, a sign most stocks held up.",
+   "headline": "Russell 2000 slips 0.22% to 2,686 but beats big tech for a change",
+   "summary": "The equal-weighted S&P 500, which counts every company the same, fell only 0.2%, another sign that most stocks held up better than tech giants. Quantum computing company IonQ jumped 8.4% after being picked for the S&P MidCap 400 index, and smaller rivals Rigetti (+3.2%) and D-Wave (+3.1%) rose too. The Russell 2000 is down 0.6% this week. Energy was the best business group, up 1.3%, while communication companies fell 1.2%.",
    "bull": [
-    "The Russell 2000 is up 8.5% this year, a little more than the S&P 500's 8.4%.",
-    "Rare-earth companies Critical Metals (+19%) and USA Rare Earth (+13%) jumped on Monday.",
-    "Most companies held up Monday: the equal-weighted S&P 500 was about flat, so the selling was mostly in tech giants."
+    "The Russell 2000 is up 8.2% for 2026, slightly ahead of the S&P 500's 8%.",
+    "It beat the S&P 500 on Tuesday for the first time in 10 sessions, as selling focused on big tech.",
+    "Small quantum computing firms Rigetti and D-Wave each rose more than 3%."
    ],
    "bear": [
-    "Weak demand for 2-year and 5-year notes could push rates up, and small firms feel higher borrowing costs first.",
-    "The Fed signaled more rate hikes in 2027 after raising rates on December 9.",
-    "The index slipped back below 2,700 after closing above it on Christmas Eve."
+    "The 10-year rate is above 5%, and small companies feel higher borrowing costs first.",
+    "The 7-year note sale drew the weakest demand since December 2021, which could keep rates high.",
+    "The index stayed below 2,700 for a second day after closing above it on Christmas Eve."
    ],
-   "nextEvent": "Dec 30: Fed meeting minutes at 2pm ET",
+   "nextEvent": "Dec 30: Fed meeting minutes",
    "sources": [
     {
-     "title": "How major US stock indexes fared Monday 12/28/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
      "outlet": "Associated Press (Yahoo Finance)",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell",
-     "url": "https://247wallst.com/investing/2026/12/28/russell-2000-today-what-small-cap-investors-need-to-know-at-the-opening-bell/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Stock Market Today: December 28, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+     "title": "Stock Market Today: December 29, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
      "outlet": "TheStreet",
-     "date": "Dec 28, 2026"
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
-     "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
-     "outlet": "Associated Press (WPTF)",
-     "date": "Dec 28, 2026"
+     "title": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "THE CLOSING BELL: Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+     "url": "https://www.947qdr.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "outlet": "Associated Press (94.7 QDR)",
+     "date": "Dec 29, 2026"
     }
    ],
-   "checkedAt": "2026-12-29T11:40:56.159Z",
-   "updatedAt": "2026-12-28T23:09:25.538Z",
+   "checkedAt": "2026-12-29T23:08:12.230Z",
+   "updatedAt": "2026-12-29T23:08:12.230Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,692.19",
-     "note": "close, Dec 28"
+     "value": "2,686.33",
+     "note": "close, Dec 29"
     },
     {
      "label": "1-day move",
-     "value": "-0.34%",
-     "note": "down 9.20 points, Dec 28"
+     "value": "-0.22%",
+     "note": "down 5.86 points, Dec 29"
     },
     {
      "label": "This year",
-     "value": "+8.5%",
-     "note": "vs S&P 500 +8.4%"
+     "value": "+8.2%",
+     "note": "vs S&P 500 +8%"
     },
     {
      "label": "10-year rate",
-     "value": "5.03%",
-     "note": "Dec 28"
+     "value": "5.06%",
+     "note": "Dec 29"
     }
    ],
-   "whyMoved": "The Russell 2000 fell 9.20 points, or 0.34%, from 2,701.40 to 2,692.19 on Monday, December 28, slipping back below 2,700. Stocks dipped after the U.S. strike on Cuba and a new law limiting AI chip sales to China, and the government's sale of 2-year and 5-year notes drew weak demand. That matters more for small companies, because they rely more on bank loans and debt whose interest rates change, so higher rates raise their bills faster than big companies'. Even so, the index is up 8.5% this year, slightly ahead of the S&P 500's 8.4%.",
+   "whyMoved": "The Russell 2000 fell 5.86 points, or 0.22%, from 2,692.19 to 2,686.33 on Tuesday, December 29, a smaller drop than the S&P 500's 0.34%. That ended a nine-day streak where it did worse than the S&P 500, because Tuesday's selling hit giant chip and AI companies, which small-company indexes hold little of. The bigger risk for small companies is the 10-year Treasury rate, which rose to about 5.06% after weak demand at a 7-year note sale. Small firms rely more on loans whose rates change, so higher rates raise their bills faster than big companies'.",
    "watch": [
     {
-     "date": "Dec 29",
-     "what": "The government sells $44 billion of 7-year notes at 1pm ET, the last such sale of the year; weak demand like Monday's could push interest rates up."
-    },
-    {
      "date": "Dec 30",
-     "what": "Notes (minutes) from the Fed's December meeting come out at 2pm ET; talk of more rate hikes would be bad for stocks, hints of a pause would help."
+     "what": "Notes (minutes) from the Fed's Dec 8-9 meeting come out in the afternoon; talk of more rate hikes would hurt stocks, hints of a pause would help."
     },
     {
-     "date": "Dec 31",
-     "what": "Weekly jobless claims come out a day early because markets close Friday, Jan 1; a jump in layoffs would worry investors after November's 6,000 job cuts."
+     "date": "Jan 1",
+     "what": "Markets are closed for New Year's Day, so Thursday, Dec 31 is the last trading day of 2026 and sets the final yearly gains."
     }
    ]
   },
@@ -1318,34 +1296,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-28",
-  "why": "On Monday, December 28, stocks slipped after the U.S. struck military targets in Cuba over the weekend and President Trump let a law limiting AI chip sales to China move ahead. Big tech led the drop, with Alphabet and Meta down about 1% and Tesla 2%, while cruise lines and airlines fell on the Cuba news. The S&P 500 lost 12 points to 7,418.97, and smaller companies in the Russell 2000 slipped 0.3%.",
+  "date": "2026-12-29",
+  "why": "On Tuesday, December 29, stocks slipped as chip companies fell again, with Micron down 4.5% and Nvidia 1.2%, and Alphabet lost 1.6% after saying a hacker copied code from its Gemini AI. The tech-heavy Nasdaq fell the most, to 24,936, while the Dow and the smaller companies in the Russell 2000 barely moved. The 10-year government bond rate stayed above 5% after weak demand at a bond sale, which makes pricey tech stocks less appealing.",
   "sources": [
    {
-    "title": "How major US stock indexes fared Monday 12/28/2026",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+    "title": "How major US stock indexes fared Tuesday 12/29/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
     "outlet": "Associated Press (Yahoo Finance)",
-    "date": "Dec 28, 2026"
+    "date": "Dec 29, 2026"
    },
    {
-    "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
-    "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
-    "outlet": "Associated Press (WPTF)",
-    "date": "Dec 28, 2026"
+    "title": "THE CLOSING BELL: Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+    "url": "https://www.947qdr.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "outlet": "Associated Press (94.7 QDR)",
+    "date": "Dec 29, 2026"
    },
    {
-    "title": "Stock Market Today: December 28, 2026",
-    "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+    "title": "Stock Market Today: December 29, 2026",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
     "outlet": "TheStreet",
-    "date": "Dec 28, 2026"
+    "date": "Dec 29, 2026"
    },
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-    "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-    "outlet": "Yahoo Finance",
-    "date": "Dec 28, 2026"
+    "title": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/",
+    "outlet": "The Motley Fool",
+    "date": "Dec 29, 2026"
    }
   ],
-  "updatedAt": "2026-12-28T23:09:25.471Z"
+  "updatedAt": "2026-12-29T23:08:12.171Z"
  }
 }
