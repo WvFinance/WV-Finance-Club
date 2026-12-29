@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T21:41:32Z",
+ "updated": "2026-12-29T19:02:20Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 234.69,
-   "week": 3.8,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 6% above today's price.",
+   "price": 233.61,
+   "week": 1.3,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 7% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 83.58,
-   "week": 2.4,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 22% above today's price.",
+   "price": 82.83,
+   "week": 0.8,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 23% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.9
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 274.04,
-   "week": 3.7,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 19% above today's price.",
+   "price": 273.14,
+   "week": 1.3,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 20% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
-   "ticker": "HSY",
-   "name": "The Hershey",
-   "price": 180.25,
-   "week": 6.8,
-   "why": "Up 6.8% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "price": 184.73,
+   "week": 5.6,
+   "why": "Up 5.6% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Hershey: Exchanging Growth For Margins Is Not Great For Capital Appreciation (NYSE:HSY)",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmNVRnJQQWRfRHhra0VvTk0xeWN5WG94ZEMxYTVEUG9oeVh4clRkTVpudUNBd19iU0JFVGplSXpKd1BPbzNuSkVVdFB4QVlVOTBoN1pJTk9iSDJsVnZhSHk1a2tkY0Z1Tnd5ZV9uWDVuVGJ6NzQwUkRnck80QVJiclRibnVldEI2NHp4Qnp3RmR1Y25TR0otZW9PaUUwMk11X0V0b3FxN0dFUVBLQThqM2t3QXp5Q0k?oc=5",
-    "source": "Seeking Alpha",
-    "date": "2026-12-22"
-   }
-  },
-  {
-   "ticker": "GM",
-   "name": "General Motors",
-   "price": 90.83,
-   "week": 6.7,
-   "why": "Up 6.7% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Wolfe Research Highlights 10 Companies With Strong Buyback Potential \u2013 GM, CROX, DIS Find Place In The List",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/wolfe-research-highlights-10-companies-173336390.html",
-    "source": "Stocktwits",
-    "date": "2026-12-28"
+    "title": "Charter Communications stock rises amid strong buyer support and upward price move",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMi1PWnVPR2Y3NVNhRndncG1PSHk0ZjlTM0JhQW1qOENDdVBjX1FRb3ZoM2REc2w1blRLNVdMTzFfTlpBQVg1WDZnWGpoOVN4dGVEXzg5R0pxWG1sY0NsbzUwRFlZM285U1M1RUxsYUZpWnh5cjc4UWgwU3F0ZjUwWU9iQXQ5cndqdWZ0T19JMUhtaHZGemROUHNB?oc=5",
+    "source": "Traders Union",
+    "date": "2026-12-24"
    }
   },
   {
    "ticker": "CVX",
    "name": "Chevron",
-   "price": 213.21,
-   "week": 6.3,
-   "why": "Up 6.3% in the last 5 market days, with mostly good news this week.",
+   "price": 214.87,
+   "week": 5.2,
+   "why": "Up 5.2% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
-    "url": "https://finance.yahoo.com/energy/articles/chevron-stock-other-oil-giants-120650733.html",
-    "source": "Simply Wall St.",
+    "title": "Chevron Corp. stock outperforms competitors on strong trading day",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFJNQncydlFDdXJ2NDFGeVN6T2c2SlF0TDNRSHhGcXlGNVZIY1RQcG52V1dRNHVvZTJYQWMwdWZsR3JRdVBYMkFaMDZRQkVseVVXa3JTUTFXMGp6VzFKRUlscVNRNnJpYW5XTklnUGdUSzRLMFpWNlEzSEhIekk1RDBPNmc3SlRod1o2VGlnYV90MXctTlVOdS1NQVFJX1RDa1A1dkpFQ3pjb19OZTZhX2ZrVXd5ZmpZeDd1ZVhQZWYxT19DU1RfUW95bktZeXR6b2FGbkhHZlc1Zw?oc=5",
+    "source": "MarketWatch",
     "date": "2026-12-28"
+   }
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "price": 162.98,
+   "week": 4.5,
+   "why": "Up 4.5% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Why ExxonMobil Stock Is Riding Its Best Streak Since 2021",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTU5yaE5Ga3ZJbVlsUm9VLUVwWmVPNy1XbEtFTGV0N3lKUF8wcHZ1WjQ5OEZjaWozcElwb0pYYmFGcWQ5UGttV1F4MEdFbjBkd2FqeG5UblBReVVIclpPcU5fRk1TSFpqUnIyZE1tU1pWclNsSGNlTWFRUmpOQ1Mweg?oc=5",
+    "source": "Barron's",
+    "date": "2026-12-29"
    }
   }
  ]
