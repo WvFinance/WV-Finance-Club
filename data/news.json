@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-28T23:09:25.538Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-28T23:09:25.538Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -135,7 +135,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-28T23:09:25.536Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-28T23:09:25.536Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks on the Nasdaq exchange and is full of tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
@@ -177,84 +177,88 @@
   },
   {
    "bear": [
-    "Rising memory chip prices led analysts to cut 23 of their 2027 profit guesses in 30 days, and memory is a big part of what a phone costs to build.",
-    "At about 38 times its past year of profit, Apple costs much more than the average big company, so any slowdown could hit the stock hard.",
-    "Apple is still about 3.6% below its 52-week high of $358.54, and over the past month it fell about 2% while the S&P 500 rose about 2%."
+    "Rising memory and Siri AI costs pushed Apple's December-quarter gross margin goal to 45% to 46%, so each iPhone earns a bit less.",
+    "Maxim Group's Tom Forte says a trade war could put about 15% of Apple's sales at risk, and the new China chip law raises the risk that Beijing strikes back.",
+    "At about 37 times next year's expected profit, Apple is priced high, and it is still about 4.7% below its 52-week high of $360.83."
    ],
    "bull": [
-    "Apple's 2026 sales grew 15% to $478.8 billion and iPhone sales grew about 21%, and it has beaten profit forecasts 10 quarters in a row, so the business is still growing fast for its size.",
-    "Bernstein calls Apple a possible 'safe haven' for 2027 because it spends far less on AI data centers than rivals, so a cooling AI boom would hurt it less.",
-    "26 of 44 analysts rate Apple a buy, and Citigroup and Wedbush both see $400, about 16% above Thursday's close."
+    "With CXMT off the Pentagon list, Apple can more easily add a fourth memory supplier, which could ease the memory shortage that pushed its prices up.",
+    "Apple took 55% of all smartphone sales money worldwide in October, its biggest share in over three years, so customers keep paying up for iPhones.",
+    "Apple cut its spending on buildings and equipment nearly 30% to $9 billion while rivals pour hundreds of billions into AI data centers, leaving it more cash for buybacks."
    ],
-   "headline": "Apple climbs to $345.67 on Christmas Eve, up 2.3% for the week, as memory costs weigh",
+   "headline": "Apple dips 0.55% to $343.76 as the US clears a Chinese memory maker",
    "nextEvent": "Jan 28, 2027: expected holiday-quarter results",
    "sentiment": "neutral",
    "sources": [
+    {
+     "title": "What's Going On With Apple Stock Monday?",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64455573/whats-going-on-with-apple-stock-monday-3",
+     "outlet": "Benzinga",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+     "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+     "outlet": "Engadget",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
+     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
+     "outlet": "Investopedia via Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
     {
      "title": "Apple's 26% Rally Meets 23 Estimate Cuts on Memory Costs",
      "url": "https://journalarta.com/en/2026/12/24/apples-26-gain-tops-magnificent-seven-as-memory-costs-drive-estimate-cuts/",
      "outlet": "JournalArta",
      "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
-     "url": "https://stocktwits.com/news-articles/markets/equity/apple-emerged-as-the-unexpected-big-tech-winner-it-now-has-big-plans-for-2027/cNdd0W6RaPY",
-     "outlet": "Stocktwits",
-     "date": "Dec 18, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
-     "outlet": "The Motley Fool",
-     "date": "Dec 18, 2026"
-    },
-    {
-     "title": "Micron and Apple Expand Partnership with American-made Memory",
-     "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-     "outlet": "Micron press release",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html",
-     "outlet": "Investing.com via Yahoo Finance",
-     "date": "Dec 24, 2026"
     }
    ],
-   "summary": "JournalArta reported on December 23 that Apple is up about 26% this year, the best of the seven biggest US tech companies, while Microsoft, Alphabet, Nvidia and Tesla were set to finish 2026 lower. Apple spent only about $9 billion on buildings and equipment in its 2026 fiscal year, while Microsoft, Alphabet, Amazon and Meta planned roughly $720 billion to $740 billion, mostly for AI data centers. On December 23 Apple released an iPhone software update to fix a security flaw that may have been used against specific people. Bloomberg's reported 2027 plan includes the iPhone 18 by March, an iPhone Air 2 in spring and possible smart glasses at its June developer event, which would be Apple's busiest year ever for new iPhones.",
+   "summary": "Apple is up about 27% in 2026, the best of the seven biggest US tech companies, heading into the last days of the year. Its free cash flow, the cash left after running the business, hit a record $136 billion in fiscal 2026, up nearly 38%, and it spent $86 billion buying back its own shares. In October Apple's phone sales money rose 20% even though it sold 7% fewer phones, because buyers chose pricier models, and 82% of its sales that month came from phones costing $1,000 or more, per Counterpoint Research. On December 21 Apple shipped iOS 27.3.1 to fix an iPhone security flaw that had been used in an 'extremely sophisticated' attack.",
    "ticker": "AAPL",
-   "updatedAt": "2026-12-26T02:54:46.573Z",
+   "updatedAt": "2026-12-29T11:40:56.098Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$345.67",
-     "note": "+0.95% on Dec 24"
+     "value": "$343.76",
+     "note": "-0.55% on Dec 28"
     },
     {
-     "label": "This week",
-     "value": "+2.3%",
-     "note": "from $337.76 on Dec 18"
+     "label": "Up this year",
+     "value": "about 27%",
+     "note": "best of the big 7 tech"
     },
     {
-     "label": "2027 profit guesses",
-     "value": "23 cut, 8 raised",
-     "note": "past 30 days"
+     "label": "Phone money share",
+     "value": "55%",
+     "note": "of world phone sales, Oct"
     },
     {
      "label": "Price vs profit",
-     "value": "about 38x",
-     "note": "past year's profit"
+     "value": "about 37x",
+     "note": "next year's profit guess"
     }
    ],
-   "whyMoved": "Apple rose 0.95% to $345.67 in the short Christmas Eve session on Thursday, December 24, its third gain in four days, and finished the holiday week up about 2.3% from $337.76 on December 18. That nearly wipes out a slide that took it from $354.05 on December 8 to $326.57 on December 16, as money moved into faster-growing chip stocks and the Fed raised interest rates on December 9. The bounce started with Apple's December 16 deal to buy US-made memory chips from Micron, and it kept going this week as the whole market rose on a longer US-China trade truce. For the money, Apple sells about $479 billion of products and services a year, so even small jumps in what it pays for memory chips can shave profit from each iPhone, which is why JournalArta says Wall Street cut 23 guesses for Apple's 2027 profit in 30 days and raised only 8.",
+   "whyMoved": "Apple slipped 0.55% to $343.76 on Monday, December 28, after rising 0.95% to $345.67 on Christmas Eve, as the whole market dipped on the US strike on Cuba and a new law limiting AI chip sales to China. The bigger news for Apple came that day: the Pentagon said it is removing CXMT, China's largest memory chip maker, from its list of companies tied to China's military. That list made it hard for Apple to buy CXMT chips, and Engadget reports Apple had been testing them and lobbying Washington since June. For the money, memory chip prices have soared, which forced Apple to raise prices on most of its devices and pushed its gross margin goal, the share of each sale it keeps after making the product, down to 45% to 46% for this quarter, so a cheaper extra memory supplier could protect profit on every iPhone.",
    "watch": [
     {
-     "date": "Late Jan 2027",
-     "what": "Holiday-quarter results; sales near the roughly $152.6 billion analysts expect and a gross margin, the share of each sale kept after making the product, inside the 45% to 46% goal would show memory costs are under control."
+     "date": "Dec 29",
+     "what": "The CXMT removal is published in the Federal Register; any Apple comment on buying CXMT memory would be a sign it can lower chip costs."
+    },
+    {
+     "date": "Jan 28, 2027",
+     "what": "Holiday-quarter results; a gross margin inside the 45% to 46% goal would show memory costs are under control, while a miss would show they are eating profit."
     }
    ]
   },
@@ -309,7 +313,7 @@
    "updatedAt": "2026-12-26T02:54:46.577Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells Prime memberships, ads and devices like Echo and Kindle.",
    "keyNumbers": [
     {
@@ -396,7 +400,7 @@
    "updatedAt": "2026-12-26T02:54:46.628Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It holds people's checking and savings accounts, makes loans and credit cards through Chase, and helps big companies raise money and trade.",
    "keyNumbers": [
     {
@@ -485,7 +489,7 @@
    ],
    "updatedAt": "2026-12-26T02:54:46.632Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -578,7 +582,7 @@
    ],
    "updatedAt": "2026-12-26T02:54:46.628Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "Johnson & Johnson makes prescription medicines, like cancer and immune system drugs, and medical devices used in surgery and heart care. It is one of the biggest health care companies in the world.",
    "keyNumbers": [
     {
@@ -662,7 +666,7 @@
     }
    ],
    "updatedAt": "2026-12-28T23:09:25.534Z",
-   "checkedAt": "2026-12-28T23:09:25.534Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
@@ -746,7 +750,7 @@
     }
    ],
    "updatedAt": "2026-12-28T23:09:25.536Z",
-   "checkedAt": "2026-12-28T23:09:25.536Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "about": "Ethereum is the second-largest cryptocurrency. Its network runs apps and digital contracts, and ether (ETH) is the coin used to pay for them.",
    "keyNumbers": [
     {
@@ -828,7 +832,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "updatedAt": "2026-12-26T02:54:46.630Z",
    "about": "MGM Resorts runs casino hotels such as the Bellagio and MGM Grand in Las Vegas, owns most of MGM China in Macau, and runs the BetMGM online betting app with a partner.",
    "keyNumbers": [
@@ -911,7 +915,7 @@
      "date": "Dec 28, 2026"
     }
    ],
-   "checkedAt": "2026-12-28T23:09:25.535Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "updatedAt": "2026-12-28T23:09:25.535Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
@@ -998,7 +1002,7 @@
      "date": "Dec 28, 2026"
     }
    ],
-   "checkedAt": "2026-12-28T23:09:25.538Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "updatedAt": "2026-12-28T23:09:25.538Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
@@ -1043,21 +1047,45 @@
    "ticker": "MU",
    "symbol": "MU",
    "sentiment": "bearish",
-   "headline": "Micron drops 3.4% before the open on its ex-dividend day as the chip law moves ahead",
+   "headline": "Micron falls 1.8% to $746.26 as the US clears Chinese rival CXMT",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "The law bans licenses to sell the most powerful AI chips to China and adds limits on chipmaking tools, which could slow Chinese memory maker CXMT, a Micron rival. China's commerce ministry threatened payback, and South Korea's Kospi, home of memory rivals Samsung and SK Hynix, fell 2.05% Monday. Micron's quarter reported December 17 had record sales of $63.6 billion and profit of $39.93 a share, and it expects about $68 billion next quarter. Early Monday the US also struck military targets in Havana, Cuba, which weighed on stock futures.",
+   "summary": "CXMT is now the world's fourth-biggest DRAM maker, behind Samsung, SK Hynix and Micron, and Apple had reportedly been testing its chips and lobbying Washington since June. The Pentagon cited an August court ruling that found it had broken another Chinese company's rights by not letting it fight its listing; the removal is set to be published December 29. Micron's quarter reported December 17 had record sales of $63.6 billion and profit of $39.93 a share, and it expects about $68 billion next quarter. Micron also has an $8.5 billion memory supply deal with Apple, announced earlier in December.",
    "bull": [
-    "Tool limits in the law could slow CXMT, a Chinese memory maker, which would help Micron keep prices high.",
     "Micron says its special AI memory, called HBM, is sold out for all of 2027, so a big part of next year's sales is already spoken for.",
-    "China is only a single-digit share of Micron's sales, so it has less to lose from the law than Nvidia or Intel."
+    "China is only a single-digit share of Micron's sales, so the new export law hurts it far less than it hurts Nvidia or Intel.",
+    "The $8.5 billion Apple deal for US-made memory locks in a giant customer even if Apple also starts buying from CXMT."
    ],
    "bear": [
-    "Micron fell 3.4% before Monday's open after five straight losing days, and it was already about 11.6% below its $859.81 close on December 17.",
-    "China threatened payback and may limit rare earth metals, which chip makers and their customers need.",
-    "Memory rivals Samsung and SK Hynix are adding supply, and if memory prices fall, Micron's record profit could shrink fast."
+    "CXMT's share of world DRAM jumped from 4% to 10% in a year, and US approval could help it win buyers like Apple, adding supply that could push memory prices down.",
+    "Mizuho's Jordan Klein expects Micron, Nvidia and Intel to do worse than other chip stocks in at least the first quarter of 2027 because of the export law.",
+    "China threatened payback for the law and has asked CXMT and others to count their equipment, a sign it is preparing for a long chip fight."
    ],
    "nextEvent": "Late March 2027: next quarterly results",
    "sources": [
+    {
+     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
+     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+     "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+     "outlet": "Engadget",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Chip shares fall as strict new U.S. chip export curbs loom",
+     "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
+     "outlet": "Investing.com via Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
     {
      "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
      "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
@@ -1069,39 +1097,21 @@
      "url": "https://trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1",
      "outlet": "TrendForce",
      "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Trump says he won't sign chip export control bill but will let it become law",
-     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
-     "outlet": "ABC News",
-     "date": "Dec 27, 2026"
-    },
-    {
-     "title": "Stocks Enter 2026's Last Four Sessions Up 8.6%. Futures Point to a Weak Start After the Chip Law and the Cuba Strike",
-     "url": "https://www.financialmarkets.com/article/stocks-enter-2026s-last-four-sessions-up-86-futures-point-to-a-weak-start-after",
-     "outlet": "FinancialMarkets.com",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Trump's Move to Let Chip Bill Become Law Unsigned Draws Fire",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64443360/trump-lets-chip-export-bill-become-law-unsigned-lawmakers-analysts-react",
-     "outlet": "Benzinga",
-     "date": "Dec 27, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
-   "updatedAt": "2026-12-28T11:42:38.050Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "updatedAt": "2026-12-29T11:40:56.159Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$760.19",
-     "note": "close, Dec 24"
+     "value": "$746.26",
+     "note": "-1.8% on Dec 28"
     },
     {
-     "label": "Before the open",
-     "value": "-3.4%",
-     "note": "early Dec 28"
+     "label": "From Dec 17 high",
+     "value": "-13%",
+     "note": "was $859.81"
     },
     {
      "label": "Quarter sales",
@@ -1109,20 +1119,24 @@
      "note": "record, reported Dec 17"
     },
     {
-     "label": "Gross margin",
-     "value": "86.7%",
-     "note": "up from 56% a year ago"
+     "label": "CXMT DRAM share",
+     "value": "10%",
+     "note": "up from 4% a year ago"
     }
    ],
-   "whyMoved": "Micron closed at $760.19 on December 24, its fifth losing day in a row, and was down 3.4% before the open on Monday, December 28, the most among the big chip stocks Reuters listed. On Sunday, December 27, Trump reversed his Christmas Eve promise and said he will not sign the chip export bill but will let it become law without his signature, expected on January 1. Monday is also Micron's ex-dividend day, meaning buyers from today on do not get the next $0.60 payment, so the price usually drops by about that much. For the money, China is only a single-digit share of Micron's sales, so the direct hit from the law is small; the bigger fear is that China strikes back, for example with rare earth limits, or that memory prices, which drive almost all of Micron's profit, start to fall.",
+   "whyMoved": "Micron fell 1.8% to $746.26 on Monday, December 28, its sixth losing day in a row, after closing at $760.19 on December 24; it was down as much as 3.2% to about $735.50 in the morning before chip stocks pared losses in the afternoon. Two pieces of news hit it: Trump said he will let the China AI chip law take effect without his signature, and the Pentagon said it is removing CXMT, China's biggest memory chip maker, from its list of companies tied to China's military. Being off that list could let US companies buy CXMT memory or sell it chipmaking tools, so Micron and SK Hynix both slid about 3% that morning. For the money, almost all of Micron's profit comes from memory prices staying high during today's shortage, and CXMT grew from 4% to 10% of the world's DRAM market in a year, so a stronger CXMT with US buyers like Apple could mean more supply and lower prices.",
    "watch": [
     {
+     "date": "Dec 29",
+     "what": "The CXMT removal is published in the Federal Register; any news of US companies signing CXMT supply deals would be bad for Micron's pricing."
+    },
+    {
      "date": "Jan 1, 2027",
-     "what": "The chip law is expected to take effect and new HBM memory prices start; higher HBM prices would back up Micron's view that supply stays tight."
+     "what": "The chip law takes effect; watch whether China answers with limits on rare earth metals, which would worry all chip makers."
     },
     {
      "date": "Late Mar 2027",
-     "what": "Next quarterly results: sales above $68 billion would show AI demand is beating the export and price worries."
+     "what": "Next quarterly results: sales above the roughly $68 billion goal would show memory demand is beating the new competition."
     }
    ]
   },
@@ -1206,101 +1220,101 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
+   "checkedAt": "2026-12-29T11:40:56.159Z",
    "updatedAt": "2026-12-26T02:54:46.626Z"
   },
   {
    "ticker": "INTC",
    "symbol": "INTC",
-   "sentiment": "bearish",
-   "headline": "Intel falls 2.8% before the open as Trump lets the China chip law take effect",
+   "sentiment": "neutral",
+   "headline": "Intel bounces 2.4% to $58.44 after an early drop on the China chip law",
    "about": "Intel designs and makes computer chips for PCs and data center servers. It is also building a foundry business that makes chips for other companies.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$57.07",
-     "note": "close, Dec 24"
-    },
-    {
-     "label": "Before the open",
-     "value": "-2.8%",
-     "note": "early Dec 28"
+     "value": "$58.44",
+     "note": "+2.4% on Dec 28"
     },
     {
      "label": "China share",
-     "value": "about 24%",
-     "note": "of 2025 sales"
+     "value": "24%",
+     "note": "of 2025 sales, $12.7B"
     },
     {
-     "label": "This quarter goal",
-     "value": "$15B-$16B",
-     "note": "sales, Oct-Dec"
+     "label": "Chinese chip orders",
+     "value": "$16B-$22B",
+     "note": "reported, not binding"
+    },
+    {
+     "label": "From June record",
+     "value": "about -59%",
+     "note": "high was $142.35"
     }
    ],
-   "whyMoved": "Intel closed at $57.07 on December 24 and was down 2.8% before the open on Monday, December 28. On Sunday, December 27, Trump reversed his Christmas Eve promise and said he will not sign the chip export bill but will let it become law without his signature, expected on January 1. Trump called it 'misguided' and said it would push China to make its own chips faster and hurt American farmers, but his refusal does not stop the law. Nvidia fell 2.7% and Micron 3.4% before the open too. For the money, China brought in about $12.7 billion, or 24%, of Intel's 2025 sales, so tighter limits and any payback from China put a big piece of Intel's business at risk.",
-   "summary": "The law bans licenses to sell the most powerful AI chips to companies in China, including their overseas branches, allows older chips only with 15 days' notice to Congress, and requires tracking of AI chips shipped abroad. China's commerce ministry threatened payback and is reportedly weighing limits on rare earth metals, which chip makers need. Some analysts called Trump's move 'pure theater,' since the law takes effect either way. Separately, early Monday the US struck military targets in Havana, Cuba, which also weighed on stock futures.",
+   "whyMoved": "Intel rose 2.4% to $58.44 on Monday, December 28, up from $57.07 on December 24, even though it fell about 3% to $55.32 before the open. The early drop came after Trump said on December 27 that he will not sign the AI chip export law but will let it take effect on January 1; chip stocks then pared their losses in the afternoon. Buyers are weighing reports that ByteDance, Alibaba and Tencent committed to more than 2 million of Intel's Crescent Island AI chips at $8,000 to $11,000 each, which could be worth $16 billion to $22 billion. For the money, China brought in about $12.7 billion, or 24%, of Intel's 2025 sales, and the new law requires a license and 15 days' notice to Congress for each AI chip sale, so those Chinese orders may need case-by-case approval before Intel sees the cash.",
+   "summary": "Intel is up about 57% in 2026 after starting the year under $37, but it is still far below its record of $142.35 in June and fell 28.6% on October 30 after a weak forecast. Crescent Island mass production starts in the second quarter of 2027, and Intel says it can make 500,000 a year, aiming for 1 million. Mizuho's Jordan Klein expects Intel, Nvidia and Micron to do worse than other chip stocks in at least the first quarter of 2027 because of the law. Wall Street's average target price is about $85, but 24 of 32 analysts rate the stock 'hold', meaning wait and see.",
    "bull": [
-    "Data center sales grew nearly 80% last quarter and total sales grew 21% to $16.51 billion, so Intel is less tied to the shrinking PC market.",
-    "The law still allows less powerful chips to be sold to China with notice to Congress, so not all of Intel's China business is cut off.",
-    "Rules that also limit chipmaking tools to China could slow Chinese rivals, which may help US chip makers like Intel over time."
+    "Monday's 2.4% gain shows buyers stepped in after the early drop, leaving Intel above its $58 close of December 23.",
+    "At about $9,500 a chip, one year of Crescent Island output could add about $9.5 billion in sales, roughly 15% of this year's expected total.",
+    "The law still allows less powerful chips to be sold to China with notice to Congress, so not all of Intel's China business is cut off."
    ],
    "bear": [
-    "Intel fell 2.8% before Monday's open, adding to its 1.60% drop on December 24, as the law moves ahead.",
-    "China threatened payback and may limit rare earth metals, which could hit Intel's biggest foreign market and its supplies.",
-    "Intel's stock is well below its 50-day average of about $67, a sign the slide since its October results has not turned around."
+    "The Chinese Crescent Island commitments are not binding, and the new law could block or delay them, so the $16 billion to $22 billion may never fully arrive.",
+    "China threatened payback for the law, which could hit Intel's biggest foreign market at 24% of sales.",
+    "Intel is still below its 50-day average of about $65.71, a sign the slide since its October results has not fully turned around."
    ],
    "watch": [
     {
      "date": "Jan 1, 2027",
-     "what": "The chip law is expected to take effect; watch whether China announces rare earth limits or cancels Intel chip orders."
+     "what": "The chip law takes effect; watch whether China announces rare earth limits or cancels Intel chip orders."
     },
     {
-     "date": "Late Jan 2027",
-     "what": "Fourth-quarter results; sales inside the $15 billion to $16 billion goal and any update on China orders would be the numbers to watch."
+     "date": "Jan 28, 2027",
+     "what": "Fourth-quarter results; any update on whether Chinese Crescent Island orders are firm would matter most."
     }
    ],
-   "nextEvent": "Fourth-quarter results, expected in late January 2027",
+   "nextEvent": "Jan 28, 2027: expected fourth-quarter results",
    "sources": [
     {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
+     "title": "Intel Stock (NASDAQ:INTC) Gains amid New Chip Export Law",
+     "url": "https://www.tipranks.com/news/intel-stock-nasdaqintc-gains-amid-new-chip-export-law",
+     "outlet": "TipRanks",
      "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Why Is Intel Stock Falling Monday?",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64446381/why-is-intel-stock-falling-monday-2",
+     "outlet": "Benzinga",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Chip shares fall as strict new U.S. chip export curbs loom",
+     "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
+     "outlet": "Investing.com via Yahoo Finance",
+     "date": "Dec 28, 2026"
+    },
+    {
+     "title": "Intel's $22 Billion China AI Opportunity Faces Major Regulatory Hurdles",
+     "url": "https://www.investing.com/analysis/intels-22-billion-china-ai-opportunity-faces-major-regulatory-hurdles-200694242",
+     "outlet": "Investing.com",
+     "date": "Dec 25, 2026"
     },
     {
      "title": "Trump says he won't sign chip export control bill but will let it become law",
      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
      "outlet": "ABC News",
      "date": "Dec 27, 2026"
-    },
-    {
-     "title": "Trump to allow export-control bill become law without his signature",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-allow-export-control-bill-004244528.html",
-     "outlet": "UPI via Yahoo News",
-     "date": "Dec 27, 2026"
-    },
-    {
-     "title": "Trump's Move to Let Chip Bill Become Law Unsigned Draws Fire",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64443360/trump-lets-chip-export-bill-become-law-unsigned-lawmakers-analysts-react",
-     "outlet": "Benzinga",
-     "date": "Dec 27, 2026"
-    },
-    {
-     "title": "Trump Won't Sign AI Chip Export Bill Over Concerns About China Ties but Will Let It Become Law on January 1",
-     "url": "https://trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1",
-     "outlet": "TrendForce",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal as Final Trading Week Begins",
-     "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
-     "outlet": "TipRanks",
-     "date": "Dec 28, 2026"
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-28T11:42:38.051Z",
-   "updatedAt": "2026-12-28T11:42:38.048Z"
+   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "updatedAt": "2026-12-29T11:40:56.156Z"
   }
  ],
  "market": {
