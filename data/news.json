@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-29T23:08:12.230Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-29T23:08:12.230Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -131,7 +131,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-29T23:08:12.230Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-29T23:08:12.230Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, led by big tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet.",
    "keyNumbers": [
     {
@@ -218,7 +218,7 @@
    "updatedAt": "2026-12-29T11:40:56.098Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
@@ -305,7 +305,7 @@
    "updatedAt": "2026-12-26T02:54:46.577Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells Prime memberships, ads and devices like Echo and Kindle.",
    "keyNumbers": [
     {
@@ -392,7 +392,7 @@
    "updatedAt": "2026-12-26T02:54:46.628Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It holds people's checking and savings accounts, makes loans and credit cards through Chase, and helps big companies raise money and trade.",
    "keyNumbers": [
     {
@@ -428,92 +428,80 @@
    "ticker": "XOM",
    "symbol": "NYSE:XOM",
    "sentiment": "neutral",
-   "headline": "Exxon edges up to $160.16 even as oil slides, ending a 9% two-week climb",
-   "summary": "24/7 Wall St. reported on December 23 that Exxon is up about 34% this year, compared with about 7% for the S&P 500, helped by the near-closing of the Strait of Hormuz that pushed Brent as high as $138. In its third quarter, Exxon's free cash, money left after paying for its wells and plants, rose 215% to $19.1 billion, and it plans $20 billion of buybacks in 2027. The government's weekly report showed US crude stockpiles rose 828,000 barrels to 423.3 million in the week to December 18, when analysts expected a drop, a sign of more supply than hoped. Iraq's cabinet approved early terms on December 19 for Exxon to develop the Majnoon oil field, though the deal is not final.",
+   "headline": "Exxon climbs to $162.84, nine straight gains, as Iran rejects US talks",
+   "summary": "On December 29 TD Cowen lowered its price target, its guess for where the stock could trade, from $193 to $189 but kept a Buy rating, saying lower refining profits and the Middle East conflict are hurting results. TD Cowen also expects fourth-quarter profit slightly below what analysts predict, and InvestingPro said six analysts recently lowered their profit estimates. Exxon's plan from December 1 aims for about 5 million barrels of oil and gas a day in 2027, with $28 billion to $30 billion of spending, and assumes the Strait of Hormuz stays open all year. The US government's energy office expects Brent to average $85 in 2027, down from about $96 in 2026.",
    "bull": [
-    "Exxon earned $4.23 a share last quarter, beating the $3.98 expected, and its Gulf Coast refineries ran at 100% of what they can handle.",
-    "Net debt, what it owes minus its cash, fell nearly $11 billion to $22.1 billion, giving it room to keep paying dividends it has raised for 44 years in a row.",
-    "Iraq's Majnoon and West Qurna 2 fields together aim for almost 1.8 million barrels a day, which could give Exxon a big new source of oil."
+    "Iran's December 29 refusal of direct talks makes a quick peace deal less likely, which keeps oil supply worries and prices higher for longer.",
+    "Exxon plans $20 billion of share buybacks in 2027, and buying back shares means each remaining share owns a bigger piece of the profit.",
+    "Even after the cut, TD Cowen's $189 target is above the $162.84 close, and the firm expects refining profits to bounce back starting in February."
    ],
    "bear": [
-    "Analysts expect Exxon's profit to fall to about $12.18 a share in 2027 from about $13.49 in 2026, as the Iran war boost to oil fades.",
-    "24/7 Wall St. says US oil, called WTI, fell about 15% in a month as the Iran war boost faded, and experts expect more oil than the world needs in 2027.",
-    "CEO Darren Woods said refining profits could take 'well through next year' to return to normal, which would shrink one of Exxon's best money makers this year."
+    "Analysts expect Exxon's profit to fall to about $12.18 a share in 2027 from about $13.49 in 2026 as the war boost to oil fades.",
+    "TD Cowen expects fourth-quarter profit to come in a little under forecasts because refining profits, the gap between oil prices and fuel prices, have shrunk.",
+    "Exxon's 2027 production goal assumes the Strait of Hormuz stays fully open, so new attacks on ships there could disrupt its Middle East output."
    ],
    "nextEvent": "Jan 29, 2027: expected fourth-quarter results",
    "sources": [
     {
-     "title": "We Told You to Sell Exxon. The Stock Kept Climbing. Buy, Sell or Hold Now?",
-     "url": "https://247wallst.com/investing/2026/12/23/we-told-you-to-sell-exxon-the-stock-kept-climbing-buy-sell-or-hold-now/",
-     "outlet": "24/7 Wall St.",
-     "date": "Dec 23, 2026"
+     "title": "An 8-Day Winning Streak Has Exxon Mobil Stock Up 10%",
+     "url": "https://www.trefis.com/stock/xom/articles/639670/an-8-day-winning-streak-has-exxon-mobil-stock-up-10/2026-12-29",
+     "outlet": "Trefis",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Crude futures settle lower",
-     "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower",
-     "outlet": "The Star (Xinhua)",
-     "date": "Dec 24, 2026"
+     "title": "ExxonMobil stock price target cut to $189 by TD Cowen on crack spreads",
+     "url": "https://investing.com/news/analyst-ratings/exxonmobil-stock-price-target-cut-to-189-by-td-cowen-on-crack-spreads-93CH-5105830",
+     "outlet": "Investing.com",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
-     "url": "https://www.asiaone.com/money/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran",
-     "outlet": "Reuters via AsiaOne",
-     "date": "Dec 24, 2026"
+     "title": "Oil prices edge up after Iran rejects U.S. offer of direct talks",
+     "url": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926",
+     "outlet": "Quartz",
+     "date": "Dec 29, 2026"
     },
     {
-     "title": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise",
-     "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/",
-     "outlet": "EnergyNow",
-     "date": "Dec 23, 2026"
-    },
-    {
-     "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
-     "url": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-chevron-exxon-163242474.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 19, 2026"
-    },
-    {
-     "title": "\"Lasting Improvements\"? ExxonMobil Is Up 27% in 2026, but Oil Is Sliding. Take Profits, or Buy More?",
-     "url": "https://www.tikr.com/blog/lasting-improvements-exxonmobil-is-up-27-in-2026-but-oil-is-sliding-take-profits-or-buy-more",
-     "outlet": "TIKR",
-     "date": "Dec 15, 2026"
+     "title": "ExxonMobil stock into 2027: Brent, oil plan and buybacks",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362961-exxonmobil-stock-into-2027-xom-brent-85-forecast-65-oil-plan-5-million-barrels-20-billion-buyback-161-69-fibonacci-166-03-december-high-december-28-2026-tradingkey",
+     "outlet": "TradingKey",
+     "date": "Dec 28, 2026"
     }
    ],
-   "updatedAt": "2026-12-26T02:54:46.632Z",
+   "updatedAt": "2026-12-30T11:40:52.148Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$160.16",
-     "note": "+0.62% on Dec 24"
+     "value": "$162.84",
+     "note": "+0.9% on Dec 29"
     },
     {
      "label": "Since Dec 15 low",
-     "value": "+9.2%",
+     "value": "+11%",
      "note": "from $146.63"
     },
     {
-     "label": "Brent oil",
-     "value": "$90.65",
-     "note": "a barrel, -3.46% Dec 23"
+     "label": "Below record",
+     "value": "-13%",
+     "note": "record $187.25, Oct 30"
     },
     {
-     "label": "Each $1 of oil",
-     "value": "about $700M",
-     "note": "a year of Exxon profit"
+     "label": "2027 buybacks",
+     "value": "$20B",
+     "note": "planned share buybacks"
     }
    ],
-   "whyMoved": "Exxon rose 0.62% to $160.16 on Thursday, December 24, its seventh straight gain, and is about 9.2% above its December 15 low of $146.63. It held up even though Brent oil fell $3.25, or 3.46%, to $90.65 a barrel on December 23 after President Trump said the US had no immediate plan for new action against Iran. The stock had dropped about 5% on December 11 when Brent fell below $85, so its steadiness this week suggests investors expect oil to stay well above the roughly $72 it was before the Iran war. For the money, TIKR estimates every $1 change in the price of a barrel of oil moves Exxon's yearly profit by about $700 million, so oil prices matter more to Exxon than almost any other news.",
+   "whyMoved": "Exxon rose 0.9% to $162.84 on Tuesday, December 29, after closing at $161.40 on Monday, making nine gains in a row and about 11% above its December 15 low of $146.63. Trefis said the eight-day run through December 28 added about $61 billion to Exxon's value, though it found no single company event behind it and said the rising stock market explained a big part. On December 29 Iran rejected a US offer of direct talks to end the war, saying it first wants US sanctions and the navy blockade lifted, and Quartz reported Brent oil rose 1.2% to $91.21 in early trading. For the money, most of Exxon's profit comes from the price of the oil and gas it pumps, so news that keeps the Iran war going and oil near $90 supports its earnings.",
    "watch": [
     {
      "date": "Dec 30",
-     "what": "Next weekly US oil stockpile report; a drop in stockpiles would support oil prices, while another rise would add pressure."
+     "what": "Weekly US oil stockpile report; a drop in stockpiles would support oil prices, while another rise would add pressure."
     },
     {
      "date": "Jan 29, 2027",
-     "what": "Expected fourth-quarter results; about $3.81 a share would hit the full-year profit goal analysts expect, and a miss would show lower oil is already biting."
+     "what": "Expected fourth-quarter results; profit below forecasts, as TD Cowen expects, would show lower refining profits are biting."
     }
    ]
   },
@@ -574,7 +562,7 @@
    ],
    "updatedAt": "2026-12-26T02:54:46.628Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "Johnson & Johnson makes prescription medicines, like cancer and immune system drugs, and medical devices used in surgery and heart care. It is one of the biggest health care companies in the world.",
    "keyNumbers": [
     {
@@ -658,7 +646,7 @@
     }
    ],
    "updatedAt": "2026-12-29T23:09:08.959Z",
-   "checkedAt": "2026-12-29T23:09:08.959Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
@@ -732,7 +720,7 @@
     }
    ],
    "updatedAt": "2026-12-29T23:09:02.818Z",
-   "checkedAt": "2026-12-29T23:09:02.818Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "about": "Ethereum is the second-largest cryptocurrency. Its coin, ether, pays for apps and digital tokens that run on the Ethereum network, which works like a shared world computer.",
    "keyNumbers": [
     {
@@ -818,7 +806,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "updatedAt": "2026-12-26T02:54:46.630Z",
    "about": "MGM Resorts runs casino hotels such as the Bellagio and MGM Grand in Las Vegas, owns most of MGM China in Macau, and runs the BetMGM online betting app with a partner.",
    "keyNumbers": [
@@ -901,7 +889,7 @@
      "date": "Dec 29, 2026"
     }
    ],
-   "checkedAt": "2026-12-29T23:08:12.229Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "updatedAt": "2026-12-29T23:08:12.229Z",
    "about": "The Dow Jones Industrial Average tracks 30 big, well-known US companies like Apple, Nike, JPMorgan, Walmart and Nvidia. It is the oldest major US stock index.",
    "keyNumbers": [
@@ -984,7 +972,7 @@
      "date": "Dec 29, 2026"
     }
    ],
-   "checkedAt": "2026-12-29T23:08:12.230Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "updatedAt": "2026-12-29T23:08:12.230Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, builders and young tech firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
@@ -1025,96 +1013,86 @@
    "ticker": "MU",
    "symbol": "MU",
    "sentiment": "bearish",
-   "headline": "Micron falls 1.8% to $746.26 as the US clears Chinese rival CXMT",
+   "headline": "Micron drops 4.5% to $712.35, its seventh straight loss, as memory price gains slow",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "CXMT is now the world's fourth-biggest DRAM maker, behind Samsung, SK Hynix and Micron, and Apple had reportedly been testing its chips and lobbying Washington since June. The Pentagon cited an August court ruling that found it had broken another Chinese company's rights by not letting it fight its listing; the removal is set to be published December 29. Micron's quarter reported December 17 had record sales of $63.6 billion and profit of $39.93 a share, and it expects about $68 billion next quarter. Micron also has an $8.5 billion memory supply deal with Apple, announced earlier in December.",
+   "summary": "Micron's quarter reported December 17 had record sales of $63.6 billion and profit of $39.93 a share, and it expects about $68 billion next quarter. Finimize noted that taking CXMT off the Pentagon list does not by itself change separate US export rules, so the real effect depends on whether CXMT actually makes a lot more memory. The chip export law Trump said he will let take effect on January 1 also weighed on chip stocks: SK Hynix fell more than 3% and Nvidia more than 1% on December 29. Roundhill's Drew Pettit told Yahoo Finance the bigger worry is not the law itself but how China answers it.",
    "bull": [
+    "Prices are still expected to go up next quarter, by 3% to 8%, so Micron should keep charging more for memory, just more slowly than before.",
     "Micron says its special AI memory, called HBM, is sold out for all of 2027, so a big part of next year's sales is already spoken for.",
-    "China is only a single-digit share of Micron's sales, so the new export law hurts it far less than it hurts Nvidia or Intel.",
-    "The $8.5 billion Apple deal for US-made memory locks in a giant customer even if Apple also starts buying from CXMT."
+    "Micron's $8.5 billion deal to supply Apple with US-made memory, announced earlier in December, locks in a giant customer even if Apple also tries CXMT chips."
    ],
    "bear": [
-    "CXMT's share of world DRAM jumped from 4% to 10% in a year, and US approval could help it win buyers like Apple, adding supply that could push memory prices down.",
-    "Mizuho's Jordan Klein expects Micron, Nvidia and Intel to do worse than other chip stocks in at least the first quarter of 2027 because of the export law.",
-    "China threatened payback for the law and has asked CXMT and others to count their equipment, a sign it is preparing for a long chip fight."
+    "The slowdown from 10%-15% price rises to 3%-8% is the first sign the memory shortage that drove record profits is starting to ease.",
+    "CXMT's share of world DRAM jumped from 4% to 10% in a year, and being off the Pentagon list could help it win US buyers and push prices lower.",
+    "China has threatened payback for the US chip law that starts January 1, and any limits it puts on chip makers could add new trouble for the whole industry."
    ],
    "nextEvent": "Late March 2027: next quarterly results",
    "sources": [
+    {
+     "title": "Why Micron Stock Keeps Falling",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-keeps-falling-232501199.html",
+     "outlet": "The Motley Fool via Yahoo Finance",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Chip Stocks Drag US Indexes Lower",
+     "url": "https://finimize.com/content/chip-stocks-drag-us-indexes-lower",
+     "outlet": "Finimize",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 29, 2026"
+    },
+    {
+     "title": "Micron Shares Fall 4.5% as Losing Streak Reaches Seven Sessions",
+     "url": "https://econotimes.com/Micron-Shares-Fall-4-5-as-Losing-Streak-Reaches-Seven-Sessions-1790653",
+     "outlet": "EconoTimes",
+     "date": "Dec 30, 2026"
+    },
     {
      "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
      "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
      "outlet": "Yahoo Finance",
      "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-     "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-     "outlet": "Engadget",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Chip shares fall as strict new U.S. chip export curbs loom",
-     "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
-     "outlet": "Investing.com via Yahoo Finance",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-     "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949",
-     "outlet": "Reuters via Investing.com",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Trump Won't Sign AI Chip Export Bill Over Concerns About China Ties but Will Let It Become Law on January 1",
-     "url": "https://trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1",
-     "outlet": "TrendForce",
-     "date": "Dec 28, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
-   "updatedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "updatedAt": "2026-12-30T11:40:47.416Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$746.26",
-     "note": "-1.8% on Dec 28"
+     "value": "$712.35",
+     "note": "-4.5% on Dec 29"
     },
     {
      "label": "From Dec 17 high",
-     "value": "-13%",
+     "value": "-17%",
      "note": "was $859.81"
+    },
+    {
+     "label": "Next DRAM price rise",
+     "value": "3% to 8%",
+     "note": "TrendForce, next quarter"
     },
     {
      "label": "Quarter sales",
      "value": "$63.6B",
      "note": "record, reported Dec 17"
-    },
-    {
-     "label": "CXMT DRAM share",
-     "value": "10%",
-     "note": "up from 4% a year ago"
     }
    ],
-   "whyMoved": "Micron fell 1.8% to $746.26 on Monday, December 28, its sixth losing day in a row, after closing at $760.19 on December 24; it was down as much as 3.2% to about $735.50 in the morning before chip stocks pared losses in the afternoon. Two pieces of news hit it: Trump said he will let the China AI chip law take effect without his signature, and the Pentagon said it is removing CXMT, China's biggest memory chip maker, from its list of companies tied to China's military. Being off that list could let US companies buy CXMT memory or sell it chipmaking tools, so Micron and SK Hynix both slid about 3% that morning. For the money, almost all of Micron's profit comes from memory prices staying high during today's shortage, and CXMT grew from 4% to 10% of the world's DRAM market in a year, so a stronger CXMT with US buyers like Apple could mean more supply and lower prices.",
+   "whyMoved": "Micron fell 4.5% to $712.35 on Tuesday, December 29, after closing at $746.26 the day before; it was the biggest loser in the S&P 500 that day and its seventh losing day in a row, a drop of about 17% from $859.81 on December 17. The Motley Fool said the new hit came from research firm TrendForce, which now expects DRAM memory prices to rise only 3% to 8% next quarter, after rises of 10% to 15% this quarter. That came one day after the Pentagon took CXMT, China's biggest memory maker, off its list of companies tied to China's military, which could make some US buyers more willing to use its chips. For the money, Micron's record profits come mostly from a memory shortage that lets it charge more each quarter, so slower price rises plus a stronger rival hit the exact thing its profit depends on.",
    "watch": [
     {
-     "date": "Dec 29",
-     "what": "The CXMT removal is published in the Federal Register; any news of US companies signing CXMT supply deals would be bad for Micron's pricing."
-    },
-    {
      "date": "Jan 1, 2027",
-     "what": "The chip law takes effect; watch whether China answers with limits on rare earth metals, which would worry all chip makers."
+     "what": "The China chip law takes effect; watch whether China answers with limits on rare earth metals, which would worry all chip makers."
     },
     {
      "date": "Late Mar 2027",
-     "what": "Next quarterly results: sales above the roughly $68 billion goal would show memory demand is beating the new competition."
+     "what": "Next quarterly results: sales above the roughly $68 billion goal would show memory demand is holding up despite slower price rises and CXMT."
     }
    ]
   },
@@ -1198,7 +1176,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "updatedAt": "2026-12-26T02:54:46.626Z"
   },
   {
@@ -1291,7 +1269,7 @@
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-29T11:40:56.159Z",
+   "checkedAt": "2026-12-30T11:40:52.149Z",
    "updatedAt": "2026-12-29T11:40:56.156Z"
   }
  ],
