@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T19:58:13Z",
+ "updated": "2026-12-31T18:57:48Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 232.99,
-   "week": 3.0,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 7% above today's price.",
+   "price": 227.68,
+   "week": -1.8,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 10% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,9 +14,9 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 84.86,
-   "week": 3.1,
-   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 20% above today's price.",
+   "price": 81.33,
+   "week": -2.7,
+   "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 25% above today's price.",
    "buy": 24,
    "analysts": 25,
    "target": 101.9
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 270.82,
-   "week": -0.7,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 21% above today's price.",
+   "price": 268.69,
+   "week": -1.7,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 22% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -34,42 +34,42 @@
  ],
  "movers": [
   {
+   "ticker": "SNOW",
+   "name": "Snowflake",
+   "price": 309.79,
+   "week": 5.7,
+   "why": "Up 5.7% in the last 5 market days, with mostly good news this week.",
+   "headline": {
+    "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
+    "url": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html",
+    "source": "Insider Monkey",
+    "date": "2026-12-31"
+   }
+  },
+  {
    "ticker": "CRWD",
    "name": "CrowdStrike",
-   "price": 272.34,
-   "week": 7.4,
-   "why": "Up 7.4% in the last 5 market days, with mostly good news this week.",
+   "price": 267.85,
+   "week": 4.2,
+   "why": "Up 4.2% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
-    "url": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
-    "source": "Yahoo Finance",
+    "title": "Why CrowdStrike Stock Could Surpass The 144% Uptick In 2027",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTRSZ2lwOGtZVTllVG5SekNnVkR6U3QyNlpxVEpEMTg2UWlLWm5MVkpJN2EwSV9Fakl4N2d6NWp3WkltM1pWdXFVMUZSbGxPN0hQd1gtdWdNU29vbHpaRjJaLUhMeHNvNTRkTlNocTFBTVdPTXgyRUEweGJ6blNxT3U2dk82dkdlcVVmVFN0SGlKUlB6Ujhzby1ZcFA4eXAxMmtXc24wQzN3dw?oc=5",
+    "source": "Forbes",
     "date": "2026-12-30"
    }
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
-   "price": 522.49,
-   "week": 6.0,
-   "why": "Up 6.0% in the last 5 market days, with mostly good news this week.",
+   "price": 511.31,
+   "week": 3.0,
+   "why": "Up 3.0% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Palo Alto Networks\u2019 (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmJ3TTJRVnBNWjltZHNlZ3FqaFVtWkt6ajlBTlVTSzBOSW1CYWItUEZ2eEpWdW10cFZKTmpJa21Vdm5BSjMySXhFTlNjeDlkWHJsTDJZb2lDeVVIbW0waU1aMlBMLXVTeERueE1NTlBXeE15NjI4LXIxbVl4MzJuRlZwNHdrUUlhT0hTV0RlZnZLX1htclQ5M1NfMEpvMUVHTjFJ?oc=5",
     "source": "Yahoo Finance",
     "date": "2026-12-28"
-   }
-  },
-  {
-   "ticker": "CSCO",
-   "name": "Cisco Systems",
-   "price": 137.16,
-   "week": 5.0,
-   "why": "Up 5.0% in the last 5 market days, with mostly good news this week.",
-   "headline": {
-    "title": "Cisco Systems (CSCO) Rises Higher Than Market: Key Facts",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNektJMXA0VGZHb09LYjZQOUlRN0NEVnBnQkhQQndIeFh3YXdHRnB3NWFRZVZnTHllTWRQVWxlb3ROR3dXZFU5d1ByOXpNekhuY2lSb1drS2xLS1EyeUFYc2hodUNRMlY4YWI0ekQtYnJRRURyOHhXNWh3ZWxWdWtnNjJPSGJvM0ltNThYdGRMUDM5OVZoaTdrMTlLS1M?oc=5",
-    "source": "Yahoo Finance",
-    "date": "2026-12-24"
    }
   }
  ]
