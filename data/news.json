@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "briefs": [
   {
    "bear": [
@@ -48,7 +48,7 @@
    "ticker": "SP500",
    "updatedAt": "2026-12-30T23:09:26.755Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-30T23:09:26.755Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
@@ -131,7 +131,7 @@
    "ticker": "NASDAQ",
    "updatedAt": "2026-12-30T23:09:26.754Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-30T23:09:26.754Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, and it is packed with tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
@@ -169,88 +169,88 @@
   },
   {
    "bear": [
-    "Rising memory and Siri AI costs pushed Apple's December-quarter gross margin goal to 45% to 46%, so each iPhone earns a bit less.",
-    "Maxim Group's Tom Forte says a trade war could put about 15% of Apple's sales at risk, and the new China chip law raises the risk that Beijing strikes back.",
-    "At about 37 times next year's expected profit, Apple is priced high, and it is still about 4.7% below its 52-week high of $360.83."
+    "At about 38 times last year's profit, Apple costs more than its 5-year normal of about 31 times, so it has less room for bad news.",
+    "Apple insiders sold about $170 million of stock in the past three months and bought none, per GuruFocus.",
+    "Fed notes show an 85% chance of another rate hike in January, and higher rates tend to pull down pricey stocks like Apple."
    ],
    "bull": [
-    "With CXMT off the Pentagon list, Apple can more easily add a fourth memory supplier, which could ease the memory shortage that pushed its prices up.",
-    "Apple took 55% of all smartphone sales money worldwide in October, its biggest share in over three years, so customers keep paying up for iPhones.",
-    "Apple cut its spending on buildings and equipment nearly 30% to $9 billion while rivals pour hundreds of billions into AI data centers, leaving it more cash for buybacks."
+    "Apple's yearly sales hit a record $478.8 billion, up 15%, so its business is still growing fast for a company its size.",
+    "Rivals Amazon, Alphabet, Microsoft and Meta spent over $200 billion on AI data centers in a single quarter, while Apple spent $9 billion all year, which leaves it far more cash to return to owners.",
+    "Buybacks cut Apple's share count 2% this year, so each remaining share gets a bigger slice of profit, which helped profit per share grow 20% to $8.98."
    ],
-   "headline": "Apple dips 0.55% to $343.76 as the US clears a Chinese memory maker",
+   "headline": "Apple slips 1% to $339.98 but ends 2026 as the world's most valuable company",
    "nextEvent": "Jan 28, 2027: expected holiday-quarter results",
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "What's Going On With Apple Stock Monday?",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64455573/whats-going-on-with-apple-stock-monday-3",
-     "outlet": "Benzinga",
-     "date": "Dec 28, 2026"
+     "title": "AAPL: Apple Retakes Top Market Cap Spot on Lean AI Spending",
+     "url": "https://www.gurufocus.com/news/9276505/aapl-apple-retakes-top-market-cap-spot-on-lean-ai-spending",
+     "outlet": "GuruFocus",
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+     "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+     "outlet": "Associated Press (BNN Bloomberg)",
+     "date": "Dec 30, 2026"
+    },
+    {
+     "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
+     "url": "https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 30, 2026"
+    },
+    {
+     "title": "Apple (AAPL) Stock Slips Near 50-Day Average at $340",
+     "url": "https://www.gurufocus.com/news/9275825/apple-aapl-stock-slips-near-50day-average-at-340",
+     "outlet": "GuruFocus",
+     "date": "Dec 30, 2026"
     },
     {
      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
      "outlet": "Engadget",
      "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
-     "outlet": "Investopedia via Yahoo Finance",
-     "date": "Dec 28, 2026"
-    },
-    {
-     "title": "Apple's 26% Rally Meets 23 Estimate Cuts on Memory Costs",
-     "url": "https://journalarta.com/en/2026/12/24/apples-26-gain-tops-magnificent-seven-as-memory-costs-drive-estimate-cuts/",
-     "outlet": "JournalArta",
-     "date": "Dec 23, 2026"
     }
    ],
-   "summary": "Apple is up about 27% in 2026, the best of the seven biggest US tech companies, heading into the last days of the year. Its free cash flow, the cash left after running the business, hit a record $136 billion in fiscal 2026, up nearly 38%, and it spent $86 billion buying back its own shares. In October Apple's phone sales money rose 20% even though it sold 7% fewer phones, because buyers chose pricier models, and 82% of its sales that month came from phones costing $1,000 or more, per Counterpoint Research. On December 21 Apple shipped iOS 27.3.1 to fix an iPhone security flaw that had been used in an 'extremely sophisticated' attack.",
+   "summary": "The Motley Fool reported on December 30 that Apple spent $86.4 billion buying back its own shares and $15.7 billion on dividends in fiscal 2026, about 70% of the cash its business brought in. Net income rose 18% to $132.2 billion and services sales, like iCloud and Apple Music, grew 13% to $123.3 billion. On December 28 the Pentagon took CXMT, China's biggest memory chip maker, off its list of companies tied to China's military, which could let Apple add a cheaper memory supplier after memory prices soared. Apple is up about 25% for 2026, the best of the seven biggest US tech companies.",
    "ticker": "AAPL",
-   "updatedAt": "2026-12-29T11:40:56.098Z",
+   "updatedAt": "2026-12-31T11:40:31.206Z",
    "symbol": "NASDAQ:AAPL",
    "name": "Apple",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "Apple makes the iPhone, Mac, iPad, Apple Watch and AirPods. It also sells services like the App Store, iCloud, Apple Music and Apple Pay.",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$343.76",
-     "note": "-0.55% on Dec 28"
+     "value": "$339.98",
+     "note": "-0.99% on Dec 30"
     },
     {
-     "label": "Up this year",
-     "value": "about 27%",
-     "note": "best of the big 7 tech"
+     "label": "Company value",
+     "value": "about $4.94T",
+     "note": "No. 1, passed Nvidia"
     },
     {
-     "label": "Phone money share",
-     "value": "55%",
-     "note": "of world phone sales, Oct"
+     "label": "Paid to owners",
+     "value": "$102.1B",
+     "note": "buybacks + dividends, FY26"
     },
     {
      "label": "Price vs profit",
-     "value": "about 37x",
-     "note": "next year's profit guess"
+     "value": "about 38x",
+     "note": "last year's profit"
     }
    ],
-   "whyMoved": "Apple slipped 0.55% to $343.76 on Monday, December 28, after rising 0.95% to $345.67 on Christmas Eve, as the whole market dipped on the US strike on Cuba and a new law limiting AI chip sales to China. The bigger news for Apple came that day: the Pentagon said it is removing CXMT, China's largest memory chip maker, from its list of companies tied to China's military. That list made it hard for Apple to buy CXMT chips, and Engadget reports Apple had been testing them and lobbying Washington since June. For the money, memory chip prices have soared, which forced Apple to raise prices on most of its devices and pushed its gross margin goal, the share of each sale it keeps after making the product, down to 45% to 46% for this quarter, so a cheaper extra memory supplier could protect profit on every iPhone.",
+   "whyMoved": "Apple fell 0.99% to $339.98 on Wednesday, December 30, after closing at $343.40 the day before, as the whole market dropped when notes from the Fed's December meeting pointed to more interest rate hikes in 2027. It was not an Apple problem: Meta fell 2.3% and Alphabet 1.2% that day, and about 86% of S&P 500 stocks fell. Even after the dip, Apple is worth about $4.94 trillion and took back the title of world's most valuable company from Nvidia, after adding about $920 billion in value this year. For the money, Apple's profit comes from selling pricey iPhones and high-profit services like the App Store, and it spends only about $9 billion a year on buildings and equipment, so most of its $136.1 billion of free cash, money left after running the business, goes back to shareholders instead of into AI data centers.",
    "watch": [
     {
-     "date": "Dec 29",
-     "what": "The CXMT removal is published in the Federal Register; any Apple comment on buying CXMT memory would be a sign it can lower chip costs."
+     "date": "Jan 27, 2027",
+     "what": "Fed rate decision; a bigger half-point hike would likely pressure pricey tech stocks like Apple more than a quarter-point one."
     },
     {
      "date": "Jan 28, 2027",
-     "what": "Holiday-quarter results; a gross margin inside the 45% to 46% goal would show memory costs are under control, while a miss would show they are eating profit."
+     "what": "Holiday-quarter results; a gross margin inside the 45% to 46% goal would show memory chip costs are under control, while a miss would show they are eating iPhone profit."
     }
    ]
   },
@@ -305,7 +305,7 @@
    "updatedAt": "2026-12-26T02:54:46.577Z",
    "symbol": "NASDAQ:AMZN",
    "name": "Amazon",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "Amazon runs the biggest online store in the US and Amazon Web Services (AWS), which rents computing power and AI tools to other companies. It also sells Prime memberships, ads and devices like Echo and Kindle.",
    "keyNumbers": [
     {
@@ -392,7 +392,7 @@
    "updatedAt": "2026-12-26T02:54:46.628Z",
    "symbol": "NYSE:JPM",
    "name": "JPMorgan Chase",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "JPMorgan Chase is the biggest bank in the US. It holds people's checking and savings accounts, makes loans and credit cards through Chase, and helps big companies raise money and trade.",
    "keyNumbers": [
     {
@@ -469,7 +469,7 @@
    ],
    "updatedAt": "2026-12-30T11:40:52.148Z",
    "name": "Exxon Mobil",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "Exxon Mobil is one of the world's biggest oil and gas companies. It pumps oil and natural gas, runs refineries that make gasoline and diesel, and makes chemicals and plastics.",
    "keyNumbers": [
     {
@@ -562,7 +562,7 @@
    ],
    "updatedAt": "2026-12-26T02:54:46.628Z",
    "name": "Johnson & Johnson",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "Johnson & Johnson makes prescription medicines, like cancer and immune system drugs, and medical devices used in surgery and heart care. It is one of the biggest health care companies in the world.",
    "keyNumbers": [
     {
@@ -646,7 +646,7 @@
     }
    ],
    "updatedAt": "2026-12-30T23:09:26.752Z",
-   "checkedAt": "2026-12-30T23:09:26.752Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
@@ -726,7 +726,7 @@
     }
    ],
    "updatedAt": "2026-12-30T23:09:26.754Z",
-   "checkedAt": "2026-12-30T23:09:26.754Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "about": "Ethereum is the second-largest cryptocurrency; its coin, ether, pays for running apps and digital dollars (stablecoins) on the Ethereum network.",
    "keyNumbers": [
     {
@@ -808,7 +808,7 @@
     }
    ],
    "name": "MGM Resorts",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "updatedAt": "2026-12-26T02:54:46.630Z",
    "about": "MGM Resorts runs casino hotels such as the Bellagio and MGM Grand in Las Vegas, owns most of MGM China in Macau, and runs the BetMGM online betting app with a partner.",
    "keyNumbers": [
@@ -891,7 +891,7 @@
      "date": "Dec 30, 2026"
     }
    ],
-   "checkedAt": "2026-12-30T23:09:26.754Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "updatedAt": "2026-12-30T23:09:26.754Z",
    "about": "The Dow Jones Industrial Average follows 30 giant, well-known US companies like Apple, Nvidia, JPMorgan, Walmart and Boeing, and it is the oldest US stock index.",
    "keyNumbers": [
@@ -974,7 +974,7 @@
      "date": "Dec 30, 2026"
     }
    ],
-   "checkedAt": "2026-12-30T23:09:26.755Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "updatedAt": "2026-12-30T23:09:26.755Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, factories, drug developers and local service firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
@@ -1015,82 +1015,76 @@
    "ticker": "MU",
    "symbol": "MU",
    "sentiment": "bearish",
-   "headline": "Micron drops 4.5% to $712.35, its seventh straight loss, as memory price gains slow",
+   "headline": "Micron falls 2.1% to $697.63, its longest losing streak since 2015",
    "about": "Micron makes memory chips: DRAM, which computers use for short-term memory, and NAND flash for storage. Its chips go into AI data centers, phones and PCs.",
-   "summary": "Micron's quarter reported December 17 had record sales of $63.6 billion and profit of $39.93 a share, and it expects about $68 billion next quarter. Finimize noted that taking CXMT off the Pentagon list does not by itself change separate US export rules, so the real effect depends on whether CXMT actually makes a lot more memory. The chip export law Trump said he will let take effect on January 1 also weighed on chip stocks: SK Hynix fell more than 3% and Nvidia more than 1% on December 29. Roundhill's Drew Pettit told Yahoo Finance the bigger worry is not the law itself but how China answers it.",
+   "summary": "The streak started December 18, a day after Wells Fargo lowered its view to Equal-Weight and cut its price goal to $860 from $1,400; Argus and TD Cowen both cut theirs to $1,200. On December 28 the Pentagon took CXMT, China's biggest memory maker, off its military-linked list, and reports say Apple has tested CXMT chips, which could help Apple push Micron's prices down. Wedbush's Matt Bryson warned that memory makers could slump if AI budgets shrink and US buyers do not replace lost Chinese sales. Micron's last quarter had record sales of $63.61 billion and it expects about $68 billion next quarter.",
    "bull": [
-    "Prices are still expected to go up next quarter, by 3% to 8%, so Micron should keep charging more for memory, just more slowly than before.",
-    "Micron says its special AI memory, called HBM, is sold out for all of 2027, so a big part of next year's sales is already spoken for.",
-    "Micron's $8.5 billion deal to supply Apple with US-made memory, announced earlier in December, locks in a giant customer even if Apple also tries CXMT chips."
+    "Micron bought back $19 billion of its own shares after limits tied to US chip funding ended December 9, and it still has $52 billion set aside for more, which supports profit per share.",
+    "Micron trades at about 7 times its profit versus 47 times for Walmart, a gap investor Ross Gerber pointed out, so a lot of bad news may already be in the price.",
+    "26 analysts still rate Micron a Buy with an average price goal of $1,295.50, and management says tight memory supply could last into 2027 and 2028."
    ],
    "bear": [
-    "The slowdown from 10%-15% price rises to 3%-8% is the first sign the memory shortage that drove record profits is starting to ease.",
-    "CXMT's share of world DRAM jumped from 4% to 10% in a year, and being off the Pentagon list could help it win US buyers and push prices lower.",
-    "China has threatened payback for the US chip law that starts January 1, and any limits it puts on chip makers could add new trouble for the whole industry."
+    "Big firms keep cutting their price goals: Wells Fargo went from $1,400 to $860, a sign they expect smaller memory price gains ahead.",
+    "If Apple starts buying CXMT memory, Micron loses pricing power with one of the world's biggest chip buyers.",
+    "China threatened payback for the US chip law starting January 1, and any limits it puts on chip makers could hit Micron's sales there."
    ],
    "nextEvent": "Late March 2027: next quarterly results",
    "sources": [
+    {
+     "title": "Micron Faces Fresh China Threat as Stock Suffers Longest Losing Streak Since 2015",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-faces-fresh-china-threat-105652818.html",
+     "outlet": "GuruFocus via Yahoo Finance",
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Micron Stock Slips for 8th Straight Day: What's Going On?",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64516709/micron-stock-slips-for-8th-straight-day-whats-going-on",
+     "outlet": "Benzinga",
+     "date": "Dec 30, 2026"
+    },
+    {
+     "title": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+     "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+     "outlet": "Associated Press (BNN Bloomberg)",
+     "date": "Dec 30, 2026"
+    },
     {
      "title": "Why Micron Stock Keeps Falling",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-keeps-falling-232501199.html",
      "outlet": "The Motley Fool via Yahoo Finance",
      "date": "Dec 29, 2026"
-    },
-    {
-     "title": "Chip Stocks Drag US Indexes Lower",
-     "url": "https://finimize.com/content/chip-stocks-drag-us-indexes-lower",
-     "outlet": "Finimize",
-     "date": "Dec 29, 2026"
-    },
-    {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 29, 2026"
-    },
-    {
-     "title": "Micron Shares Fall 4.5% as Losing Streak Reaches Seven Sessions",
-     "url": "https://econotimes.com/Micron-Shares-Fall-4-5-as-Losing-Streak-Reaches-Seven-Sessions-1790653",
-     "outlet": "EconoTimes",
-     "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 28, 2026"
     }
    ],
    "name": "Micron Technology",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
-   "updatedAt": "2026-12-30T11:40:47.416Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
+   "updatedAt": "2026-12-31T11:40:31.283Z",
    "keyNumbers": [
     {
      "label": "Stock price",
-     "value": "$712.35",
-     "note": "-4.5% on Dec 29"
+     "value": "$697.63",
+     "note": "-2.1% on Dec 30"
     },
     {
-     "label": "From Dec 17 high",
-     "value": "-17%",
-     "note": "was $859.81"
+     "label": "Last 8 days",
+     "value": "about -18.8%",
+     "note": "from $859.81 on Dec 17"
     },
     {
      "label": "Next DRAM price rise",
      "value": "3% to 8%",
-     "note": "TrendForce, next quarter"
+     "note": "TrendForce, Jan-Mar"
     },
     {
-     "label": "Quarter sales",
-     "value": "$63.6B",
-     "note": "record, reported Dec 17"
+     "label": "Buyback money left",
+     "value": "$52B",
+     "note": "after a $36B boost"
     }
    ],
-   "whyMoved": "Micron fell 4.5% to $712.35 on Tuesday, December 29, after closing at $746.26 the day before; it was the biggest loser in the S&P 500 that day and its seventh losing day in a row, a drop of about 17% from $859.81 on December 17. The Motley Fool said the new hit came from research firm TrendForce, which now expects DRAM memory prices to rise only 3% to 8% next quarter, after rises of 10% to 15% this quarter. That came one day after the Pentagon took CXMT, China's biggest memory maker, off its list of companies tied to China's military, which could make some US buyers more willing to use its chips. For the money, Micron's record profits come mostly from a memory shortage that lets it charge more each quarter, so slower price rises plus a stronger rival hit the exact thing its profit depends on.",
+   "whyMoved": "Micron fell about 2.1% to $697.63 on Wednesday, December 30, from $712.35 the day before, its eighth losing day in a row and its longest losing streak since November 2015. It is now down about 18.8% since its December 17 close of $859.81 and about 42.5% below its June record close of $1,213.56, though still up more than 150% for 2026. The new push down came from a US chip export law that starts January 1, which China's government has threatened to answer, plus Fed notes pointing to more rate hikes. For the money, Micron's record profits come from a memory shortage that lets it raise prices every quarter, and research firm TrendForce now expects DRAM prices to rise only 3% to 8% next quarter after 10% to 15% this quarter, while NAND storage prices could fall 3% to 8%.",
    "watch": [
     {
      "date": "Jan 1, 2027",
-     "what": "The China chip law takes effect; watch whether China answers with limits on rare earth metals, which would worry all chip makers."
+     "what": "The US chip export law takes effect; watch whether China answers with new limits, which would add pressure on Micron and other chip makers."
     },
     {
      "date": "Late Mar 2027",
@@ -1178,7 +1172,7 @@
     }
    ],
    "name": "Domino's Pizza",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "updatedAt": "2026-12-26T02:54:46.626Z"
   },
   {
@@ -1271,7 +1265,7 @@
     }
    ],
    "name": "Intel",
-   "checkedAt": "2026-12-30T11:40:52.149Z",
+   "checkedAt": "2026-12-31T11:40:31.283Z",
    "updatedAt": "2026-12-29T11:40:56.156Z"
   }
  ],
