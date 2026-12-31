@@ -3,16 +3,16 @@
  "briefs": [
   {
    "bear": [
-    "The Fed raised rates in December to 4%-4.25%, and most officials see two or three more hikes in 2027, which makes borrowing pricier for companies and families.",
-    "Only 67 S&P 500 stocks rose while 431 fell, a sign that worry is spread across the whole market.",
-    "The S&P 500 is 6.2% below its October 6 record and is on pace for a fourth straight monthly loss."
+    "The S&P 500 fell for four days in a row and 2.22% since December 24, so the usual year-end \"Santa Claus\" rally never came.",
+    "The 10-year Treasury rate rose 1.04 percentage points in 2026 to about 5.2%, making loans for homes and businesses more expensive.",
+    "Nvidia started 2026 as the most valuable US company and ended it at No. 4, about $1.2 trillion smaller, a sign the AI excitement cooled."
    ],
    "bull": [
-    "The 10-year Treasury rate eased slightly to about 5.06%, ending a nine-day streak of rises, which gives stocks a little breathing room.",
-    "Microsoft (+0.07%) and Tesla (+0.9%) held up, so not every giant tech stock was sold.",
-    "Cheaper oil (down 2.4% to about $77) lowers costs for airlines, shippers and shoppers, which can help company profits."
+    "Even after a rough December, the S&P 500 still gained 6.1% in 2026, despite two Fed rate hikes and a war that sent oil above $100.",
+    "Copper miners like Freeport-McMoRan (+13%) and Southern Copper (+6.1%) jumped on the new copper tariff, showing some companies win from higher prices.",
+    "Chip stocks still had a big year, with the Philadelphia chip index up about 34% in 2026."
    ],
-   "headline": "S&P 500 falls 0.84% to 7,331 as Fed notes point to more rate hikes",
+   "headline": "S&P 500 drops 0.90% to 7,266 on last day, ends 2026 up 6.1%",
    "market": true,
    "name": "S&P 500",
    "nextEvent": "Jan 27: Fed rate decision",
@@ -20,82 +20,82 @@
    "sentiment": "bearish",
    "sources": [
     {
-     "title": "Stock Market Today: December 30, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-30",
-     "outlet": "TheStreet",
-     "date": "Dec 30, 2026"
+     "title": "How major US stock indexes fared Thursday 12/31/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+     "outlet": "Associated Press (ABC News)",
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 30, 2026"
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
-     "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
-     "outlet": "Associated Press (BNN Bloomberg)",
-     "date": "Dec 30, 2026"
+     "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year's market rally",
+     "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
+     "outlet": "American Bazaar",
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 30, 2026"
+     "title": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+     "url": "https://kwsn.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "outlet": "Reuters (KWSN)",
+     "date": "Dec 31, 2026"
     }
    ],
-   "summary": "Cybersecurity companies were the bright spot after Google said a hacker copied code from two Gemini AI models: Okta rose 4.8% and CrowdStrike 3.4%. Abbott gained 4.2% after Medicare raised what it pays for its Cologuard Plus test, while home builder Lennar fell 4.2% to its lowest close since July 2020. Oil fell about 2.4% to near $77 a barrel after US crude supplies rose by about 5 million barrels. The fear gauge (VIX) rose to 16.82 from 15.56.",
+   "summary": "A 15% tax (tariff) on imported refined copper starts January 1 and rises to 30% in 2028, so Freeport-McMoRan, a big US copper miner, jumped about 13%. Moderna was the S&P 500's best stock of 2026, up 765%, and energy stocks gained about 40% for the year as Brent oil ended at $90.09, up 48.3%. Cybersecurity stocks like CrowdStrike and Palo Alto Networks rose about 143% on average in 2026. The S&P 500 fell in December, its fourth monthly loss in a row.",
    "ticker": "SP500",
-   "updatedAt": "2026-12-30T23:09:26.755Z",
+   "updatedAt": "2026-12-31T23:09:19.971Z",
    "symbol": "AMEX:SPY",
-   "checkedAt": "2026-12-31T11:40:31.283Z",
+   "checkedAt": "2026-12-31T23:09:19.971Z",
    "about": "The S&P 500 tracks 500 of the biggest US companies, like Apple, Microsoft, Nvidia and JPMorgan, so it is the most common way to measure how the whole US stock market is doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "7,331.44",
-     "note": "close, Dec 30"
+     "value": "7,265.61",
+     "note": "close, Dec 31"
     },
     {
      "label": "1-day move",
-     "value": "-0.84%",
-     "note": "down 61.96 points, Dec 30"
+     "value": "-0.90%",
+     "note": "down 65.83 points, Dec 31"
     },
     {
-     "label": "Below its peak",
-     "value": "6.2%",
-     "note": "record was Oct 6"
+     "label": "2026 gain",
+     "value": "+6.1%",
+     "note": "weakest since 2022"
     },
     {
-     "label": "Jan hike odds",
-     "value": "85%",
-     "note": "CME FedWatch, Dec 30"
+     "label": "Since Dec 24",
+     "value": "-2.22%",
+     "note": "from 7,430.93"
     }
    ],
-   "whyMoved": "The S&P 500 fell 61.96 points, or 0.84%, from 7,393.40 to 7,331.44 on Wednesday, December 30, its third drop in a row and its lowest close since December 22. Notes (minutes) from the Fed's December 8-9 meeting said almost all officials expect more interest rate hikes, and a couple even liked a bigger half-point hike. Higher rates make borrowing cost more and make future company profits worth less today, which hits pricey tech stocks hardest, so Nvidia fell 2.5% and Alphabet 1.2%. Only 67 of the 500 stocks rose and all 11 business groups fell, so the selling was wide, not just a few names.",
+   "whyMoved": "The S&P 500 fell 65.83 points, or 0.90%, from 7,331.44 to 7,265.61 on Thursday, December 31, its fourth loss in a row. A New York Times report that the US is weighing new military strikes on Iran pushed oil up about 6%, and costlier oil can raise prices for everything from gas to shipping, which feeds inflation. That pushed the 10-year Treasury rate up to about 5.2%, and higher rates make future company profits worth less today, so tech stocks like Microsoft and Nvidia slipped. For the year, the index gained 420.11 points, or 6.1%, its smallest yearly gain since 2022, after the Fed raised rates twice when oil spiked during the Iran war.",
    "watch": [
     {
-     "date": "Dec 31",
-     "what": "Last trading day of 2026 (markets close Jan 1); a fourth straight drop would leave the S&P 500's 2026 gain below the 8% it had on Dec 29."
+     "date": "Jan 4",
+     "what": "Markets reopen after New Year's Day; a bounce would end the four-day slide, while more oil or Iran news could extend it."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision; traders see an 85% chance of another quarter-point hike, and a half-point hike or a pause would be a big surprise either way."
+     "what": "The Fed's next rate decision; traders saw about an 85% chance of another quarter-point hike, and a pause or a bigger half-point hike would be a big surprise either way."
     }
    ]
   },
   {
    "bear": [
-    "Nvidia fell 2.5% and Micron 2.0%, and chip makers drove much of the AI boom, so their slide hits the Nasdaq hard.",
-    "Most Fed officials expect two or three more rate hikes in 2027, which makes far-off tech profits worth less today.",
-    "The Google Gemini hack and the SpaceX-Anthropic report raise questions about AI safety and the huge borrowed money being spent on AI."
+    "Nvidia fell about 27% in 2026 and faces new US limits on selling advanced chips to China.",
+    "The 10-year Treasury rate near 5.2% is its highest since mid-October, which makes far-off tech profits worth less today.",
+    "Anthropic fell about 6% after its CEO said it will move researchers to security work even if that slows down building new AI models."
    ],
    "bull": [
-    "Cybersecurity stocks like Okta (+5.8%) and Zscaler (+3.5%) jumped, showing AI hacking fears can also mean more business for security companies.",
-    "Microsoft barely moved (+0.07%) and Tesla rose 0.9%, so some big tech names held steady.",
-    "The 10-year Treasury rate dipped to about 5.06% from 5.07%, ending nine days of rises, which takes a little pressure off tech."
+    "Cybersecurity stocks like CrowdStrike and Palo Alto Networks rose about 143% on average in 2026, and gained again Thursday after Google said code for its Gemini 4 models was stolen.",
+    "Palantir's Maven military software reached a $1.1 billion yearly sales pace, up 158% from a year ago, showing AI can earn real money.",
+    "The Nasdaq still finished 2026 up 1,251.18 points, or 5.4%, even with two Fed rate hikes."
    ],
-   "headline": "Nasdaq slips 0.83% to 24,730 as Nvidia and chip stocks fall again",
+   "headline": "Nasdaq falls 0.96% to 24,493 to close out 2026 up 5.4%",
    "market": true,
    "name": "Nasdaq",
    "nextEvent": "Jan 27: Fed rate decision",
@@ -103,67 +103,67 @@
    "sentiment": "bearish",
    "sources": [
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+     "title": "How major US stock indexes fared Thursday 12/31/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+     "outlet": "Associated Press (ABC News)",
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
      "outlet": "Yahoo Finance",
-     "date": "Dec 30, 2026"
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Dow Falls Below 50,000 as Fed Weighs 'Big Step' Rate Hike",
-     "url": "https://en.sedaily.com/world/2026/12/31/dow-falls-below-50000-as-fed-weighs-big-step-rate-hike",
-     "outlet": "Seoul Economic Daily",
-     "date": "Dec 30, 2026"
+     "title": "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher",
+     "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+     "outlet": "Eurasia Business News",
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027",
-     "url": "https://invezz.com/news/2026/12/30/evening-digest-cybersecurity-stocks-rally-fed-minutes-signals-rate-hikes-for-2027/",
-     "outlet": "Invezz",
-     "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 30, 2026"
+     "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year's market rally",
+     "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
+     "outlet": "American Bazaar",
+     "date": "Dec 31, 2026"
     }
    ],
-   "summary": "Cybersecurity stocks rose after Google said in a December 29 filing that an attacker copied code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models on December 24-25: Okta gained 5.8%, Zscaler 3.5% and CrowdStrike 3.51%. Apple slipped 1.0% to $339.98 while Tesla rose 0.9% to $387.54. Since the December 23 close, the Nasdaq is down 1.19%, the worst of the big indexes in the usual year-end \"Santa Claus\" window.",
+   "summary": "The Nasdaq ended 2026 up 5.4%, but Nvidia fell about 27% for the year and went from the most valuable US company to No. 4. Memory chip makers Micron and Sandisk each rose about 140% in 2026 because AI data centers need huge amounts of memory. Tesla ended 2026 down more than 13%, including a one-day drop of more than 10% in December when Tesla and SpaceX ended merger talks. Palantir hit a record high on December 30 and rose 24% in December.",
    "ticker": "NASDAQ",
-   "updatedAt": "2026-12-30T23:09:26.754Z",
+   "updatedAt": "2026-12-31T23:09:19.971Z",
    "symbol": "NASDAQ:QQQ",
-   "checkedAt": "2026-12-31T11:40:31.283Z",
+   "checkedAt": "2026-12-31T23:09:19.971Z",
    "about": "The Nasdaq Composite tracks more than 3,000 stocks listed on the Nasdaq exchange, and it is packed with tech companies like Apple, Microsoft, Nvidia, Amazon and Alphabet, so it shows how tech stocks are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "24,729.82",
-     "note": "close, Dec 30"
+     "value": "24,493.17",
+     "note": "close, Dec 31"
     },
     {
      "label": "1-day move",
-     "value": "-0.83%",
-     "note": "down 206.51 points, Dec 30"
+     "value": "-0.96%",
+     "note": "down 236.65 points, Dec 31"
     },
     {
-     "label": "Since Dec 23",
-     "value": "-1.19%",
-     "note": "from 25,028.96"
+     "label": "2026 gain",
+     "value": "+5.4%",
+     "note": "up 1,251.18 points"
     },
     {
-     "label": "Nvidia",
-     "value": "-2.5%",
-     "note": "Dec 30"
+     "label": "Since Dec 24",
+     "value": "-2.75%",
+     "note": "from 25,187.15"
     }
    ],
-   "whyMoved": "The Nasdaq fell 206.51 points, or 0.83%, from 24,936.33 to 24,729.82 on Wednesday, December 30, its third loss in a row. Chip stocks were the biggest drag again: Nvidia slid 2.5% to $136.67, and Micron, AMD and Broadcom also fell. Fed meeting notes said almost all officials expect more rate hikes, and higher rates hurt tech the most because much of a tech company's value comes from profits expected years from now. A New York Times report that SpaceX engineers used Anthropic's AI to help train the Grok chatbot also added to doubts about the AI industry, and SpaceX fell more than 3%.",
+   "whyMoved": "The Nasdaq fell 236.65 points, or 0.96%, from 24,729.82 to 24,493.17 on Thursday, December 31, its fourth straight drop. Oil jumped about 6% on a report that the US may strike Iran again, and the 10-year Treasury rate rose to about 5.2%. Tech stocks get hit hardest by higher rates because much of their value comes from profits expected years from now, so Microsoft, Nvidia and Apple all slipped, and Anthropic fell about 6% early in the day. Datadog dropped over 2% after a report that hackers broke into its systems.",
    "watch": [
     {
-     "date": "Dec 31",
-     "what": "Last trading day of 2026; the Nasdaq needs a bounce to recover its 1.19% slide since Dec 23."
+     "date": "Jan 4",
+     "what": "Markets reopen after New Year's Day; a bounce would end the four-day slide, while more oil or Iran news could extend it."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision; traders see an 85% chance of another quarter-point hike, and a half-point hike or a pause would be a big surprise either way."
+     "what": "The Fed's next rate decision; traders saw about an 85% chance of another quarter-point hike, and a pause or a bigger half-point hike would be a big surprise either way."
     }
    ]
   },
@@ -605,76 +605,76 @@
    "crypto": true,
    "order": 5,
    "symbol": "COINBASE:BTCUSD",
-   "sentiment": "neutral",
-   "headline": "Bitcoin holds near $49,000 as Fed notes hint at more rate hikes",
-   "summary": "US bitcoin funds (ETFs) took in nearly $450 million over three sessions, small next to the big amounts that left them during 2026. BlackRock's iShares Bitcoin Trust rose 0.70% on Wednesday. Ether gained 1.45% and Zcash jumped 10.5%, while XRP slipped 0.8%. The Fed's key rate is now 4%-4.25% after a December 9 hike, with inflation (PCE) at 3.8%.",
+   "sentiment": "bearish",
+   "headline": "Bitcoin slips back below $50,000, ends 2026 down about 42%",
+   "summary": "Bitcoin is set to end 2026 down about 42%, from about $87,500 at the end of 2025, its second losing year in a row. It fell about 15% in December alone after dropping as low as $40,800 earlier in the month. US bitcoin funds took in a net $53 million on Wednesday, and BlackRock's iShares Bitcoin Trust rose 2.05% on Thursday. The 7-day average of daily active bitcoin addresses fell to 573,500, the lowest since January 2019.",
    "bull": [
-    "Nearly $450 million flowed into US bitcoin funds over three sessions, a sign some big buyers are coming back.",
-    "Bitcoin rose about 2.6% over the past week and held near $49,000 even as stocks fell on Wednesday.",
-    "Fed officials expect inflation to drop toward 2.4% next year from 3.8%, which could eventually end the rate hikes."
+    "Bitcoin bounced from a December low of $40,800 to near $49,400, a gain of more than 20% in a few weeks.",
+    "The Waystone compromise eased worries that quantum computers could one day break bitcoin's security.",
+    "Bitcoin rose on December 30 while the S&P 500 fell 0.84%, a sign it held up better than stocks at year end."
    ],
    "bear": [
-    "About 85% odds of another Fed hike on January 27 keeps pressure on risky assets like crypto.",
-    "Bitcoin is down about 44% for 2026, on track for back-to-back yearly losses.",
-    "Bitcoin keeps failing to get back above $50,000, a level traders see as a ceiling."
+    "Bitcoin is down about 42% for 2026, from about $87,500, its second straight losing year.",
+    "Glassnode warned a new long-term bottom could still come in the first three months of 2027.",
+    "Daily active addresses fell to their lowest since January 2019, so fewer people are using the network."
    ],
    "nextEvent": "Jan 27: Fed rate decision",
    "sources": [
+    {
+     "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/",
+     "outlet": "The Motley Fool",
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+     "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
+     "outlet": "Cointelegraph",
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Bitcoin at $50,858, set to end 2026 down 42%: crypto prices today, December 31, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 31, 2026"
+    },
     {
      "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
      "outlet": "The Motley Fool",
      "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Fed Minutes Signal Potential for Larger Rate Hikes",
-     "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
-     "outlet": "Cointelegraph",
-     "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Bitcoin Rallies 1.5% to $49K as Markets Await Fed Minutes",
-     "url": "https://finscans.com/news/2026/12/30/bitcoin-rallies-15-to-49k-as-markets-await-fed-minutes",
-     "outlet": "FinScans",
-     "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 30, 2026"
     }
    ],
-   "updatedAt": "2026-12-30T23:09:26.752Z",
-   "checkedAt": "2026-12-31T11:40:31.283Z",
+   "updatedAt": "2026-12-31T23:09:19.968Z",
+   "checkedAt": "2026-12-31T23:09:19.968Z",
    "about": "Bitcoin is the first and largest cryptocurrency, a digital money that is not run by any government or bank and can be sent online anywhere.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $49,000",
-     "note": "Dec 30"
+     "value": "about $49,400",
+     "note": "Dec 31"
+    },
+    {
+     "label": "Day's high",
+     "value": "$51,648",
+     "note": "best since Dec 4"
     },
     {
      "label": "This year",
-     "value": "about -44%",
-     "note": "through Dec 30"
+     "value": "about -42%",
+     "note": "through Dec 31"
     },
     {
-     "label": "ETF inflows",
-     "value": "about $450M",
-     "note": "over 3 sessions"
-    },
-    {
-     "label": "Jan hike odds",
-     "value": "85%",
-     "note": "CME FedWatch, Dec 30"
+     "label": "ETF flows 2026",
+     "value": "-$7.34B",
+     "note": "net money out"
     }
    ],
-   "whyMoved": "Bitcoin rose about 1.5% to near $48,800 in the morning of Wednesday, December 30, then held around $48,300 to $49,000 after the Fed's meeting notes came out at 2pm Eastern. The notes said almost all Fed officials expect more rate hikes, and 9 of 18 officials see two hikes in 2027 while 8 see three. Higher rates pull money toward safe savings that pay interest and away from risky bets like crypto, which is a big reason bitcoin is down about 44% in 2026. Its price mostly depends on how much money funds and traders put in, so that steady stream of hike talk has kept a lid on it.",
+   "whyMoved": "Bitcoin jumped above $51,000 overnight and hit $51,648 on Thursday, December 31, its highest since December 4, then slipped back to about $49,200 by early evening. The early jump came after nearly $350 million in bets against bitcoin were forced closed late Wednesday, and after developer Matt Corallo announced a compromise on Waystone, a planned upgrade to protect bitcoin from future quantum computers. The rally faded when oil spiked on a report that the US may strike Iran again, raising fears of inflation and more Fed rate hikes, which pull money away from risky bets. Bitcoin's price mostly depends on how much money funds and traders put in, and US bitcoin funds lost a net $7.34 billion in 2026.",
    "watch": [
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision; traders see an 85% chance of another quarter-point hike, and a half-point hike or a pause would be a big surprise either way."
+     "what": "The Fed's next rate decision; traders saw about an 85% chance of another quarter-point hike, and a pause or a bigger half-point hike would be a big surprise either way."
     }
    ]
   },
@@ -686,25 +686,31 @@
    "order": 6,
    "symbol": "COINBASE:ETHUSD",
    "sentiment": "bearish",
-   "headline": "Ether edges up to about $1,560 but is down about 47% for 2026",
-   "summary": "BitMine, one of the biggest company buyers of ether, paused purchases after reaching its goal of owning 5% of all ether. US ether funds (ETFs) had about $7.38 billion in assets on December 21, down 58% from $17.6 billion at the end of September, and lost about $1.7 billion for the year. Use of the network grew anyway, with transactions up about 50% and $25.8 trillion of stablecoin payments in the first ten months of 2026. BlackRock's iShares Ethereum Trust rose 1.62% on Wednesday.",
+   "headline": "Ether holds near $1,600 on the last day of a year it lost about 45%",
+   "summary": "BlackRock's iShares Ethereum Trust rose 1.82% on Thursday even as ether itself slipped. BitMine, one of the biggest company buyers of ether, paused purchases after reaching its goal of owning 5% of all ether. Use of the network grew anyway, with transactions up about 50% and $25.8 trillion of stablecoin payments in the first ten months of 2026. Ether rose about 71% in the July-September quarter before losing more than 40% since October.",
    "bull": [
     "Transactions on Ethereum rose about 50% in 2026 and stablecoin payments hit $25.8 trillion, so more people are using the network.",
-    "Ether funds took in $118.9 million over three days in mid-December, ending an 11-week streak of money leaving.",
-    "Ether rose 1.45% on December 30 and about 2.9% over the past week, beating bitcoin."
+    "Ether gained about 4.8% in the week up to the morning of December 31, more than bitcoin's 3.4%.",
+    "Ether funds took in $118.9 million over three days in mid-December, ending an 11-week streak of money leaving."
    ],
    "bear": [
-    "Ether is down about 47% for 2026, its second losing year in a row.",
+    "Ether is down about 45% for 2026, its second losing year in a row and one of its worst since 2015.",
     "BitMine, a huge buyer, paused purchases after hitting its 5% goal, removing a key source of demand.",
-    "An 85% chance of another Fed hike on January 27 keeps pressure on risky assets like crypto."
+    "Higher oil prices and talk of more Fed hikes in 2027 keep pressure on risky assets like crypto."
    ],
    "nextEvent": "Jan 27: Fed rate decision",
    "sources": [
     {
-     "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
+     "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/",
      "outlet": "The Motley Fool",
-     "date": "Dec 30, 2026"
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Bitcoin at $50,858, set to end 2026 down 42%: crypto prices today, December 31, 2026",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
+     "outlet": "The Company Chronicle",
+     "date": "Dec 31, 2026"
     },
     {
      "title": "Ethereum faces its third-worst year, down about 47% in 2026",
@@ -719,25 +725,25 @@
      "date": "Dec 22, 2026"
     },
     {
-     "title": "Fed Minutes Signal Potential for Larger Rate Hikes",
-     "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
-     "outlet": "Cointelegraph",
+     "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
+     "outlet": "The Motley Fool",
      "date": "Dec 30, 2026"
     }
    ],
-   "updatedAt": "2026-12-30T23:09:26.754Z",
-   "checkedAt": "2026-12-31T11:40:31.283Z",
+   "updatedAt": "2026-12-31T23:09:19.971Z",
+   "checkedAt": "2026-12-31T23:09:19.971Z",
    "about": "Ethereum is the second-largest cryptocurrency; its coin, ether, pays for running apps and digital dollars (stablecoins) on the Ethereum network.",
    "keyNumbers": [
     {
      "label": "Price",
-     "value": "about $1,560",
-     "note": "Dec 30"
+     "value": "about $1,600",
+     "note": "Dec 31"
     },
     {
      "label": "This year",
-     "value": "about -47%",
-     "note": "from about $2,970"
+     "value": "about -45%",
+     "note": "through Dec 31"
     },
     {
      "label": "Stablecoin volume",
@@ -750,11 +756,11 @@
      "note": "down 58% since Sept"
     }
    ],
-   "whyMoved": "Ether rose 1.45% to about $1,558 on Wednesday, December 30, slightly better than bitcoin's 0.66% gain, even after the Fed's meeting notes said almost all officials expect more rate hikes. That small bounce barely dents a rough year: ether started 2026 near $2,970 and is down about 47%, its third-worst year since 2015. It jumped about 71% in the July-September quarter, then gave back more than 40% since October as rate hikes pulled money out of risky bets. Ether's price depends on demand from funds and big holders, so when they stop buying, the price sags.",
+   "whyMoved": "Ether traded near $1,635 on the morning of Thursday, December 31, up about 3.6% in a day as crypto rallied overnight, then gave back most of that to end near $1,590 to $1,600 when oil spiked on a report that the US may strike Iran again. Fears of more Fed rate hikes in 2027 pull money toward savings that pay interest and away from risky bets like crypto. That leaves ether down about 45% for 2026, after it started the year near $2,970. Ether's price depends on demand from funds and big holders, and US ether funds' assets fell 58% from the end of September to about $7.38 billion.",
    "watch": [
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision; traders see an 85% chance of another quarter-point hike, and a half-point hike or a pause would be a big surprise either way."
+     "what": "The Fed's next rate decision; traders saw about an 85% chance of another quarter-point hike, and a pause or a bigger half-point hike would be a big surprise either way."
     }
    ]
   },
@@ -852,79 +858,79 @@
    "order": 3,
    "symbol": "AMEX:DIA",
    "sentiment": "bearish",
-   "headline": "Dow drops 493 points to 49,963, back below 50,000 after Fed notes",
-   "summary": "The Fed raised its key rate to 4%-4.25% on December 9, its second hike of 2026, with inflation (PCE) at 3.8% in November. Oil fell about 3.2% to $76.36 a barrel after US crude supplies jumped about 5 million barrels, which matters for Dow oil giant Chevron. The Dow was up about 5% for 2026 through December 29, behind the S&P 500's 8%. Microsoft, another Dow member, ended almost flat (+0.07%).",
+   "headline": "Dow sheds 442 points to 49,521, ends 2026 up just 3%",
+   "summary": "The Dow had closed above 50,000 for a week before dropping below it on December 30 after Fed meeting notes said almost all officials expect more rate hikes. The Fed raised its key rate twice in 2026, both times by a quarter point, after the Iran war pushed oil above $100. Brent oil ended the year at $90.09, up 48.3%, which helps Dow oil giant Chevron but raises costs for others. US markets are closed January 1 and reopen January 4, 2027.",
    "bull": [
-    "Even after Wednesday's drop, the Dow is only 0.29% below where it was on December 23, so the year-end dip has been small.",
-    "The Dow was up about 5% for 2026 through December 29, a gain even in a year of rising interest rates.",
-    "Microsoft held flat and the 10-year Treasury rate eased to about 5.06%, ending a nine-day climb."
+    "The Dow still gained 1,457.49 points in 2026, a positive year even with two rate hikes and a war that spiked oil.",
+    "Energy stocks rose about 40% in 2026, which helps Dow member Chevron.",
+    "Trading was lighter than usual before the holiday, so Thursday's drop may say less about the new year than a normal day would."
    ],
    "bear": [
-    "Almost all Fed officials expect more rate hikes, and a couple wanted a half-point hike in December, which would raise borrowing costs for big companies.",
-    "Falling below 50,000 for the first time in eight days shows buyers are not stepping in.",
-    "The Dow's roughly 5% gain for 2026 trails the S&P 500 (8%) and the Russell 2000 (8.2%) through December 29."
+    "The Dow's 3% gain in 2026 trailed the S&P 500 (6.1%), the Russell 2000 (5.6%) and the Nasdaq (5.4%).",
+    "Eight of 19 Fed officials expect three rate hikes in 2027, which would raise borrowing costs for big companies.",
+    "The Dow fell 2.02% since December 24, wiping out its year-end climb above 50,000."
    ],
    "nextEvent": "Jan 27: Fed rate decision",
    "sources": [
     {
-     "title": "Dow Falls Below 50,000 as Fed Weighs 'Big Step' Rate Hike",
-     "url": "https://en.sedaily.com/world/2026/12/31/dow-falls-below-50000-as-fed-weighs-big-step-rate-hike",
-     "outlet": "Seoul Economic Daily",
-     "date": "Dec 30, 2026"
+     "title": "How major US stock indexes fared Thursday 12/31/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+     "outlet": "Associated Press (ABC News)",
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 30, 2026"
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
-     "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
-     "outlet": "Associated Press (BNN Bloomberg)",
-     "date": "Dec 30, 2026"
+     "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year's market rally",
+     "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
+     "outlet": "American Bazaar",
+     "date": "Dec 31, 2026"
     },
     {
-     "title": "Russell 2000 Today: Small-Cap Stocks Slip to 2,686 but Still Beat S&P 500, Nasdaq and Dow in a Volatile 2026",
-     "url": "https://www.ibtimes.com.au/russell-2000-small-cap-stocks-2026-performance-rate-risks-1882393",
-     "outlet": "International Business Times",
-     "date": "Dec 30, 2026"
+     "title": "Stock Market News for Dec 31, 2026",
+     "url": "https://www.zacks.com/stock/news/3053174/stock-market-news-for-dec-31,-2026",
+     "outlet": "Zacks",
+     "date": "Dec 31, 2026"
     }
    ],
-   "checkedAt": "2026-12-31T11:40:31.283Z",
-   "updatedAt": "2026-12-30T23:09:26.754Z",
+   "checkedAt": "2026-12-31T23:09:19.970Z",
+   "updatedAt": "2026-12-31T23:09:19.970Z",
    "about": "The Dow Jones Industrial Average follows 30 giant, well-known US companies like Apple, Nvidia, JPMorgan, Walmart and Boeing, and it is the oldest US stock index.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "49,962.51",
-     "note": "close, Dec 30"
+     "value": "49,520.78",
+     "note": "close, Dec 31"
     },
     {
      "label": "1-day move",
-     "value": "-0.98%",
-     "note": "down 493 points, Dec 30"
+     "value": "-0.88%",
+     "note": "down 441.73 points, Dec 31"
     },
     {
-     "label": "This year",
-     "value": "+5%",
-     "note": "through Dec 29"
+     "label": "2026 gain",
+     "value": "+3%",
+     "note": "up 1,457.49 points"
     },
     {
-     "label": "Since Dec 23",
-     "value": "-0.29%",
-     "note": "from 50,106.46"
+     "label": "Since Dec 24",
+     "value": "-2.02%",
+     "note": "from 50,539.15"
     }
    ],
-   "whyMoved": "The Dow fell 493 points, or 0.98%, from 50,455.94 to 49,962.51 on Wednesday, December 30, its third straight loss and its first close below 50,000 in eight trading days. The Fed's meeting notes said almost all officials expect more rate hikes, and some said a hike bigger than a quarter point could make sense if inflation does not improve. Nvidia, a Dow member, fell 2.5% and Apple 1.0%, and because the Dow is weighted by share price, big moves in its 30 members swing the whole index. US airstrikes on Cuba also added worry, though Cuba did not strike back.",
+   "whyMoved": "The Dow fell 441.73 points, or 0.88%, from 49,962.51 to 49,520.78 on Thursday, December 31, its fourth loss in a row, staying below 50,000. A report that the US may strike Iran again sent oil up about 6%, and the 10-year Treasury rate rose to about 5.2%, the highest since mid-October. Dow members Microsoft, Nvidia and Apple slipped, and because the Dow is weighted by share price, moves in its pricey members swing the whole index. That left the Dow up only 3% for 2026, the smallest gain of the four big indexes.",
    "watch": [
     {
-     "date": "Dec 31",
-     "what": "Last trading day of 2026; closing back above 50,000 would end the year on a stronger note."
+     "date": "Jan 4",
+     "what": "Markets reopen after New Year's Day; a bounce would end the four-day slide, while more oil or Iran news could extend it."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision; traders see an 85% chance of another quarter-point hike, and a half-point hike or a pause would be a big surprise either way."
+     "what": "The Fed's next rate decision; traders saw about an 85% chance of another quarter-point hike, and a pause or a bigger half-point hike would be a big surprise either way."
     }
    ]
   },
@@ -935,20 +941,32 @@
    "order": 4,
    "symbol": "AMEX:IWM",
    "sentiment": "bearish",
-   "headline": "Russell 2000 sinks 1.53% to 2,645, the worst of the big indexes",
-   "summary": "The Russell 2000 was still up about 8.2% for 2026 through December 29, slightly ahead of the S&P 500 (8%), the Nasdaq (7.3%) and the Dow (5%). It jumped more than 20% in the first half of the year, its best start since 1991, then slid after the Fed began hiking. Forecasters expect Russell 2000 profits to grow about 22% to over 50% in 2027, versus about 11% to 16% for big companies. Bank of America still prefers medium and large companies because of small firms' debt.",
+   "headline": "Russell 2000 dips 0.90% to 2,621, still ends 2026 up 5.6%",
+   "summary": "The Russell 2000 finished 2026 up 139.54 points, or 5.6%, beating the Dow (3%) and the Nasdaq (5.4%) but trailing the S&P 500 (6.1%). It jumped more than 20% in the first half of the year, its best start since 1991, then slid once the Fed began hiking. Forecasters expect Russell 2000 company profits to grow about 22% to over 50% in 2027, versus about 11% to 16% for big companies.",
    "bull": [
     "Expected 2027 profit growth of 22% to over 50% for small companies is far above the 11% to 16% expected for big ones.",
-    "Janus Henderson says small companies are unusually cheap compared with big ones, and Goldman Sachs Asset Management says faster profit growth could make them market leaders.",
-    "Even after recent drops, the index was up about 8.2% for 2026 through December 29."
+    "The index still gained 5.6% in 2026, ahead of the Dow and the Nasdaq.",
+    "Some fund managers say small companies are unusually cheap compared with big ones, which could draw buyers if rates stop rising."
    ],
    "bear": [
     "About one-third of small-company debt has a floating rate, so each Fed hike raises their costs quickly.",
-    "Fed officials' middle forecast shows two more hikes in 2027, and traders see an 85% chance of one in January.",
-    "The index formed a \"death cross\" (its short-term average fell below its long-term average) in November, a sign the trend weakened."
+    "The 10-year Treasury rate near 5.2% and two or three expected Fed hikes in 2027 keep pressure on borrowers.",
+    "The index fell 2.96% since December 24, more than the S&P 500's 2.22%, showing smaller companies were hit hardest at year end."
    ],
    "nextEvent": "Jan 27: Fed rate decision",
    "sources": [
+    {
+     "title": "How major US stock indexes fared Thursday 12/31/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+     "outlet": "Associated Press (ABC News)",
+     "date": "Dec 31, 2026"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+     "outlet": "Yahoo Finance",
+     "date": "Dec 31, 2026"
+    },
     {
      "title": "Russell 2000 Today: Small-Cap Stocks Slip to 2,686 but Still Beat S&P 500, Nasdaq and Dow in a Volatile 2026",
      "url": "https://www.ibtimes.com.au/russell-2000-small-cap-stocks-2026-performance-rate-risks-1882393",
@@ -956,58 +974,46 @@
      "date": "Dec 30, 2026"
     },
     {
-     "title": "Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
-     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026",
-     "outlet": "The Company Chronicle",
-     "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Stock Market Today: December 30, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-30",
-     "outlet": "TheStreet",
-     "date": "Dec 30, 2026"
-    },
-    {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-     "outlet": "Yahoo Finance",
-     "date": "Dec 30, 2026"
+     "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year's market rally",
+     "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
+     "outlet": "American Bazaar",
+     "date": "Dec 31, 2026"
     }
    ],
-   "checkedAt": "2026-12-31T11:40:31.283Z",
-   "updatedAt": "2026-12-30T23:09:26.755Z",
+   "checkedAt": "2026-12-31T23:09:19.971Z",
+   "updatedAt": "2026-12-31T23:09:19.971Z",
    "about": "The Russell 2000 tracks about 2,000 smaller US companies, like regional banks, factories, drug developers and local service firms, so it shows how smaller businesses are doing.",
    "keyNumbers": [
     {
      "label": "Index level",
-     "value": "2,645.17",
-     "note": "close, Dec 30"
+     "value": "2,621.44",
+     "note": "close, Dec 31"
     },
     {
      "label": "1-day move",
-     "value": "-1.53%",
-     "note": "down 41.16 points, Dec 30"
+     "value": "-0.90%",
+     "note": "down 23.73 points, Dec 31"
+    },
+    {
+     "label": "2026 gain",
+     "value": "+5.6%",
+     "note": "up 139.54 points"
     },
     {
      "label": "Record close",
      "value": "3,068.42",
      "note": "Aug 14, 2026"
-    },
-    {
-     "label": "Floating-rate debt",
-     "value": "about 1/3",
-     "note": "of small-company debt"
     }
    ],
-   "whyMoved": "The Russell 2000 fell 41.16 points, or 1.53%, from 2,686.33 to 2,645.17 on Wednesday, December 30, about twice the S&P 500's 0.84% drop. The Fed's meeting notes said almost all officials expect more rate hikes, and smaller companies feel that most: State Street says about one-third of their debt has a floating rate, so their interest bills rise right away when the Fed hikes. That means more of their money goes to lenders instead of profit or growth. The index is now about 14% below its August 14 record of 3,068.42.",
+   "whyMoved": "The Russell 2000 fell 23.73 points, or 0.90%, from 2,645.18 to 2,621.44 on Thursday, December 31, after a 1.53% drop the day before. Oil jumped about 6% on a report that the US may strike Iran again, and the 10-year Treasury rate rose to about 5.2%. Smaller companies feel higher rates fast because about one-third of their debt has a floating rate, so their interest bills rise right away and less money is left for profit or growth. The index is down 2.96% since December 24 and ended about 15% below its August 14 record.",
    "watch": [
     {
-     "date": "Dec 31",
-     "what": "Last trading day of 2026; staying above the S&P 500's yearly gain would make small companies 2026's best big index."
+     "date": "Jan 4",
+     "what": "Markets reopen after New Year's Day; a bounce would end the four-day slide, while more oil or Iran news could extend it."
     },
     {
      "date": "Jan 27",
-     "what": "The Fed's next rate decision; traders see an 85% chance of another quarter-point hike, and a half-point hike or a pause would be a big surprise either way."
+     "what": "The Fed's next rate decision; traders saw about an 85% chance of another quarter-point hike, and a pause or a bigger half-point hike would be a big surprise either way."
     }
    ]
   },
@@ -1270,34 +1276,34 @@
   }
  ],
  "market": {
-  "date": "2026-12-30",
-  "why": "On Wednesday, December 30, stocks fell for a third day in a row after notes from the Fed's December meeting showed almost all officials expect more interest rate hikes, which make borrowing cost more for companies and families. Chip stocks led the drop, with Nvidia down about 2.5%, and the Dow closed below 50,000 for the first time in eight days. Smaller companies in the Russell 2000 fell the most, while cybersecurity stocks like CrowdStrike rose after recent AI hacking news.",
+  "date": "2026-12-31",
+  "why": "On Thursday, December 31, stocks fell for a fourth day in a row to end 2026 after a news report said the US may strike Iran again, which pushed oil up about 6% and raised fears of higher prices. The 10-year Treasury rate climbed above 5.1%, and tech stocks like Microsoft and Nvidia slipped. Even so, the S&P 500 finished 2026 up 6.1%, its smallest yearly gain since 2022, and the Russell 2000 of smaller companies gained 5.6%.",
   "sources": [
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+    "title": "How major US stock indexes fared Thursday 12/31/2026",
+    "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+    "outlet": "Associated Press (ABC News)",
+    "date": "Dec 31, 2026"
+   },
+   {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
     "outlet": "Yahoo Finance",
-    "date": "Dec 30, 2026"
+    "date": "Dec 31, 2026"
    },
    {
-    "title": "Stock Market Today: December 30, 2026",
-    "url": "https://pro.thestreet.com/stock-market-today/2026-12-30",
-    "outlet": "TheStreet",
-    "date": "Dec 30, 2026"
+    "title": "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher",
+    "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+    "outlet": "Eurasia Business News",
+    "date": "Dec 31, 2026"
    },
    {
-    "title": "Dow Falls Below 50,000 as Fed Weighs 'Big Step' Rate Hike",
-    "url": "https://en.sedaily.com/world/2026/12/31/dow-falls-below-50000-as-fed-weighs-big-step-rate-hike",
-    "outlet": "Seoul Economic Daily",
-    "date": "Dec 30, 2026"
-   },
-   {
-    "title": "Stock Market Today Live, December 30, 2026: S&P 500 Falls for a Third Day",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-    "outlet": "StockTitan",
-    "date": "Dec 30, 2026"
+    "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year's market rally",
+    "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
+    "outlet": "American Bazaar",
+    "date": "Dec 31, 2026"
    }
   ],
-  "updatedAt": "2026-12-30T23:09:26.698Z"
+  "updatedAt": "2026-12-31T23:09:19.915Z"
  }
 }
