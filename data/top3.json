@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T18:57:48Z",
+ "updated": "2027-01-01T19:00:33Z",
  "analysts": [
   {
    "ticker": "ANET",
    "name": "Arista Networks",
-   "price": 227.68,
-   "week": -1.8,
-   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 10% above today's price.",
+   "price": 228.02,
+   "week": -1.6,
+   "why": "30 of 30 Wall Street experts say Buy. Their average price goal is $250, 9% above today's price.",
    "buy": 30,
    "analysts": 30,
    "target": 249.65
@@ -14,8 +14,8 @@
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
-   "price": 81.33,
-   "week": -2.7,
+   "price": 81.71,
+   "week": -2.3,
    "why": "24 of 25 Wall Street experts say Buy. Their average price goal is $102, 25% above today's price.",
    "buy": 24,
    "analysts": 25,
@@ -24,9 +24,9 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com",
-   "price": 268.69,
-   "week": -1.7,
-   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 22% above today's price.",
+   "price": 270.02,
+   "week": -1.2,
+   "why": "60 of 63 Wall Street experts say Buy. Their average price goal is $327, 21% above today's price.",
    "buy": 60,
    "analysts": 63,
    "target": 327.2
@@ -36,22 +36,22 @@
   {
    "ticker": "SNOW",
    "name": "Snowflake",
-   "price": 309.79,
-   "week": 5.7,
-   "why": "Up 5.7% in the last 5 market days, with mostly good news this week.",
+   "price": 312.8,
+   "week": 6.8,
+   "why": "Up 6.8% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
-    "url": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html",
-    "source": "Insider Monkey",
-    "date": "2026-12-31"
+    "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover\u2014The \u201cSafe\u201d Giant Might Crack First",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-vs-microsoft-45-data-134534325.html",
+    "source": "24/7 Wall St.",
+    "date": "2027-01-01"
    }
   },
   {
    "ticker": "CRWD",
    "name": "CrowdStrike",
-   "price": 267.85,
-   "week": 4.2,
-   "why": "Up 4.2% in the last 5 market days, with mostly good news this week.",
+   "price": 269.57,
+   "week": 4.9,
+   "why": "Up 4.9% in the last 5 market days, with mostly good news this week.",
    "headline": {
     "title": "Why CrowdStrike Stock Could Surpass The 144% Uptick In 2027",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTRSZ2lwOGtZVTllVG5SekNnVkR6U3QyNlpxVEpEMTg2UWlLWm5MVkpJN2EwSV9Fakl4N2d6NWp3WkltM1pWdXFVMUZSbGxPN0hQd1gtdWdNU29vbHpaRjJaLUhMeHNvNTRkTlNocTFBTVdPTXgyRUEweGJ6blNxT3U2dk82dkdlcVVmVFN0SGlKUlB6Ujhzby1ZcFA4eXAxMmtXc24wQzN3dw?oc=5",
@@ -60,16 +60,16 @@
    }
   },
   {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "price": 511.31,
-   "week": 3.0,
-   "why": "Up 3.0% in the last 5 market days, with mostly good news this week.",
+   "ticker": "CVX",
+   "name": "Chevron",
+   "price": 215.87,
+   "week": 3.5,
+   "why": "Up 3.5% in the last 5 market days, with mostly good news this week.",
    "headline": {
-    "title": "Palo Alto Networks\u2019 (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmJ3TTJRVnBNWjltZHNlZ3FqaFVtWkt6ajlBTlVTSzBOSW1CYWItUEZ2eEpWdW10cFZKTmpJa21Vdm5BSjMySXhFTlNjeDlkWHJsTDJZb2lDeVVIbW0waU1aMlBMLXVTeERueE1NTlBXeE15NjI4LXIxbVl4MzJuRlZwNHdrUUlhT0hTV0RlZnZLX1htclQ5M1NfMEpvMUVHTjFJ?oc=5",
-    "source": "Yahoo Finance",
-    "date": "2026-12-28"
+    "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html",
+    "source": "Zacks",
+    "date": "2026-12-31"
    }
   }
  ]
